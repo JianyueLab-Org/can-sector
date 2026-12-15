@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- 地图菜单分级、地面图旋转、恢复上次窗口（共用设置见 ../Directory.Build.props） -->
+  <PropertyGroup>
+    <RootNamespace>SectorTheme</RootNamespace>
+    <AssemblyName>SectorTheme</AssemblyName>
+    <Description>地图菜单分级、地面图旋转、恢复上次窗口</Description>
+  </PropertyGroup>
+
+</Project>

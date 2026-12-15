@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Radars>
+  <Radar Name="SIM ZJHK SSR_ModeC" Type="SSR_ModeC" Elevation="175" MaxRange="200">
+    <Lat>19.934722</Lat>
+    <Long>110.458889</Long>
+  </Radar>
+  <Radar Name="SIM ZJHK SMR_ADSB" Type="SMR_ADSB" Elevation="90" MaxRange="6">
+    <Lat>19.934722</Lat>
+    <Long>110.458889</Long>
+  </Radar>
+  <Radar Name="SIM ZJQH SSR_ModeC" Type="SSR_ModeC" Elevation="152" MaxRange="200">
+    <Lat>19.139167</Lat>
+    <Long>110.454167</Long>
+  </Radar>
+  <Radar Name="SIM ZJQH SMR_ADSB" Type="SMR_ADSB" Elevation="67" MaxRange="6">
+    <Lat>19.139167</Lat>
+    <Long>110.454167</Long>
+  </Radar>
+  <Radar Name="SIM ZJSY SSR_ModeC" Type="SSR_ModeC" Elevation="195" MaxRange="200">
+    <Lat>18.303056</Lat>
+    <Long>109.412222</Long>
+  </Radar>
+  <Radar Name="SIM ZJSY SMR_ADSB" Type="SMR_ADSB" Elevation="110" MaxRange="6">
+    <Lat>18.303056</Lat>
+    <Long>109.412222</Long>
+  </Radar>
+  <Radar Name="SIM ZJSA GAP01" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>16.5000</Lat>
+    <Long>112.1897</Long>
+  </Radar>
+  <Radar Name="SIM ZJSA GAP02" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>20.7500</Lat>
+    <Long>109.6897</Long>
+  </Radar>
+  <Radar Name="SIM ZJSA GAP03" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>19.0000</Lat>
+    <Long>107.4397</Long>
+  </Radar>
+</Radars>

@@ -1,0 +1,142 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Maps>
+  <Map Type="System2" Name="IAP · 23 ILS Y" Priority="3" Center="+242405.000+0983155.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">CI23/FI23</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="CI23">CI23</Point>
+      <Point Name="FI23">FI23</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 23 ILS Z" Priority="3" Center="+242405.000+0983155.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">MS901/CI23</Line>
+    <Line Width="1.3">CI23/FI23</Line>
+    <Line Width="0.8" Pattern="Dashed">MS401/MS405</Line>
+    <Line Width="0.8" Pattern="Dashed">MS405/MS407</Line>
+    <Line Width="0.8" Pattern="Dashed">MS407/MS408</Line>
+    <Line Width="0.8" Pattern="Dashed">MS408/MS409</Line>
+    <Line Width="0.8" Pattern="Dashed">MS409/MS410</Line>
+    <Line Width="0.8" Pattern="Dashed">MS410/MS901</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="CI23">CI23</Point>
+      <Point Name="FI23">FI23</Point>
+      <Point Name="MS401">MS401</Point>
+      <Point Name="MS405">MS405</Point>
+      <Point Name="MS407">MS407</Point>
+      <Point Name="MS408">MS408</Point>
+      <Point Name="MS409">MS409</Point>
+      <Point Name="MS410">MS410</Point>
+      <Point Name="MS901">MS901</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 23 VOR DME" Priority="3" Center="+242405.000+0983155.000" CustomColourName="ApproachOther">
+    <Line Width="1.3" Pattern="Dashed">78VOR/52VOR</Line>
+    <Line Width="1.3" Pattern="Dashed">52VOR/MD23</Line>
+    <Line Width="0.8" Pattern="Dashed">MD23/LUM</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="52VOR">52VOR</Point>
+      <Point Name="78VOR">78VOR</Point>
+      <Point Name="LUM">LUM</Point>
+      <Point Name="MD23">MD23</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · TOSE1D 05" Priority="4" Center="+242405.000+0983155.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">MS301/MS302</Line>
+    <Line Width="0.8" Pattern="Dashed">MS302/MS303</Line>
+    <Line Width="0.8" Pattern="Dashed">MS303/MS902</Line>
+    <Line Width="0.8" Pattern="Dashed">MS902/TOSEM</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="MS301">MS301</Point>
+      <Point Name="MS302">MS302</Point>
+      <Point Name="MS303">MS303</Point>
+      <Point Name="MS902">MS902</Point>
+      <Point Name="TOSEM">TOSEM</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · TOSE2C 05" Priority="4" Center="+242405.000+0983155.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">LUM/TOSEM</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="LUM">LUM</Point>
+      <Point Name="TOSEM">TOSEM</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · TOSE6W 23" Priority="4" Center="+242405.000+0983155.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">LUM/D086I</Line>
+    <Line Width="0.8" Pattern="Dashed">D086I/TOSEM</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D086I">D086I</Point>
+      <Point Name="LUM">LUM</Point>
+      <Point Name="TOSEM">TOSEM</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · TOSE7X 23" Priority="4" Center="+242405.000+0983155.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">MS401/LUM</Line>
+    <Line Width="0.8" Pattern="Dashed">LUM/MS404</Line>
+    <Line Width="0.8" Pattern="Dashed">MS404/MS411</Line>
+    <Line Width="0.8" Pattern="Dashed">MS411/MS902</Line>
+    <Line Width="0.8" Pattern="Dashed">MS902/TOSEM</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="LUM">LUM</Point>
+      <Point Name="MS401">MS401</Point>
+      <Point Name="MS404">MS404</Point>
+      <Point Name="MS411">MS411</Point>
+      <Point Name="MS902">MS902</Point>
+      <Point Name="TOSEM">TOSEM</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · TOSE8Y 23" Priority="4" Center="+242405.000+0983155.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">MS401/LUM</Line>
+    <Line Width="0.8" Pattern="Dashed">LUM/MS410</Line>
+    <Line Width="0.8" Pattern="Dashed">MS410/MS411</Line>
+    <Line Width="0.8" Pattern="Dashed">MS411/MS902</Line>
+    <Line Width="0.8" Pattern="Dashed">MS902/TOSEM</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="LUM">LUM</Point>
+      <Point Name="MS401">MS401</Point>
+      <Point Name="MS410">MS410</Point>
+      <Point Name="MS411">MS411</Point>
+      <Point Name="MS902">MS902</Point>
+      <Point Name="TOSEM">TOSEM</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · TOSE9Z 23" Priority="4" Center="+242405.000+0983155.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">MS401/MS405</Line>
+    <Line Width="0.8" Pattern="Dashed">MS405/MS407</Line>
+    <Line Width="0.8" Pattern="Dashed">MS407/MS408</Line>
+    <Line Width="0.8" Pattern="Dashed">MS408/MS409</Line>
+    <Line Width="0.8" Pattern="Dashed">MS409/MS410</Line>
+    <Line Width="0.8" Pattern="Dashed">MS410/MS411</Line>
+    <Line Width="0.8" Pattern="Dashed">MS411/MS902</Line>
+    <Line Width="0.8" Pattern="Dashed">MS902/TOSEM</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="MS401">MS401</Point>
+      <Point Name="MS405">MS405</Point>
+      <Point Name="MS407">MS407</Point>
+      <Point Name="MS408">MS408</Point>
+      <Point Name="MS409">MS409</Point>
+      <Point Name="MS410">MS410</Point>
+      <Point Name="MS411">MS411</Point>
+      <Point Name="MS902">MS902</Point>
+      <Point Name="TOSEM">TOSEM</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · TOSE0L 23" Priority="4" Center="+242405.000+0983155.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">TOSEM/D086O</Line>
+    <Line Width="0.8">D086O/LUM</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D086O">D086O</Point>
+      <Point Name="LUM">LUM</Point>
+      <Point Name="TOSEM">TOSEM</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · TOSE5U 23" Priority="4" Center="+242405.000+0983155.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">TOSEM/MS902</Line>
+    <Line Width="0.8">MS902/MS209</Line>
+    <Line Width="0.8">MS209/MS901</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="MS209">MS209</Point>
+      <Point Name="MS901">MS901</Point>
+      <Point Name="MS902">MS902</Point>
+      <Point Name="TOSEM">TOSEM</Point>
+    </Label>
+  </Map>
+</Maps>

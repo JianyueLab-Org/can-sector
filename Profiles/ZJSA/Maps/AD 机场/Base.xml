@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Maps>
+  <Map Name="机场" Type="System" Priority="2" Center="+173014.000+1105631.134" CustomColourName="AirportMark">
+    <Symbol Type="HollowSquare">
+      <Point>+212901.000+1103538.000</Point>
+      <Point>+195605.000+1102732.000</Point>
+      <Point>+190821.000+1102715.000</Point>
+      <Point>+181811.000+1092444.000</Point>
+    </Symbol>
+  </Map>
+  <Map Name="跑道" Type="System" Priority="1" Center="+173014.000+1105631.134" CustomColourName="RunwayMark" />
+  <Map Name="机场代码 · 全部" Type="System" Priority="2" Center="+173014.000+1105631.134" CustomColourName="AirportText">
+    <Label LabelOrientation="NE">
+      <Point Name="ZGZJ">+212901.000+1103538.000</Point>
+      <Point Name="ZJHK">+195605.000+1102732.000</Point>
+      <Point Name="ZJQH">+190821.000+1102715.000</Point>
+      <Point Name="ZJSY">+181811.000+1092444.000</Point>
+    </Label>
+  </Map>
+  <Map Name="机场代码 · 主要" Type="System" Priority="2" Center="+173014.000+1105631.134" CustomColourName="AirportText">
+    <Label LabelOrientation="NE">
+      <Point Name="ZJHK">+195605.000+1102732.000</Point>
+      <Point Name="ZJSY">+181811.000+1092444.000</Point>
+    </Label>
+  </Map>
+</Maps>

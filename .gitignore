@@ -1,0 +1,5 @@
+bin/
+obj/
+dist/
+# tools/build-plugins.ps1 编译后放进各配置包的插件
+Profiles/*/CanPlugins/

@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Maps>
+  <Map Name="机场" Type="System" Priority="2" Center="+312945.000+1195612.000" CustomColourName="AirportMark">
+    <Symbol Type="HollowSquare">
+      <Point>+233307.000+1163012.000</Point>
+      <Point>+243239.000+1180740.000</Point>
+      <Point>+315511.000+1194641.000</Point>
+      <Point>+285144.000+1155405.000</Point>
+      <Point>+255606.000+1193949.000</Point>
+      <Point>+301346.000+1202604.000</Point>
+      <Point>+365126.000+1171258.000</Point>
+      <Point>+304153.000+1203947.000</Point>
+      <Point>+342447.000+1191043.000</Point>
+      <Point>+350257.000+1182443.000</Point>
+      <Point>+294930.000+1212754.000</Point>
+      <Point>+314432.000+1185143.000</Point>
+      <Point>+320411.000+1205849.000</Point>
+      <Point>+315918.000+1165836.000</Point>
+      <Point>+310839.000+1214733.000</Point>
+      <Point>+362157.000+1200557.000</Point>
+      <Point>+244750.000+1183521.000</Point>
+      <Point>+334727.000+1190730.000</Point>
+      <Point>+311152.000+1212011.000</Point>
+      <Point>+294401.000+1181522.000</Point>
+      <Point>+310615.000+1184000.000</Point>
+      <Point>+371113.000+1221344.000</Point>
+      <Point>+312941.000+1202546.000</Point>
+      <Point>+275431.000+1205108.000</Point>
+      <Point>+340334.000+1173323.000</Point>
+      <Point>+323348.000+1194311.000</Point>
+      <Point>+332534.000+1201212.000</Point>
+      <Point>+373938.000+1205845.000</Point>
+      <Point>+292041.000+1200156.000</Point>
+      <Point>+295602.000+1222144.000</Point>
+    </Symbol>
+  </Map>
+  <Map Name="跑道" Type="System" Priority="1" Center="+312945.000+1195612.000" CustomColourName="RunwayMark">
+    <Line Width="2">+294427.300+1181444.200/+294335.400+1181600.500</Line>
+    <Label LabelOrientation="NW">
+      <Point Name="13">+294427.300+1181444.200</Point>
+    </Label>
+    <Label LabelOrientation="SE">
+      <Point Name="31">+294335.400+1181600.500</Point>
+    </Label>
+  </Map>
+  <Map Name="机场代码 · 全部" Type="System" Priority="2" Center="+312945.000+1195612.000" CustomColourName="AirportText">
+    <Label LabelOrientation="NE">
+      <Point Name="ZGOW">+233307.000+1163012.000</Point>
+      <Point Name="ZSAM">+243239.000+1180740.000</Point>
+      <Point Name="ZSCG">+315511.000+1194641.000</Point>
+      <Point Name="ZSCN">+285144.000+1155405.000</Point>
+      <Point Name="ZSFZ">+255606.000+1193949.000</Point>
+      <Point Name="ZSHC">+301346.000+1202604.000</Point>
+      <Point Name="ZSJN">+365126.000+1171258.000</Point>
+      <Point Name="ZSJX">+304153.000+1203947.000</Point>
+      <Point Name="ZSLG">+342447.000+1191043.000</Point>
+      <Point Name="ZSLY">+350257.000+1182443.000</Point>
+      <Point Name="ZSNB">+294930.000+1212754.000</Point>
+      <Point Name="ZSNJ">+314432.000+1185143.000</Point>
+      <Point Name="ZSNT">+320411.000+1205849.000</Point>
+      <Point Name="ZSOF">+315918.000+1165836.000</Point>
+      <Point Name="ZSPD">+310839.000+1214733.000</Point>
+      <Point Name="ZSQD">+362157.000+1200557.000</Point>
+      <Point Name="ZSQZ">+244750.000+1183521.000</Point>
+      <Point Name="ZSSH">+334727.000+1190730.000</Point>
+      <Point Name="ZSSS">+311152.000+1212011.000</Point>
+      <Point Name="ZSTX">+294401.000+1181522.000</Point>
+      <Point Name="ZSWA">+310615.000+1184000.000</Point>
+      <Point Name="ZSWH">+371113.000+1221344.000</Point>
+      <Point Name="ZSWX">+312941.000+1202546.000</Point>
+      <Point Name="ZSWZ">+275431.000+1205108.000</Point>
+      <Point Name="ZSXZ">+340334.000+1173323.000</Point>
+      <Point Name="ZSYA">+323348.000+1194311.000</Point>
+      <Point Name="ZSYN">+332534.000+1201212.000</Point>
+      <Point Name="ZSYT">+373938.000+1205845.000</Point>
+      <Point Name="ZSYW">+292041.000+1200156.000</Point>
+      <Point Name="ZSZS">+295602.000+1222144.000</Point>
+    </Label>
+  </Map>
+  <Map Name="机场代码 · 主要" Type="System" Priority="2" Center="+312945.000+1195612.000" CustomColourName="AirportText">
+    <Label LabelOrientation="NE">
+      <Point Name="ZSAM">+243239.000+1180740.000</Point>
+      <Point Name="ZSHC">+301346.000+1202604.000</Point>
+      <Point Name="ZSNJ">+314432.000+1185143.000</Point>
+      <Point Name="ZSPD">+310839.000+1214733.000</Point>
+      <Point Name="ZSQD">+362157.000+1200557.000</Point>
+    </Label>
+  </Map>
+</Maps>

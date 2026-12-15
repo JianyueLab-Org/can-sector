@@ -1,0 +1,47 @@
+# CAN 扇区
+
+CAN 雷达管制客户端（can-controller-client）的扇区配置包，九个情报区：ZBPE 北京、ZGZU 广州、ZHWH 武汉、ZJSA 三亚、ZLHW 兰州、ZPKM 昆明、ZSHA 上海、ZWUQ 乌鲁木齐、ZYSH 沈阳。AIRAC 2612。
+
+## 安装
+
+把 `Profiles` 下要用的情报区目录复制到客户端程序目录的 `Files\Profiles\`（如 `Files\Profiles\ZBPE\Profile.xml`），导航数据放在 `Files\NavData\`。启动客户端后在 设置 → 切换配置 中选择。
+
+航路、航路点和程序图层只写名称，坐标由客户端从 NavData 解析。
+
+## 内容
+
+每个情报区一个目录：
+
+| 文件 | 内容 |
+|---|---|
+| `Profile.xml` | 配置包名称和版本 |
+| `Maps/` | 地图：ACC 区域、AD 机场、ENR 航路、TMA 终端，各机场目录（地面、塔台、进近、最低监视引导高度）和 `<机场> PROC` 程序目录 |
+| `Airspace.xml`、`Sectors.xml`、`Volumes.xml` | 机场、跑道、程序，扇区和空域 |
+| `Positions.xml` | 席位、默认视图、默认图层 |
+| `Colours.xml` | 配色（经典灰） |
+| `Labels.xml`、`Strips.xml`、`Tracks.xml` | 标牌、进程单、航迹符号 |
+| 其余 | ATIS、告警参数、限制区、雷达、应答机编码分配等 |
+
+## 插件
+
+插件随配置包发布，在各情报区的 `CanPlugins\<插件>\` 下，客户端载入配置包后加载。标牌和进程单里的 `LEVELTOOLS_*`、`STRIPCALLSIGN_TELEPHONY` 等项由它们提供。源码在 `plugins/`：
+
+| 插件 | 作用 |
+|---|---|
+| LevelTools（高度与单位） | 设置 → 单位（米 / 英尺、公里每小时 / 节），`LEVELTOOLS_*` 标牌和进程单项，许可高度菜单（可手输、块高度、CA），应答机重号，非管辖航迹缩略标牌 |
+| SectorTheme（地图菜单与窗口） | 地图菜单按机场和类别分级，地面窗口“旋转”，恢复上次窗口 |
+| StripCallsign（进程单无线电呼号） | `STRIPCALLSIGN_TELEPHONY`，设置 → 进程单呼号表… 选航空公司表 |
+| DisplaySwitch（雷达 / 地面切换） | 菜单“显示”与 F8：主窗口在雷达和地面图之间切换 |
+| OnlineSectors（在线扇区） | 窗口 → 在线扇区；连线后加入只收不发的 121.5 GUARD |
+
+## 构建
+
+需要 .NET 10 SDK，并先编译同级目录的 can-controller-client（插件引用它输出的 RadarClient.dll、vatSys.dll）。
+
+```powershell
+pwsh tools/build-plugins.ps1                     # 编译插件，放进 Profiles\<FIR>\CanPlugins\
+pwsh tools/build-plugins.ps1 -ClientDir <目录>   # 指定客户端输出目录
+pwsh tools/build-plugins.ps1 -Package            # 另外打包 dist\can-sector-<日期>.zip
+```
+
+`Profiles\<FIR>\CanPlugins\` 是编译产物，不进仓库。

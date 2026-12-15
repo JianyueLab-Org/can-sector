@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Maps>
+  <Map Name="机场" Type="System" Priority="2" Center="+394000.840+0830043.935" CustomColourName="AirportMark">
+    <Symbol Type="HollowSquare">
+      <Point>+393233.000+0760112.000</Point>
+      <Point>+370218.000+0795150.000</Point>
+      <Point>+435426.000+0872827.000</Point>
+      <Point>+435722.000+0811950.000</Point>
+    </Symbol>
+  </Map>
+  <Map Name="跑道" Type="System" Priority="1" Center="+394000.840+0830043.935" CustomColourName="RunwayMark">
+    <Line Width="2">+435703.300+0811902.900/+435740.600+0812037.300</Line>
+    <Label LabelOrientation="SW">
+      <Point Name="06">+435703.300+0811902.900</Point>
+    </Label>
+    <Label LabelOrientation="NE">
+      <Point Name="24">+435740.600+0812037.300</Point>
+    </Label>
+  </Map>
+  <Map Name="机场代码 · 全部" Type="System" Priority="2" Center="+394000.840+0830043.935" CustomColourName="AirportText">
+    <Label LabelOrientation="NE">
+      <Point Name="ZWSH">+393233.000+0760112.000</Point>
+      <Point Name="ZWTN">+370218.000+0795150.000</Point>
+      <Point Name="ZWWW">+435426.000+0872827.000</Point>
+      <Point Name="ZWYN">+435722.000+0811950.000</Point>
+    </Label>
+  </Map>
+  <Map Name="机场代码 · 主要" Type="System" Priority="2" Center="+394000.840+0830043.935" CustomColourName="AirportText">
+    <Label LabelOrientation="NE">
+      <Point Name="ZWSH">+393233.000+0760112.000</Point>
+      <Point Name="ZWWW">+435426.000+0872827.000</Point>
+    </Label>
+  </Map>
+</Maps>

@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- 高度与单位：LEVELTOOLS_* 标牌与进程单项、高度菜单、应答机重号、缩略标牌（共用设置见 ../Directory.Build.props） -->
+  <PropertyGroup>
+    <RootNamespace>LevelTools</RootNamespace>
+    <AssemblyName>LevelTools</AssemblyName>
+    <Description>高度与单位：LEVELTOOLS_* 标牌与进程单项、高度菜单、应答机重号、缩略标牌</Description>
+  </PropertyGroup>
+
+</Project>

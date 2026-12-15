@@ -1,0 +1,292 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Maps>
+  <Map Type="System2" Name="IAP · 08 ILS Y" Priority="3" Center="+393233.000+0760112.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">SH806/SH805</Line>
+    <Line Width="1.3">SH805/SH804</Line>
+    <Line Width="1.3">SH804/FI08Y</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="FI08Y">FI08Y</Point>
+      <Point Name="SH804">SH804</Point>
+      <Point Name="SH805">SH805</Point>
+      <Point Name="SH806">SH806</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 08 ILS Z" Priority="3" Center="+393233.000+0760112.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">KHG/D245N</Line>
+    <Line Width="1.3">D245N/CI08</Line>
+    <Line Width="1.3">KHG/D250N</Line>
+    <Line Width="1.3">D250N/CI08</Line>
+    <Line Width="1.3">CI08/FI08Z</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="CI08">CI08</Point>
+      <Point Name="D245N">D245N</Point>
+      <Point Name="D250N">D250N</Point>
+      <Point Name="FI08Z">FI08Z</Point>
+      <Point Name="KHG">KHG</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 08 VOR DME" Priority="3" Center="+393233.000+0760112.000" CustomColourName="ApproachOther">
+    <Line Width="1.3" Pattern="Dashed">KHG/D245N</Line>
+    <Line Width="1.3" Pattern="Dashed">D245N/CD08</Line>
+    <Line Width="1.3" Pattern="Dashed">KHG/D250N</Line>
+    <Line Width="1.3" Pattern="Dashed">D250N/CD08</Line>
+    <Line Width="1.3" Pattern="Dashed">CD08/FD08</Line>
+    <Line Width="1.3" Pattern="Dashed">FD08/70VOR</Line>
+    <Line Width="1.3" Pattern="Dashed">70VOR/44VOR</Line>
+    <Line Width="1.3" Pattern="Dashed">44VOR/MD08</Line>
+    <Line Width="0.8" Pattern="Dashed">MD08/KHG</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="44VOR">44VOR</Point>
+      <Point Name="70VOR">70VOR</Point>
+      <Point Name="CD08">CD08</Point>
+      <Point Name="D245N">D245N</Point>
+      <Point Name="D250N">D250N</Point>
+      <Point Name="FD08">FD08</Point>
+      <Point Name="KHG">KHG</Point>
+      <Point Name="MD08">MD08</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 26 ILS Y" Priority="3" Center="+393233.000+0760112.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">SH604/SH602</Line>
+    <Line Width="1.3">SH605/SH602</Line>
+    <Line Width="1.3">SH602/FI26Y</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="FI26Y">FI26Y</Point>
+      <Point Name="SH602">SH602</Point>
+      <Point Name="SH604">SH604</Point>
+      <Point Name="SH605">SH605</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 26 ILS Z" Priority="3" Center="+393233.000+0760112.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">D058T/CF26</Line>
+    <Line Width="1.3">CF26/FF26</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="CF26">CF26</Point>
+      <Point Name="D058T">D058T</Point>
+      <Point Name="FF26">FF26</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 26 VOR DME" Priority="3" Center="+393233.000+0760112.000" CustomColourName="ApproachOther">
+    <Line Width="1.3" Pattern="Dashed">D058T/CD26</Line>
+    <Line Width="1.3" Pattern="Dashed">CD26/FD26</Line>
+    <Line Width="1.3" Pattern="Dashed">FD26/MD26</Line>
+    <Line Width="0.8" Pattern="Dashed">MD26/KHG</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="CD26">CD26</Point>
+      <Point Name="D058T">D058T</Point>
+      <Point Name="FD26">FD26</Point>
+      <Point Name="KHG">KHG</Point>
+      <Point Name="MD26">MD26</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · MAGI6D 26" Priority="4" Center="+393233.000+0760112.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">D126T/MAGIV</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D126T">D126T</Point>
+      <Point Name="MAGIV">MAGIV</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · MAGI6Z 26" Priority="4" Center="+393233.000+0760112.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">SH705/SH704</Line>
+    <Line Width="0.8" Pattern="Dashed">SH704/SH703</Line>
+    <Line Width="0.8" Pattern="Dashed">SH703/MAGIV</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="MAGIV">MAGIV</Point>
+      <Point Name="SH703">SH703</Point>
+      <Point Name="SH704">SH704</Point>
+      <Point Name="SH705">SH705</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · MAGI8Z 08" Priority="4" Center="+393233.000+0760112.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">SH703/MAGIV</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="MAGIV">MAGIV</Point>
+      <Point Name="SH703">SH703</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · OGIG6D 26" Priority="4" Center="+393233.000+0760112.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">KHG/OGIGI</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="KHG">KHG</Point>
+      <Point Name="OGIGI">OGIGI</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · OGIG6Z 26" Priority="4" Center="+393233.000+0760112.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">SH705/SH808</Line>
+    <Line Width="0.8" Pattern="Dashed">SH808/OGIGI</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="OGIGI">OGIGI</Point>
+      <Point Name="SH705">SH705</Point>
+      <Point Name="SH808">SH808</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · OGIG8D 08" Priority="4" Center="+393233.000+0760112.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">KHG/OGIGI</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="KHG">KHG</Point>
+      <Point Name="OGIGI">OGIGI</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · OGIG8Z 08" Priority="4" Center="+393233.000+0760112.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">SH808/OGIGI</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="OGIGI">OGIGI</Point>
+      <Point Name="SH808">SH808</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · PUBU6D 26" Priority="4" Center="+393233.000+0760112.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">KHG/PUBUR</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="KHG">KHG</Point>
+      <Point Name="PUBUR">PUBUR</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · PUBU6Z 26" Priority="4" Center="+393233.000+0760112.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">SH705/SH808</Line>
+    <Line Width="0.8" Pattern="Dashed">SH808/PUBUR</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="PUBUR">PUBUR</Point>
+      <Point Name="SH705">SH705</Point>
+      <Point Name="SH808">SH808</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · PUBU8Z 08" Priority="4" Center="+393233.000+0760112.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">SH604/PUBUR</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="PUBUR">PUBUR</Point>
+      <Point Name="SH604">SH604</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · MAGI6A 26" Priority="4" Center="+393233.000+0760112.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">MAGIV/D126Q</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D126Q">D126Q</Point>
+      <Point Name="MAGIV">MAGIV</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · MAGI6B 26" Priority="4" Center="+393233.000+0760112.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">MAGIV/D126Q</Line>
+    <Line Width="0.8">D126Q/KHG</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D126Q">D126Q</Point>
+      <Point Name="KHG">KHG</Point>
+      <Point Name="MAGIV">MAGIV</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · MAGI6R 26" Priority="4" Center="+393233.000+0760112.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">MAGIV/SH703</Line>
+    <Line Width="0.8">SH703/SH605</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="MAGIV">MAGIV</Point>
+      <Point Name="SH605">SH605</Point>
+      <Point Name="SH703">SH703</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · MAGI8A 08" Priority="4" Center="+393233.000+0760112.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">MAGIV/KHG</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="KHG">KHG</Point>
+      <Point Name="MAGIV">MAGIV</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · MAGI8R 08" Priority="4" Center="+393233.000+0760112.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">MAGIV/SH703</Line>
+    <Line Width="0.8">SH703/SH807</Line>
+    <Line Width="0.8">SH807/SH806</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="MAGIV">MAGIV</Point>
+      <Point Name="SH703">SH703</Point>
+      <Point Name="SH806">SH806</Point>
+      <Point Name="SH807">SH807</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · OGIG6A 26" Priority="4" Center="+393233.000+0760112.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">OGIGI/KHG30</Line>
+    <Line Width="0.8">KHG30/KHG</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="KHG">KHG</Point>
+      <Point Name="KHG30">KHG30</Point>
+      <Point Name="OGIGI">OGIGI</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · OGIG6R 26" Priority="4" Center="+393233.000+0760112.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">OGIGI/SH706</Line>
+    <Line Width="0.8">SH706/SH606</Line>
+    <Line Width="0.8">SH606/SH604</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="OGIGI">OGIGI</Point>
+      <Point Name="SH604">SH604</Point>
+      <Point Name="SH606">SH606</Point>
+      <Point Name="SH706">SH706</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · OGIG8A 08" Priority="4" Center="+393233.000+0760112.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">OGIGI/KHG30</Line>
+    <Line Width="0.8">KHG30/KHG</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="KHG">KHG</Point>
+      <Point Name="KHG30">KHG30</Point>
+      <Point Name="OGIGI">OGIGI</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · OGIG8R 08" Priority="4" Center="+393233.000+0760112.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">OGIGI/SH706</Line>
+    <Line Width="0.8">SH706/SH808</Line>
+    <Line Width="0.8">SH808/SH807</Line>
+    <Line Width="0.8">SH807/SH806</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="OGIGI">OGIGI</Point>
+      <Point Name="SH706">SH706</Point>
+      <Point Name="SH806">SH806</Point>
+      <Point Name="SH807">SH807</Point>
+      <Point Name="SH808">SH808</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · PUBU6A 26" Priority="4" Center="+393233.000+0760112.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">PUBUR/KHG45</Line>
+    <Line Width="0.8">KHG45/D058T</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D058T">D058T</Point>
+      <Point Name="KHG45">KHG45</Point>
+      <Point Name="PUBUR">PUBUR</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · PUBU6B 26" Priority="4" Center="+393233.000+0760112.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">PUBUR/KHG45</Line>
+    <Line Width="0.8">KHG45/D058T</Line>
+    <Line Width="0.8">D058T/KHG</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D058T">D058T</Point>
+      <Point Name="KHG">KHG</Point>
+      <Point Name="KHG45">KHG45</Point>
+      <Point Name="PUBUR">PUBUR</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · PUBU6R 26" Priority="4" Center="+393233.000+0760112.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">PUBUR/SH701</Line>
+    <Line Width="0.8">SH701/SH604</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="PUBUR">PUBUR</Point>
+      <Point Name="SH604">SH604</Point>
+      <Point Name="SH701">SH701</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · PUBU8A 08" Priority="4" Center="+393233.000+0760112.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">PUBUR/KHG</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="KHG">KHG</Point>
+      <Point Name="PUBUR">PUBUR</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · PUBU8R 08" Priority="4" Center="+393233.000+0760112.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">PUBUR/SH808</Line>
+    <Line Width="0.8">SH808/SH807</Line>
+    <Line Width="0.8">SH807/SH806</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="PUBUR">PUBUR</Point>
+      <Point Name="SH806">SH806</Point>
+      <Point Name="SH807">SH807</Point>
+      <Point Name="SH808">SH808</Point>
+    </Label>
+  </Map>
+</Maps>

@@ -1,0 +1,179 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Maps>
+  <Map Type="System2" Name="IAP · 05 ILS" Priority="3" Center="+220024.000+1132236.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">D228R/D228Z</Line>
+    <Line Width="1.3">CI05/FF05</Line>
+    <Line Width="0.8" Pattern="Dashed">D223Y/GURIN</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="CI05">CI05</Point>
+      <Point Name="D223Y">D223Y</Point>
+      <Point Name="D228R">D228R</Point>
+      <Point Name="D228Z">D228Z</Point>
+      <Point Name="FF05">FF05</Point>
+      <Point Name="GURIN">GURIN</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 05 NDB DME" Priority="3" Center="+220024.000+1132236.000" CustomColourName="ApproachOther">
+    <Line Width="1.3" Pattern="Dashed">D228R/D228Z</Line>
+    <Line Width="1.3" Pattern="Dashed">GURIN/D228N</Line>
+    <Line Width="1.3" Pattern="Dashed">D228N/FF05</Line>
+    <Line Width="1.3" Pattern="Dashed">FF05/52DME</Line>
+    <Line Width="1.3" Pattern="Dashed">52DME/U</Line>
+    <Line Width="1.3" Pattern="Dashed">D223Y/GURIN</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="52DME">52DME</Point>
+      <Point Name="D223Y">D223Y</Point>
+      <Point Name="D228N">D228N</Point>
+      <Point Name="D228R">D228R</Point>
+      <Point Name="D228Z">D228Z</Point>
+      <Point Name="FF05">FF05</Point>
+      <Point Name="GURIN">GURIN</Point>
+      <Point Name="U">U</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 23 ILS" Priority="3" Center="+220024.000+1132236.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">UJ/D211M</Line>
+    <Line Width="1.3">D211M/D211D</Line>
+    <Line Width="1.3">D211D/D168D</Line>
+    <Line Width="1.3">D168D/CF23</Line>
+    <Line Width="1.3">ZUH/D168D</Line>
+    <Line Width="1.3">CF23/FF23</Line>
+    <Line Width="0.8" Pattern="Dashed">U/UJ</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="CF23">CF23</Point>
+      <Point Name="D168D">D168D</Point>
+      <Point Name="D211D">D211D</Point>
+      <Point Name="D211M">D211M</Point>
+      <Point Name="FF23">FF23</Point>
+      <Point Name="U">U</Point>
+      <Point Name="UJ">UJ</Point>
+      <Point Name="ZUH">ZUH</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 23 NDB DME" Priority="3" Center="+220024.000+1132236.000" CustomColourName="ApproachOther">
+    <Line Width="1.3" Pattern="Dashed">UJ/D211M</Line>
+    <Line Width="1.3" Pattern="Dashed">D211M/D211D</Line>
+    <Line Width="1.3" Pattern="Dashed">D211D/D168D</Line>
+    <Line Width="1.3" Pattern="Dashed">D168D/CF23</Line>
+    <Line Width="1.3" Pattern="Dashed">ZUH/D168D</Line>
+    <Line Width="1.3" Pattern="Dashed">CF23/FF23</Line>
+    <Line Width="1.3" Pattern="Dashed">FF23/MQ23</Line>
+    <Line Width="0.8" Pattern="Dashed">MQ23/U</Line>
+    <Line Width="0.8" Pattern="Dashed">U/UJ</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="CF23">CF23</Point>
+      <Point Name="D168D">D168D</Point>
+      <Point Name="D211D">D211D</Point>
+      <Point Name="D211M">D211M</Point>
+      <Point Name="FF23">FF23</Point>
+      <Point Name="MQ23">MQ23</Point>
+      <Point Name="U">U</Point>
+      <Point Name="UJ">UJ</Point>
+      <Point Name="ZUH">ZUH</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · IDUMA7 05 23" Priority="4" Center="+220024.000+1132236.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">D226G/ZAO</Line>
+    <Line Width="0.8" Pattern="Dashed">D215M/ZAO</Line>
+    <Line Width="0.8" Pattern="Dashed">ZAO/GUBLO</Line>
+    <Line Width="0.8" Pattern="Dashed">GUBLO/IDUMA</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D215M">D215M</Point>
+      <Point Name="D226G">D226G</Point>
+      <Point Name="GUBLO">GUBLO</Point>
+      <Point Name="IDUMA">IDUMA</Point>
+      <Point Name="ZAO">ZAO</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · MIPAG7 05 23" Priority="4" Center="+220024.000+1132236.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">D226G/ZAO</Line>
+    <Line Width="0.8" Pattern="Dashed">D215M/ZAO</Line>
+    <Line Width="0.8" Pattern="Dashed">ZAO/GUBLO</Line>
+    <Line Width="0.8" Pattern="Dashed">GUBLO/MIPAG</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D215M">D215M</Point>
+      <Point Name="D226G">D226G</Point>
+      <Point Name="GUBLO">GUBLO</Point>
+      <Point Name="MIPAG">MIPAG</Point>
+      <Point Name="ZAO">ZAO</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · OVGOT7 05 23" Priority="4" Center="+220024.000+1132236.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">D226G/ZAO</Line>
+    <Line Width="0.8" Pattern="Dashed">D215M/ZAO</Line>
+    <Line Width="0.8" Pattern="Dashed">ZAO/GUBLO</Line>
+    <Line Width="0.8" Pattern="Dashed">GUBLO/VIPAP</Line>
+    <Line Width="0.8" Pattern="Dashed">VIPAP/OVGOT</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D215M">D215M</Point>
+      <Point Name="D226G">D226G</Point>
+      <Point Name="GUBLO">GUBLO</Point>
+      <Point Name="OVGOT">OVGOT</Point>
+      <Point Name="VIPAP">VIPAP</Point>
+      <Point Name="ZAO">ZAO</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · SULAS7 05 23" Priority="4" Center="+220024.000+1132236.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">D226G/ZAO</Line>
+    <Line Width="0.8" Pattern="Dashed">D215M/ZAO</Line>
+    <Line Width="0.8" Pattern="Dashed">ZAO/GUBLO</Line>
+    <Line Width="0.8" Pattern="Dashed">GUBLO/SULAS</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D215M">D215M</Point>
+      <Point Name="D226G">D226G</Point>
+      <Point Name="GUBLO">GUBLO</Point>
+      <Point Name="SULAS">SULAS</Point>
+      <Point Name="ZAO">ZAO</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · TOMUD7 05 23" Priority="4" Center="+220024.000+1132236.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">BOKAT/TOMUD</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="BOKAT">BOKAT</Point>
+      <Point Name="TOMUD">TOMUD</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR CONV · OVGOT6 05 23" Priority="4" Center="+220024.000+1132236.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">OVGOT/VIPAP</Line>
+    <Line Width="0.8">VIPAP/GUBLO</Line>
+    <Line Width="0.8">GUBLO/KEVAR</Line>
+    <Line Width="0.8">KEVAR/NLG</Line>
+    <Line Width="0.8">NLG/D246J</Line>
+    <Line Width="0.8">D246J/D346M</Line>
+    <Line Width="0.8">D346M/ZUH</Line>
+    <Line Width="0.8">ZUH/D228R</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D228R">D228R</Point>
+      <Point Name="D246J">D246J</Point>
+      <Point Name="D346M">D346M</Point>
+      <Point Name="GUBLO">GUBLO</Point>
+      <Point Name="KEVAR">KEVAR</Point>
+      <Point Name="NLG">NLG</Point>
+      <Point Name="OVGOT">OVGOT</Point>
+      <Point Name="VIPAP">VIPAP</Point>
+      <Point Name="ZUH">ZUH</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR CONV · SAREX6 05 23" Priority="4" Center="+220024.000+1132236.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">SAREX/D004R</Line>
+    <Line Width="0.8">D004R/ZUH</Line>
+    <Line Width="0.8">ZUH/D228R</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D004R">D004R</Point>
+      <Point Name="D228R">D228R</Point>
+      <Point Name="SAREX">SAREX</Point>
+      <Point Name="ZUH">ZUH</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR CONV · VIBOS6 05 23" Priority="4" Center="+220024.000+1132236.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">VIBOS/D346M</Line>
+    <Line Width="0.8">D346M/ZUH</Line>
+    <Line Width="0.8">ZUH/D228R</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D228R">D228R</Point>
+      <Point Name="D346M">D346M</Point>
+      <Point Name="VIBOS">VIBOS</Point>
+      <Point Name="ZUH">ZUH</Point>
+    </Label>
+  </Map>
+</Maps>

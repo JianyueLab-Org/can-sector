@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Maps>
+  <Map Type="System2" Name="SID RNAV · P3701D 06" Priority="4" Center="+310615.000+1184000.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">WHX/WA302</Line>
+    <Line Width="0.8" Pattern="Dashed">WA302/P566</Line>
+    <Line Width="0.8" Pattern="Dashed">P566/JHS</Line>
+    <Line Width="0.8" Pattern="Dashed">JHS/WA301</Line>
+    <Line Width="0.8" Pattern="Dashed">WA301/P37</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="JHS">JHS</Point>
+      <Point Name="P37">P37</Point>
+      <Point Name="P566">P566</Point>
+      <Point Name="WA301">WA301</Point>
+      <Point Name="WA302">WA302</Point>
+      <Point Name="WHX">WHX</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · P3711D 24" Priority="4" Center="+310615.000+1184000.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">D211M/WA302</Line>
+    <Line Width="0.8" Pattern="Dashed">WA302/P566</Line>
+    <Line Width="0.8" Pattern="Dashed">P566/JHS</Line>
+    <Line Width="0.8" Pattern="Dashed">JHS/WA301</Line>
+    <Line Width="0.8" Pattern="Dashed">WA301/P37</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D211M">D211M</Point>
+      <Point Name="JHS">JHS</Point>
+      <Point Name="P37">P37</Point>
+      <Point Name="P566">P566</Point>
+      <Point Name="WA301">WA301</Point>
+      <Point Name="WA302">WA302</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · P3701A 06" Priority="4" Center="+310615.000+1184000.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">P37/WA301</Line>
+    <Line Width="0.8">WA301/JHS</Line>
+    <Line Width="0.8">JHS/P566</Line>
+    <Line Width="0.8">P566/WA302</Line>
+    <Line Width="0.8">WA302/D211S</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D211S">D211S</Point>
+      <Point Name="JHS">JHS</Point>
+      <Point Name="P37">P37</Point>
+      <Point Name="P566">P566</Point>
+      <Point Name="WA301">WA301</Point>
+      <Point Name="WA302">WA302</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · P3711A 24" Priority="4" Center="+310615.000+1184000.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">P37/WA301</Line>
+    <Line Width="0.8">WA301/JHS</Line>
+    <Line Width="0.8">JHS/P566</Line>
+    <Line Width="0.8">P566/WA302</Line>
+    <Line Width="0.8">WA302/WHX</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="JHS">JHS</Point>
+      <Point Name="P37">P37</Point>
+      <Point Name="P566">P566</Point>
+      <Point Name="WA301">WA301</Point>
+      <Point Name="WA302">WA302</Point>
+      <Point Name="WHX">WHX</Point>
+    </Label>
+  </Map>
+</Maps>

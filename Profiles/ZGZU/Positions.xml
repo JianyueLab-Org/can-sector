@@ -1,0 +1,1170 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Positions>
+  <Group Name="区域 ACC">
+    <Position Name="ZGGG_CTR" Type="ASD" DefaultCenter="+27.521605+112.466923" DefaultRange="1500" VisibilityRange="300" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="GZ" />
+        <Sector Name="GZC" />
+        <Sector Name="GZE" />
+        <Sector Name="GZN" />
+        <Sector Name="GZS" />
+        <Sector Name="GZW" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+25.705809+112.257969</Point>
+        <Point>+29.153716+112.649081</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ACC 区域/ZGGG_CTR 边界" />
+        <Map Name="ACC 区域/区域扇区 · 高空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+        <Map Name="ACC 区域/交接高度 · ZGBH" />
+        <Map Name="ACC 区域/交接高度 · ZGNN" />
+        <Map Name="ACC 区域/交接高度 · ZGZJ" />
+      </Maps>
+      <ControllerInfo Callsign="ZGGG_CTR">
+        <Line>Guangzhou Control</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Guangzhou Control</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="ZGGG_C_CTR" Type="ASD" DefaultCenter="+27.679363+111.732024" DefaultRange="1500" VisibilityRange="200" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="GZC" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+27.721708+111.709148</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ACC 区域/区域扇区 · 高空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+        <Map Name="ACC 区域/交接高度 · ZGBH" />
+        <Map Name="ACC 区域/交接高度 · ZGNN" />
+        <Map Name="ACC 区域/交接高度 · ZGZJ" />
+      </Maps>
+      <ControllerInfo Callsign="ZGGG_C_CTR">
+        <Line>Guangzhou Control</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Guangzhou Control</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="ZGGG_E_CTR" Type="ASD" DefaultCenter="+25.079841+114.845820" DefaultRange="1500" VisibilityRange="100" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="GZE" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+26.656215+115.064130</Point>
+        <Point>+22.691899+115.428357</Point>
+        <Point>+24.795340+114.393988</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ACC 区域/区域扇区 · 高空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+        <Map Name="ACC 区域/交接高度 · ZGBH" />
+        <Map Name="ACC 区域/交接高度 · ZGNN" />
+        <Map Name="ACC 区域/交接高度 · ZGZJ" />
+      </Maps>
+      <ControllerInfo Callsign="ZGGG_E_CTR">
+        <Line>Guangzhou Control</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Guangzhou Control</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="ZGGG_N_CTR" Type="ASD" DefaultCenter="+31.097428+112.559719" DefaultRange="1500" VisibilityRange="200" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="GZN" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+31.382792+112.809064</Point>
+        <Point>+31.097584+112.188104</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ACC 区域/区域扇区 · 高空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+        <Map Name="ACC 区域/交接高度 · ZGBH" />
+        <Map Name="ACC 区域/交接高度 · ZGNN" />
+        <Map Name="ACC 区域/交接高度 · ZGZJ" />
+      </Maps>
+      <ControllerInfo Callsign="ZGGG_N_CTR">
+        <Line>Guangzhou Control</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Guangzhou Control</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="ZGGG_S_CTR" Type="ASD" DefaultCenter="+22.719040+112.505103" DefaultRange="1500" VisibilityRange="100" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="GZS" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+23.179323+111.940621</Point>
+        <Point>+22.285128+112.137547</Point>
+        <Point>+22.690847+113.338225</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ACC 区域/区域扇区 · 高空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+        <Map Name="ACC 区域/交接高度 · ZGBH" />
+        <Map Name="ACC 区域/交接高度 · ZGNN" />
+        <Map Name="ACC 区域/交接高度 · ZGZJ" />
+      </Maps>
+      <ControllerInfo Callsign="ZGGG_S_CTR">
+        <Line>Guangzhou Control</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Guangzhou Control</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="ZGGG_W_CTR" Type="ASD" DefaultCenter="+24.993208+111.197502" DefaultRange="1500" VisibilityRange="100" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="GZW" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+24.669956+113.281259</Point>
+        <Point>+25.729386+109.115394</Point>
+        <Point>+24.362825+111.534050</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ACC 区域/区域扇区 · 高空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+        <Map Name="ACC 区域/交接高度 · ZGBH" />
+        <Map Name="ACC 区域/交接高度 · ZGNN" />
+        <Map Name="ACC 区域/交接高度 · ZGZJ" />
+      </Maps>
+      <ControllerInfo Callsign="ZGGG_W_CTR">
+        <Line>Guangzhou Control</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Guangzhou Control</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="ZGHA_CTR" Type="ASD" DefaultCenter="+27.657409+111.769049" DefaultRange="1500" VisibilityRange="200" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="CS" />
+        <Sector Name="CSW" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+27.729112+111.707564</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ACC 区域/ZGHA_CTR 边界" />
+        <Map Name="ACC 区域/区域扇区 · 高空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+        <Map Name="ACC 区域/交接高度 · ZGBH" />
+        <Map Name="ACC 区域/交接高度 · ZGNN" />
+        <Map Name="ACC 区域/交接高度 · ZGZJ" />
+      </Maps>
+      <ControllerInfo Callsign="ZGHA_CTR">
+        <Line>Changsha Control</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Changsha Control</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="ZGHA_W_CTR" Type="ASD" DefaultCenter="+27.628372+111.101007" DefaultRange="1500" VisibilityRange="100" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="CSW" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+28.442682+112.324819</Point>
+        <Point>+28.868619+110.182801</Point>
+        <Point>+26.876756+109.927934</Point>
+        <Point>+25.860875+112.071257</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ACC 区域/ZGHA_W_CTR 边界" />
+        <Map Name="ACC 区域/区域扇区 · 高空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+        <Map Name="ACC 区域/交接高度 · ZGBH" />
+        <Map Name="ACC 区域/交接高度 · ZGNN" />
+        <Map Name="ACC 区域/交接高度 · ZGZJ" />
+      </Maps>
+      <ControllerInfo Callsign="ZGHA_W_CTR">
+        <Line>Changsha Control</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Changsha Control</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="ZGNN_CTR" Type="ASD" DefaultCenter="+23.360061+109.011175" DefaultRange="1500" VisibilityRange="200" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="NN" />
+        <Sector Name="NNE" />
+        <Sector Name="NNS" />
+        <Sector Name="NNW" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+23.643801+108.755713</Point>
+        <Point>+22.832343+109.494214</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ACC 区域/ZGNN_CTR 边界" />
+        <Map Name="ACC 区域/区域扇区 · 高空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+        <Map Name="ACC 区域/交接高度 · ZGBH" />
+        <Map Name="ACC 区域/交接高度 · ZGNN" />
+        <Map Name="ACC 区域/交接高度 · ZGZJ" />
+      </Maps>
+      <ControllerInfo Callsign="ZGNN_CTR">
+        <Line>Nanning Control</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Nanning Control</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="ZGNN_E_CTR" Type="ASD" DefaultCenter="+24.239500+109.941258" DefaultRange="1500" VisibilityRange="100" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="NNE" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+22.594021+111.187567</Point>
+        <Point>+25.700722+108.522383</Point>
+        <Point>+25.548120+111.383382</Point>
+        <Point>+23.291792+109.027268</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ACC 区域/ZGNN_E_CTR 边界" />
+        <Map Name="ACC 区域/区域扇区 · 高空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+        <Map Name="ACC 区域/交接高度 · ZGBH" />
+        <Map Name="ACC 区域/交接高度 · ZGNN" />
+        <Map Name="ACC 区域/交接高度 · ZGZJ" />
+      </Maps>
+      <ControllerInfo Callsign="ZGNN_E_CTR">
+        <Line>Nanning Control</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Nanning Control</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="ZGNN_S_CTR" Type="ASD" DefaultCenter="+21.762534+109.225400" DefaultRange="1500" VisibilityRange="100" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="NNS" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+22.481176+107.913938</Point>
+        <Point>+21.514454+110.596583</Point>
+        <Point>+20.713750+108.293902</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ACC 区域/ZGNN_S_CTR 边界" />
+        <Map Name="ACC 区域/区域扇区 · 高空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+        <Map Name="ACC 区域/交接高度 · ZGBH" />
+        <Map Name="ACC 区域/交接高度 · ZGNN" />
+        <Map Name="ACC 区域/交接高度 · ZGZJ" />
+      </Maps>
+      <ControllerInfo Callsign="ZGNN_S_CTR">
+        <Line>Nanning Control</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Nanning Control</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="ZGNN_W_CTR" Type="ASD" DefaultCenter="+24.197800+107.193270" DefaultRange="1500" VisibilityRange="100" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="NNW" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+23.803396+106.779053</Point>
+        <Point>+24.387397+107.794953</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ACC 区域/ZGNN_W_CTR 边界" />
+        <Map Name="ACC 区域/区域扇区 · 高空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+        <Map Name="ACC 区域/交接高度 · ZGBH" />
+        <Map Name="ACC 区域/交接高度 · ZGNN" />
+        <Map Name="ACC 区域/交接高度 · ZGZJ" />
+      </Maps>
+      <ControllerInfo Callsign="ZGNN_W_CTR">
+        <Line>Nanning Control</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Nanning Control</Line>
+      </ControllerInfo>
+    </Position>
+  </Group>
+  <Group Name="进近 APP">
+    <Position Name="ZGGG_APP" Type="ASD" DefaultCenter="+23.475392+113.326671" DefaultRange="300" VisibilityRange="50" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="GZA" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+23.295788+114.109617</Point>
+        <Point>+22.886247+112.888313</Point>
+        <Point>+23.966003+112.594524</Point>
+        <Point>+24.367767+113.773377</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ZGGG/进近 · 跑道延长线" />
+        <Map Name="ZGGG/进近 · 最低监视引导高度" />
+        <Map Name="TMA 终端/ZGGG_APP 边界" />
+        <Map Name="ACC 区域/区域扇区 · 高空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+      </Maps>
+      <ControllerInfo Callsign="ZGGG_APP">
+        <Line>Guangzhou Approach</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Guangzhou Approach</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="ZGHA_APP" Type="ASD" DefaultCenter="+28.314164+113.222855" DefaultRange="300" VisibilityRange="100" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="CSA" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+28.370467+113.290593</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ZGHA/进近 · 跑道延长线" />
+        <Map Name="TMA 终端/ZGHA_APP 边界" />
+        <Map Name="ACC 区域/区域扇区 · 高空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+      </Maps>
+      <ControllerInfo Callsign="ZGHA_APP">
+        <Line>Changsha Approach</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Changsha Approach</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="ZGJD_APP" Type="ASD" DefaultCenter="+22.348430+113.459538" DefaultRange="300" VisibilityRange="50" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="ZHA" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+22.159148+112.720086</Point>
+        <Point>+22.578509+114.395545</Point>
+        <Point>+21.649591+113.066511</Point>
+        <Point>+23.239867+113.518375</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ZGGG/进近 · 最低监视引导高度" />
+        <Map Name="TMA 终端/ZGJD_APP 边界" />
+        <Map Name="ACC 区域/区域扇区 · 高空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+      </Maps>
+      <ControllerInfo Callsign="ZGJD_APP">
+        <Line>Zhuhai Approach</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Zhuhai Approach</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="ZGKL_APP" Type="ASD" DefaultCenter="+25.163589+110.164819" DefaultRange="300" VisibilityRange="100" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="GLA" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+25.172909+110.223942</Point>
+        <Point>+25.114464+110.282372</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ZGKL/进近 · 跑道延长线" />
+        <Map Name="ZGKL/进近 · 最低监视引导高度" />
+        <Map Name="TMA 终端/ZGKL_APP 边界" />
+        <Map Name="ACC 区域/区域扇区 · 高空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+      </Maps>
+      <ControllerInfo Callsign="ZGKL_APP">
+        <Line>Guilin Approach</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Guilin Approach</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="ZGNN_APP" Type="ASD" DefaultCenter="+22.619491+108.204917" DefaultRange="300" VisibilityRange="50" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="NNAP" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+22.688625+108.905546</Point>
+        <Point>+22.590357+107.598333</Point>
+        <Point>+23.591553+108.521999</Point>
+        <Point>+21.958424+108.194858</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ZGNN/进近 · 跑道延长线" />
+        <Map Name="ZGNN/进近 · 最低监视引导高度" />
+        <Map Name="TMA 终端/ZGNN_APP 边界" />
+        <Map Name="ACC 区域/区域扇区 · 高空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+      </Maps>
+      <ControllerInfo Callsign="ZGNN_APP">
+        <Line>Nanning Approach</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Nanning Approach</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="ZGOW_APP" Type="ASD" DefaultCenter="+23.565891+116.457623" DefaultRange="300" VisibilityRange="50" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="STA" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+24.316425+116.842231</Point>
+        <Point>+24.248896+115.747646</Point>
+        <Point>+23.157551+117.143373</Point>
+        <Point>+22.871485+116.024463</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ZGOW/进近 · 跑道延长线" />
+        <Map Name="ZGOW/进近 · 最低监视引导高度" />
+        <Map Name="TMA 终端/ZGOW_APP 边界" />
+        <Map Name="ACC 区域/区域扇区 · 高空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+      </Maps>
+      <ControllerInfo Callsign="ZGOW_APP">
+        <Line>Shantou Approach</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Shantou Approach</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="ZGZJ_APP" Type="ASD" DefaultCenter="+21.427220+110.259479" DefaultRange="300" VisibilityRange="100" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="ZJA" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+21.352469+110.164563</Point>
+        <Point>+21.366834+110.432175</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ZGZJ/进近 · 跑道延长线" />
+        <Map Name="ZGZJ/进近 · 最低监视引导高度" />
+        <Map Name="TMA 终端/ZGZJ_APP 边界" />
+        <Map Name="ACC 区域/区域扇区 · 高空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+      </Maps>
+      <ControllerInfo Callsign="ZGZJ_APP">
+        <Line>Zhanjiang Approach</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Zhanjiang Approach</Line>
+      </ControllerInfo>
+    </Position>
+  </Group>
+  <Group Name="塔台 TWR">
+    <Position Name="ZGDY_TWR" Type="ASD" DefaultCenter="+29.101667+110.445000" DefaultRange="60" VisibilityRange="50" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="DYT" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+29.101667+110.445000</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ZGDY/塔台 · 跑道道面" />
+        <Map Name="ZGDY/进近 · 跑道延长线" />
+        <Map Name="ZGDY/塔台 · 跑道编号" />
+        <Map Name="TMA 终端/ZGDY_TWR 边界" />
+        <Map Name="TMA 终端/全部塔台扇区" />
+      </Maps>
+      <ControllerInfo Callsign="ZGDY_TWR">
+        <Line>Zhangjiajie Tower</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Zhangjiajie Tower</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="ZGGG_E_TWR" Type="ASD" DefaultCenter="+23.393333+113.308333" DefaultRange="60" VisibilityRange="50" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="GGTE" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+23.393333+113.308333</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ZGGG/塔台 · 跑道道面" />
+        <Map Name="ZGGG/进近 · 跑道延长线" />
+        <Map Name="ZGGG/塔台 · 跑道编号" />
+        <Map Name="TMA 终端/全部塔台扇区" />
+      </Maps>
+      <ControllerInfo Callsign="ZGGG_E_TWR">
+        <Line>Baiyun Tower</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Baiyun Tower</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="ZGGG_TWR" Type="ASD" DefaultCenter="+23.393333+113.308333" DefaultRange="60" VisibilityRange="50" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="GGT" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+23.393333+113.308333</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ZGGG/塔台 · 跑道道面" />
+        <Map Name="ZGGG/进近 · 跑道延长线" />
+        <Map Name="ZGGG/塔台 · 跑道编号" />
+        <Map Name="TMA 终端/ZGGG_TWR 边界" />
+        <Map Name="TMA 终端/全部塔台扇区" />
+      </Maps>
+      <ControllerInfo Callsign="ZGGG_TWR">
+        <Line>Baiyun Tower</Line>
+      </ControllerInfo>
+      <ControllerInfo Callsign="ZGGG_A_GND">
+        <Line>Baiyun Apron</Line>
+      </ControllerInfo>
+      <ControllerInfo Callsign="ZGGG_AE_GND">
+        <Line>Baiyun Apron</Line>
+      </ControllerInfo>
+      <ControllerInfo Callsign="ZGGG_DEL">
+        <Line>Baiyun Delivery</Line>
+      </ControllerInfo>
+      <ControllerInfo Callsign="ZGGG_E_DEL">
+        <Line>Baiyun Delivery</Line>
+      </ControllerInfo>
+      <ControllerInfo Callsign="ZGGG_E_GND">
+        <Line>Baiyun Ground</Line>
+      </ControllerInfo>
+      <ControllerInfo Callsign="ZGGG_E_RMP">
+        <Line>Baiyun Apron</Line>
+      </ControllerInfo>
+      <ControllerInfo Callsign="ZGGG_GND">
+        <Line>Baiyun Ground</Line>
+      </ControllerInfo>
+      <ControllerInfo Callsign="ZGGG_O_RMP">
+        <Line>Apron Delivery</Line>
+      </ControllerInfo>
+      <ControllerInfo Callsign="ZGGG_RMP">
+        <Line>Baiyun Apron</Line>
+      </ControllerInfo>
+      <ControllerInfo Callsign="ZGGG_W_GND">
+        <Line>Baiyun Ground</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Baiyun Tower</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="ZGGG_W_TWR" Type="ASD" DefaultCenter="+23.393333+113.308333" DefaultRange="60" VisibilityRange="50" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="GGTW" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+23.393333+113.308333</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ZGGG/塔台 · 跑道道面" />
+        <Map Name="ZGGG/进近 · 跑道延长线" />
+        <Map Name="ZGGG/塔台 · 跑道编号" />
+        <Map Name="TMA 终端/全部塔台扇区" />
+      </Maps>
+      <ControllerInfo Callsign="ZGGG_W_TWR">
+        <Line>Baiyun Tower</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Baiyun Tower</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="ZGHA_TWR" Type="ASD" DefaultCenter="+28.190000+113.218333" DefaultRange="60" VisibilityRange="50" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="HAT" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+28.190000+113.218333</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ZGHA/塔台 · 跑道道面" />
+        <Map Name="ZGHA/进近 · 跑道延长线" />
+        <Map Name="ZGHA/塔台 · 跑道编号" />
+        <Map Name="TMA 终端/ZGHA_TWR 边界" />
+        <Map Name="TMA 终端/全部塔台扇区" />
+      </Maps>
+      <ControllerInfo Callsign="ZGHA_TWR">
+        <Line>Huanghua Tower</Line>
+      </ControllerInfo>
+      <ControllerInfo Callsign="ZGHA_A_GND">
+        <Line>Changsha Apron</Line>
+      </ControllerInfo>
+      <ControllerInfo Callsign="ZGHA_DEL">
+        <Line>Huanghua Delivery</Line>
+      </ControllerInfo>
+      <ControllerInfo Callsign="ZGHA_GND">
+        <Line>Huanghua Ground</Line>
+      </ControllerInfo>
+      <ControllerInfo Callsign="ZGHA_RMP">
+        <Line>Changsha Apron</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Huanghua Tower</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="ZGKL_TWR" Type="ASD" DefaultCenter="+25.218144+110.039308" DefaultRange="60" VisibilityRange="50" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="KLT" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+25.218144+110.039308</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ZGKL/塔台 · 跑道道面" />
+        <Map Name="ZGKL/进近 · 跑道延长线" />
+        <Map Name="ZGKL/塔台 · 跑道编号" />
+        <Map Name="TMA 终端/ZGKL_TWR 边界" />
+        <Map Name="TMA 终端/全部塔台扇区" />
+      </Maps>
+      <ControllerInfo Callsign="ZGKL_TWR">
+        <Line>Liangjiang Tower</Line>
+      </ControllerInfo>
+      <ControllerInfo Callsign="ZGKL_GND">
+        <Line>Liangjiang Ground</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Liangjiang Tower</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="ZGNN_TWR" Type="ASD" DefaultCenter="+22.610000+108.173333" DefaultRange="60" VisibilityRange="50" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="NNT" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+22.610000+108.173333</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ZGNN/塔台 · 跑道道面" />
+        <Map Name="ZGNN/进近 · 跑道延长线" />
+        <Map Name="ZGNN/塔台 · 跑道编号" />
+        <Map Name="TMA 终端/ZGNN_TWR 边界" />
+        <Map Name="TMA 终端/全部塔台扇区" />
+      </Maps>
+      <ControllerInfo Callsign="ZGNN_TWR">
+        <Line>Nanning Tower</Line>
+      </ControllerInfo>
+      <ControllerInfo Callsign="ZGNN_A_GND">
+        <Line>Nanning Apron</Line>
+      </ControllerInfo>
+      <ControllerInfo Callsign="ZGNN_DEL">
+        <Line>Nanning Delivery</Line>
+      </ControllerInfo>
+      <ControllerInfo Callsign="ZGNN_GND">
+        <Line>Nanning Ground</Line>
+      </ControllerInfo>
+      <ControllerInfo Callsign="ZGNN_RMP">
+        <Line>Nanning Apron</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Nanning Tower</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="ZGOW_TWR" Type="ASD" DefaultCenter="+23.551944+116.503343" DefaultRange="60" VisibilityRange="50" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="OWT" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+23.551944+116.503343</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ZGOW/塔台 · 跑道道面" />
+        <Map Name="ZGOW/进近 · 跑道延长线" />
+        <Map Name="ZGOW/塔台 · 跑道编号" />
+        <Map Name="TMA 终端/ZGOW_TWR 边界" />
+        <Map Name="TMA 终端/全部塔台扇区" />
+      </Maps>
+      <ControllerInfo Callsign="ZGOW_TWR">
+        <Line>Chaoshan Tower</Line>
+      </ControllerInfo>
+      <ControllerInfo Callsign="ZGOW_GND">
+        <Line>Chaoshan Ground</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Chaoshan Tower</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="ZGSD_TWR" Type="ASD" DefaultCenter="+22.008333+113.378333" DefaultRange="60" VisibilityRange="50" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="SDT" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+22.008333+113.378333</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ZGSD/塔台 · 跑道道面" />
+        <Map Name="ZGSD/进近 · 跑道延长线" />
+        <Map Name="ZGSD/塔台 · 跑道编号" />
+        <Map Name="TMA 终端/ZGSD_TWR 边界" />
+        <Map Name="TMA 终端/全部塔台扇区" />
+      </Maps>
+      <ControllerInfo Callsign="ZGSD_TWR">
+        <Line>Jinwan Tower</Line>
+      </ControllerInfo>
+      <ControllerInfo Callsign="ZGSD_A_GND">
+        <Line>Jinwan Apron</Line>
+      </ControllerInfo>
+      <ControllerInfo Callsign="ZGSD_GND">
+        <Line>Jinwan Ground</Line>
+      </ControllerInfo>
+      <ControllerInfo Callsign="ZGSD_RMP">
+        <Line>Jinwan Apron</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Jinwan Tower</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="ZGSZ_TWR" Type="ASD" DefaultCenter="+22.638333+113.811667" DefaultRange="60" VisibilityRange="50" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="SZT" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+22.638333+113.811667</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ZGSZ/塔台 · 跑道道面" />
+        <Map Name="ZGSZ/进近 · 跑道延长线" />
+        <Map Name="ZGSZ/塔台 · 跑道编号" />
+        <Map Name="TMA 终端/ZGSZ_TWR 边界" />
+        <Map Name="TMA 终端/全部塔台扇区" />
+      </Maps>
+      <ControllerInfo Callsign="ZGSZ_TWR">
+        <Line>Bao'an Tower</Line>
+      </ControllerInfo>
+      <ControllerInfo Callsign="ZGSZ_A_GND">
+        <Line>Bao'an Apron</Line>
+      </ControllerInfo>
+      <ControllerInfo Callsign="ZGSZ_DEL">
+        <Line>Bao'an Delivery</Line>
+      </ControllerInfo>
+      <ControllerInfo Callsign="ZGSZ_GND">
+        <Line>Bao'an Ground</Line>
+      </ControllerInfo>
+      <ControllerInfo Callsign="ZGSZ_RMP">
+        <Line>Bao'an Apron</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Bao'an Tower</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="ZGYY_TWR" Type="ASD" DefaultCenter="+29.313333+113.281667" DefaultRange="60" VisibilityRange="50" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="YYT" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+29.313333+113.281667</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ZGYY/塔台 · 跑道道面" />
+        <Map Name="ZGYY/进近 · 跑道延长线" />
+        <Map Name="ZGYY/塔台 · 跑道编号" />
+        <Map Name="TMA 终端/ZGYY_TWR 边界" />
+        <Map Name="TMA 终端/全部塔台扇区" />
+      </Maps>
+      <ControllerInfo Callsign="ZGYY_TWR">
+        <Line>Yueyang Tower</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Yueyang Tower</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="ZGZJ_TWR" Type="ASD" DefaultCenter="+21.485000+110.595000" DefaultRange="60" VisibilityRange="50" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="ZJT" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+21.485000+110.595000</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ZGZJ/塔台 · 跑道道面" />
+        <Map Name="ZGZJ/进近 · 跑道延长线" />
+        <Map Name="ZGZJ/塔台 · 跑道编号" />
+        <Map Name="TMA 终端/ZGZJ_TWR 边界" />
+        <Map Name="TMA 终端/全部塔台扇区" />
+      </Maps>
+      <ControllerInfo Callsign="ZGZJ_TWR">
+        <Line>Zhanjiang Tower</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Zhanjiang Tower</Line>
+      </ControllerInfo>
+    </Position>
+  </Group>
+  <Group Name="机场地面 GND">
+    <Position Name="ZGDY" Type="ASMGCS" ASMGCSAirport="ZGDY" DefaultCenter="+290611.000+1102637.000" DefaultRange="4">
+      <Maps>
+        <Map Name="ZGDY/地面 · 机坪" />
+        <Map Name="ZGDY/地面 · 跑道道面" />
+        <Map Name="ZGDY/地面 · 滑行线" />
+        <Map Name="ZGDY/地面 · 等待点" />
+        <Map Name="ZGDY/地面 · 跑道编号" />
+        <Map Name="ZGDY/地面 · 机位号" />
+        <Map Name="ZGDY/地面 · 滑行道名（全部）" />
+      </Maps>
+      <ControllerInfo>
+        <Line>Zhangjiajie Ground</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="ZGGG" Type="ASMGCS" ASMGCSAirport="ZGGG" DefaultCenter="+232332.000+1131835.000" DefaultRange="4">
+      <Maps>
+        <Map Name="ZGGG/地面 · 机坪" />
+        <Map Name="ZGGG/地面 · 建筑" />
+        <Map Name="ZGGG/地面 · 跑道道面" />
+        <Map Name="ZGGG/地面 · 滑行线" />
+        <Map Name="ZGGG/地面 · 等待点" />
+        <Map Name="ZGGG/地面 · 跑道编号" />
+        <Map Name="ZGGG/地面 · 机位号" />
+        <Map Name="ZGGG/地面 · 滑行道名（全部）" />
+      </Maps>
+      <ControllerInfo Callsign="ZGGG_AE_GND">
+        <Line>Baiyun Apron</Line>
+      </ControllerInfo>
+      <ControllerInfo Callsign="ZGGG_A_GND">
+        <Line>Baiyun Apron</Line>
+      </ControllerInfo>
+      <ControllerInfo Callsign="ZGGG_DEL">
+        <Line>Baiyun Delivery</Line>
+      </ControllerInfo>
+      <ControllerInfo Callsign="ZGGG_E_DEL">
+        <Line>Baiyun Delivery</Line>
+      </ControllerInfo>
+      <ControllerInfo Callsign="ZGGG_E_GND">
+        <Line>Baiyun Ground</Line>
+      </ControllerInfo>
+      <ControllerInfo Callsign="ZGGG_E_RMP">
+        <Line>Baiyun Apron</Line>
+      </ControllerInfo>
+      <ControllerInfo Callsign="ZGGG_GND">
+        <Line>Baiyun Ground</Line>
+      </ControllerInfo>
+      <ControllerInfo Callsign="ZGGG_O_RMP">
+        <Line>Apron Delivery</Line>
+      </ControllerInfo>
+      <ControllerInfo Callsign="ZGGG_RMP">
+        <Line>Baiyun Apron</Line>
+      </ControllerInfo>
+      <ControllerInfo Callsign="ZGGG_W_GND">
+        <Line>Baiyun Ground</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Baiyun Ground</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="ZGHA" Type="ASMGCS" ASMGCSAirport="ZGHA" DefaultCenter="+281121.000+1131311.000" DefaultRange="4">
+      <Maps>
+        <Map Name="ZGHA/地面 · 机坪" />
+        <Map Name="ZGHA/地面 · 跑道道面" />
+        <Map Name="ZGHA/地面 · 滑行线" />
+        <Map Name="ZGHA/地面 · 等待点" />
+        <Map Name="ZGHA/地面 · 关闭区" />
+        <Map Name="ZGHA/地面 · 跑道编号" />
+        <Map Name="ZGHA/地面 · 机位号" />
+        <Map Name="ZGHA/地面 · 滑行道名（全部）" />
+      </Maps>
+      <ControllerInfo Callsign="ZGHA_A_GND">
+        <Line>Changsha Apron</Line>
+      </ControllerInfo>
+      <ControllerInfo Callsign="ZGHA_DEL">
+        <Line>Huanghua Delivery</Line>
+      </ControllerInfo>
+      <ControllerInfo Callsign="ZGHA_GND">
+        <Line>Huanghua Ground</Line>
+      </ControllerInfo>
+      <ControllerInfo Callsign="ZGHA_RMP">
+        <Line>Changsha Apron</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Huanghua Ground</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="ZGKL" Type="ASMGCS" ASMGCSAirport="ZGKL" DefaultCenter="+251305.000+1100222.000" DefaultRange="4">
+      <Maps>
+        <Map Name="ZGKL/地面 · 机坪" />
+        <Map Name="ZGKL/地面 · 建筑" />
+        <Map Name="ZGKL/地面 · 跑道道面" />
+        <Map Name="ZGKL/地面 · 滑行线" />
+        <Map Name="ZGKL/地面 · 等待点" />
+        <Map Name="ZGKL/地面 · 跑道编号" />
+        <Map Name="ZGKL/地面 · 机位号" />
+        <Map Name="ZGKL/地面 · 滑行道名（全部）" />
+      </Maps>
+      <ControllerInfo Callsign="ZGKL_GND">
+        <Line>Liangjiang Ground</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Liangjiang Ground</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="ZGNN" Type="ASMGCS" ASMGCSAirport="ZGNN" DefaultCenter="+223630.000+1081021.000" DefaultRange="4">
+      <Maps>
+        <Map Name="ZGNN/地面 · 机坪" />
+        <Map Name="ZGNN/地面 · 建筑" />
+        <Map Name="ZGNN/地面 · 跑道道面" />
+        <Map Name="ZGNN/地面 · 滑行线" />
+        <Map Name="ZGNN/地面 · 等待点" />
+        <Map Name="ZGNN/地面 · 跑道编号" />
+        <Map Name="ZGNN/地面 · 机位号" />
+        <Map Name="ZGNN/地面 · 滑行道名（全部）" />
+      </Maps>
+      <ControllerInfo Callsign="ZGNN_A_GND">
+        <Line>Nanning Apron</Line>
+      </ControllerInfo>
+      <ControllerInfo Callsign="ZGNN_DEL">
+        <Line>Nanning Delivery</Line>
+      </ControllerInfo>
+      <ControllerInfo Callsign="ZGNN_GND">
+        <Line>Nanning Ground</Line>
+      </ControllerInfo>
+      <ControllerInfo Callsign="ZGNN_RMP">
+        <Line>Nanning Apron</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Nanning Ground</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="ZGOW" Type="ASMGCS" ASMGCSAirport="ZGOW" DefaultCenter="+233307.000+1163012.000" DefaultRange="4">
+      <Maps>
+        <Map Name="ZGOW/地面 · 机坪" />
+        <Map Name="ZGOW/地面 · 跑道道面" />
+        <Map Name="ZGOW/地面 · 滑行线" />
+        <Map Name="ZGOW/地面 · 等待点" />
+        <Map Name="ZGOW/地面 · 跑道编号" />
+        <Map Name="ZGOW/地面 · 机位号" />
+        <Map Name="ZGOW/地面 · 滑行道名（全部）" />
+      </Maps>
+      <ControllerInfo Callsign="ZGOW_GND">
+        <Line>Chaoshan Ground</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Chaoshan Ground</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="ZGSD" Type="ASMGCS" ASMGCSAirport="ZGSD" DefaultCenter="+220024.000+1132236.000" DefaultRange="4">
+      <Maps>
+        <Map Name="ZGSD/地面 · 机坪" />
+        <Map Name="ZGSD/地面 · 建筑" />
+        <Map Name="ZGSD/地面 · 跑道道面" />
+        <Map Name="ZGSD/地面 · 滑行线" />
+        <Map Name="ZGSD/地面 · 等待点" />
+        <Map Name="ZGSD/地面 · 跑道编号" />
+        <Map Name="ZGSD/地面 · 机位号" />
+        <Map Name="ZGSD/地面 · 滑行道名（全部）" />
+      </Maps>
+      <ControllerInfo Callsign="ZGSD_A_GND">
+        <Line>Jinwan Apron</Line>
+      </ControllerInfo>
+      <ControllerInfo Callsign="ZGSD_GND">
+        <Line>Jinwan Ground</Line>
+      </ControllerInfo>
+      <ControllerInfo Callsign="ZGSD_RMP">
+        <Line>Jinwan Apron</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Jinwan Ground</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="ZGSZ" Type="ASMGCS" ASMGCSAirport="ZGSZ" DefaultCenter="+223821.000+1134838.000" DefaultRange="4">
+      <Maps>
+        <Map Name="ZGSZ/地面 · 机坪" />
+        <Map Name="ZGSZ/地面 · 建筑" />
+        <Map Name="ZGSZ/地面 · 跑道道面" />
+        <Map Name="ZGSZ/地面 · 滑行线" />
+        <Map Name="ZGSZ/地面 · 等待点" />
+        <Map Name="ZGSZ/地面 · 跑道编号" />
+        <Map Name="ZGSZ/地面 · 机位号" />
+        <Map Name="ZGSZ/地面 · 滑行道名（全部）" />
+      </Maps>
+      <ControllerInfo Callsign="ZGSZ_A_GND">
+        <Line>Bao'an Apron</Line>
+      </ControllerInfo>
+      <ControllerInfo Callsign="ZGSZ_DEL">
+        <Line>Bao'an Delivery</Line>
+      </ControllerInfo>
+      <ControllerInfo Callsign="ZGSZ_GND">
+        <Line>Bao'an Ground</Line>
+      </ControllerInfo>
+      <ControllerInfo Callsign="ZGSZ_RMP">
+        <Line>Bao'an Apron</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Bao'an Ground</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="ZGYY" Type="ASMGCS" ASMGCSAirport="ZGYY" DefaultCenter="+291846.000+1131655.000" DefaultRange="4">
+      <Maps>
+        <Map Name="ZGYY/地面 · 机坪" />
+        <Map Name="ZGYY/地面 · 建筑" />
+        <Map Name="ZGYY/地面 · 跑道道面" />
+        <Map Name="ZGYY/地面 · 滑行线" />
+        <Map Name="ZGYY/地面 · 等待点" />
+        <Map Name="ZGYY/地面 · 跑道编号" />
+        <Map Name="ZGYY/地面 · 机位号" />
+        <Map Name="ZGYY/地面 · 滑行道名（全部）" />
+      </Maps>
+      <ControllerInfo>
+        <Line>Yueyang Ground</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="ZGZJ" Type="ASMGCS" ASMGCSAirport="ZGZJ" DefaultCenter="+212901.000+1103538.000" DefaultRange="4">
+      <Maps>
+        <Map Name="ZGZJ/地面 · 机坪" />
+        <Map Name="ZGZJ/地面 · 跑道道面" />
+        <Map Name="ZGZJ/地面 · 滑行线" />
+        <Map Name="ZGZJ/地面 · 等待点" />
+        <Map Name="ZGZJ/地面 · 跑道编号" />
+        <Map Name="ZGZJ/地面 · 机位号" />
+        <Map Name="ZGZJ/地面 · 滑行道名（全部）" />
+      </Maps>
+      <ControllerInfo>
+        <Line>Zhanjiang Ground</Line>
+      </ControllerInfo>
+    </Position>
+  </Group>
+</Positions>

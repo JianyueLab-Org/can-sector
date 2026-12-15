@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Radars>
+  <Radar Name="SIM ZHCC SSR_ModeC" Type="SSR_ModeC" Elevation="595" MaxRange="200">
+    <Lat>34.519444</Lat>
+    <Long>113.841111</Long>
+  </Radar>
+  <Radar Name="SIM ZHCC SMR_ADSB" Type="SMR_ADSB" Elevation="510" MaxRange="6">
+    <Lat>34.519444</Lat>
+    <Long>113.841111</Long>
+  </Radar>
+  <Radar Name="SIM ZHEC SSR_ModeC" Type="SSR_ModeC" Elevation="175" MaxRange="200">
+    <Lat>30.342778</Lat>
+    <Long>115.029722</Long>
+  </Radar>
+  <Radar Name="SIM ZHEC SMR_ADSB" Type="SMR_ADSB" Elevation="90" MaxRange="6">
+    <Lat>30.342778</Lat>
+    <Long>115.029722</Long>
+  </Radar>
+  <Radar Name="SIM ZHES SSR_ModeC" Type="SSR_ModeC" Elevation="1724" MaxRange="200">
+    <Lat>30.320556</Lat>
+    <Long>109.485278</Long>
+  </Radar>
+  <Radar Name="SIM ZHES SMR_ADSB" Type="SMR_ADSB" Elevation="1639" MaxRange="6">
+    <Lat>30.320556</Lat>
+    <Long>109.485278</Long>
+  </Radar>
+  <Radar Name="SIM ZHHH SSR_ModeC" Type="SSR_ModeC" Elevation="215" MaxRange="200">
+    <Lat>30.783611</Lat>
+    <Long>114.208056</Long>
+  </Radar>
+  <Radar Name="SIM ZHHH SMR_ADSB" Type="SMR_ADSB" Elevation="130" MaxRange="6">
+    <Lat>30.783611</Lat>
+    <Long>114.208056</Long>
+  </Radar>
+  <Radar Name="SIM ZHYC SSR_ModeC" Type="SSR_ModeC" Elevation="773" MaxRange="200">
+    <Lat>30.556389</Lat>
+    <Long>111.480000</Long>
+  </Radar>
+  <Radar Name="SIM ZHYC SMR_ADSB" Type="SMR_ADSB" Elevation="688" MaxRange="6">
+    <Lat>30.556389</Lat>
+    <Long>111.480000</Long>
+  </Radar>
+  <Radar Name="SIM ZHWH GAP01" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>32.2831</Lat>
+    <Long>110.5792</Long>
+  </Radar>
+  <Radar Name="SIM ZHWH GAP02" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>32.7831</Lat>
+    <Long>113.5792</Long>
+  </Radar>
+  <Radar Name="SIM ZHWH GAP03" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>35.5331</Lat>
+    <Long>113.0792</Long>
+  </Radar>
+</Radars>

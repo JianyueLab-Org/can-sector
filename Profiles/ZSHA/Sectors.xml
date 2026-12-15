@@ -1,0 +1,199 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Sectors>
+  <Sector Name="XMA" Callsign="ZSAM_APP" FullName="Xiamen Approach" Frequency="121.350">
+    <Volumes>ZSAM APP</Volumes>
+  </Sector>
+  <Sector Name="XM" Callsign="ZSAM_CTR" FullName="Xiamen Control" Frequency="125.700">
+    <Volumes>ZSAM_CTR</Volumes>
+    <ResponsibleSectors>XMS</ResponsibleSectors>
+  </Sector>
+  <Sector Name="XMS" Callsign="ZSAM_S_CTR" FullName="Xiamen Control" Frequency="133.175">
+    <Volumes>ZSAM_S_CTR</Volumes>
+  </Sector>
+  <Sector Name="AMT" Callsign="ZSAM_TWR" FullName="Xiamen Tower" Frequency="118.250">
+    <Volumes>ZSAM TWR</Volumes>
+  </Sector>
+  <Sector Name="CZA" Callsign="ZSCG_APP" FullName="Changzhou Approach" Frequency="120.600">
+    <Volumes>ZSCG APP</Volumes>
+  </Sector>
+  <Sector Name="CGT" Callsign="ZSCG_TWR" FullName="Changzhou Tower" Frequency="118.450">
+    <Volumes>ZSCG TWR</Volumes>
+  </Sector>
+  <Sector Name="NCA" Callsign="ZSCN_APP" FullName="Nanchang Approach" Frequency="119.950">
+    <Volumes>ZSCN APP,ZSCN TWR</Volumes>
+  </Sector>
+  <Sector Name="NC" Callsign="ZSCN_CTR" FullName="Nanchang Control" Frequency="124.150">
+    <Volumes>ZSCN_CTR</Volumes>
+    <ResponsibleSectors>NCE</ResponsibleSectors>
+  </Sector>
+  <Sector Name="NCE" Callsign="ZSCN_E_CTR" FullName="Nanchang Control" Frequency="125.375">
+    <Volumes>ZSCN_E_CTR</Volumes>
+  </Sector>
+  <Sector Name="CNT" Callsign="ZSCN_TWR" FullName="Nanchang Tower" Frequency="118.650" />
+  <Sector Name="FAP" Callsign="ZSFZ_APP" FullName="Fuzhou Approach" Frequency="124.850">
+    <Volumes>ZSFZ APP</Volumes>
+  </Sector>
+  <Sector Name="FZT" Callsign="ZSFZ_TWR" FullName="Fuzhou Tower" Frequency="118.450">
+    <Volumes>ZSFZ TWR</Volumes>
+  </Sector>
+  <Sector Name="HZA" Callsign="ZSHC_APP" FullName="Hangzhou Approach" Frequency="125.550">
+    <Volumes>ZSHC APP A,ZSHC APP B</Volumes>
+  </Sector>
+  <Sector Name="HCT" Callsign="ZSHC_TWR" FullName="Hangzhou Tower" Frequency="118.300">
+    <Volumes>ZSHC TWR</Volumes>
+  </Sector>
+  <Sector Name="JAP" Callsign="ZSJN_APP" FullName="Jinan Approach" Frequency="119.050">
+    <Volumes>ZSJN APP</Volumes>
+  </Sector>
+  <Sector Name="JN" Callsign="ZSJN_CTR" FullName="Jinan Control" Frequency="122.900">
+    <Volumes>ZSJN_CTR</Volumes>
+    <ResponsibleSectors>JNE</ResponsibleSectors>
+  </Sector>
+  <Sector Name="JNE" Callsign="ZSJN_E_CTR" FullName="Jinan Control" Frequency="132.375">
+    <Volumes>ZSJN_E_CTR</Volumes>
+  </Sector>
+  <Sector Name="JNT" Callsign="ZSJN_TWR" FullName="Jinan Tower" Frequency="118.550">
+    <Volumes>ZSJN TWR</Volumes>
+  </Sector>
+  <Sector Name="JXT" Callsign="ZSJX_TWR" FullName="Jiaxing Tower" Frequency="130.325">
+    <Volumes>ZSJX TWR</Volumes>
+  </Sector>
+  <Sector Name="LGT" Callsign="ZSLG_TWR" FullName="Lianyungang Tower" Frequency="118.375">
+    <Volumes>ZSLG TWR</Volumes>
+  </Sector>
+  <Sector Name="LYT" Callsign="ZSLY_TWR" FullName="Linyi Tower" Frequency="118.150">
+    <Volumes>ZSLY TWR</Volumes>
+  </Sector>
+  <Sector Name="NBAP" Callsign="ZSNB_APP" FullName="Ningbo Approach" Frequency="125.450">
+    <Volumes>ZSNB APP</Volumes>
+  </Sector>
+  <Sector Name="NBT" Callsign="ZSNB_TWR" FullName="Ningbo Tower" Frequency="118.350">
+    <Volumes>ZSNB TWR</Volumes>
+  </Sector>
+  <Sector Name="NJAP" Callsign="ZSNJ_APP" FullName="Nanjing Approach" Frequency="119.250">
+    <Volumes>ZSNJ APP A,ZSNJ APP B,ZSNJ APP C,ZSNJ APP D</Volumes>
+  </Sector>
+  <Sector Name="NJT" Callsign="ZSNJ_TWR" FullName="Nanjing Tower" Frequency="118.850">
+    <Volumes>ZSNJ TWR</Volumes>
+  </Sector>
+  <Sector Name="NTT" Callsign="ZSNT_TWR" FullName="Nantong Tower" Frequency="118.200">
+    <Volumes>ZSNT TWR</Volumes>
+  </Sector>
+  <Sector Name="HFA" Callsign="ZSOF_APP" FullName="Hefei Approach" Frequency="119.850">
+    <Volumes>ZSOF APP</Volumes>
+  </Sector>
+  <Sector Name="HF" Callsign="ZSOF_CTR" FullName="Hefei Control" Frequency="125.775">
+    <Volumes>ZSOF_CTR</Volumes>
+    <ResponsibleSectors>HFN</ResponsibleSectors>
+  </Sector>
+  <Sector Name="HFN" Callsign="ZSOF_N_CTR" FullName="Hefei Control" Frequency="126.125">
+    <Volumes>ZSOF_N_CTR</Volumes>
+  </Sector>
+  <Sector Name="OFT" Callsign="ZSOF_TWR" FullName="Hefei Tower" Frequency="118.750">
+    <Volumes>ZSOF TWR</Volumes>
+  </Sector>
+  <Sector Name="PDTE" Callsign="ZSPD_E_TWR" FullName="Pudong Tower" Frequency="118.400" />
+  <Sector Name="PDT" Callsign="ZSPD_TWR" FullName="Pudong Tower" Frequency="118.800">
+    <Volumes>ZSPD TWR</Volumes>
+  </Sector>
+  <Sector Name="QAP" Callsign="ZSQD_APP" FullName="Qingdao Approach" Frequency="119.400">
+    <Volumes>ZSQD APP A,ZSQD APP B</Volumes>
+  </Sector>
+  <Sector Name="QD" Callsign="ZSQD_CTR" FullName="Qingdao Control" Frequency="128.550">
+    <Volumes>ZSQD_CTR</Volumes>
+    <ResponsibleSectors>QDH</ResponsibleSectors>
+  </Sector>
+  <Sector Name="QDH" Callsign="ZSQD_H_CTR" FullName="Qingdao Control" Frequency="133.050">
+    <Volumes>ZSQD_H_CTR</Volumes>
+  </Sector>
+  <Sector Name="QDT" Callsign="ZSQD_TWR" FullName="Qingdao Tower" Frequency="118.700">
+    <Volumes>ZSQD TWR</Volumes>
+  </Sector>
+  <Sector Name="QZT" Callsign="ZSQZ_TWR" FullName="Jinjiang Tower" Frequency="118.050">
+    <Volumes>ZSQZ TWR</Volumes>
+  </Sector>
+  <Sector Name="SHT" Callsign="ZSSH_TWR" FullName="Huaian Tower" Frequency="130.350">
+    <Volumes>ZSSH TWR</Volumes>
+  </Sector>
+  <Sector Name="SAP" Callsign="ZSSS_APP" FullName="Shanghai Approach" Frequency="120.300">
+    <ResponsibleSectors>SAE,SAW</ResponsibleSectors>
+  </Sector>
+  <Sector Name="SH" Callsign="ZSSS_CTR" FullName="Shanghai Control" Frequency="120.950">
+    <ResponsibleSectors>SHC,SHE,SHS,SHW</ResponsibleSectors>
+  </Sector>
+  <Sector Name="SHC" Callsign="ZSSS_C_CTR" FullName="Shanghai Control" Frequency="132.625">
+    <Volumes>ZSSS_C_CTR,ZSSS_C1_CTR</Volumes>
+  </Sector>
+  <Sector Name="SAE" Callsign="ZSSS_E_APP" FullName="Shanghai Approach" Frequency="127.750">
+    <Volumes>ZSSS APP B,ZSSS APP D</Volumes>
+    <ResponsibleSectors>SAS,SPF</ResponsibleSectors>
+  </Sector>
+  <Sector Name="SHE" Callsign="ZSSS_E_CTR" FullName="Shanghai Control" Frequency="120.750">
+    <Volumes>ZSSS_E_CTR,ZSSS_E1_CTR</Volumes>
+  </Sector>
+  <Sector Name="SAF" Callsign="ZSSS_F_APP" FullName="Shanghai Approach" Frequency="125.400">
+    <Volumes>ZSSS APP HQF</Volumes>
+  </Sector>
+  <Sector Name="SPF" Callsign="ZSSS_PF_APP" FullName="Shanghai Approach" Frequency="121.100">
+    <Volumes>ZSSS APP PDF</Volumes>
+  </Sector>
+  <Sector Name="SAS" Callsign="ZSSS_S_APP" FullName="Shanghai Approach" Frequency="119.975">
+    <Volumes>ZSSS APP E,ZSSS APP F,ZSSS APP G,ZSSS APP H</Volumes>
+    <ResponsibleSectors>NBAP</ResponsibleSectors>
+  </Sector>
+  <Sector Name="SHS" Callsign="ZSSS_S_CTR" FullName="Shanghai Control" Frequency="128.350">
+    <Volumes>ZSSS_S_CTR,ZSSS_S1_CTR,ZSSS_S2_CTR</Volumes>
+  </Sector>
+  <Sector Name="SST" Callsign="ZSSS_TWR" FullName="Hongqiao Tower" Frequency="118.100">
+    <Volumes>ZSSS TWR</Volumes>
+  </Sector>
+  <Sector Name="SAW" Callsign="ZSSS_W_APP" FullName="Shanghai Approach" Frequency="119.075">
+    <Volumes>ZSSS APP A,ZSSS APP A1,ZSSS APP C</Volumes>
+    <ResponsibleSectors>CZA,SAF,WXA</ResponsibleSectors>
+  </Sector>
+  <Sector Name="SHW" Callsign="ZSSS_W_CTR" FullName="Shanghai Control" Frequency="132.400">
+    <Volumes>ZSSS_W_CTR,ZSSS_W1_CTR A,ZSSS_W1_CTR B,ZSSS_W2_CTR</Volumes>
+  </Sector>
+  <Sector Name="TXT" Callsign="ZSTX_TWR" FullName="Huangshan Tower" Frequency="124.300">
+    <Volumes>ZSTX TWR</Volumes>
+  </Sector>
+  <Sector Name="WAT" Callsign="ZSWA_TWR" FullName="Wuhu Tower" Frequency="118.025">
+    <Volumes>ZSWA TWR</Volumes>
+  </Sector>
+  <Sector Name="WHT" Callsign="ZSWH_TWR" FullName="Weihai Tower" Frequency="130.000">
+    <Volumes>ZSWH TWR</Volumes>
+  </Sector>
+  <Sector Name="WXA" Callsign="ZSWX_APP" FullName="Wuxi Approach" Frequency="119.450">
+    <Volumes>ZSWX APP</Volumes>
+  </Sector>
+  <Sector Name="WXT" Callsign="ZSWX_TWR" FullName="Wuxi Tower" Frequency="118.000">
+    <Volumes>ZSWX TWR</Volumes>
+  </Sector>
+  <Sector Name="WZA" Callsign="ZSWZ_APP" FullName="Wenzhou Approach" Frequency="119.625">
+    <Volumes>ZSWZ APP</Volumes>
+  </Sector>
+  <Sector Name="WZT" Callsign="ZSWZ_TWR" FullName="Wenzhou Tower" Frequency="118.875">
+    <Volumes>ZSWZ TWR</Volumes>
+  </Sector>
+  <Sector Name="XZT" Callsign="ZSXZ_TWR" FullName="Xuzhou Tower" Frequency="118.250">
+    <Volumes>ZSXZ TWR</Volumes>
+  </Sector>
+  <Sector Name="YAT" Callsign="ZSYA_TWR" FullName="Yangzhou Tower" Frequency="130.450">
+    <Volumes>ZSYA TWR</Volumes>
+  </Sector>
+  <Sector Name="YNT" Callsign="ZSYN_TWR" FullName="Yancheng Tower" Frequency="123.150">
+    <Volumes>ZSYN TWR</Volumes>
+  </Sector>
+  <Sector Name="YTA" Callsign="ZSYT_APP" FullName="Yantai Approach" Frequency="119.150">
+    <Volumes>ZSYT APP</Volumes>
+  </Sector>
+  <Sector Name="YTT" Callsign="ZSYT_TWR" FullName="Yantai Tower" Frequency="118.450">
+    <Volumes>ZSYT TWR</Volumes>
+  </Sector>
+  <Sector Name="YWT" Callsign="ZSYW_TWR" FullName="Yiwu Tower" Frequency="118.500">
+    <Volumes>ZSYW TWR</Volumes>
+  </Sector>
+  <Sector Name="ZST" Callsign="ZSZS_TWR" FullName="Zhoushan Tower" Frequency="118.050">
+    <Volumes>ZSZS TWR</Volumes>
+  </Sector>
+</Sectors>

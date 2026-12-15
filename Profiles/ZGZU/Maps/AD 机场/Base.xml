@@ -1,0 +1,106 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Maps>
+  <Map Name="机场" Type="System" Priority="2" Center="+243030.000+1105620.650" CustomColourName="AirportMark">
+    <Symbol Type="HollowSquare">
+      <Point>+290611.000+1102637.000</Point>
+      <Point>+232332.000+1131835.000</Point>
+      <Point>+281121.000+1131311.000</Point>
+      <Point>+251305.000+1100222.000</Point>
+      <Point>+223630.000+1081021.000</Point>
+      <Point>+233307.000+1163012.000</Point>
+      <Point>+220024.000+1132236.000</Point>
+      <Point>+223821.000+1134838.000</Point>
+      <Point>+291846.000+1131655.000</Point>
+      <Point>+212901.000+1103538.000</Point>
+      <Point>+302034.000+1150147.000</Point>
+      <Point>+301914.000+1092907.000</Point>
+      <Point>+304701.000+1141229.000</Point>
+      <Point>+303323.000+1112848.000</Point>
+    </Symbol>
+  </Map>
+  <Map Name="跑道" Type="System" Priority="1" Center="+243030.000+1105620.650" CustomColourName="RunwayMark">
+    <Line Width="2">+290600.200+1102550.300/+290621.000+1102723.500</Line>
+    <Label LabelOrientation="W">
+      <Point Name="08">+290600.200+1102550.300</Point>
+    </Label>
+    <Label LabelOrientation="E">
+      <Point Name="26">+290621.000+1102723.500</Point>
+    </Label>
+    <Line Width="2">+232250.400+1131631.000/+232437.700+1131700.000</Line>
+    <Label LabelOrientation="S">
+      <Point Name="01L">+232250.400+1131631.000</Point>
+    </Label>
+    <Label LabelOrientation="N">
+      <Point Name="19R">+232437.700+1131700.000</Point>
+    </Label>
+    <Line Width="2">+232236.900+1131700.600/+232430.500+1131731.200</Line>
+    <Label LabelOrientation="S">
+      <Point Name="01R">+232236.900+1131700.600</Point>
+    </Label>
+    <Label LabelOrientation="N">
+      <Point Name="19L">+232430.500+1131731.200</Point>
+    </Label>
+    <Line Width="2">+232232.300+1131819.200/+232425.800+1131849.800</Line>
+    <Label LabelOrientation="S">
+      <Point Name="02L">+232232.300+1131819.200</Point>
+    </Label>
+    <Label LabelOrientation="N">
+      <Point Name="20R">+232425.800+1131849.800</Point>
+    </Label>
+    <Line Width="2">+232210.200+1131827.700/+232410.000+1131900.000</Line>
+    <Label LabelOrientation="S">
+      <Point Name="02R">+232210.200+1131827.700</Point>
+    </Label>
+    <Label LabelOrientation="N">
+      <Point Name="20L">+232410.000+1131900.000</Point>
+    </Label>
+    <Line Width="2">+232117.200+1131908.900/+232310.700+1131939.600</Line>
+    <Label LabelOrientation="S">
+      <Point Name="03">+232117.200+1131908.900</Point>
+    </Label>
+    <Label LabelOrientation="N">
+      <Point Name="21">+232310.700+1131939.600</Point>
+    </Label>
+    <Line Width="2">+233232.000+1162940.000/+233352.000+1163053.000</Line>
+    <Label LabelOrientation="SW">
+      <Point Name="04">+233232.000+1162940.000</Point>
+    </Label>
+    <Label LabelOrientation="NE">
+      <Point Name="22">+233352.000+1163053.000</Point>
+    </Label>
+    <Line Width="2">+291928.200+1131654.200/+291803.800+1131654.800</Line>
+    <Label LabelOrientation="N">
+      <Point Name="18">+291928.200+1131654.200</Point>
+    </Label>
+    <Label LabelOrientation="S">
+      <Point Name="36">+291803.800+1131654.800</Point>
+    </Label>
+  </Map>
+  <Map Name="机场代码 · 全部" Type="System" Priority="2" Center="+243030.000+1105620.650" CustomColourName="AirportText">
+    <Label LabelOrientation="NE">
+      <Point Name="ZGDY">+290611.000+1102637.000</Point>
+      <Point Name="ZGGG">+232332.000+1131835.000</Point>
+      <Point Name="ZGHA">+281121.000+1131311.000</Point>
+      <Point Name="ZGKL">+251305.000+1100222.000</Point>
+      <Point Name="ZGNN">+223630.000+1081021.000</Point>
+      <Point Name="ZGOW">+233307.000+1163012.000</Point>
+      <Point Name="ZGSD">+220024.000+1132236.000</Point>
+      <Point Name="ZGSZ">+223821.000+1134838.000</Point>
+      <Point Name="ZGYY">+291846.000+1131655.000</Point>
+      <Point Name="ZGZJ">+212901.000+1103538.000</Point>
+      <Point Name="ZHEC">+302034.000+1150147.000</Point>
+      <Point Name="ZHES">+301914.000+1092907.000</Point>
+      <Point Name="ZHHH">+304701.000+1141229.000</Point>
+      <Point Name="ZHYC">+303323.000+1112848.000</Point>
+    </Label>
+  </Map>
+  <Map Name="机场代码 · 主要" Type="System" Priority="2" Center="+243030.000+1105620.650" CustomColourName="AirportText">
+    <Label LabelOrientation="NE">
+      <Point Name="ZGGG">+232332.000+1131835.000</Point>
+      <Point Name="ZGHA">+281121.000+1131311.000</Point>
+      <Point Name="ZGNN">+223630.000+1081021.000</Point>
+      <Point Name="ZGSZ">+223821.000+1134838.000</Point>
+      <Point Name="ZHHH">+304701.000+1141229.000</Point>
+    </Label>
+  </Map>
+</Maps>

@@ -1,0 +1,98 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Sectors>
+  <Sector Name="BNA" Callsign="ZPJH_APP" FullName="Banna Approach" Frequency="119.100">
+    <Volumes>ZPJH APP</Volumes>
+  </Sector>
+  <Sector Name="JHT" Callsign="ZPJH_TWR" FullName="Banna Tower" Frequency="118.600">
+    <Volumes>ZPJH TWR</Volumes>
+  </Sector>
+  <Sector Name="LJA" Callsign="ZPLJ_APP" FullName="Lijiang Approach" Frequency="119.050">
+    <Volumes>ZPLJ APP</Volumes>
+  </Sector>
+  <Sector Name="LJT" Callsign="ZPLJ_TWR" FullName="Lijiang Tower" Frequency="118.450">
+    <Volumes>ZPLJ TWR</Volumes>
+  </Sector>
+  <Sector Name="MST" Callsign="ZPMS_TWR" FullName="Mangshi Tower" Frequency="118.200">
+    <Volumes>ZPMS TWR</Volumes>
+  </Sector>
+  <Sector Name="KMA" Callsign="ZPPP_APP" FullName="Kunming Approach" Frequency="119.000">
+    <Volumes>ZPPP APP</Volumes>
+  </Sector>
+  <Sector Name="KM" Callsign="ZPPP_CTR" FullName="Kunming Control" Frequency="125.750">
+    <ResponsibleSectors>KME,KMW</ResponsibleSectors>
+  </Sector>
+  <Sector Name="KME" Callsign="ZPPP_E_CTR" FullName="Kunming Control" Frequency="120.975">
+    <Volumes>ZPPP_E_CTR,ZPPP_E1_CTR,ZPPP_E2_CTR</Volumes>
+  </Sector>
+  <Sector Name="PPT" Callsign="ZPPP_TWR" FullName="Kunming Tower" Frequency="118.100">
+    <Volumes>ZPPP TWR</Volumes>
+  </Sector>
+  <Sector Name="KMW" Callsign="ZPPP_W_CTR" FullName="Kunming Control" Frequency="132.425">
+    <Volumes>ZPPP_W_CTR,ZPPP_W1_CTR</Volumes>
+  </Sector>
+  <Sector Name="CQA" Callsign="ZUCK_APP" FullName="Chongqing Approach" Frequency="125.200">
+    <Volumes>ZUCK APP</Volumes>
+  </Sector>
+  <Sector Name="CKT" Callsign="ZUCK_TWR" FullName="Chongqing Tower" Frequency="118.200">
+    <Volumes>ZUCK TWR</Volumes>
+  </Sector>
+  <Sector Name="GAP" Callsign="ZUGY_APP" FullName="Guiyang Approach" Frequency="126.050">
+    <Volumes>ZUGY APP</Volumes>
+  </Sector>
+  <Sector Name="GY" Callsign="ZUGY_CTR" FullName="Guiyang Control" Frequency="132.850">
+    <Volumes>ZUGY_CTR</Volumes>
+    <ResponsibleSectors>GYE</ResponsibleSectors>
+  </Sector>
+  <Sector Name="GYE" Callsign="ZUGY_E_CTR" FullName="Guiyang Control" Frequency="120.700">
+    <Volumes>ZUGY_E_CTR</Volumes>
+  </Sector>
+  <Sector Name="GYT" Callsign="ZUGY_TWR" FullName="Guiyang Tower" Frequency="118.300">
+    <Volumes>ZUGY TWR</Volumes>
+  </Sector>
+  <Sector Name="LSA" Callsign="ZULS_APP" FullName="Lhasa Approach" Frequency="119.000">
+    <Volumes>ZULS APP</Volumes>
+  </Sector>
+  <Sector Name="LS" Callsign="ZULS_CTR" FullName="Lhasa Control" Frequency="132.350">
+    <Volumes>ZULS_CTR</Volumes>
+    <ResponsibleSectors>LSE</ResponsibleSectors>
+  </Sector>
+  <Sector Name="LSE" Callsign="ZULS_E_CTR" FullName="Lhasa Control" Frequency="119.375">
+    <Volumes>ZULS_E_CTR</Volumes>
+  </Sector>
+  <Sector Name="LST" Callsign="ZULS_TWR" FullName="Lhasa Tower" Frequency="118.250">
+    <Volumes>ZULS TWR</Volumes>
+  </Sector>
+  <Sector Name="TFT" Callsign="ZUTF_TWR" FullName="Tianfu Tower" Frequency="118.800">
+    <Volumes>ZUTF TWR</Volumes>
+  </Sector>
+  <Sector Name="CDA" Callsign="ZUUU_APP" FullName="Chengdu Approach" Frequency="124.850">
+    <Volumes>ZUUU APP</Volumes>
+  </Sector>
+  <Sector Name="CD" Callsign="ZUUU_CTR" FullName="Chengdu Control" Frequency="120.900">
+    <ResponsibleSectors>CDC,CDE,CDN,CDS,CDW</ResponsibleSectors>
+  </Sector>
+  <Sector Name="CDC" Callsign="ZUUU_C_CTR" FullName="Chengdu Control" Frequency="133.125">
+    <Volumes>ZUUU_C_CTR</Volumes>
+  </Sector>
+  <Sector Name="CDE" Callsign="ZUUU_E_CTR" FullName="Chengdu Control" Frequency="134.000">
+    <Volumes>ZUUU_E_CTR</Volumes>
+  </Sector>
+  <Sector Name="CDN" Callsign="ZUUU_N_CTR" FullName="Chengdu Control" Frequency="132.300">
+    <Volumes>ZUUU_N_CTR,ZUUU_N1_CTR</Volumes>
+  </Sector>
+  <Sector Name="CDS" Callsign="ZUUU_S_CTR" FullName="Chengdu Control" Frequency="124.950">
+    <Volumes>ZUUU_S_CTR</Volumes>
+  </Sector>
+  <Sector Name="UUT" Callsign="ZUUU_TWR" FullName="Shuangliu Tower" Frequency="123.000">
+    <Volumes>ZUUU TWR</Volumes>
+  </Sector>
+  <Sector Name="FIS" Callsign="ZUUU_V_APP" FullName="Di Kong Zhong Xin" Frequency="129.750">
+    <Volumes>ZUUU_CX6,ZUUU_CX7</Volumes>
+  </Sector>
+  <Sector Name="CDW" Callsign="ZUUU_W_CTR" FullName="Chengdu Control" Frequency="133.800">
+    <Volumes>ZUUU_W_CTR</Volumes>
+  </Sector>
+  <Sector Name="XCT" Callsign="ZUXC_TWR" FullName="Xichang Tower" Frequency="118.200">
+    <Volumes>ZUXC TWR</Volumes>
+  </Sector>
+</Sectors>

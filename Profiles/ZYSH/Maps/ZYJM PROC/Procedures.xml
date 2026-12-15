@@ -1,0 +1,284 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Maps>
+  <Map Type="System2" Name="IAP · 06 ILS X" Priority="3" Center="+465033.000+1302750.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">D258R/CF06</Line>
+    <Line Width="1.3">CF06/FF06</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="CF06">CF06</Point>
+      <Point Name="D258R">D258R</Point>
+      <Point Name="FF06">FF06</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 06 ILS Y" Priority="3" Center="+465033.000+1302750.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">D258R/CF06</Line>
+    <Line Width="1.3">CF06/FF06</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="CF06">CF06</Point>
+      <Point Name="D258R">D258R</Point>
+      <Point Name="FF06">FF06</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 06 NDB DME" Priority="3" Center="+465033.000+1302750.000" CustomColourName="ApproachOther">
+    <Line Width="1.3" Pattern="Dashed">D258R/CF06</Line>
+    <Line Width="1.3" Pattern="Dashed">CF06/FF06</Line>
+    <Line Width="1.3" Pattern="Dashed">FF06/42DME</Line>
+    <Line Width="1.3" Pattern="Dashed">42DME/R</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="42DME">42DME</Point>
+      <Point Name="CF06">CF06</Point>
+      <Point Name="D258R">D258R</Point>
+      <Point Name="FF06">FF06</Point>
+      <Point Name="R">R</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 06 VOR DME" Priority="3" Center="+465033.000+1302750.000" CustomColourName="ApproachOther">
+    <Line Width="1.3" Pattern="Dashed">D258R/CD06</Line>
+    <Line Width="1.3" Pattern="Dashed">CD06/FD06</Line>
+    <Line Width="1.3" Pattern="Dashed">FD06/40VOR</Line>
+    <Line Width="1.3" Pattern="Dashed">40VOR/MD06</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="40VOR">40VOR</Point>
+      <Point Name="CD06">CD06</Point>
+      <Point Name="D258R">D258R</Point>
+      <Point Name="FD06">FD06</Point>
+      <Point Name="MD06">MD06</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 24 NDB DME" Priority="3" Center="+465033.000+1302750.000" CustomColourName="ApproachOther">
+    <Line Width="1.3" Pattern="Dashed">D059R/CQ24</Line>
+    <Line Width="1.3" Pattern="Dashed">CQ24/FQ24</Line>
+    <Line Width="1.3" Pattern="Dashed">FQ24/G</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="CQ24">CQ24</Point>
+      <Point Name="D059R">D059R</Point>
+      <Point Name="FQ24">FQ24</Point>
+      <Point Name="G">G</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 24 VOR DME" Priority="3" Center="+465033.000+1302750.000" CustomColourName="ApproachOther">
+    <Line Width="1.3" Pattern="Dashed">D055R/CD24</Line>
+    <Line Width="1.3" Pattern="Dashed">CD24/FD24</Line>
+    <Line Width="1.3" Pattern="Dashed">FD24/MD24</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="CD24">CD24</Point>
+      <Point Name="D055R">D055R</Point>
+      <Point Name="FD24">FD24</Point>
+      <Point Name="MD24">MD24</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · HRB01D 06" Priority="4" Center="+465033.000+1302750.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">JMU/IGADO</Line>
+    <Line Width="0.8" Pattern="Dashed">IGADO/HRB</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="HRB">HRB</Point>
+      <Point Name="IGADO">IGADO</Point>
+      <Point Name="JMU">JMU</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · HRB02D 06" Priority="4" Center="+465033.000+1302750.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">R/D258Y</Line>
+    <Line Width="0.8" Pattern="Dashed">D258Y/IGADO</Line>
+    <Line Width="0.8" Pattern="Dashed">IGADO/HRB</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D258Y">D258Y</Point>
+      <Point Name="HRB">HRB</Point>
+      <Point Name="IGADO">IGADO</Point>
+      <Point Name="R">R</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · HRB09D 06" Priority="4" Center="+465033.000+1302750.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">JM405/JM401</Line>
+    <Line Width="0.8" Pattern="Dashed">JM401/IGADO</Line>
+    <Line Width="0.8" Pattern="Dashed">IGADO/HRB</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="HRB">HRB</Point>
+      <Point Name="IGADO">IGADO</Point>
+      <Point Name="JM401">JM401</Point>
+      <Point Name="JM405">JM405</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · HRB11D 24" Priority="4" Center="+465033.000+1302750.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">IGADO/HRB</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="HRB">HRB</Point>
+      <Point Name="IGADO">IGADO</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · HRB12D 24" Priority="4" Center="+465033.000+1302750.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">D258Y/IGADO</Line>
+    <Line Width="0.8" Pattern="Dashed">IGADO/HRB</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D258Y">D258Y</Point>
+      <Point Name="HRB">HRB</Point>
+      <Point Name="IGADO">IGADO</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · HRB19D 24" Priority="4" Center="+465033.000+1302750.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">JM611/JM401</Line>
+    <Line Width="0.8" Pattern="Dashed">JM401/IGADO</Line>
+    <Line Width="0.8" Pattern="Dashed">IGADO/HRB</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="HRB">HRB</Point>
+      <Point Name="IGADO">IGADO</Point>
+      <Point Name="JM401">JM401</Point>
+      <Point Name="JM611">JM611</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · IJ02D 06" Priority="4" Center="+465033.000+1302750.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">D081Y/IJ</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D081Y">D081Y</Point>
+      <Point Name="IJ">IJ</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · IJ09D 06" Priority="4" Center="+465033.000+1302750.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">JM511/JM403</Line>
+    <Line Width="0.8" Pattern="Dashed">JM403/IJ</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="IJ">IJ</Point>
+      <Point Name="JM403">JM403</Point>
+      <Point Name="JM511">JM511</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · IJ11D 24" Priority="4" Center="+465033.000+1302750.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">JMU/IJ</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="IJ">IJ</Point>
+      <Point Name="JMU">JMU</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · IJ12D 24" Priority="4" Center="+465033.000+1302750.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">G/D081Y</Line>
+    <Line Width="0.8" Pattern="Dashed">D081Y/IJ</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D081Y">D081Y</Point>
+      <Point Name="G">G</Point>
+      <Point Name="IJ">IJ</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · IJ19D 24" Priority="4" Center="+465033.000+1302750.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">JM612/JM403</Line>
+    <Line Width="0.8" Pattern="Dashed">JM403/IJ</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="IJ">IJ</Point>
+      <Point Name="JM403">JM403</Point>
+      <Point Name="JM612">JM612</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · HRB01A 06" Priority="4" Center="+465033.000+1302750.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">HRB/IGADO</Line>
+    <Line Width="0.8">IGADO/D258R</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D258R">D258R</Point>
+      <Point Name="HRB">HRB</Point>
+      <Point Name="IGADO">IGADO</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · HRB02A 06" Priority="4" Center="+465033.000+1302750.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">HRB/IGADO</Line>
+    <Line Width="0.8">IGADO/D258R</Line>
+    <Line Width="0.8">D258R/JMU</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D258R">D258R</Point>
+      <Point Name="HRB">HRB</Point>
+      <Point Name="IGADO">IGADO</Point>
+      <Point Name="JMU">JMU</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · HRB03A 06" Priority="4" Center="+465033.000+1302750.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">HRB/IGADO</Line>
+    <Line Width="0.8">IGADO/D258Y</Line>
+    <Line Width="0.8">D258Y/D258R</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D258R">D258R</Point>
+      <Point Name="D258Y">D258Y</Point>
+      <Point Name="HRB">HRB</Point>
+      <Point Name="IGADO">IGADO</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · HRB04A 06" Priority="4" Center="+465033.000+1302750.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">HRB/IGADO</Line>
+    <Line Width="0.8">IGADO/D258Y</Line>
+    <Line Width="0.8">D258Y/D258R</Line>
+    <Line Width="0.8">D258R/R</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D258R">D258R</Point>
+      <Point Name="D258Y">D258Y</Point>
+      <Point Name="HRB">HRB</Point>
+      <Point Name="IGADO">IGADO</Point>
+      <Point Name="R">R</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · HRB11A 24" Priority="4" Center="+465033.000+1302750.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">HRB/IGADO</Line>
+    <Line Width="0.8">IGADO/JMU</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="HRB">HRB</Point>
+      <Point Name="IGADO">IGADO</Point>
+      <Point Name="JMU">JMU</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · HRB12A 24" Priority="4" Center="+465033.000+1302750.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">HRB/IGADO</Line>
+    <Line Width="0.8">IGADO/D258Y</Line>
+    <Line Width="0.8">D258Y/G</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D258Y">D258Y</Point>
+      <Point Name="G">G</Point>
+      <Point Name="HRB">HRB</Point>
+      <Point Name="IGADO">IGADO</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · MAG01A 06" Priority="4" Center="+465033.000+1302750.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">MAGIT/JMU</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="JMU">JMU</Point>
+      <Point Name="MAGIT">MAGIT</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · MAG02A 06" Priority="4" Center="+465033.000+1302750.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">MAGIT/D040Y</Line>
+    <Line Width="0.8">D040Y/R</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D040Y">D040Y</Point>
+      <Point Name="MAGIT">MAGIT</Point>
+      <Point Name="R">R</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · MAG11A 24" Priority="4" Center="+465033.000+1302750.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">MAGIT/D040Y</Line>
+    <Line Width="0.8">D040Y/D055R</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D040Y">D040Y</Point>
+      <Point Name="D055R">D055R</Point>
+      <Point Name="MAGIT">MAGIT</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · MAG12A 24" Priority="4" Center="+465033.000+1302750.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">MAGIT/D040Y</Line>
+    <Line Width="0.8">D040Y/JMU</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D040Y">D040Y</Point>
+      <Point Name="JMU">JMU</Point>
+      <Point Name="MAGIT">MAGIT</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · MAG13A 24" Priority="4" Center="+465033.000+1302750.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">MAGIT/D040Y</Line>
+    <Line Width="0.8">D040Y/D059R</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D040Y">D040Y</Point>
+      <Point Name="D059R">D059R</Point>
+      <Point Name="MAGIT">MAGIT</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · MAG14A 24" Priority="4" Center="+465033.000+1302750.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">MAGIT/D040Y</Line>
+    <Line Width="0.8">D040Y/G</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D040Y">D040Y</Point>
+      <Point Name="G">G</Point>
+      <Point Name="MAGIT">MAGIT</Point>
+    </Label>
+  </Map>
+</Maps>

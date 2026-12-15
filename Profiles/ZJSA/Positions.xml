@@ -1,0 +1,323 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Positions>
+  <Group Name="区域 ACC">
+    <Position Name="ZJSY_CTR" Type="ASD" DefaultCenter="+18.382255+110.710011" DefaultRange="1500" VisibilityRange="200" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="SA" />
+        <Sector Name="SAN" />
+        <Sector Name="SAS" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+19.630230+110.331148</Point>
+        <Point>+17.162981+111.643084</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ACC 区域/ZJSY_CTR 边界" />
+        <Map Name="ACC 区域/区域扇区 · 高空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+        <Map Name="ACC 区域/交接高度 · ZJHK" />
+        <Map Name="ACC 区域/交接高度 · ZJSY" />
+      </Maps>
+      <ControllerInfo Callsign="ZJSY_CTR">
+        <Line>Sanya Control</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Sanya Control</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="ZJSY_N_CTR" Type="ASD" DefaultCenter="+19.996286+109.667631" DefaultRange="1500" VisibilityRange="200" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="SAN" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+20.067500+109.622500</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ACC 区域/区域扇区 · 高空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+        <Map Name="ACC 区域/交接高度 · ZJHK" />
+        <Map Name="ACC 区域/交接高度 · ZJSY" />
+      </Maps>
+      <ControllerInfo Callsign="ZJSY_N_CTR">
+        <Line>Sanya Control</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Sanya Control</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="ZJSY_S_CTR" Type="ASD" DefaultCenter="+16.798906+111.732575" DefaultRange="1500" VisibilityRange="100" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="SAS" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+16.348356+113.687825</Point>
+        <Point>+15.223979+112.025642</Point>
+        <Point>+16.851462+109.495758</Point>
+        <Point>+18.187682+111.588626</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ACC 区域/ZJSY_S_CTR 边界" />
+        <Map Name="ACC 区域/区域扇区 · 高空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+        <Map Name="ACC 区域/交接高度 · ZJHK" />
+        <Map Name="ACC 区域/交接高度 · ZJSY" />
+      </Maps>
+      <ControllerInfo Callsign="ZJSY_S_CTR">
+        <Line>Sanya Control</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Sanya Control</Line>
+      </ControllerInfo>
+    </Position>
+  </Group>
+  <Group Name="进近 APP">
+    <Position Name="ZJHK_APP" Type="ASD" DefaultCenter="+19.859622+110.224774" DefaultRange="300" VisibilityRange="100" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="HKAP" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+19.871737+110.266172</Point>
+        <Point>+19.808477+110.119526</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ZJHK/进近 · 跑道延长线" />
+        <Map Name="ZJHK/进近 · 最低监视引导高度" />
+        <Map Name="TMA 终端/ZJHK_APP 边界" />
+        <Map Name="ACC 区域/区域扇区 · 高空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+      </Maps>
+      <ControllerInfo Callsign="ZJHK_APP">
+        <Line>Haikou Approach</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Haikou Approach</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="ZJSY_APP" Type="ASD" DefaultCenter="+18.596241+109.092970" DefaultRange="300" VisibilityRange="100" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="SYAP" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+19.035152+109.872482</Point>
+        <Point>+18.971794+108.548485</Point>
+        <Point>+18.979630+109.548986</Point>
+        <Point>+18.964928+109.066735</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ZJSY/进近 · 跑道延长线" />
+        <Map Name="ZJSY/进近 · 最低监视引导高度" />
+        <Map Name="TMA 终端/ZJSY_APP 边界" />
+        <Map Name="ACC 区域/区域扇区 · 高空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+      </Maps>
+      <ControllerInfo Callsign="ZJSY_APP">
+        <Line>Sanya Approach</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Sanya Approach</Line>
+      </ControllerInfo>
+    </Position>
+  </Group>
+  <Group Name="塔台 TWR">
+    <Position Name="ZJHK_TWR" Type="ASD" DefaultCenter="+19.933333+110.460000" DefaultRange="60" VisibilityRange="50" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="HKT" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+19.933333+110.460000</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ZJHK/塔台 · 跑道道面" />
+        <Map Name="ZJHK/进近 · 跑道延长线" />
+        <Map Name="ZJHK/塔台 · 跑道编号" />
+        <Map Name="TMA 终端/ZJHK_TWR 边界" />
+        <Map Name="TMA 终端/全部塔台扇区" />
+      </Maps>
+      <ControllerInfo Callsign="ZJHK_TWR">
+        <Line>Haikou Tower</Line>
+      </ControllerInfo>
+      <ControllerInfo Callsign="ZJHK_A_GND">
+        <Line>Meilan Apron</Line>
+      </ControllerInfo>
+      <ControllerInfo Callsign="ZJHK_DEL">
+        <Line>Haikou Delivery</Line>
+      </ControllerInfo>
+      <ControllerInfo Callsign="ZJHK_GND">
+        <Line>Haikou Ground</Line>
+      </ControllerInfo>
+      <ControllerInfo Callsign="ZJHK_RMP">
+        <Line>Meilan Apron</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Haikou Tower</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="ZJQH_TWR" Type="ASD" DefaultCenter="+19.138333+110.453333" DefaultRange="60" VisibilityRange="50" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="QHT" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+19.138333+110.453333</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ZJQH/塔台 · 跑道道面" />
+        <Map Name="ZJQH/进近 · 跑道延长线" />
+        <Map Name="ZJQH/塔台 · 跑道编号" />
+        <Map Name="TMA 终端/ZJQH_TWR 边界" />
+        <Map Name="TMA 终端/全部塔台扇区" />
+      </Maps>
+      <ControllerInfo Callsign="ZJQH_TWR">
+        <Line>Boao Tower</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Boao Tower</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="ZJSY_TWR" Type="ASD" DefaultCenter="+18.301667+109.413333" DefaultRange="60" VisibilityRange="50" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="SYT" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+18.301667+109.413333</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ZJSY/塔台 · 跑道道面" />
+        <Map Name="ZJSY/进近 · 跑道延长线" />
+        <Map Name="ZJSY/塔台 · 跑道编号" />
+        <Map Name="TMA 终端/ZJSY_TWR 边界" />
+        <Map Name="TMA 终端/全部塔台扇区" />
+      </Maps>
+      <ControllerInfo Callsign="ZJSY_TWR">
+        <Line>Fenghuang Tower</Line>
+      </ControllerInfo>
+      <ControllerInfo Callsign="ZJSY_A_GND">
+        <Line>Fenghuang Apron</Line>
+      </ControllerInfo>
+      <ControllerInfo Callsign="ZJSY_DEL">
+        <Line>Fenghuang Delivery</Line>
+      </ControllerInfo>
+      <ControllerInfo Callsign="ZJSY_GND">
+        <Line>Fenghuang Ground</Line>
+      </ControllerInfo>
+      <ControllerInfo Callsign="ZJSY_RMP">
+        <Line>Fenghuang Apron</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Fenghuang Tower</Line>
+      </ControllerInfo>
+    </Position>
+  </Group>
+  <Group Name="机场地面 GND">
+    <Position Name="ZJHK" Type="ASMGCS" ASMGCSAirport="ZJHK" DefaultCenter="+195605.000+1102732.000" DefaultRange="4">
+      <Maps>
+        <Map Name="ZJHK/地面 · 机坪" />
+        <Map Name="ZJHK/地面 · 建筑" />
+        <Map Name="ZJHK/地面 · 跑道道面" />
+        <Map Name="ZJHK/地面 · 滑行线" />
+        <Map Name="ZJHK/地面 · 等待点" />
+        <Map Name="ZJHK/地面 · 热点" />
+        <Map Name="ZJHK/地面 · 跑道编号" />
+        <Map Name="ZJHK/地面 · 机位号" />
+        <Map Name="ZJHK/地面 · 滑行道名（全部）" />
+      </Maps>
+      <ControllerInfo Callsign="ZJHK_A_GND">
+        <Line>Meilan Apron</Line>
+      </ControllerInfo>
+      <ControllerInfo Callsign="ZJHK_DEL">
+        <Line>Haikou Delivery</Line>
+      </ControllerInfo>
+      <ControllerInfo Callsign="ZJHK_GND">
+        <Line>Haikou Ground</Line>
+      </ControllerInfo>
+      <ControllerInfo Callsign="ZJHK_RMP">
+        <Line>Meilan Apron</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Haikou Ground</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="ZJQH" Type="ASMGCS" ASMGCSAirport="ZJQH" DefaultCenter="+190821.000+1102715.000" DefaultRange="4">
+      <Maps>
+        <Map Name="ZJQH/地面 · 机坪" />
+        <Map Name="ZJQH/地面 · 建筑" />
+        <Map Name="ZJQH/地面 · 跑道道面" />
+        <Map Name="ZJQH/地面 · 滑行线" />
+        <Map Name="ZJQH/地面 · 等待点" />
+        <Map Name="ZJQH/地面 · 跑道编号" />
+        <Map Name="ZJQH/地面 · 机位号" />
+        <Map Name="ZJQH/地面 · 滑行道名（全部）" />
+      </Maps>
+      <ControllerInfo>
+        <Line>Boao Ground</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="ZJSY" Type="ASMGCS" ASMGCSAirport="ZJSY" DefaultCenter="+181811.000+1092444.000" DefaultRange="4">
+      <Maps>
+        <Map Name="ZJSY/地面 · 机坪" />
+        <Map Name="ZJSY/地面 · 建筑" />
+        <Map Name="ZJSY/地面 · 跑道道面" />
+        <Map Name="ZJSY/地面 · 滑行线" />
+        <Map Name="ZJSY/地面 · 等待点" />
+        <Map Name="ZJSY/地面 · 热点" />
+        <Map Name="ZJSY/地面 · 跑道编号" />
+        <Map Name="ZJSY/地面 · 机位号" />
+        <Map Name="ZJSY/地面 · 滑行道名（全部）" />
+      </Maps>
+      <ControllerInfo Callsign="ZJSY_A_GND">
+        <Line>Fenghuang Apron</Line>
+      </ControllerInfo>
+      <ControllerInfo Callsign="ZJSY_DEL">
+        <Line>Fenghuang Delivery</Line>
+      </ControllerInfo>
+      <ControllerInfo Callsign="ZJSY_GND">
+        <Line>Fenghuang Ground</Line>
+      </ControllerInfo>
+      <ControllerInfo Callsign="ZJSY_RMP">
+        <Line>Fenghuang Apron</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Fenghuang Ground</Line>
+      </ControllerInfo>
+    </Position>
+  </Group>
+</Positions>

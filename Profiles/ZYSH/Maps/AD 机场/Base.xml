@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Maps>
+  <Map Name="机场" Type="System" Priority="2" Center="+454443.080+1245040.452" CustomColourName="AirportMark">
+    <Symbol Type="HollowSquare">
+      <Point>+491222.000+1194941.000</Point>
+      <Point>+493358.000+1171956.000</Point>
+      <Point>+435951.000+1254113.000</Point>
+      <Point>+453725.000+1261501.000</Point>
+      <Point>+465033.000+1302750.000</Point>
+      <Point>+470631.000+1323927.000</Point>
+      <Point>+443129.000+1293409.000</Point>
+      <Point>+471423.000+1235505.000</Point>
+      <Point>+385756.000+1213220.000</Point>
+      <Point>+413824.000+1232900.000</Point>
+      <Point>+425258.000+1292705.000</Point>
+    </Symbol>
+  </Map>
+  <Map Name="跑道" Type="System" Priority="1" Center="+454443.080+1245040.452" CustomColourName="RunwayMark">
+    <Line Width="2">+491217.000+1194832.500/+491226.700+1195050.000</Line>
+    <Label LabelOrientation="W">
+      <Point Name="09">+491217.000+1194832.500</Point>
+    </Label>
+    <Label LabelOrientation="E">
+      <Point Name="27">+491226.700+1195050.000</Point>
+    </Label>
+  </Map>
+  <Map Name="机场代码 · 全部" Type="System" Priority="2" Center="+454443.080+1245040.452" CustomColourName="AirportText">
+    <Label LabelOrientation="NE">
+      <Point Name="ZBLA">+491222.000+1194941.000</Point>
+      <Point Name="ZBMZ">+493358.000+1171956.000</Point>
+      <Point Name="ZYCC">+435951.000+1254113.000</Point>
+      <Point Name="ZYHB">+453725.000+1261501.000</Point>
+      <Point Name="ZYJM">+465033.000+1302750.000</Point>
+      <Point Name="ZYJS">+470631.000+1323927.000</Point>
+      <Point Name="ZYMD">+443129.000+1293409.000</Point>
+      <Point Name="ZYQQ">+471423.000+1235505.000</Point>
+      <Point Name="ZYTL">+385756.000+1213220.000</Point>
+      <Point Name="ZYTX">+413824.000+1232900.000</Point>
+      <Point Name="ZYYJ">+425258.000+1292705.000</Point>
+    </Label>
+  </Map>
+  <Map Name="机场代码 · 主要" Type="System" Priority="2" Center="+454443.080+1245040.452" CustomColourName="AirportText">
+    <Label LabelOrientation="NE">
+      <Point Name="ZYCC">+435951.000+1254113.000</Point>
+      <Point Name="ZYHB">+453725.000+1261501.000</Point>
+      <Point Name="ZYTL">+385756.000+1213220.000</Point>
+      <Point Name="ZYTX">+413824.000+1232900.000</Point>
+    </Label>
+  </Map>
+</Maps>

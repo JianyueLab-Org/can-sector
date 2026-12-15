@@ -1,0 +1,334 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Positions>
+  <Group Name="区域 ACC">
+    <Position Name="ZWWW_CTR" Type="ASD" DefaultCenter="+40.171251+084.611535" DefaultRange="1500" VisibilityRange="400" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="WU" />
+        <Sector Name="WUE" />
+        <Sector Name="WUS" />
+        <Sector Name="WUW" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+36.329061+080.438713</Point>
+        <Point>+42.873734+087.712257</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ACC 区域/ZWWW_CTR 边界" />
+        <Map Name="ACC 区域/区域扇区 · 高空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+      </Maps>
+      <ControllerInfo Callsign="ZWWW_CTR">
+        <Line>Urumqi Control</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Urumqi Control</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="ZWWW_E_CTR" Type="ASD" DefaultCenter="+42.841105+091.166638" DefaultRange="1500" VisibilityRange="200" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="WUE" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+42.769868+092.269045</Point>
+        <Point>+42.852871+090.360052</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ACC 区域/ZWWW_E_CTR 边界" />
+        <Map Name="ACC 区域/区域扇区 · 高空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+      </Maps>
+      <ControllerInfo Callsign="ZWWW_E_CTR">
+        <Line>Urumqi Control</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Urumqi Control</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="ZWWW_S_CTR" Type="ASD" DefaultCenter="+37.088978+082.233877" DefaultRange="1500" VisibilityRange="300" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="WUS" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+37.650269+079.057921</Point>
+        <Point>+38.168437+086.571932</Point>
+        <Point>+34.696979+081.460340</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ACC 区域/区域扇区 · 高空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+      </Maps>
+      <ControllerInfo Callsign="ZWWW_S_CTR">
+        <Line>Urumqi Control</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Urumqi Control</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="ZWWW_W_CTR" Type="ASD" DefaultCenter="+44.390165+084.660069" DefaultRange="1500" VisibilityRange="200" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="WUW" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+46.286140+086.772201</Point>
+        <Point>+43.513470+083.937823</Point>
+        <Point>+42.624540+081.489692</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ACC 区域/区域扇区 · 高空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+      </Maps>
+      <ControllerInfo Callsign="ZWWW_W_CTR">
+        <Line>Urumqi Control</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Urumqi Control</Line>
+      </ControllerInfo>
+    </Position>
+  </Group>
+  <Group Name="进近 APP">
+    <Position Name="ZWWW_APP" Type="ASD" DefaultCenter="+44.020802+087.340597" DefaultRange="300" VisibilityRange="100" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="WUA" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+43.927332+087.384643</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ZWWW/进近 · 跑道延长线" />
+        <Map Name="TMA 终端/ZWWW_APP 边界" />
+        <Map Name="ACC 区域/区域扇区 · 高空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+      </Maps>
+      <ControllerInfo Callsign="ZWWW_APP">
+        <Line>Urumqi Approach</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Urumqi Approach</Line>
+      </ControllerInfo>
+    </Position>
+  </Group>
+  <Group Name="塔台 TWR">
+    <Position Name="ZWSH_TWR" Type="ASD" DefaultCenter="+39.545000+076.021667" DefaultRange="60" VisibilityRange="50" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="SHT" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+39.545000+076.021667</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ZWSH/塔台 · 跑道道面" />
+        <Map Name="ZWSH/进近 · 跑道延长线" />
+        <Map Name="ZWSH/塔台 · 跑道编号" />
+        <Map Name="TMA 终端/ZWSH_TWR 边界" />
+        <Map Name="TMA 终端/全部塔台扇区" />
+      </Maps>
+      <ControllerInfo Callsign="ZWSH_TWR">
+        <Line>Kashi Tower</Line>
+      </ControllerInfo>
+      <ControllerInfo Callsign="ZWSH_GND">
+        <Line>Kashi Ground</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Kashi Tower</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="ZWTN_TWR" Type="ASD" DefaultCenter="+37.040000+079.861667" DefaultRange="60" VisibilityRange="50" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="TNT" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+37.040000+079.861667</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ZWTN/塔台 · 跑道道面" />
+        <Map Name="ZWTN/进近 · 跑道延长线" />
+        <Map Name="ZWTN/塔台 · 跑道编号" />
+        <Map Name="TMA 终端/ZWTN_TWR 边界" />
+        <Map Name="TMA 终端/全部塔台扇区" />
+      </Maps>
+      <ControllerInfo Callsign="ZWTN_TWR">
+        <Line>Hotan Tower</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Hotan Tower</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="ZWWW_TWR" Type="ASD" DefaultCenter="+43.908333+087.475000" DefaultRange="60" VisibilityRange="50" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="WWT" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+43.908333+087.475000</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ZWWW/塔台 · 跑道道面" />
+        <Map Name="ZWWW/进近 · 跑道延长线" />
+        <Map Name="ZWWW/塔台 · 跑道编号" />
+        <Map Name="TMA 终端/ZWWW_TWR 边界" />
+        <Map Name="TMA 终端/全部塔台扇区" />
+      </Maps>
+      <ControllerInfo Callsign="ZWWW_TWR">
+        <Line>Tianshan Tower</Line>
+      </ControllerInfo>
+      <ControllerInfo Callsign="ZWWW_A_GND">
+        <Line>Tianshan Apron</Line>
+      </ControllerInfo>
+      <ControllerInfo Callsign="ZWWW_DEL">
+        <Line>Tianshan Delivery</Line>
+      </ControllerInfo>
+      <ControllerInfo Callsign="ZWWW_GND">
+        <Line>Tianshan Ground</Line>
+      </ControllerInfo>
+      <ControllerInfo Callsign="ZWWW_RMP">
+        <Line>Tianshan Apron</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Tianshan Tower</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="ZWYN_TWR" Type="ASD" DefaultCenter="+43.955000+081.331667" DefaultRange="60" VisibilityRange="50" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="YNT" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+43.955000+081.331667</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ZWYN/塔台 · 跑道道面" />
+        <Map Name="ZWYN/进近 · 跑道延长线" />
+        <Map Name="ZWYN/塔台 · 跑道编号" />
+        <Map Name="TMA 终端/ZWYN_TWR 边界" />
+        <Map Name="TMA 终端/全部塔台扇区" />
+      </Maps>
+      <ControllerInfo Callsign="ZWYN_TWR">
+        <Line>Yining Tower</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Yining Tower</Line>
+      </ControllerInfo>
+    </Position>
+  </Group>
+  <Group Name="机场地面 GND">
+    <Position Name="ZWSH" Type="ASMGCS" ASMGCSAirport="ZWSH" DefaultCenter="+393233.000+0760112.000" DefaultRange="4">
+      <Maps>
+        <Map Name="ZWSH/地面 · 机坪" />
+        <Map Name="ZWSH/地面 · 建筑" />
+        <Map Name="ZWSH/地面 · 跑道道面" />
+        <Map Name="ZWSH/地面 · 滑行线" />
+        <Map Name="ZWSH/地面 · 跑道编号" />
+        <Map Name="ZWSH/地面 · 机位号" />
+        <Map Name="ZWSH/地面 · 滑行道名（全部）" />
+      </Maps>
+      <ControllerInfo Callsign="ZWSH_GND">
+        <Line>Kashi Ground</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Kashi Ground</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="ZWTN" Type="ASMGCS" ASMGCSAirport="ZWTN" DefaultCenter="+370218.000+0795150.000" DefaultRange="4">
+      <Maps>
+        <Map Name="ZWTN/地面 · 机坪" />
+        <Map Name="ZWTN/地面 · 建筑" />
+        <Map Name="ZWTN/地面 · 跑道道面" />
+        <Map Name="ZWTN/地面 · 滑行线" />
+        <Map Name="ZWTN/地面 · 等待点" />
+        <Map Name="ZWTN/地面 · 热点" />
+        <Map Name="ZWTN/地面 · 关闭区" />
+        <Map Name="ZWTN/地面 · 跑道编号" />
+        <Map Name="ZWTN/地面 · 机位号" />
+        <Map Name="ZWTN/地面 · 滑行道名（全部）" />
+      </Maps>
+      <ControllerInfo>
+        <Line>Hotan Ground</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="ZWWW" Type="ASMGCS" ASMGCSAirport="ZWWW" DefaultCenter="+435426.000+0872827.000" DefaultRange="4">
+      <Maps>
+        <Map Name="ZWWW/地面 · 机坪" />
+        <Map Name="ZWWW/地面 · 建筑" />
+        <Map Name="ZWWW/地面 · 跑道道面" />
+        <Map Name="ZWWW/地面 · 滑行线" />
+        <Map Name="ZWWW/地面 · 跑道编号" />
+        <Map Name="ZWWW/地面 · 机位号" />
+        <Map Name="ZWWW/地面 · 滑行道名（全部）" />
+      </Maps>
+      <ControllerInfo Callsign="ZWWW_A_GND">
+        <Line>Tianshan Apron</Line>
+      </ControllerInfo>
+      <ControllerInfo Callsign="ZWWW_DEL">
+        <Line>Tianshan Delivery</Line>
+      </ControllerInfo>
+      <ControllerInfo Callsign="ZWWW_GND">
+        <Line>Tianshan Ground</Line>
+      </ControllerInfo>
+      <ControllerInfo Callsign="ZWWW_RMP">
+        <Line>Tianshan Apron</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Tianshan Ground</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="ZWYN" Type="ASMGCS" ASMGCSAirport="ZWYN" DefaultCenter="+435722.000+0811950.000" DefaultRange="4">
+      <Maps>
+        <Map Name="ZWYN/地面 · 机坪" />
+        <Map Name="ZWYN/地面 · 建筑" />
+        <Map Name="ZWYN/地面 · 跑道道面" />
+        <Map Name="ZWYN/地面 · 滑行线" />
+        <Map Name="ZWYN/地面 · 等待点" />
+        <Map Name="ZWYN/地面 · 关闭区" />
+        <Map Name="ZWYN/地面 · 跑道编号" />
+        <Map Name="ZWYN/地面 · 机位号" />
+        <Map Name="ZWYN/地面 · 滑行道名（全部）" />
+      </Maps>
+      <ControllerInfo>
+        <Line>Yining Ground</Line>
+      </ControllerInfo>
+    </Position>
+  </Group>
+</Positions>

@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- 主窗口雷达与地面显示切换（共用设置见 ../Directory.Build.props） -->
+  <PropertyGroup>
+    <RootNamespace>DisplaySwitch</RootNamespace>
+    <AssemblyName>DisplaySwitch</AssemblyName>
+    <Description>主窗口雷达与地面显示切换</Description>
+  </PropertyGroup>
+
+</Project>

@@ -1,0 +1,179 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Maps>
+  <Map Type="System2" Name="IAP · 18 NDB DME" Priority="3" Center="+275920.000+1021103.000" CustomColourName="ApproachOther">
+    <Line Width="1.3" Pattern="Dashed">FQ18/VO211</Line>
+    <Line Width="1.3" Pattern="Dashed">VO211/79VO2</Line>
+    <Line Width="1.3" Pattern="Dashed">79VO2/MQ18</Line>
+    <Line Width="0.8" Pattern="Dashed">MQ18/UZ</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="79VO2">79VO2</Point>
+      <Point Name="FQ18">FQ18</Point>
+      <Point Name="MQ18">MQ18</Point>
+      <Point Name="UZ">UZ</Point>
+      <Point Name="VO211">VO211</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 18 VOR DME" Priority="3" Center="+275920.000+1021103.000" CustomColourName="ApproachOther">
+    <Line Width="1.3" Pattern="Dashed">FD18/VOR11</Line>
+    <Line Width="1.3" Pattern="Dashed">VOR11/79VOR</Line>
+    <Line Width="1.3" Pattern="Dashed">79VOR/MD18</Line>
+    <Line Width="0.8" Pattern="Dashed">MD18/XIC</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="79VOR">79VOR</Point>
+      <Point Name="FD18">FD18</Point>
+      <Point Name="MD18">MD18</Point>
+      <Point Name="VOR11">VOR11</Point>
+      <Point Name="XIC">XIC</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 36 ILS" Priority="3" Center="+275920.000+1021103.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">D033V/D033T</Line>
+    <Line Width="1.3">D033T/D033R</Line>
+    <Line Width="1.3">D033R/CF36</Line>
+    <Line Width="1.3">CF36/FI36</Line>
+    <Line Width="0.8" Pattern="Dashed">XIC/SB</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="CF36">CF36</Point>
+      <Point Name="D033R">D033R</Point>
+      <Point Name="D033T">D033T</Point>
+      <Point Name="D033V">D033V</Point>
+      <Point Name="FI36">FI36</Point>
+      <Point Name="SB">SB</Point>
+      <Point Name="XIC">XIC</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 36 NDB DME" Priority="3" Center="+275920.000+1021103.000" CustomColourName="ApproachOther">
+    <Line Width="1.3" Pattern="Dashed">D033V/D033T</Line>
+    <Line Width="1.3" Pattern="Dashed">D033T/D033R</Line>
+    <Line Width="1.3" Pattern="Dashed">D033R/CF36</Line>
+    <Line Width="1.3" Pattern="Dashed">CF36/FF36</Line>
+    <Line Width="1.3" Pattern="Dashed">FF36/GO</Line>
+    <Line Width="0.8" Pattern="Dashed">GO/XIC</Line>
+    <Line Width="0.8" Pattern="Dashed">GO/SB</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="CF36">CF36</Point>
+      <Point Name="D033R">D033R</Point>
+      <Point Name="D033T">D033T</Point>
+      <Point Name="D033V">D033V</Point>
+      <Point Name="FF36">FF36</Point>
+      <Point Name="GO">GO</Point>
+      <Point Name="SB">SB</Point>
+      <Point Name="XIC">XIC</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 36 VOR DME" Priority="3" Center="+275920.000+1021103.000" CustomColourName="ApproachOther">
+    <Line Width="1.3" Pattern="Dashed">D033V/D033T</Line>
+    <Line Width="1.3" Pattern="Dashed">D033T/D033R</Line>
+    <Line Width="1.3" Pattern="Dashed">D033R/CF36</Line>
+    <Line Width="1.3" Pattern="Dashed">CF36/FF36</Line>
+    <Line Width="1.3" Pattern="Dashed">FF36/MD36</Line>
+    <Line Width="0.8" Pattern="Dashed">MD36/XIC</Line>
+    <Line Width="0.8" Pattern="Dashed">XIC/SB</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="CF36">CF36</Point>
+      <Point Name="D033R">D033R</Point>
+      <Point Name="D033T">D033T</Point>
+      <Point Name="D033V">D033V</Point>
+      <Point Name="FF36">FF36</Point>
+      <Point Name="MD36">MD36</Point>
+      <Point Name="SB">SB</Point>
+      <Point Name="XIC">XIC</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · BOP01D 18" Priority="4" Center="+275920.000+1021103.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">D112R/BOPTU</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="BOPTU">BOPTU</Point>
+      <Point Name="D112R">D112R</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · BOP11D 36" Priority="4" Center="+275920.000+1021103.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">XIC/D112R</Line>
+    <Line Width="0.8" Pattern="Dashed">D112R/BOPTU</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="BOPTU">BOPTU</Point>
+      <Point Name="D112R">D112R</Point>
+      <Point Name="XIC">XIC</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · MUB01D 18" Priority="4" Center="+275920.000+1021103.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">SB/XIC30</Line>
+    <Line Width="0.8" Pattern="Dashed">XIC30/MUBOP</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="MUBOP">MUBOP</Point>
+      <Point Name="SB">SB</Point>
+      <Point Name="XIC30">XIC30</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · MUB11D 36" Priority="4" Center="+275920.000+1021103.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">XIC/SB</Line>
+    <Line Width="0.8" Pattern="Dashed">SB/MUBOP</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="MUBOP">MUBOP</Point>
+      <Point Name="SB">SB</Point>
+      <Point Name="XIC">XIC</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · BOP01A 18" Priority="4" Center="+275920.000+1021103.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">BOPTU/D112R</Line>
+    <Line Width="0.8">D112R/XIC</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="BOPTU">BOPTU</Point>
+      <Point Name="D112R">D112R</Point>
+      <Point Name="XIC">XIC</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · BOP02A 18" Priority="4" Center="+275920.000+1021103.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">BOPTU/D112R</Line>
+    <Line Width="0.8">D112R/XIC</Line>
+    <Line Width="0.8">XIC/UZ</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="BOPTU">BOPTU</Point>
+      <Point Name="D112R">D112R</Point>
+      <Point Name="UZ">UZ</Point>
+      <Point Name="XIC">XIC</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · BOP11A 36" Priority="4" Center="+275920.000+1021103.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">BOPTU/D112R</Line>
+    <Line Width="0.8">D112R/SB</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="BOPTU">BOPTU</Point>
+      <Point Name="D112R">D112R</Point>
+      <Point Name="SB">SB</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · MUB01A 18" Priority="4" Center="+275920.000+1021103.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">MUBOP/XIC30</Line>
+    <Line Width="0.8">XIC30/SB</Line>
+    <Line Width="0.8">SB/XIC</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="MUBOP">MUBOP</Point>
+      <Point Name="SB">SB</Point>
+      <Point Name="XIC">XIC</Point>
+      <Point Name="XIC30">XIC30</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · MUB02A 18" Priority="4" Center="+275920.000+1021103.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">MUBOP/XIC30</Line>
+    <Line Width="0.8">XIC30/SB</Line>
+    <Line Width="0.8">SB/XIC</Line>
+    <Line Width="0.8">XIC/UZ</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="MUBOP">MUBOP</Point>
+      <Point Name="SB">SB</Point>
+      <Point Name="UZ">UZ</Point>
+      <Point Name="XIC">XIC</Point>
+      <Point Name="XIC30">XIC30</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · MUB11A 36" Priority="4" Center="+275920.000+1021103.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">MUBOP/XIC30</Line>
+    <Line Width="0.8">XIC30/SB</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="MUBOP">MUBOP</Point>
+      <Point Name="SB">SB</Point>
+      <Point Name="XIC30">XIC30</Point>
+    </Label>
+  </Map>
+</Maps>

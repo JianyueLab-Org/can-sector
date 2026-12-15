@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ATIS>
+  <Frequencies>
+    <Frequency Airport="ZSAM" Frequency="126.250" />
+    <Frequency Airport="ZSCG" Frequency="127.025" />
+    <Frequency Airport="ZSCN" Frequency="128.400" />
+    <Frequency Airport="ZSFZ" Frequency="126.400" />
+    <Frequency Airport="ZSHC" Frequency="127.250" />
+    <Frequency Airport="ZSJN" Frequency="127.050" />
+    <Frequency Airport="ZSJX" Frequency="126.600" />
+    <Frequency Airport="ZSLG" Frequency="118.425" />
+    <Frequency Airport="ZSLY" Frequency="128.250" />
+    <Frequency Airport="ZSNB" Frequency="126.450" />
+    <Frequency Airport="ZSNJ" Frequency="126.250" />
+    <Frequency Airport="ZSNT" Frequency="126.875" />
+    <Frequency Airport="ZSOF" Frequency="128.850" />
+    <Frequency Airport="ZSPD" Frequency="127.850" />
+    <Frequency Airport="ZSQD" Frequency="127.200" />
+    <Frequency Airport="ZSQZ" Frequency="126.825" />
+    <Frequency Airport="ZSSH" Frequency="126.425" />
+    <Frequency Airport="ZSSS" Frequency="132.250" />
+    <Frequency Airport="ZSWH" Frequency="126.250" />
+    <Frequency Airport="ZSWX" Frequency="127.650" />
+    <Frequency Airport="ZSWZ" Frequency="127.050" />
+    <Frequency Airport="ZSXZ" Frequency="126.225" />
+    <Frequency Airport="ZSYA" Frequency="127.450" />
+    <Frequency Airport="ZSYN" Frequency="126.825" />
+    <Frequency Airport="ZSYT" Frequency="126.450" />
+  </Frequencies>
+  <Editor>
+    <Input name="RWY" InputType="Edit" NameIsSpoken="true" />
+    <Input name="APCH" InputType="Edit" NameIsSpoken="true" />
+    <Input name="WIND" InputType="Edit" NameIsSpoken="true" />
+    <Input name="VIS" InputType="Edit" NameIsSpoken="true" />
+    <Input name="WX" InputType="Edit" NameIsSpoken="true" />
+    <Input name="CLD" InputType="Edit" NameIsSpoken="true" />
+    <Input name="TMP" InputType="Edit" NameIsSpoken="true" />
+    <Input name="QNH" InputType="Edit" NameIsSpoken="true" />
+    <Input name="RMK" InputType="Edit" NameIsSpoken="true" />
+  </Editor>
+</ATIS>

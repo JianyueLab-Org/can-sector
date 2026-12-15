@@ -1,0 +1,73 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Maps>
+  <Map Type="System2" Name="IAP · 18 VOR DME" Priority="3" Center="+291846.000+1131655.000" CustomColourName="ApproachOther">
+    <Line Width="1.3" Pattern="Dashed">CD18/FD18</Line>
+    <Line Width="1.3" Pattern="Dashed">FD18/16VOR</Line>
+    <Line Width="1.3" Pattern="Dashed">16VOR/DYY</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="16VOR">16VOR</Point>
+      <Point Name="CD18">CD18</Point>
+      <Point Name="DYY">DYY</Point>
+      <Point Name="FD18">FD18</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 36 ILS" Priority="3" Center="+291846.000+1131655.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">CI36/FI36</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="CI36">CI36</Point>
+      <Point Name="FI36">FI36</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 36 VOR DME" Priority="3" Center="+291846.000+1131655.000" CustomColourName="ApproachOther">
+    <Line Width="1.3" Pattern="Dashed">CD36/FD36</Line>
+    <Line Width="1.3" Pattern="Dashed">FD36/52VOR</Line>
+    <Line Width="1.3" Pattern="Dashed">52VOR/MD36</Line>
+    <Line Width="0.8" Pattern="Dashed">MD36/DYY</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="52VOR">52VOR</Point>
+      <Point Name="CD36">CD36</Point>
+      <Point Name="DYY">DYY</Point>
+      <Point Name="FD36">FD36</Point>
+      <Point Name="MD36">MD36</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · GUS01D 18" Priority="4" Center="+291846.000+1131655.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">GUDRO/GUSIV</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="GUDRO">GUDRO</Point>
+      <Point Name="GUSIV">GUSIV</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · GUS11D 36" Priority="4" Center="+291846.000+1131655.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">GUDRO/GUSIV</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="GUDRO">GUDRO</Point>
+      <Point Name="GUSIV">GUSIV</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · GUD01A 18" Priority="4" Center="+291846.000+1131655.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">GUDRO/D109K</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D109K">D109K</Point>
+      <Point Name="GUDRO">GUDRO</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · GUD02A 18" Priority="4" Center="+291846.000+1131655.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">GUDRO/D109K</Line>
+    <Line Width="0.8">D109K/DYY</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D109K">D109K</Point>
+      <Point Name="DYY">DYY</Point>
+      <Point Name="GUDRO">GUDRO</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · GUD11A 36" Priority="4" Center="+291846.000+1131655.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">GUDRO/D109K</Line>
+    <Line Width="0.8">D109K/DYY</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D109K">D109K</Point>
+      <Point Name="DYY">DYY</Point>
+      <Point Name="GUDRO">GUDRO</Point>
+    </Label>
+  </Map>
+</Maps>

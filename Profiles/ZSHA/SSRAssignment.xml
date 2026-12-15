@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='utf-8'?>
+<SSRAssignment>
+  <Bin>
+    <Rule Excluded="true" />
+    <Codes>0000,1000,2000,1200,7500,7501,7600,7601,7700,7701</Codes>
+  </Bin>
+  <Bin>
+    <Rule FlightRule="V" />
+    <Codes Start="7000" End="7077" />
+  </Bin>
+  <Bin>
+    <Rule Remarks="\bSTS\/HEAD\b" />
+    <Codes>1255,1277</Codes>
+  </Bin>
+  <Bin>
+    <Rule Departure="ZB\w{2}" />
+    <Codes Start="0001" End="0777" />
+  </Bin>
+  <Bin>
+    <Rule Departure="ZG\w{2}" />
+    <Codes Start="1001" End="1777" />
+  </Bin>
+  <Bin>
+    <Rule Departure="ZS\w{2}" />
+    <Codes Start="2001" End="2777" />
+  </Bin>
+  <Bin>
+    <Rule Departure="ZU\w{2}" />
+    <Codes Start="3000" End="3777" />
+  </Bin>
+  <Bin>
+    <Rule Departure="ZP\w{2}" />
+    <Codes Start="3000" End="3777" />
+  </Bin>
+  <Bin>
+    <Rule Departure="ZH\w{2}" />
+    <Codes Start="4000" End="4777" />
+  </Bin>
+  <Bin>
+    <Rule Departure="ZJ\w{2}" />
+    <Codes Start="4000" End="4777" />
+  </Bin>
+  <Bin>
+    <Rule Departure="ZY\w{2}" />
+    <Codes Start="5000" End="5777" />
+  </Bin>
+  <Bin>
+    <Rule Departure="ZL\w{2}" />
+    <Codes Start="6000" End="6777" />
+  </Bin>
+  <Bin>
+    <Rule Departure="ZW\w{2}" />
+    <Codes Start="7100" End="7777" />
+  </Bin>
+  <Bin>
+    <Rule Departure="ZM\w{2}" Destination="ZM\w{2}" />
+    <Codes Start="0300" End="0377" />
+  </Bin>
+  <Bin>
+    <Rule Departure="ZM\w{2}" />
+    <Codes Start="0400" End="0477" />
+  </Bin>
+</SSRAssignment>

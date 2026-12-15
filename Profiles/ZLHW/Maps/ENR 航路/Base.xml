@@ -1,0 +1,891 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Maps>
+  <Map Name="航路 · HJVW 及其他" Type="System2" Priority="7" Center="+365630.000+0992303.103" CustomColourName="AirwayLine">
+    <Line Width="0.8">
+      <Point>SUDGO.V111.DSY</Point>
+    </Line>
+    <Line Width="0.8">
+      <Point>IKOMU.V117.ORUNA</Point>
+    </Line>
+    <Line Width="0.8">
+      <Point>DNC.V118.VIKOV</Point>
+    </Line>
+    <Line Width="0.8">
+      <Point>MEXOS.V120.NUNGA</Point>
+    </Line>
+    <Line Width="0.8">
+      <Point>DAMRO.V162.DKO</Point>
+    </Line>
+    <Line Width="0.8">
+      <Point>MIMOK.V179.RUNBU</Point>
+    </Line>
+    <Line Width="0.8">
+      <Point>YLX.V180.ENRUK</Point>
+    </Line>
+    <Line Width="0.8">
+      <Point>ANBAP.V181.MUMOD</Point>
+    </Line>
+    <Line Width="0.8">
+      <Point>VEXEB.V182.LEBOM</Point>
+    </Line>
+    <Line Width="0.8">
+      <Point>NUKTI.V67.ALGOT</Point>
+    </Line>
+    <Line Width="0.8">
+      <Point>LEBOM.V90.BISAL</Point>
+    </Line>
+    <Line Width="0.8">
+      <Point>SOSNU.W102.SHX</Point>
+    </Line>
+    <Line Width="0.8">
+      <Point>XNN.W111.BIGUX</Point>
+    </Line>
+    <Line Width="0.8">
+      <Point>SUNPU.W112.BILDA</Point>
+    </Line>
+    <Line Width="0.8">
+      <Point>BUBDU.W152.LIMGI</Point>
+    </Line>
+    <Line Width="0.8">
+      <Point>XODAS.W154.HO</Point>
+    </Line>
+    <Line Width="0.8">
+      <Point>LIMGI.W175.BISAL</Point>
+    </Line>
+    <Line Width="0.8">
+      <Point>OMBON.W179.PAVMO</Point>
+    </Line>
+    <Line Width="0.8">
+      <Point>SAKLU.W187.IBANO</Point>
+    </Line>
+    <Line Width="0.8">
+      <Point>BATUS.W188.GOVSA</Point>
+    </Line>
+    <Line Width="0.8">
+      <Point>ESDEX.W191.DNC</Point>
+    </Line>
+    <Line Width="0.8">
+      <Point>ESDEX.W192.DUMIN</Point>
+    </Line>
+    <Line Width="0.8">
+      <Point>WJC.W193.TESAN</Point>
+    </Line>
+    <Line Width="0.8">
+      <Point>MORIT.W195.OMBON</Point>
+    </Line>
+    <Line Width="0.8">
+      <Point>ANDIM.W197.APESU</Point>
+    </Line>
+    <Line Width="0.8">
+      <Point>PANRA.W198.VENIV</Point>
+    </Line>
+    <Line Width="0.8">
+      <Point>ALGOT.W199.YHD</Point>
+    </Line>
+    <Line Width="0.8">
+      <Point>BIVAT.W210.RIDMI</Point>
+    </Line>
+    <Line Width="0.8">
+      <Point>DNC.W211.ZWX</Point>
+    </Line>
+    <Line Width="0.8">
+      <Point>PANRA.W212.ATERO</Point>
+    </Line>
+    <Line Width="0.8">
+      <Point>DNC.W213.XFG</Point>
+    </Line>
+    <Line Width="0.8">
+      <Point>BIGUX.W214.HO</Point>
+    </Line>
+    <Line Width="0.8">
+      <Point>YHD.W215.SADBU</Point>
+    </Line>
+    <Line Width="0.8">
+      <Point>YHD.W216.XFG</Point>
+    </Line>
+    <Line Width="0.8">
+      <Point>YHD.W217.VIKON</Point>
+    </Line>
+    <Line Width="0.8">
+      <Point>TUTGO.W218.APOGO</Point>
+    </Line>
+    <Line Width="0.8">
+      <Point>ZWX.W219.YHD</Point>
+    </Line>
+    <Line Width="0.8">
+      <Point>NIRUV.W220.SANID</Point>
+    </Line>
+    <Line Width="0.8">
+      <Point>ONOKU.W230.SUBUL</Point>
+    </Line>
+    <Line Width="0.8">
+      <Point>IGREL.W233.AGULU</Point>
+    </Line>
+    <Line Width="0.8">
+      <Point>IGLEX.W242.VIPAG</Point>
+    </Line>
+    <Line Width="0.8">
+      <Point>OVRAL.W242.GYN</Point>
+    </Line>
+    <Line Width="0.8">
+      <Point>OMBON.W245.OVRAL</Point>
+    </Line>
+    <Line Width="0.8">
+      <Point>DNC.W248.LAXAL</Point>
+    </Line>
+    <Line Width="0.8">
+      <Point>LIKMI.W270.DKO</Point>
+    </Line>
+    <Line Width="0.8">
+      <Point>NIXUK.W271.BOTKI</Point>
+    </Line>
+    <Line Width="0.8">
+      <Point>YBL.W272.DAMRO</Point>
+    </Line>
+    <Line Width="0.8">
+      <Point>KADPU.W275.WJC</Point>
+    </Line>
+    <Line Width="0.8">
+      <Point>ARELA.W276.IDLEL</Point>
+    </Line>
+    <Line Width="0.8">
+      <Point>IPDOX.W277.TEKOB</Point>
+    </Line>
+    <Line Width="0.8">
+      <Point>AVDIG.W278.URGOD</Point>
+    </Line>
+    <Line Width="0.8">
+      <Point>ONEBA.W279.ANRUG</Point>
+    </Line>
+    <Line Width="0.8">
+      <Point>LAGEB.W28.KEVOB</Point>
+    </Line>
+    <Line Width="0.8">
+      <Point>POLUS.W280.SUDGO</Point>
+    </Line>
+    <Line Width="0.8">
+      <Point>EMVIL.W282.NUGSA</Point>
+    </Line>
+    <Line Width="0.8">
+      <Point>SUDGO.W283.ATGEN</Point>
+    </Line>
+    <Line Width="0.8">
+      <Point>DUMAX.W285.UPDUM</Point>
+    </Line>
+    <Line Width="0.8">
+      <Point>SUDGO.W286.UGSUT</Point>
+    </Line>
+    <Line Width="0.8">
+      <Point>MENED.W287.ISDAK</Point>
+    </Line>
+    <Line Width="0.8">
+      <Point>KABMO.W290.NUGSA</Point>
+    </Line>
+    <Line Width="0.8">
+      <Point>VIBOD.W4.NUNGA</Point>
+    </Line>
+    <Line Width="0.8">
+      <Point>LOVRA.W47.IPNON</Point>
+    </Line>
+    <Line Width="0.8">
+      <Point>DKO.W48.LAVOM</Point>
+    </Line>
+    <Line Width="0.8">
+      <Point>OD.W514.WJC</Point>
+    </Line>
+    <Line Width="0.8">
+      <Point>BOVKI.W540.NNW</Point>
+    </Line>
+    <Line Width="0.8">
+      <Point>OVKAB.W541.DOVOP</Point>
+    </Line>
+    <Line Width="0.8">
+      <Point>DNC.W564.VENIV</Point>
+    </Line>
+    <Line Width="0.8">
+      <Point>DNC.W565.BIGUX</Point>
+    </Line>
+    <Line Width="0.8">
+      <Point>MULRU.W619.JSG</Point>
+    </Line>
+    <Line Width="0.8">
+      <Point>BIKNO.W620.TOSAP</Point>
+    </Line>
+    <Line Width="0.8">
+      <Point>MOVBI.W621.NIXUK</Point>
+    </Line>
+    <Line Width="0.8">
+      <Point>DNC.W622.BUKPU</Point>
+    </Line>
+    <Line Width="0.8">
+      <Point>DKO.W64.RINBI</Point>
+    </Line>
+    <Line Width="0.8">
+      <Point>DNC.W646.OLSUG</Point>
+    </Line>
+    <Line Width="0.8">
+      <Point>ANDIM.W647.DNC</Point>
+    </Line>
+    <Line Width="0.8">
+      <Point>IDUGI.W648.GUGAD</Point>
+    </Line>
+    <Line Width="0.8">
+      <Point>IDUGI.W649.OMLAL</Point>
+    </Line>
+    <Line Width="0.8">
+      <Point>NUKTI.W66.DKO</Point>
+    </Line>
+    <Line Width="0.8">
+      <Point>YCE.W663.PATVU</Point>
+    </Line>
+    <Line Width="0.8">
+      <Point>YCE.W664.IBUDO</Point>
+    </Line>
+    <Line Width="0.8">
+      <Point>YCE.W665.OMLIX</Point>
+    </Line>
+    <Line Width="0.8">
+      <Point>VIPAG.W666.AVDIG</Point>
+    </Line>
+    <Line Width="0.8">
+      <Point>OMBUK.W677.IGIRO</Point>
+    </Line>
+    <Line Width="0.8">
+      <Point>DKO.W69.ATSAV</Point>
+    </Line>
+    <Line Width="0.8">
+      <Point>UPSEB.W695.HO</Point>
+    </Line>
+    <Line Width="0.8">
+      <Point>OMUSI.W697.IGEPA</Point>
+    </Line>
+    <Line Width="0.8">
+      <Point>IGEPA.W698.VELVI</Point>
+    </Line>
+    <Line Width="0.8">
+      <Point>MAKVI.W81.APIMI</Point>
+    </Line>
+    <Line Width="0.8">
+      <Point>JIG.W93.XFG</Point>
+    </Line>
+    <Line Width="0.8">
+      <Point>HO.W94.XFG</Point>
+    </Line>
+  </Map>
+  <Map Name="航路 · RNAV" Type="System2" Priority="6" Center="+365630.000+0992303.103" CustomColourName="AirwayRnav">
+    <Line Width="0.9">
+      <Point>BEVTA.L888.SANLI</Point>
+    </Line>
+    <Line Width="0.9">
+      <Point>SUNPU.Y1.OMBON</Point>
+    </Line>
+    <Line Width="0.9">
+      <Point>LUVAR.Y2.MEPEP</Point>
+    </Line>
+    <Line Width="0.9">
+      <Point>IRMIL.Y478.MORIT</Point>
+    </Line>
+    <Line Width="0.9">
+      <Point>SADUM.Y962.MORIT</Point>
+    </Line>
+  </Map>
+  <Map Name="航路 · ABGR 区域干线" Type="System2" Priority="5" Center="+365630.000+0992303.103" CustomColourName="AirwayMain">
+    <Line Width="1.1">
+      <Point>MORIT.A573.BUDLI</Point>
+    </Line>
+    <Line Width="1.1">
+      <Point>HAM.B215.OMKAK</Point>
+    </Line>
+    <Line Width="1.1">
+      <Point>PIMEL.B330.NIGOR</Point>
+    </Line>
+    <Line Width="1.1">
+      <Point>MORIT.B480.PIGIL</Point>
+    </Line>
+    <Line Width="1.1">
+      <Point>IGLEX.G212.RUNBU</Point>
+    </Line>
+    <Line Width="1.1">
+      <Point>AKLAS.G470.IBANO</Point>
+    </Line>
+  </Map>
+  <Map Name="航路名" Type="System2" Priority="3" Center="+365630.000+0992303.103" CustomColourName="AirwayText">
+    <Label LabelOrientation="S">
+      <Point Name="B215">VENIV</Point>
+      <Point Name="B330">APESU</Point>
+      <Point Name="W195">ATERO</Point>
+      <Point Name="W191">MULRU</Point>
+      <Point Name="W276">EPDOR</Point>
+      <Point Name="G212">OD</Point>
+      <Point Name="W277">BOLIB</Point>
+      <Point Name="W4">SUDGO</Point>
+      <Point Name="W215">RURAV</Point>
+      <Point Name="Y1">IRTOL</Point>
+      <Point Name="L888">TEMOL</Point>
+      <Point Name="W213">IDSUD</Point>
+      <Point Name="W112">VIKUP</Point>
+      <Point Name="W199">TUNVA</Point>
+      <Point Name="W211">LEVGI</Point>
+      <Point Name="W220">TUTGO</Point>
+      <Point Name="W270">BUVEM</Point>
+      <Point Name="W66">IDSIP</Point>
+      <Point Name="V67">NOBAN</Point>
+      <Point Name="W175">PONAV</Point>
+      <Point Name="W187">TUSLI</Point>
+      <Point Name="W193">MIGIR</Point>
+      <Point Name="W214">JIG</Point>
+      <Point Name="W217">GOTBO</Point>
+      <Point Name="W218">OLDAB</Point>
+      <Point Name="W275">APIMI</Point>
+      <Point Name="W47">OKISO</Point>
+      <Point Name="V179">DOCES</Point>
+      <Point Name="W111">GOVSU</Point>
+      <Point Name="W152">SHX</Point>
+      <Point Name="W192">RUSDI</Point>
+      <Point Name="W216">IDGOB</Point>
+      <Point Name="W248">LEBEP</Point>
+      <Point Name="W619">BOKIV</Point>
+      <Point Name="W102">EMVIL</Point>
+      <Point Name="W179">IDVEM</Point>
+      <Point Name="W197">BUKPU</Point>
+      <Point Name="W271">TESEN</Point>
+      <Point Name="W278">IDBUM</Point>
+      <Point Name="W93">ESGIG</Point>
+      <Point Name="G470">BIKNO</Point>
+      <Point Name="V162">KASTI</Point>
+      <Point Name="V182">OMDIS</Point>
+      <Point Name="W188">LIKMI</Point>
+      <Point Name="W198">PANRA</Point>
+      <Point Name="W210">MEXOS</Point>
+      <Point Name="W219">LUVKO</Point>
+      <Point Name="W242">AGULU</Point>
+      <Point Name="W242">OLBAS</Point>
+      <Point Name="W279">POLUS</Point>
+      <Point Name="W28">BIVOR</Point>
+      <Point Name="W280">NSH</Point>
+      <Point Name="W282">UPSIK</Point>
+      <Point Name="W286">UGSUT</Point>
+      <Point Name="W287">PARGI</Point>
+      <Point Name="W290">NUGSA</Point>
+      <Point Name="W48">MAKIP</Point>
+      <Point Name="W514">WJC</Point>
+      <Point Name="W541">TEBIB</Point>
+      <Point Name="W620">DNH</Point>
+      <Point Name="W647">ANDIM</Point>
+      <Point Name="W665">OMLIX</Point>
+      <Point Name="W94">XFG</Point>
+      <Point Name="A573">MORIT</Point>
+      <Point Name="V117">ORUNA</Point>
+      <Point Name="V118">VIKOV</Point>
+      <Point Name="V180">YLX</Point>
+      <Point Name="V181">ANBAP</Point>
+      <Point Name="V90">LEBOM</Point>
+      <Point Name="W154">XODAS</Point>
+      <Point Name="W230">SUBUL</Point>
+      <Point Name="W245">OMBON</Point>
+      <Point Name="W272">YBL</Point>
+      <Point Name="W283">ATGEN</Point>
+      <Point Name="W285">UPDUM</Point>
+      <Point Name="W64">DKO</Point>
+      <Point Name="W646">OLSUG</Point>
+      <Point Name="W666">AVDIG</Point>
+      <Point Name="W677">IGIRO</Point>
+      <Point Name="W695">UPSEB</Point>
+      <Point Name="W697">OMUSI</Point>
+      <Point Name="W698">VELVI</Point>
+      <Point Name="Y2">LUVAR</Point>
+    </Label>
+  </Map>
+  <Map Name="导航台" Type="System2" Priority="3" Center="+365630.000+0992303.103" CustomColourName="NavaidMark">
+    <Symbol Type="Hexagon">
+      <Point>DJC</Point>
+      <Point>DKO</Point>
+      <Point>DNC</Point>
+      <Point>DNH</Point>
+      <Point>DWZ</Point>
+      <Point>DZH</Point>
+      <Point>FNH</Point>
+      <Point>GUY</Point>
+      <Point>JIG</Point>
+      <Point>JNQ</Point>
+      <Point>JSG</Point>
+      <Point>JTA</Point>
+      <Point>KLX</Point>
+      <Point>LCZ</Point>
+      <Point>LED</Point>
+      <Point>MIZ</Point>
+      <Point>NNW</Point>
+      <Point>NSH</Point>
+      <Point>SHX</Point>
+      <Point>WJC</Point>
+      <Point>XFG</Point>
+      <Point>XNN</Point>
+      <Point>YBL</Point>
+      <Point>YCE</Point>
+      <Point>YHD</Point>
+      <Point>YLX</Point>
+      <Point>ZNX</Point>
+      <Point>ZWX</Point>
+    </Symbol>
+    <Symbol Type="Circle">
+      <Point>HO</Point>
+      <Point>OD</Point>
+      <Point>RA</Point>
+      <Point>ZS</Point>
+    </Symbol>
+  </Map>
+  <Map Name="航路点" Type="System2" Priority="3" Center="+365630.000+0992303.103" CustomColourName="FixMark">
+    <Symbol Type="HollowTriangle">
+      <Point>ADMUX</Point>
+      <Point>ADPUX</Point>
+      <Point>AGITU</Point>
+      <Point>AGTUP</Point>
+      <Point>AGULU</Point>
+      <Point>AGVEN</Point>
+      <Point>AGVOV</Point>
+      <Point>AKAGI</Point>
+      <Point>AKVEP</Point>
+      <Point>ALGAK</Point>
+      <Point>ALGOT</Point>
+      <Point>ANBAP</Point>
+      <Point>ANDIM</Point>
+      <Point>ANRUG</Point>
+      <Point>APESU</Point>
+      <Point>APIMI</Point>
+      <Point>APOGO</Point>
+      <Point>ATERO</Point>
+      <Point>ATGEN</Point>
+      <Point>ATNOK</Point>
+      <Point>ATOBU</Point>
+      <Point>AVBUD</Point>
+      <Point>AVDIG</Point>
+      <Point>AVNOT</Point>
+      <Point>BELIP</Point>
+      <Point>BIGUX</Point>
+      <Point>BIKNO</Point>
+      <Point>BILDA</Point>
+      <Point>BIPOM</Point>
+      <Point>BIVAT</Point>
+      <Point>BIVOR</Point>
+      <Point>BOKIV</Point>
+      <Point>BOLIB</Point>
+      <Point>BOTKI</Point>
+      <Point>BOVKI</Point>
+      <Point>BUBDU</Point>
+      <Point>BUKPU</Point>
+      <Point>BURSI</Point>
+      <Point>BUVEM</Point>
+      <Point>DAMRO</Point>
+      <Point>DOCES</Point>
+      <Point>DOMVA</Point>
+      <Point>DOVOP</Point>
+      <Point>DOXED</Point>
+      <Point>DUMAX</Point>
+      <Point>DUMIN</Point>
+      <Point>ELRUB</Point>
+      <Point>EMTOV</Point>
+      <Point>EMVIL</Point>
+      <Point>ENBOP</Point>
+      <Point>ENRUK</Point>
+      <Point>EPDOR</Point>
+      <Point>ESGIG</Point>
+      <Point>ESKUG</Point>
+      <Point>ESMEX</Point>
+      <Point>ESPED</Point>
+      <Point>GOTBO</Point>
+      <Point>GOVSA</Point>
+      <Point>GOVSU</Point>
+      <Point>GUGAD</Point>
+      <Point>IBANO</Point>
+      <Point>IBUDO</Point>
+      <Point>IDBUM</Point>
+      <Point>IDEBO</Point>
+      <Point>IDGOB</Point>
+      <Point>IDOPA</Point>
+      <Point>IDSIP</Point>
+      <Point>IDSUD</Point>
+      <Point>IDUGI</Point>
+      <Point>IDVEM</Point>
+      <Point>IGADA</Point>
+      <Point>IGDOB</Point>
+      <Point>IGDON</Point>
+      <Point>IGENA</Point>
+      <Point>IGEPA</Point>
+      <Point>IGIRO</Point>
+      <Point>IKAGA</Point>
+      <Point>IKOMU</Point>
+      <Point>IKONI</Point>
+      <Point>IPDAT</Point>
+      <Point>IRMUB</Point>
+      <Point>IRTOL</Point>
+      <Point>IVTEV</Point>
+      <Point>JELAN</Point>
+      <Point>KABMO</Point>
+      <Point>KADKI</Point>
+      <Point>KARVI</Point>
+      <Point>KASTI</Point>
+      <Point>KIBIP</Point>
+      <Point>KIDIV</Point>
+      <Point>KIDIX</Point>
+      <Point>LAGEB</Point>
+      <Point>LARAD</Point>
+      <Point>LAXAL</Point>
+      <Point>LAXEV</Point>
+      <Point>LEBAK</Point>
+      <Point>LEBEP</Point>
+      <Point>LEBOM</Point>
+      <Point>LELUX</Point>
+      <Point>LEVGI</Point>
+      <Point>LIKMI</Point>
+      <Point>LIMGI</Point>
+      <Point>LOVRA</Point>
+      <Point>LUSMA</Point>
+      <Point>LUVAR</Point>
+      <Point>LUVES</Point>
+      <Point>LUVKO</Point>
+      <Point>MABUM</Point>
+      <Point>MAGOD</Point>
+      <Point>MAKIP</Point>
+      <Point>MENED</Point>
+      <Point>MEPEP</Point>
+      <Point>MEXOS</Point>
+      <Point>MIGIR</Point>
+      <Point>MIMOK</Point>
+      <Point>MOPMA</Point>
+      <Point>MORIT</Point>
+      <Point>MOVBI</Point>
+      <Point>MUDAP</Point>
+      <Point>MUDPO</Point>
+      <Point>MULIV</Point>
+      <Point>MULOB</Point>
+      <Point>MULRU</Point>
+      <Point>MUMAN</Point>
+      <Point>MUMOD</Point>
+      <Point>NIRUV</Point>
+      <Point>NIXUK</Point>
+      <Point>NOBAN</Point>
+      <Point>NODID</Point>
+      <Point>NOGEX</Point>
+      <Point>NOLOM</Point>
+      <Point>NUGSA</Point>
+      <Point>NUKTI</Point>
+      <Point>NUPNI</Point>
+      <Point>OBDEG</Point>
+      <Point>OBMIG</Point>
+      <Point>OKISO</Point>
+      <Point>OLBAS</Point>
+      <Point>OLDAB</Point>
+      <Point>OLMEK</Point>
+      <Point>OLSUG</Point>
+      <Point>OLTIT</Point>
+      <Point>OMBON</Point>
+      <Point>OMDIS</Point>
+      <Point>OMGUP</Point>
+      <Point>OMKIT</Point>
+      <Point>OMLAL</Point>
+      <Point>OMLIX</Point>
+      <Point>OMUSI</Point>
+      <Point>ONEBA</Point>
+      <Point>OPULI</Point>
+      <Point>OROXU</Point>
+      <Point>ORUNA</Point>
+      <Point>OVKAB</Point>
+      <Point>OVRAL</Point>
+      <Point>OVTIB</Point>
+      <Point>PABNI</Point>
+      <Point>PANRA</Point>
+      <Point>PARGI</Point>
+      <Point>PATVU</Point>
+      <Point>POLUS</Point>
+      <Point>PONAV</Point>
+      <Point>POPIB</Point>
+      <Point>PUMUR</Point>
+      <Point>RURAV</Point>
+      <Point>RUSAT</Point>
+      <Point>RUSDI</Point>
+      <Point>SADBU</Point>
+      <Point>SAGIV</Point>
+      <Point>SEVKA</Point>
+      <Point>SUBUL</Point>
+      <Point>SUDGO</Point>
+      <Point>TAVIT</Point>
+      <Point>TEBIB</Point>
+      <Point>TEMOL</Point>
+      <Point>TESEN</Point>
+      <Point>TODOD</Point>
+      <Point>TOGOG</Point>
+      <Point>TONAX</Point>
+      <Point>TOSAP</Point>
+      <Point>TUNVA</Point>
+      <Point>TUSLI</Point>
+      <Point>TUTGO</Point>
+      <Point>UGSUT</Point>
+      <Point>UKBIN</Point>
+      <Point>UKLON</Point>
+      <Point>UPDUM</Point>
+      <Point>UPKOD</Point>
+      <Point>UPKUN</Point>
+      <Point>UPSEB</Point>
+      <Point>UPSIK</Point>
+      <Point>UPVOP</Point>
+      <Point>URBEB</Point>
+      <Point>URGOD</Point>
+      <Point>URKIB</Point>
+      <Point>VEDLU</Point>
+      <Point>VELVI</Point>
+      <Point>VENIV</Point>
+      <Point>VIDEK</Point>
+      <Point>VIKOV</Point>
+      <Point>VIKUP</Point>
+      <Point>VIRIK</Point>
+      <Point>XODAS</Point>
+      <Point>XOGAB</Point>
+    </Symbol>
+  </Map>
+  <Map Name="导航台识别码" Type="System2" Priority="2" Center="+365630.000+0992303.103" CustomColourName="NavaidText">
+    <Label LabelOrientation="NE">
+      <Point Name="DJC">DJC</Point>
+      <Point Name="DKO">DKO</Point>
+      <Point Name="DNC">DNC</Point>
+      <Point Name="DNH">DNH</Point>
+      <Point Name="DWZ">DWZ</Point>
+      <Point Name="DZH">DZH</Point>
+      <Point Name="FNH">FNH</Point>
+      <Point Name="GUY">GUY</Point>
+      <Point Name="JIG">JIG</Point>
+      <Point Name="JNQ">JNQ</Point>
+      <Point Name="JSG">JSG</Point>
+      <Point Name="JTA">JTA</Point>
+      <Point Name="KLX">KLX</Point>
+      <Point Name="LCZ">LCZ</Point>
+      <Point Name="LED">LED</Point>
+      <Point Name="MIZ">MIZ</Point>
+      <Point Name="NNW">NNW</Point>
+      <Point Name="NSH">NSH</Point>
+      <Point Name="SHX">SHX</Point>
+      <Point Name="WJC">WJC</Point>
+      <Point Name="XFG">XFG</Point>
+      <Point Name="XNN">XNN</Point>
+      <Point Name="YBL">YBL</Point>
+      <Point Name="YCE">YCE</Point>
+      <Point Name="YHD">YHD</Point>
+      <Point Name="YLX">YLX</Point>
+      <Point Name="ZNX">ZNX</Point>
+      <Point Name="ZWX">ZWX</Point>
+    </Label>
+    <Label LabelOrientation="NE">
+      <Point Name="HO">HO</Point>
+      <Point Name="OD">OD</Point>
+      <Point Name="RA">RA</Point>
+      <Point Name="ZS">ZS</Point>
+    </Label>
+  </Map>
+  <Map Name="航路点名" Type="System2" Priority="2" Center="+365630.000+0992303.103" CustomColourName="FixText">
+    <Label LabelOrientation="NE">
+      <Point Name="ADMUX">ADMUX</Point>
+      <Point Name="ADPUX">ADPUX</Point>
+      <Point Name="AGITU">AGITU</Point>
+      <Point Name="AGTUP">AGTUP</Point>
+      <Point Name="AGULU">AGULU</Point>
+      <Point Name="AGVEN">AGVEN</Point>
+      <Point Name="AGVOV">AGVOV</Point>
+      <Point Name="AKAGI">AKAGI</Point>
+      <Point Name="AKVEP">AKVEP</Point>
+      <Point Name="ALGAK">ALGAK</Point>
+      <Point Name="ALGOT">ALGOT</Point>
+      <Point Name="ANBAP">ANBAP</Point>
+      <Point Name="ANDIM">ANDIM</Point>
+      <Point Name="ANRUG">ANRUG</Point>
+      <Point Name="APESU">APESU</Point>
+      <Point Name="APIMI">APIMI</Point>
+      <Point Name="APOGO">APOGO</Point>
+      <Point Name="ATERO">ATERO</Point>
+      <Point Name="ATGEN">ATGEN</Point>
+      <Point Name="ATNOK">ATNOK</Point>
+      <Point Name="ATOBU">ATOBU</Point>
+      <Point Name="AVBUD">AVBUD</Point>
+      <Point Name="AVDIG">AVDIG</Point>
+      <Point Name="AVNOT">AVNOT</Point>
+      <Point Name="BELIP">BELIP</Point>
+      <Point Name="BIGUX">BIGUX</Point>
+      <Point Name="BIKNO">BIKNO</Point>
+      <Point Name="BILDA">BILDA</Point>
+      <Point Name="BIPOM">BIPOM</Point>
+      <Point Name="BIVAT">BIVAT</Point>
+      <Point Name="BIVOR">BIVOR</Point>
+      <Point Name="BOKIV">BOKIV</Point>
+      <Point Name="BOLIB">BOLIB</Point>
+      <Point Name="BOTKI">BOTKI</Point>
+      <Point Name="BOVKI">BOVKI</Point>
+      <Point Name="BUBDU">BUBDU</Point>
+      <Point Name="BUKPU">BUKPU</Point>
+      <Point Name="BURSI">BURSI</Point>
+      <Point Name="BUVEM">BUVEM</Point>
+      <Point Name="DAMRO">DAMRO</Point>
+      <Point Name="DOCES">DOCES</Point>
+      <Point Name="DOMVA">DOMVA</Point>
+      <Point Name="DOVOP">DOVOP</Point>
+      <Point Name="DOXED">DOXED</Point>
+      <Point Name="DUMAX">DUMAX</Point>
+      <Point Name="DUMIN">DUMIN</Point>
+      <Point Name="ELRUB">ELRUB</Point>
+      <Point Name="EMTOV">EMTOV</Point>
+      <Point Name="EMVIL">EMVIL</Point>
+      <Point Name="ENBOP">ENBOP</Point>
+      <Point Name="ENRUK">ENRUK</Point>
+      <Point Name="EPDOR">EPDOR</Point>
+      <Point Name="ESGIG">ESGIG</Point>
+      <Point Name="ESKUG">ESKUG</Point>
+      <Point Name="ESMEX">ESMEX</Point>
+      <Point Name="ESPED">ESPED</Point>
+      <Point Name="GOTBO">GOTBO</Point>
+      <Point Name="GOVSA">GOVSA</Point>
+      <Point Name="GOVSU">GOVSU</Point>
+      <Point Name="GUGAD">GUGAD</Point>
+      <Point Name="IBANO">IBANO</Point>
+      <Point Name="IBUDO">IBUDO</Point>
+      <Point Name="IDBUM">IDBUM</Point>
+      <Point Name="IDEBO">IDEBO</Point>
+      <Point Name="IDGOB">IDGOB</Point>
+      <Point Name="IDOPA">IDOPA</Point>
+      <Point Name="IDSIP">IDSIP</Point>
+      <Point Name="IDSUD">IDSUD</Point>
+      <Point Name="IDUGI">IDUGI</Point>
+      <Point Name="IDVEM">IDVEM</Point>
+      <Point Name="IGADA">IGADA</Point>
+      <Point Name="IGDOB">IGDOB</Point>
+      <Point Name="IGDON">IGDON</Point>
+      <Point Name="IGENA">IGENA</Point>
+      <Point Name="IGEPA">IGEPA</Point>
+      <Point Name="IGIRO">IGIRO</Point>
+      <Point Name="IKAGA">IKAGA</Point>
+      <Point Name="IKOMU">IKOMU</Point>
+      <Point Name="IKONI">IKONI</Point>
+      <Point Name="IPDAT">IPDAT</Point>
+      <Point Name="IRMUB">IRMUB</Point>
+      <Point Name="IRTOL">IRTOL</Point>
+      <Point Name="IVTEV">IVTEV</Point>
+      <Point Name="JELAN">JELAN</Point>
+      <Point Name="KABMO">KABMO</Point>
+      <Point Name="KADKI">KADKI</Point>
+      <Point Name="KARVI">KARVI</Point>
+      <Point Name="KASTI">KASTI</Point>
+      <Point Name="KIBIP">KIBIP</Point>
+      <Point Name="KIDIV">KIDIV</Point>
+      <Point Name="KIDIX">KIDIX</Point>
+      <Point Name="LAGEB">LAGEB</Point>
+      <Point Name="LARAD">LARAD</Point>
+      <Point Name="LAXAL">LAXAL</Point>
+      <Point Name="LAXEV">LAXEV</Point>
+      <Point Name="LEBAK">LEBAK</Point>
+      <Point Name="LEBEP">LEBEP</Point>
+      <Point Name="LEBOM">LEBOM</Point>
+      <Point Name="LELUX">LELUX</Point>
+      <Point Name="LEVGI">LEVGI</Point>
+      <Point Name="LIKMI">LIKMI</Point>
+      <Point Name="LIMGI">LIMGI</Point>
+      <Point Name="LOVRA">LOVRA</Point>
+      <Point Name="LUSMA">LUSMA</Point>
+      <Point Name="LUVAR">LUVAR</Point>
+      <Point Name="LUVES">LUVES</Point>
+      <Point Name="LUVKO">LUVKO</Point>
+      <Point Name="MABUM">MABUM</Point>
+      <Point Name="MAGOD">MAGOD</Point>
+      <Point Name="MAKIP">MAKIP</Point>
+      <Point Name="MENED">MENED</Point>
+      <Point Name="MEPEP">MEPEP</Point>
+      <Point Name="MEXOS">MEXOS</Point>
+      <Point Name="MIGIR">MIGIR</Point>
+      <Point Name="MIMOK">MIMOK</Point>
+      <Point Name="MOPMA">MOPMA</Point>
+      <Point Name="MORIT">MORIT</Point>
+      <Point Name="MOVBI">MOVBI</Point>
+      <Point Name="MUDAP">MUDAP</Point>
+      <Point Name="MUDPO">MUDPO</Point>
+      <Point Name="MULIV">MULIV</Point>
+      <Point Name="MULOB">MULOB</Point>
+      <Point Name="MULRU">MULRU</Point>
+      <Point Name="MUMAN">MUMAN</Point>
+      <Point Name="MUMOD">MUMOD</Point>
+      <Point Name="NIRUV">NIRUV</Point>
+      <Point Name="NIXUK">NIXUK</Point>
+      <Point Name="NOBAN">NOBAN</Point>
+      <Point Name="NODID">NODID</Point>
+      <Point Name="NOGEX">NOGEX</Point>
+      <Point Name="NOLOM">NOLOM</Point>
+      <Point Name="NUGSA">NUGSA</Point>
+      <Point Name="NUKTI">NUKTI</Point>
+      <Point Name="NUPNI">NUPNI</Point>
+      <Point Name="OBDEG">OBDEG</Point>
+      <Point Name="OBMIG">OBMIG</Point>
+      <Point Name="OKISO">OKISO</Point>
+      <Point Name="OLBAS">OLBAS</Point>
+      <Point Name="OLDAB">OLDAB</Point>
+      <Point Name="OLMEK">OLMEK</Point>
+      <Point Name="OLSUG">OLSUG</Point>
+      <Point Name="OLTIT">OLTIT</Point>
+      <Point Name="OMBON">OMBON</Point>
+      <Point Name="OMDIS">OMDIS</Point>
+      <Point Name="OMGUP">OMGUP</Point>
+      <Point Name="OMKIT">OMKIT</Point>
+      <Point Name="OMLAL">OMLAL</Point>
+      <Point Name="OMLIX">OMLIX</Point>
+      <Point Name="OMUSI">OMUSI</Point>
+      <Point Name="ONEBA">ONEBA</Point>
+      <Point Name="OPULI">OPULI</Point>
+      <Point Name="OROXU">OROXU</Point>
+      <Point Name="ORUNA">ORUNA</Point>
+      <Point Name="OVKAB">OVKAB</Point>
+      <Point Name="OVRAL">OVRAL</Point>
+      <Point Name="OVTIB">OVTIB</Point>
+      <Point Name="PABNI">PABNI</Point>
+      <Point Name="PANRA">PANRA</Point>
+      <Point Name="PARGI">PARGI</Point>
+      <Point Name="PATVU">PATVU</Point>
+      <Point Name="POLUS">POLUS</Point>
+      <Point Name="PONAV">PONAV</Point>
+      <Point Name="POPIB">POPIB</Point>
+      <Point Name="PUMUR">PUMUR</Point>
+      <Point Name="RURAV">RURAV</Point>
+      <Point Name="RUSAT">RUSAT</Point>
+      <Point Name="RUSDI">RUSDI</Point>
+      <Point Name="SADBU">SADBU</Point>
+      <Point Name="SAGIV">SAGIV</Point>
+      <Point Name="SEVKA">SEVKA</Point>
+      <Point Name="SUBUL">SUBUL</Point>
+      <Point Name="SUDGO">SUDGO</Point>
+      <Point Name="TAVIT">TAVIT</Point>
+      <Point Name="TEBIB">TEBIB</Point>
+      <Point Name="TEMOL">TEMOL</Point>
+      <Point Name="TESEN">TESEN</Point>
+      <Point Name="TODOD">TODOD</Point>
+      <Point Name="TOGOG">TOGOG</Point>
+      <Point Name="TONAX">TONAX</Point>
+      <Point Name="TOSAP">TOSAP</Point>
+      <Point Name="TUNVA">TUNVA</Point>
+      <Point Name="TUSLI">TUSLI</Point>
+      <Point Name="TUTGO">TUTGO</Point>
+      <Point Name="UGSUT">UGSUT</Point>
+      <Point Name="UKBIN">UKBIN</Point>
+      <Point Name="UKLON">UKLON</Point>
+      <Point Name="UPDUM">UPDUM</Point>
+      <Point Name="UPKOD">UPKOD</Point>
+      <Point Name="UPKUN">UPKUN</Point>
+      <Point Name="UPSEB">UPSEB</Point>
+      <Point Name="UPSIK">UPSIK</Point>
+      <Point Name="UPVOP">UPVOP</Point>
+      <Point Name="URBEB">URBEB</Point>
+      <Point Name="URGOD">URGOD</Point>
+      <Point Name="URKIB">URKIB</Point>
+      <Point Name="VEDLU">VEDLU</Point>
+      <Point Name="VELVI">VELVI</Point>
+      <Point Name="VENIV">VENIV</Point>
+      <Point Name="VIDEK">VIDEK</Point>
+      <Point Name="VIKOV">VIKOV</Point>
+      <Point Name="VIKUP">VIKUP</Point>
+      <Point Name="VIRIK">VIRIK</Point>
+      <Point Name="XODAS">XODAS</Point>
+      <Point Name="XOGAB">XOGAB</Point>
+    </Label>
+  </Map>
+</Maps>

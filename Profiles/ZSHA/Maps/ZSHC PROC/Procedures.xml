@@ -1,0 +1,1027 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Maps>
+  <Map Type="System2" Name="IAP · 06 ILS Z" Priority="3" Center="+301346.000+1202604.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">HC208/HC204</Line>
+    <Line Width="1.3">HC204/HC203</Line>
+    <Line Width="1.3">HC405/HC404</Line>
+    <Line Width="1.3">HC404/HC203</Line>
+    <Line Width="1.3">HC410/HC404</Line>
+    <Line Width="1.3">HC203/FI06Z</Line>
+    <Line Width="0.8" Pattern="Dashed">HC102/HC211</Line>
+    <Line Width="0.8" Pattern="Dashed">HC211/HC210</Line>
+    <Line Width="0.8" Pattern="Dashed">HC210/HC209</Line>
+    <Line Width="0.8" Pattern="Dashed">HC209/HC208</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="FI06Z">FI06Z</Point>
+      <Point Name="HC102">HC102</Point>
+      <Point Name="HC203">HC203</Point>
+      <Point Name="HC204">HC204</Point>
+      <Point Name="HC208">HC208</Point>
+      <Point Name="HC209">HC209</Point>
+      <Point Name="HC210">HC210</Point>
+      <Point Name="HC211">HC211</Point>
+      <Point Name="HC404">HC404</Point>
+      <Point Name="HC405">HC405</Point>
+      <Point Name="HC410">HC410</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 07 ILS Y" Priority="3" Center="+301346.000+1202604.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">D252U/CF07</Line>
+    <Line Width="1.3">D244Q/CF07</Line>
+    <Line Width="1.3">CF07/FF07</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="CF07">CF07</Point>
+      <Point Name="D244Q">D244Q</Point>
+      <Point Name="D252U">D252U</Point>
+      <Point Name="FF07">FF07</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 07 ILS Z" Priority="3" Center="+301346.000+1202604.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">HC208/HC411</Line>
+    <Line Width="1.3">HC411/HC403</Line>
+    <Line Width="1.3">HC405/HC404</Line>
+    <Line Width="1.3">HC404/HC403</Line>
+    <Line Width="1.3">HC410/HC404</Line>
+    <Line Width="1.3">HC412/HC411</Line>
+    <Line Width="1.3">HC403/FF07</Line>
+    <Line Width="0.8" Pattern="Dashed">HC420/HC503</Line>
+    <Line Width="0.8" Pattern="Dashed">HC503/HC410</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="FF07">FF07</Point>
+      <Point Name="HC208">HC208</Point>
+      <Point Name="HC403">HC403</Point>
+      <Point Name="HC404">HC404</Point>
+      <Point Name="HC405">HC405</Point>
+      <Point Name="HC410">HC410</Point>
+      <Point Name="HC411">HC411</Point>
+      <Point Name="HC412">HC412</Point>
+      <Point Name="HC420">HC420</Point>
+      <Point Name="HC503">HC503</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 07 VOR DME" Priority="3" Center="+301346.000+1202604.000" CustomColourName="ApproachOther">
+    <Line Width="1.3" Pattern="Dashed">D252U/CF07</Line>
+    <Line Width="1.3" Pattern="Dashed">D244Q/CF07</Line>
+    <Line Width="1.3" Pattern="Dashed">CF07/FF07</Line>
+    <Line Width="1.3" Pattern="Dashed">FF07/68VOR</Line>
+    <Line Width="1.3" Pattern="Dashed">68VOR/MD07</Line>
+    <Line Width="0.8" Pattern="Dashed">MD07/HGH</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="68VOR">68VOR</Point>
+      <Point Name="CF07">CF07</Point>
+      <Point Name="D244Q">D244Q</Point>
+      <Point Name="D252U">D252U</Point>
+      <Point Name="FF07">FF07</Point>
+      <Point Name="HGH">HGH</Point>
+      <Point Name="MD07">MD07</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 24 ILS Y" Priority="3" Center="+301346.000+1202604.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">D115P/D071K</Line>
+    <Line Width="1.3">HC106/D071M</Line>
+    <Line Width="1.3">D071M/D055K</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D055K">D055K</Point>
+      <Point Name="D071K">D071K</Point>
+      <Point Name="D071M">D071M</Point>
+      <Point Name="D115P">D115P</Point>
+      <Point Name="HC106">HC106</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 24 ILS Z" Priority="3" Center="+301346.000+1202604.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">HC104/HC103</Line>
+    <Line Width="1.3">HC306/HC305</Line>
+    <Line Width="1.3">HC305/HC304</Line>
+    <Line Width="1.3">HC304/HC103</Line>
+    <Line Width="1.3">HC310/HC305</Line>
+    <Line Width="1.3">HC103/FI24Z</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="FI24Z">FI24Z</Point>
+      <Point Name="HC103">HC103</Point>
+      <Point Name="HC104">HC104</Point>
+      <Point Name="HC304">HC304</Point>
+      <Point Name="HC305">HC305</Point>
+      <Point Name="HC306">HC306</Point>
+      <Point Name="HC310">HC310</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 25 ILS Y" Priority="3" Center="+301346.000+1202604.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">D115P/D077K</Line>
+    <Line Width="1.3">D077K/CF25</Line>
+    <Line Width="1.3">HC106/D071M</Line>
+    <Line Width="1.3">D071M/D060K</Line>
+    <Line Width="1.3">D060K/CF25</Line>
+    <Line Width="1.3">CF25/FF25</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="CF25">CF25</Point>
+      <Point Name="D060K">D060K</Point>
+      <Point Name="D071M">D071M</Point>
+      <Point Name="D077K">D077K</Point>
+      <Point Name="D115P">D115P</Point>
+      <Point Name="FF25">FF25</Point>
+      <Point Name="HC106">HC106</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 25 ILS Z" Priority="3" Center="+301346.000+1202604.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">HC104/HC303</Line>
+    <Line Width="1.3">HC306/HC305</Line>
+    <Line Width="1.3">HC305/HC304</Line>
+    <Line Width="1.3">HC304/HC303</Line>
+    <Line Width="1.3">HC310/HC305</Line>
+    <Line Width="1.3">HC303/FF25</Line>
+    <Line Width="0.8" Pattern="Dashed">HC320/HC321</Line>
+    <Line Width="0.8" Pattern="Dashed">HC321/HC306</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="FF25">FF25</Point>
+      <Point Name="HC104">HC104</Point>
+      <Point Name="HC303">HC303</Point>
+      <Point Name="HC304">HC304</Point>
+      <Point Name="HC305">HC305</Point>
+      <Point Name="HC306">HC306</Point>
+      <Point Name="HC310">HC310</Point>
+      <Point Name="HC320">HC320</Point>
+      <Point Name="HC321">HC321</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 25 VOR DME" Priority="3" Center="+301346.000+1202604.000" CustomColourName="ApproachOther">
+    <Line Width="1.3" Pattern="Dashed">D115P/D077K</Line>
+    <Line Width="1.3" Pattern="Dashed">D077K/CF25</Line>
+    <Line Width="1.3" Pattern="Dashed">HC106/D071M</Line>
+    <Line Width="1.3" Pattern="Dashed">D071M/D060K</Line>
+    <Line Width="1.3" Pattern="Dashed">D060K/CF25</Line>
+    <Line Width="1.3" Pattern="Dashed">CF25/FF25</Line>
+    <Line Width="0.8" Pattern="Dashed">MD25/HGH</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="CF25">CF25</Point>
+      <Point Name="D060K">D060K</Point>
+      <Point Name="D071M">D071M</Point>
+      <Point Name="D077K">D077K</Point>
+      <Point Name="D115P">D115P</Point>
+      <Point Name="FF25">FF25</Point>
+      <Point Name="HC106">HC106</Point>
+      <Point Name="HGH">HGH</Point>
+      <Point Name="MD25">MD25</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · ABVL1L 06 07" Priority="4" Center="+301346.000+1202604.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">DSH/D243O</Line>
+    <Line Width="0.8" Pattern="Dashed">D243O/D243U</Line>
+    <Line Width="0.8" Pattern="Dashed">D243U/MOLGU</Line>
+    <Line Width="0.8" Pattern="Dashed">MOLGU/UGAGO</Line>
+    <Line Width="0.8" Pattern="Dashed">UGAGO/ELNEX</Line>
+    <Line Width="0.8" Pattern="Dashed">ELNEX/ABVIL</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="ABVIL">ABVIL</Point>
+      <Point Name="D243O">D243O</Point>
+      <Point Name="D243U">D243U</Point>
+      <Point Name="DSH">DSH</Point>
+      <Point Name="ELNEX">ELNEX</Point>
+      <Point Name="MOLGU">MOLGU</Point>
+      <Point Name="UGAGO">UGAGO</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · ABVL2L 24 25" Priority="4" Center="+301346.000+1202604.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">WY/HC605</Line>
+    <Line Width="0.8" Pattern="Dashed">HC605/DUBGO</Line>
+    <Line Width="0.8" Pattern="Dashed">DUBGO/ABVIL</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="ABVIL">ABVIL</Point>
+      <Point Name="DUBGO">DUBGO</Point>
+      <Point Name="HC605">HC605</Point>
+      <Point Name="WY">WY</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · ABVL5E 06 07" Priority="4" Center="+301346.000+1202604.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">DER06/HC501</Line>
+    <Line Width="0.8" Pattern="Dashed">HC501/HC502</Line>
+    <Line Width="0.8" Pattern="Dashed">HC503/HC504</Line>
+    <Line Width="0.8" Pattern="Dashed">HC504/HC505</Line>
+    <Line Width="0.8" Pattern="Dashed">HC505/HC307</Line>
+    <Line Width="0.8" Pattern="Dashed">HC307/HC308</Line>
+    <Line Width="0.8" Pattern="Dashed">HC308/MOLGU</Line>
+    <Line Width="0.8" Pattern="Dashed">MOLGU/UGAGO</Line>
+    <Line Width="0.8" Pattern="Dashed">UGAGO/ELNEX</Line>
+    <Line Width="0.8" Pattern="Dashed">ELNEX/ABVIL</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="ABVIL">ABVIL</Point>
+      <Point Name="DER06">DER06</Point>
+      <Point Name="ELNEX">ELNEX</Point>
+      <Point Name="HC307">HC307</Point>
+      <Point Name="HC308">HC308</Point>
+      <Point Name="HC501">HC501</Point>
+      <Point Name="HC502">HC502</Point>
+      <Point Name="HC503">HC503</Point>
+      <Point Name="HC504">HC504</Point>
+      <Point Name="HC505">HC505</Point>
+      <Point Name="MOLGU">MOLGU</Point>
+      <Point Name="UGAGO">UGAGO</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · ABVL8D 24 25" Priority="4" Center="+301346.000+1202604.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">DER24/HC601</Line>
+    <Line Width="0.8" Pattern="Dashed">HC604/HC605</Line>
+    <Line Width="0.8" Pattern="Dashed">HC605/DUBGO</Line>
+    <Line Width="0.8" Pattern="Dashed">DUBGO/ABVIL</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="ABVIL">ABVIL</Point>
+      <Point Name="DER24">DER24</Point>
+      <Point Name="DUBGO">DUBGO</Point>
+      <Point Name="HC601">HC601</Point>
+      <Point Name="HC604">HC604</Point>
+      <Point Name="HC605">HC605</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · ABVL9D 06" Priority="4" Center="+301346.000+1202604.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">DER06/HC102</Line>
+    <Line Width="0.8" Pattern="Dashed">HC102/HC211</Line>
+    <Line Width="0.8" Pattern="Dashed">HC211/HC210</Line>
+    <Line Width="0.8" Pattern="Dashed">HC210/HC209</Line>
+    <Line Width="0.8" Pattern="Dashed">HC209/HC214</Line>
+    <Line Width="0.8" Pattern="Dashed">HC214/ABVIL</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="ABVIL">ABVIL</Point>
+      <Point Name="DER06">DER06</Point>
+      <Point Name="HC102">HC102</Point>
+      <Point Name="HC209">HC209</Point>
+      <Point Name="HC210">HC210</Point>
+      <Point Name="HC211">HC211</Point>
+      <Point Name="HC214">HC214</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · ELNE1L 06 07" Priority="4" Center="+301346.000+1202604.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">DSH/D243O</Line>
+    <Line Width="0.8" Pattern="Dashed">D243O/D243U</Line>
+    <Line Width="0.8" Pattern="Dashed">D243U/MOLGU</Line>
+    <Line Width="0.8" Pattern="Dashed">MOLGU/UGAGO</Line>
+    <Line Width="0.8" Pattern="Dashed">UGAGO/ELNEX</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D243O">D243O</Point>
+      <Point Name="D243U">D243U</Point>
+      <Point Name="DSH">DSH</Point>
+      <Point Name="ELNEX">ELNEX</Point>
+      <Point Name="MOLGU">MOLGU</Point>
+      <Point Name="UGAGO">UGAGO</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · ELNE2L 24 25" Priority="4" Center="+301346.000+1202604.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">WY/HC605</Line>
+    <Line Width="0.8" Pattern="Dashed">HC605/DUBGO</Line>
+    <Line Width="0.8" Pattern="Dashed">DUBGO/ELNEX</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DUBGO">DUBGO</Point>
+      <Point Name="ELNEX">ELNEX</Point>
+      <Point Name="HC605">HC605</Point>
+      <Point Name="WY">WY</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · ELNE5E 06 07" Priority="4" Center="+301346.000+1202604.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">DER06/HC501</Line>
+    <Line Width="0.8" Pattern="Dashed">HC501/HC502</Line>
+    <Line Width="0.8" Pattern="Dashed">HC503/HC504</Line>
+    <Line Width="0.8" Pattern="Dashed">HC504/HC505</Line>
+    <Line Width="0.8" Pattern="Dashed">HC505/HC307</Line>
+    <Line Width="0.8" Pattern="Dashed">HC307/HC308</Line>
+    <Line Width="0.8" Pattern="Dashed">HC308/MOLGU</Line>
+    <Line Width="0.8" Pattern="Dashed">MOLGU/UGAGO</Line>
+    <Line Width="0.8" Pattern="Dashed">UGAGO/ELNEX</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DER06">DER06</Point>
+      <Point Name="ELNEX">ELNEX</Point>
+      <Point Name="HC307">HC307</Point>
+      <Point Name="HC308">HC308</Point>
+      <Point Name="HC501">HC501</Point>
+      <Point Name="HC502">HC502</Point>
+      <Point Name="HC503">HC503</Point>
+      <Point Name="HC504">HC504</Point>
+      <Point Name="HC505">HC505</Point>
+      <Point Name="MOLGU">MOLGU</Point>
+      <Point Name="UGAGO">UGAGO</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · ELNE8D 24 25" Priority="4" Center="+301346.000+1202604.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">DER24/HC601</Line>
+    <Line Width="0.8" Pattern="Dashed">HC604/HC605</Line>
+    <Line Width="0.8" Pattern="Dashed">HC605/DUBGO</Line>
+    <Line Width="0.8" Pattern="Dashed">DUBGO/ELNEX</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DER24">DER24</Point>
+      <Point Name="DUBGO">DUBGO</Point>
+      <Point Name="ELNEX">ELNEX</Point>
+      <Point Name="HC601">HC601</Point>
+      <Point Name="HC604">HC604</Point>
+      <Point Name="HC605">HC605</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · ELNE9D 06" Priority="4" Center="+301346.000+1202604.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">DER06/HC102</Line>
+    <Line Width="0.8" Pattern="Dashed">HC102/HC211</Line>
+    <Line Width="0.8" Pattern="Dashed">HC211/HC210</Line>
+    <Line Width="0.8" Pattern="Dashed">HC210/HC209</Line>
+    <Line Width="0.8" Pattern="Dashed">HC209/HC214</Line>
+    <Line Width="0.8" Pattern="Dashed">HC214/DUBGO</Line>
+    <Line Width="0.8" Pattern="Dashed">DUBGO/ELNEX</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DER06">DER06</Point>
+      <Point Name="DUBGO">DUBGO</Point>
+      <Point Name="ELNEX">ELNEX</Point>
+      <Point Name="HC102">HC102</Point>
+      <Point Name="HC209">HC209</Point>
+      <Point Name="HC210">HC210</Point>
+      <Point Name="HC211">HC211</Point>
+      <Point Name="HC214">HC214</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · NIVK1L 06 07" Priority="4" Center="+301346.000+1202604.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">DSH/HC106</Line>
+    <Line Width="0.8" Pattern="Dashed">HC106/KAKIS</Line>
+    <Line Width="0.8" Pattern="Dashed">KAKIS/NIVIK</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DSH">DSH</Point>
+      <Point Name="HC106">HC106</Point>
+      <Point Name="KAKIS">KAKIS</Point>
+      <Point Name="NIVIK">NIVIK</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · NIVK2L 24 25" Priority="4" Center="+301346.000+1202604.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">WY/HC602</Line>
+    <Line Width="0.8" Pattern="Dashed">HC602/HC212</Line>
+    <Line Width="0.8" Pattern="Dashed">HC212/HC213</Line>
+    <Line Width="0.8" Pattern="Dashed">HC213/NIVIK</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="HC212">HC212</Point>
+      <Point Name="HC213">HC213</Point>
+      <Point Name="HC602">HC602</Point>
+      <Point Name="NIVIK">NIVIK</Point>
+      <Point Name="WY">WY</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · NIVK3F 06" Priority="4" Center="+301346.000+1202604.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">HC102/HC211</Line>
+    <Line Width="0.8" Pattern="Dashed">HC211/HC210</Line>
+    <Line Width="0.8" Pattern="Dashed">HC210/HC106</Line>
+    <Line Width="0.8" Pattern="Dashed">HC106/KAKIS</Line>
+    <Line Width="0.8" Pattern="Dashed">KAKIS/NIVIK</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="HC102">HC102</Point>
+      <Point Name="HC106">HC106</Point>
+      <Point Name="HC210">HC210</Point>
+      <Point Name="HC211">HC211</Point>
+      <Point Name="KAKIS">KAKIS</Point>
+      <Point Name="NIVIK">NIVIK</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · NIVK5E 06 07" Priority="4" Center="+301346.000+1202604.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">DER06/HC501</Line>
+    <Line Width="0.8" Pattern="Dashed">HC501/HC502</Line>
+    <Line Width="0.8" Pattern="Dashed">HC503/HC504</Line>
+    <Line Width="0.8" Pattern="Dashed">HC504/HC505</Line>
+    <Line Width="0.8" Pattern="Dashed">HC505/HC210</Line>
+    <Line Width="0.8" Pattern="Dashed">HC210/HC106</Line>
+    <Line Width="0.8" Pattern="Dashed">HC106/KAKIS</Line>
+    <Line Width="0.8" Pattern="Dashed">KAKIS/NIVIK</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DER06">DER06</Point>
+      <Point Name="HC106">HC106</Point>
+      <Point Name="HC210">HC210</Point>
+      <Point Name="HC501">HC501</Point>
+      <Point Name="HC502">HC502</Point>
+      <Point Name="HC503">HC503</Point>
+      <Point Name="HC504">HC504</Point>
+      <Point Name="HC505">HC505</Point>
+      <Point Name="KAKIS">KAKIS</Point>
+      <Point Name="NIVIK">NIVIK</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · NIVK6E 24" Priority="4" Center="+301346.000+1202604.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">HC601/HC602</Line>
+    <Line Width="0.8" Pattern="Dashed">HC602/HC212</Line>
+    <Line Width="0.8" Pattern="Dashed">HC212/HC213</Line>
+    <Line Width="0.8" Pattern="Dashed">HC213/NIVIK</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="HC212">HC212</Point>
+      <Point Name="HC213">HC213</Point>
+      <Point Name="HC601">HC601</Point>
+      <Point Name="HC602">HC602</Point>
+      <Point Name="NIVIK">NIVIK</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · NIVK8D 24 25" Priority="4" Center="+301346.000+1202604.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">HC604/HC601</Line>
+    <Line Width="0.8" Pattern="Dashed">HC601/HC602</Line>
+    <Line Width="0.8" Pattern="Dashed">HC602/HC212</Line>
+    <Line Width="0.8" Pattern="Dashed">HC212/HC213</Line>
+    <Line Width="0.8" Pattern="Dashed">HC213/NIVIK</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="HC212">HC212</Point>
+      <Point Name="HC213">HC213</Point>
+      <Point Name="HC601">HC601</Point>
+      <Point Name="HC602">HC602</Point>
+      <Point Name="HC604">HC604</Point>
+      <Point Name="NIVIK">NIVIK</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · NIVK9D 06" Priority="4" Center="+301346.000+1202604.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">DER06/HC102</Line>
+    <Line Width="0.8" Pattern="Dashed">HC102/HC211</Line>
+    <Line Width="0.8" Pattern="Dashed">HC211/HC210</Line>
+    <Line Width="0.8" Pattern="Dashed">HC210/HC106</Line>
+    <Line Width="0.8" Pattern="Dashed">HC106/KAKIS</Line>
+    <Line Width="0.8" Pattern="Dashed">KAKIS/NIVIK</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DER06">DER06</Point>
+      <Point Name="HC102">HC102</Point>
+      <Point Name="HC106">HC106</Point>
+      <Point Name="HC210">HC210</Point>
+      <Point Name="HC211">HC211</Point>
+      <Point Name="KAKIS">KAKIS</Point>
+      <Point Name="NIVIK">NIVIK</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · OKTU1L 06 07" Priority="4" Center="+301346.000+1202604.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">D115J/D115P</Line>
+    <Line Width="0.8" Pattern="Dashed">D115P/OKTUG</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D115J">D115J</Point>
+      <Point Name="D115P">D115P</Point>
+      <Point Name="OKTUG">OKTUG</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · OKTU9D 06 07" Priority="4" Center="+301346.000+1202604.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">DER06/HC501</Line>
+    <Line Width="0.8" Pattern="Dashed">HC503/HC502</Line>
+    <Line Width="0.8" Pattern="Dashed">HC502/HC310</Line>
+    <Line Width="0.8" Pattern="Dashed">HC310/OKTUG</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DER06">DER06</Point>
+      <Point Name="HC310">HC310</Point>
+      <Point Name="HC501">HC501</Point>
+      <Point Name="HC502">HC502</Point>
+      <Point Name="HC503">HC503</Point>
+      <Point Name="OKTUG">OKTUG</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · SUPA1L 06 07" Priority="4" Center="+301346.000+1202604.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">D115J/D115P</Line>
+    <Line Width="0.8" Pattern="Dashed">D115P/SUPAR</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D115J">D115J</Point>
+      <Point Name="D115P">D115P</Point>
+      <Point Name="SUPAR">SUPAR</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · SUPA2L 24 25" Priority="4" Center="+301346.000+1202604.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">DSH/HC606</Line>
+    <Line Width="0.8" Pattern="Dashed">HC606/SUPAR</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DSH">DSH</Point>
+      <Point Name="HC606">HC606</Point>
+      <Point Name="SUPAR">SUPAR</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · SUPA8D 24 25" Priority="4" Center="+301346.000+1202604.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">DER24/HC601</Line>
+    <Line Width="0.8" Pattern="Dashed">HC604/HC307</Line>
+    <Line Width="0.8" Pattern="Dashed">HC307/HC306</Line>
+    <Line Width="0.8" Pattern="Dashed">HC306/HC606</Line>
+    <Line Width="0.8" Pattern="Dashed">HC606/SUPAR</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DER24">DER24</Point>
+      <Point Name="HC306">HC306</Point>
+      <Point Name="HC307">HC307</Point>
+      <Point Name="HC601">HC601</Point>
+      <Point Name="HC604">HC604</Point>
+      <Point Name="HC606">HC606</Point>
+      <Point Name="SUPAR">SUPAR</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · SUPA9D 06 07" Priority="4" Center="+301346.000+1202604.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">DER06/HC501</Line>
+    <Line Width="0.8" Pattern="Dashed">HC503/HC502</Line>
+    <Line Width="0.8" Pattern="Dashed">HC502/HC310</Line>
+    <Line Width="0.8" Pattern="Dashed">HC310/SUPAR</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DER06">DER06</Point>
+      <Point Name="HC310">HC310</Point>
+      <Point Name="HC501">HC501</Point>
+      <Point Name="HC502">HC502</Point>
+      <Point Name="HC503">HC503</Point>
+      <Point Name="SUPAR">SUPAR</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · UGAG1L 06 07" Priority="4" Center="+301346.000+1202604.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">DSH/D243O</Line>
+    <Line Width="0.8" Pattern="Dashed">D243O/D243U</Line>
+    <Line Width="0.8" Pattern="Dashed">D243U/MOLGU</Line>
+    <Line Width="0.8" Pattern="Dashed">MOLGU/UGAGO</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D243O">D243O</Point>
+      <Point Name="D243U">D243U</Point>
+      <Point Name="DSH">DSH</Point>
+      <Point Name="MOLGU">MOLGU</Point>
+      <Point Name="UGAGO">UGAGO</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · UGAG2L 24 25" Priority="4" Center="+301346.000+1202604.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">WY/HC605</Line>
+    <Line Width="0.8" Pattern="Dashed">HC605/DUBGO</Line>
+    <Line Width="0.8" Pattern="Dashed">DUBGO/TOL</Line>
+    <Line Width="0.8" Pattern="Dashed">TOL/UGAGO</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DUBGO">DUBGO</Point>
+      <Point Name="HC605">HC605</Point>
+      <Point Name="TOL">TOL</Point>
+      <Point Name="UGAGO">UGAGO</Point>
+      <Point Name="WY">WY</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · UGAG5E 06 07" Priority="4" Center="+301346.000+1202604.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">DER06/HC501</Line>
+    <Line Width="0.8" Pattern="Dashed">HC501/HC502</Line>
+    <Line Width="0.8" Pattern="Dashed">HC503/HC504</Line>
+    <Line Width="0.8" Pattern="Dashed">HC504/HC505</Line>
+    <Line Width="0.8" Pattern="Dashed">HC505/HC307</Line>
+    <Line Width="0.8" Pattern="Dashed">HC307/HC308</Line>
+    <Line Width="0.8" Pattern="Dashed">HC308/MOLGU</Line>
+    <Line Width="0.8" Pattern="Dashed">MOLGU/UGAGO</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DER06">DER06</Point>
+      <Point Name="HC307">HC307</Point>
+      <Point Name="HC308">HC308</Point>
+      <Point Name="HC501">HC501</Point>
+      <Point Name="HC502">HC502</Point>
+      <Point Name="HC503">HC503</Point>
+      <Point Name="HC504">HC504</Point>
+      <Point Name="HC505">HC505</Point>
+      <Point Name="MOLGU">MOLGU</Point>
+      <Point Name="UGAGO">UGAGO</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · UGAG8D 24 25" Priority="4" Center="+301346.000+1202604.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">DER24/HC601</Line>
+    <Line Width="0.8" Pattern="Dashed">HC604/HC605</Line>
+    <Line Width="0.8" Pattern="Dashed">HC605/DUBGO</Line>
+    <Line Width="0.8" Pattern="Dashed">DUBGO/TOL</Line>
+    <Line Width="0.8" Pattern="Dashed">TOL/UGAGO</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DER24">DER24</Point>
+      <Point Name="DUBGO">DUBGO</Point>
+      <Point Name="HC601">HC601</Point>
+      <Point Name="HC604">HC604</Point>
+      <Point Name="HC605">HC605</Point>
+      <Point Name="TOL">TOL</Point>
+      <Point Name="UGAGO">UGAGO</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · UGAG9D 06" Priority="4" Center="+301346.000+1202604.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">DER06/HC102</Line>
+    <Line Width="0.8" Pattern="Dashed">HC102/HC211</Line>
+    <Line Width="0.8" Pattern="Dashed">HC211/HC210</Line>
+    <Line Width="0.8" Pattern="Dashed">HC210/HC209</Line>
+    <Line Width="0.8" Pattern="Dashed">HC209/HC214</Line>
+    <Line Width="0.8" Pattern="Dashed">HC214/DUBGO</Line>
+    <Line Width="0.8" Pattern="Dashed">DUBGO/TOL</Line>
+    <Line Width="0.8" Pattern="Dashed">TOL/UGAGO</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DER06">DER06</Point>
+      <Point Name="DUBGO">DUBGO</Point>
+      <Point Name="HC102">HC102</Point>
+      <Point Name="HC209">HC209</Point>
+      <Point Name="HC210">HC210</Point>
+      <Point Name="HC211">HC211</Point>
+      <Point Name="HC214">HC214</Point>
+      <Point Name="TOL">TOL</Point>
+      <Point Name="UGAGO">UGAGO</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · ABVL2J 24 25" Priority="4" Center="+301346.000+1202604.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">ABVIL/ELNEX</Line>
+    <Line Width="0.8">ELNEX/UGAGO</Line>
+    <Line Width="0.8">UGAGO/MOLGU</Line>
+    <Line Width="0.8">MOLGU/D243U</Line>
+    <Line Width="0.8">D243U/D243O</Line>
+    <Line Width="0.8">D243O/D243G</Line>
+    <Line Width="0.8">D243G/DSH</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="ABVIL">ABVIL</Point>
+      <Point Name="D243G">D243G</Point>
+      <Point Name="D243O">D243O</Point>
+      <Point Name="D243U">D243U</Point>
+      <Point Name="DSH">DSH</Point>
+      <Point Name="ELNEX">ELNEX</Point>
+      <Point Name="MOLGU">MOLGU</Point>
+      <Point Name="UGAGO">UGAGO</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · ABVL81 24 25" Priority="4" Center="+301346.000+1202604.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">ABVIL/ELNEX</Line>
+    <Line Width="0.8">ELNEX/UGAGO</Line>
+    <Line Width="0.8">UGAGO/MOLGU</Line>
+    <Line Width="0.8">MOLGU/HC309</Line>
+    <Line Width="0.8">HC309/HC307</Line>
+    <Line Width="0.8">HC307/HC306</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="ABVIL">ABVIL</Point>
+      <Point Name="ELNEX">ELNEX</Point>
+      <Point Name="HC306">HC306</Point>
+      <Point Name="HC307">HC307</Point>
+      <Point Name="HC309">HC309</Point>
+      <Point Name="MOLGU">MOLGU</Point>
+      <Point Name="UGAGO">UGAGO</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · ELNE13 06 07" Priority="4" Center="+301346.000+1202604.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">ELNEX/TOL</Line>
+    <Line Width="0.8">TOL/HC408</Line>
+    <Line Width="0.8">HC408/HC407</Line>
+    <Line Width="0.8">HC407/HC405</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="ELNEX">ELNEX</Point>
+      <Point Name="HC405">HC405</Point>
+      <Point Name="HC407">HC407</Point>
+      <Point Name="HC408">HC408</Point>
+      <Point Name="TOL">TOL</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · ELNE2J 24 25" Priority="4" Center="+301346.000+1202604.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">ELNEX/UGAGO</Line>
+    <Line Width="0.8">UGAGO/MOLGU</Line>
+    <Line Width="0.8">MOLGU/D243U</Line>
+    <Line Width="0.8">D243U/D243O</Line>
+    <Line Width="0.8">D243O/D243G</Line>
+    <Line Width="0.8">D243G/DSH</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D243G">D243G</Point>
+      <Point Name="D243O">D243O</Point>
+      <Point Name="D243U">D243U</Point>
+      <Point Name="DSH">DSH</Point>
+      <Point Name="ELNEX">ELNEX</Point>
+      <Point Name="MOLGU">MOLGU</Point>
+      <Point Name="UGAGO">UGAGO</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · ELNE52 07" Priority="4" Center="+301346.000+1202604.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">ELNEX/DUBGO</Line>
+    <Line Width="0.8">DUBGO/HC414</Line>
+    <Line Width="0.8">HC414/HC413</Line>
+    <Line Width="0.8">HC413/HC412</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DUBGO">DUBGO</Point>
+      <Point Name="ELNEX">ELNEX</Point>
+      <Point Name="HC412">HC412</Point>
+      <Point Name="HC413">HC413</Point>
+      <Point Name="HC414">HC414</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · ELNE81 24 25" Priority="4" Center="+301346.000+1202604.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">ELNEX/UGAGO</Line>
+    <Line Width="0.8">UGAGO/MOLGU</Line>
+    <Line Width="0.8">MOLGU/HC309</Line>
+    <Line Width="0.8">HC309/HC307</Line>
+    <Line Width="0.8">HC307/HC306</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="ELNEX">ELNEX</Point>
+      <Point Name="HC306">HC306</Point>
+      <Point Name="HC307">HC307</Point>
+      <Point Name="HC309">HC309</Point>
+      <Point Name="MOLGU">MOLGU</Point>
+      <Point Name="UGAGO">UGAGO</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · ELNE91 06 07" Priority="4" Center="+301346.000+1202604.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">ELNEX/DUBGO</Line>
+    <Line Width="0.8">DUBGO/HC214</Line>
+    <Line Width="0.8">HC214/HC207</Line>
+    <Line Width="0.8">HC207/HC208</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DUBGO">DUBGO</Point>
+      <Point Name="ELNEX">ELNEX</Point>
+      <Point Name="HC207">HC207</Point>
+      <Point Name="HC208">HC208</Point>
+      <Point Name="HC214">HC214</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · IGRA1J 06 07" Priority="4" Center="+301346.000+1202604.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">IGRAT/HC213</Line>
+    <Line Width="0.8">HC213/HC212</Line>
+    <Line Width="0.8">HC212/D275Q</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D275Q">D275Q</Point>
+      <Point Name="HC212">HC212</Point>
+      <Point Name="HC213">HC213</Point>
+      <Point Name="IGRAT">IGRAT</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · IGRA2J 24 25" Priority="4" Center="+301346.000+1202604.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">IGRAT/HC107</Line>
+    <Line Width="0.8">HC107/KAKIS</Line>
+    <Line Width="0.8">KAKIS/HC106</Line>
+    <Line Width="0.8">HC106/DSH</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DSH">DSH</Point>
+      <Point Name="HC106">HC106</Point>
+      <Point Name="HC107">HC107</Point>
+      <Point Name="IGRAT">IGRAT</Point>
+      <Point Name="KAKIS">KAKIS</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · IGRA43 24" Priority="4" Center="+301346.000+1202604.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">IGRAT/HC107</Line>
+    <Line Width="0.8">HC107/KAKIS</Line>
+    <Line Width="0.8">KAKIS/HC106</Line>
+    <Line Width="0.8">HC106/HC210</Line>
+    <Line Width="0.8">HC210/HC211</Line>
+    <Line Width="0.8">HC211/HC104</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="HC104">HC104</Point>
+      <Point Name="HC106">HC106</Point>
+      <Point Name="HC107">HC107</Point>
+      <Point Name="HC210">HC210</Point>
+      <Point Name="HC211">HC211</Point>
+      <Point Name="IGRAT">IGRAT</Point>
+      <Point Name="KAKIS">KAKIS</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · IGRA4K 24 25" Priority="4" Center="+301346.000+1202604.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">IGRAT/HC107</Line>
+    <Line Width="0.8">HC107/KAKIS</Line>
+    <Line Width="0.8">KAKIS/HC106</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="HC106">HC106</Point>
+      <Point Name="HC107">HC107</Point>
+      <Point Name="IGRAT">IGRAT</Point>
+      <Point Name="KAKIS">KAKIS</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · IGRA52 06" Priority="4" Center="+301346.000+1202604.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">IGRAT/HC213</Line>
+    <Line Width="0.8">HC213/HC212</Line>
+    <Line Width="0.8">HC212/HC209</Line>
+    <Line Width="0.8">HC209/HC208</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="HC208">HC208</Point>
+      <Point Name="HC209">HC209</Point>
+      <Point Name="HC212">HC212</Point>
+      <Point Name="HC213">HC213</Point>
+      <Point Name="IGRAT">IGRAT</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · IGRA62 24 25" Priority="4" Center="+301346.000+1202604.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">IGRAT/HC107</Line>
+    <Line Width="0.8">HC107/KAKIS</Line>
+    <Line Width="0.8">KAKIS/HC106</Line>
+    <Line Width="0.8">HC106/HC210</Line>
+    <Line Width="0.8">HC210/HC306</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="HC106">HC106</Point>
+      <Point Name="HC107">HC107</Point>
+      <Point Name="HC210">HC210</Point>
+      <Point Name="HC306">HC306</Point>
+      <Point Name="IGRAT">IGRAT</Point>
+      <Point Name="KAKIS">KAKIS</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · IGRA81 24 25" Priority="4" Center="+301346.000+1202604.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">IGRAT/HC107</Line>
+    <Line Width="0.8">HC107/KAKIS</Line>
+    <Line Width="0.8">KAKIS/HC106</Line>
+    <Line Width="0.8">HC106/HC210</Line>
+    <Line Width="0.8">HC210/HC211</Line>
+    <Line Width="0.8">HC211/HC104</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="HC104">HC104</Point>
+      <Point Name="HC106">HC106</Point>
+      <Point Name="HC107">HC107</Point>
+      <Point Name="HC210">HC210</Point>
+      <Point Name="HC211">HC211</Point>
+      <Point Name="IGRAT">IGRAT</Point>
+      <Point Name="KAKIS">KAKIS</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · IGRA91 06 07" Priority="4" Center="+301346.000+1202604.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">IGRAT/HC213</Line>
+    <Line Width="0.8">HC213/HC212</Line>
+    <Line Width="0.8">HC212/HC209</Line>
+    <Line Width="0.8">HC209/HC208</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="HC208">HC208</Point>
+      <Point Name="HC209">HC209</Point>
+      <Point Name="HC212">HC212</Point>
+      <Point Name="HC213">HC213</Point>
+      <Point Name="IGRAT">IGRAT</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · OKTU2J 24 25" Priority="4" Center="+301346.000+1202604.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">OKTUG/D115P</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D115P">D115P</Point>
+      <Point Name="OKTUG">OKTUG</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · OKTU81 24 25" Priority="4" Center="+301346.000+1202604.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">OKTUG/HC310</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="HC310">HC310</Point>
+      <Point Name="OKTUG">OKTUG</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · OKTU91 06 07" Priority="4" Center="+301346.000+1202604.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">OKTUG/SUPAR</Line>
+    <Line Width="0.8">SUPAR/HC410</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="HC410">HC410</Point>
+      <Point Name="OKTUG">OKTUG</Point>
+      <Point Name="SUPAR">SUPAR</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · OREX13 06 07" Priority="4" Center="+301346.000+1202604.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">OREXA/ABVIL</Line>
+    <Line Width="0.8">ABVIL/ELNEX</Line>
+    <Line Width="0.8">ELNEX/TOL</Line>
+    <Line Width="0.8">TOL/HC408</Line>
+    <Line Width="0.8">HC408/HC407</Line>
+    <Line Width="0.8">HC407/HC405</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="ABVIL">ABVIL</Point>
+      <Point Name="ELNEX">ELNEX</Point>
+      <Point Name="HC405">HC405</Point>
+      <Point Name="HC407">HC407</Point>
+      <Point Name="HC408">HC408</Point>
+      <Point Name="OREXA">OREXA</Point>
+      <Point Name="TOL">TOL</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · OREX52 07" Priority="4" Center="+301346.000+1202604.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">OREXA/ABVIL</Line>
+    <Line Width="0.8">ABVIL/ELNEX</Line>
+    <Line Width="0.8">ELNEX/DUBGO</Line>
+    <Line Width="0.8">DUBGO/HC414</Line>
+    <Line Width="0.8">HC414/HC413</Line>
+    <Line Width="0.8">HC413/HC412</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="ABVIL">ABVIL</Point>
+      <Point Name="DUBGO">DUBGO</Point>
+      <Point Name="ELNEX">ELNEX</Point>
+      <Point Name="HC412">HC412</Point>
+      <Point Name="HC413">HC413</Point>
+      <Point Name="HC414">HC414</Point>
+      <Point Name="OREXA">OREXA</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · OREX62 24 25" Priority="4" Center="+301346.000+1202604.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">OREXA/HC214</Line>
+    <Line Width="0.8">HC214/HC209</Line>
+    <Line Width="0.8">HC209/HC210</Line>
+    <Line Width="0.8">HC210/HC211</Line>
+    <Line Width="0.8">HC211/HC104</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="HC104">HC104</Point>
+      <Point Name="HC209">HC209</Point>
+      <Point Name="HC210">HC210</Point>
+      <Point Name="HC211">HC211</Point>
+      <Point Name="HC214">HC214</Point>
+      <Point Name="OREXA">OREXA</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · OREX81 24 25" Priority="4" Center="+301346.000+1202604.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">OREXA/ABVIL</Line>
+    <Line Width="0.8">ABVIL/ELNEX</Line>
+    <Line Width="0.8">ELNEX/UGAGO</Line>
+    <Line Width="0.8">UGAGO/MOLGU</Line>
+    <Line Width="0.8">MOLGU/HC309</Line>
+    <Line Width="0.8">HC309/HC307</Line>
+    <Line Width="0.8">HC307/HC306</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="ABVIL">ABVIL</Point>
+      <Point Name="ELNEX">ELNEX</Point>
+      <Point Name="HC306">HC306</Point>
+      <Point Name="HC307">HC307</Point>
+      <Point Name="HC309">HC309</Point>
+      <Point Name="MOLGU">MOLGU</Point>
+      <Point Name="OREXA">OREXA</Point>
+      <Point Name="UGAGO">UGAGO</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · OREX91 06 07" Priority="4" Center="+301346.000+1202604.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">OREXA/HC214</Line>
+    <Line Width="0.8">HC214/HC207</Line>
+    <Line Width="0.8">HC207/HC208</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="HC207">HC207</Point>
+      <Point Name="HC208">HC208</Point>
+      <Point Name="HC214">HC214</Point>
+      <Point Name="OREXA">OREXA</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · SUPA1J 06 07" Priority="4" Center="+301346.000+1202604.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">SUPAR/D118N</Line>
+    <Line Width="0.8">D118N/DSH</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D118N">D118N</Point>
+      <Point Name="DSH">DSH</Point>
+      <Point Name="SUPAR">SUPAR</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · SUPA2J 24 25" Priority="4" Center="+301346.000+1202604.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">SUPAR/D115P</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D115P">D115P</Point>
+      <Point Name="SUPAR">SUPAR</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · SUPA81 24 25" Priority="4" Center="+301346.000+1202604.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">SUPAR/HC310</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="HC310">HC310</Point>
+      <Point Name="SUPAR">SUPAR</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · SUPA91 06 07" Priority="4" Center="+301346.000+1202604.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">SUPAR/HC410</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="HC410">HC410</Point>
+      <Point Name="SUPAR">SUPAR</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · TOL1J 06 07" Priority="4" Center="+301346.000+1202604.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">TOL/DUBGO</Line>
+    <Line Width="0.8">DUBGO/HGH38</Line>
+    <Line Width="0.8">HGH38/HGH32</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DUBGO">DUBGO</Point>
+      <Point Name="HGH32">HGH32</Point>
+      <Point Name="HGH38">HGH38</Point>
+      <Point Name="TOL">TOL</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · UGAG13 06 07" Priority="4" Center="+301346.000+1202604.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">UGAGO/TOL</Line>
+    <Line Width="0.8">TOL/HC408</Line>
+    <Line Width="0.8">HC408/HC407</Line>
+    <Line Width="0.8">HC407/HC405</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="HC405">HC405</Point>
+      <Point Name="HC407">HC407</Point>
+      <Point Name="HC408">HC408</Point>
+      <Point Name="TOL">TOL</Point>
+      <Point Name="UGAGO">UGAGO</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · UGAG2J 24 25" Priority="4" Center="+301346.000+1202604.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">UGAGO/MOLGU</Line>
+    <Line Width="0.8">MOLGU/D243U</Line>
+    <Line Width="0.8">D243U/D243O</Line>
+    <Line Width="0.8">D243O/D243G</Line>
+    <Line Width="0.8">D243G/DSH</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D243G">D243G</Point>
+      <Point Name="D243O">D243O</Point>
+      <Point Name="D243U">D243U</Point>
+      <Point Name="DSH">DSH</Point>
+      <Point Name="MOLGU">MOLGU</Point>
+      <Point Name="UGAGO">UGAGO</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · UGAG52 07" Priority="4" Center="+301346.000+1202604.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">UGAGO/TOL</Line>
+    <Line Width="0.8">TOL/DUBGO</Line>
+    <Line Width="0.8">DUBGO/HC414</Line>
+    <Line Width="0.8">HC414/HC413</Line>
+    <Line Width="0.8">HC413/HC412</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DUBGO">DUBGO</Point>
+      <Point Name="HC412">HC412</Point>
+      <Point Name="HC413">HC413</Point>
+      <Point Name="HC414">HC414</Point>
+      <Point Name="TOL">TOL</Point>
+      <Point Name="UGAGO">UGAGO</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · UGAG81 24 25" Priority="4" Center="+301346.000+1202604.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">UGAGO/MOLGU</Line>
+    <Line Width="0.8">MOLGU/HC309</Line>
+    <Line Width="0.8">HC309/HC307</Line>
+    <Line Width="0.8">HC307/HC306</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="HC306">HC306</Point>
+      <Point Name="HC307">HC307</Point>
+      <Point Name="HC309">HC309</Point>
+      <Point Name="MOLGU">MOLGU</Point>
+      <Point Name="UGAGO">UGAGO</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · UGAG91 06 07" Priority="4" Center="+301346.000+1202604.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">UGAGO/TOL</Line>
+    <Line Width="0.8">TOL/DUBGO</Line>
+    <Line Width="0.8">DUBGO/HC214</Line>
+    <Line Width="0.8">HC214/HC207</Line>
+    <Line Width="0.8">HC207/HC208</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DUBGO">DUBGO</Point>
+      <Point Name="HC207">HC207</Point>
+      <Point Name="HC208">HC208</Point>
+      <Point Name="HC214">HC214</Point>
+      <Point Name="TOL">TOL</Point>
+      <Point Name="UGAGO">UGAGO</Point>
+    </Label>
+  </Map>
+</Maps>

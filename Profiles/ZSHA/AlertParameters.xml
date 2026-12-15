@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AlertParameters>
+  <ConflictAlerts>
+    <STCA Name="Approach" LateralNM="3.02" SecondsLookahead="60" AlertPriority="1">
+      <Vertical LowerLevel="1" UpperLevel="29099" Height="900" HeightWithRVSM="900" />
+      <Vertical LowerLevel="29100" UpperLevel="41100" Height="1800" HeightWithRVSM="900" />
+      <Vertical LowerLevel="41101" UpperLevel="99999" Height="1800" HeightWithRVSM="1800" />
+      <Volumes>ZSAM APP,ZSCG APP,ZSCN APP,ZSCN TWR,ZSFZ APP,ZSHC APP A,ZSHC APP B,ZSJN APP,ZSNB APP,ZSNJ APP A,ZSNJ APP B,ZSNJ APP C,ZSNJ APP D,ZSOF APP,ZSQD APP A,ZSQD APP B,ZSSS APP A,ZSSS APP A1,ZSSS APP B,ZSSS APP C,ZSSS APP D,ZSSS APP E,ZSSS APP F,ZSSS APP G,ZSSS APP H,ZSSS APP HQF,ZSSS APP PDF,ZSWX APP,ZSWZ APP,ZSYT APP</Volumes>
+    </STCA>
+    <STCA Name="Area" LateralNM="5.02" SecondsLookahead="90" AlertPriority="1">
+      <Vertical LowerLevel="1" UpperLevel="29099" Height="900" HeightWithRVSM="900" />
+      <Vertical LowerLevel="29100" UpperLevel="41100" Height="1800" HeightWithRVSM="900" />
+      <Vertical LowerLevel="41101" UpperLevel="99999" Height="1800" HeightWithRVSM="1800" />
+      <Volumes>ZSAM_CTR,ZSAM_S_CTR,ZSCN_CTR,ZSCN_E_CTR,ZSJN_CTR,ZSJN_E_CTR,ZSOF_CTR,ZSOF_N_CTR,ZSQD_CTR,ZSQD_H_CTR,ZSSS_C1_CTR,ZSSS_C_CTR,ZSSS_E1_CTR,ZSSS_E_CTR,ZSSS_S1_CTR,ZSSS_S2_CTR,ZSSS_S_CTR,ZSSS_W1_CTR A,ZSSS_W1_CTR B,ZSSS_W2_CTR,ZSSS_W_CTR</Volumes>
+    </STCA>
+    <MTCA Name="Area" LateralNM="5.02" SecondsLookahead="300" AlertPriority="3">
+      <Vertical LowerLevel="1" UpperLevel="29099" Height="900" HeightWithRVSM="900" />
+      <Vertical LowerLevel="29100" UpperLevel="41100" Height="1800" HeightWithRVSM="900" />
+      <Vertical LowerLevel="41101" UpperLevel="99999" Height="1800" HeightWithRVSM="1800" />
+      <Volumes>ZSAM_CTR,ZSAM_S_CTR,ZSCN_CTR,ZSCN_E_CTR,ZSJN_CTR,ZSJN_E_CTR,ZSOF_CTR,ZSOF_N_CTR,ZSQD_CTR,ZSQD_H_CTR,ZSSS_C1_CTR,ZSSS_C_CTR,ZSSS_E1_CTR,ZSSS_E_CTR,ZSSS_S1_CTR,ZSSS_S2_CTR,ZSSS_S_CTR,ZSSS_W1_CTR A,ZSSS_W1_CTR B,ZSSS_W2_CTR,ZSSS_W_CTR</Volumes>
+    </MTCA>
+  </ConflictAlerts>
+  <EMG SSRCode="7700" AlertPriority="2" />
+  <RAD SSRCode="7600" AlertPriority="2" />
+  <MSAW Height="1000" SecondsLookahead="30" AlertPriority="1" />
+  <RAM CorridorWidth="9999" WaypointNodeRadius="9999" AirportRadius="9999" AlertPriority="4" />
+  <DAIW SecondsLookahead="90" LateralNM="1" AlertPriority="1" />
+</AlertParameters>

@@ -1,0 +1,836 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Maps>
+  <Map Type="System2" Name="IAP · 15 ILS Y" Priority="3" Center="+315918.000+1165836.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">AKAMI/NOKUL</Line>
+    <Line Width="1.3">NOKUL/CI15Y</Line>
+    <Line Width="1.3">D047E/CI15Y</Line>
+    <Line Width="1.3">HFE42/GUXUV</Line>
+    <Line Width="1.3">GUXUV/NOKUL</Line>
+    <Line Width="1.3">CI15Y/FF15</Line>
+    <Line Width="0.8" Pattern="Dashed">D154F/D154I</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="AKAMI">AKAMI</Point>
+      <Point Name="CI15Y">CI15Y</Point>
+      <Point Name="D047E">D047E</Point>
+      <Point Name="D154F">D154F</Point>
+      <Point Name="D154I">D154I</Point>
+      <Point Name="FF15">FF15</Point>
+      <Point Name="GUXUV">GUXUV</Point>
+      <Point Name="HFE42">HFE42</Point>
+      <Point Name="NOKUL">NOKUL</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 15 ILS Z" Priority="3" Center="+315918.000+1165836.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">OF204/NOKUL</Line>
+    <Line Width="1.3">NOKUL/OF203</Line>
+    <Line Width="1.3">OF205/NOKUL</Line>
+    <Line Width="1.3">OF216/NOKUL</Line>
+    <Line Width="1.3">OF217/GUXUV</Line>
+    <Line Width="1.3">GUXUV/NOKUL</Line>
+    <Line Width="1.3">OF203/FF15</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="FF15">FF15</Point>
+      <Point Name="GUXUV">GUXUV</Point>
+      <Point Name="NOKUL">NOKUL</Point>
+      <Point Name="OF203">OF203</Point>
+      <Point Name="OF204">OF204</Point>
+      <Point Name="OF205">OF205</Point>
+      <Point Name="OF216">OF216</Point>
+      <Point Name="OF217">OF217</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 15 VOR DME" Priority="3" Center="+315918.000+1165836.000" CustomColourName="ApproachOther">
+    <Line Width="1.3" Pattern="Dashed">AKAMI/NOKUL</Line>
+    <Line Width="1.3" Pattern="Dashed">NOKUL/CD15</Line>
+    <Line Width="1.3" Pattern="Dashed">D047E/CD15</Line>
+    <Line Width="1.3" Pattern="Dashed">HFE42/GUXUV</Line>
+    <Line Width="1.3" Pattern="Dashed">GUXUV/NOKUL</Line>
+    <Line Width="1.3" Pattern="Dashed">21VOR/MD15</Line>
+    <Line Width="0.8" Pattern="Dashed">MD15/D154F</Line>
+    <Line Width="0.8" Pattern="Dashed">D154F/D154I</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="21VOR">21VOR</Point>
+      <Point Name="AKAMI">AKAMI</Point>
+      <Point Name="CD15">CD15</Point>
+      <Point Name="D047E">D047E</Point>
+      <Point Name="D154F">D154F</Point>
+      <Point Name="D154I">D154I</Point>
+      <Point Name="GUXUV">GUXUV</Point>
+      <Point Name="HFE42">HFE42</Point>
+      <Point Name="MD15">MD15</Point>
+      <Point Name="NOKUL">NOKUL</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 33 ILS Y" Priority="3" Center="+315918.000+1165836.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">D117J/THA</Line>
+    <Line Width="1.3">THA/CF33</Line>
+    <Line Width="1.3">D161O/CF33</Line>
+    <Line Width="1.3">KIKEG/THA</Line>
+    <Line Width="1.3">UXALO/THA</Line>
+    <Line Width="1.3">CF33/FF33</Line>
+    <Line Width="0.8" Pattern="Dashed">D334C/D154I</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="CF33">CF33</Point>
+      <Point Name="D117J">D117J</Point>
+      <Point Name="D154I">D154I</Point>
+      <Point Name="D161O">D161O</Point>
+      <Point Name="D334C">D334C</Point>
+      <Point Name="FF33">FF33</Point>
+      <Point Name="KIKEG">KIKEG</Point>
+      <Point Name="THA">THA</Point>
+      <Point Name="UXALO">UXALO</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 33 ILS Z" Priority="3" Center="+315918.000+1165836.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">OF105/OF104</Line>
+    <Line Width="1.3">OF104/OF103</Line>
+    <Line Width="1.3">OF106/OF104</Line>
+    <Line Width="1.3">OF108/OF104</Line>
+    <Line Width="1.3">OF103/FF33</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="FF33">FF33</Point>
+      <Point Name="OF103">OF103</Point>
+      <Point Name="OF104">OF104</Point>
+      <Point Name="OF105">OF105</Point>
+      <Point Name="OF106">OF106</Point>
+      <Point Name="OF108">OF108</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 33 VOR DME" Priority="3" Center="+315918.000+1165836.000" CustomColourName="ApproachOther">
+    <Line Width="1.3" Pattern="Dashed">D117J/THA</Line>
+    <Line Width="1.3" Pattern="Dashed">THA/CF33</Line>
+    <Line Width="1.3" Pattern="Dashed">D161O/CF33</Line>
+    <Line Width="1.3" Pattern="Dashed">KIKEG/THA</Line>
+    <Line Width="1.3" Pattern="Dashed">UXALO/THA</Line>
+    <Line Width="1.3" Pattern="Dashed">CF33/FD33</Line>
+    <Line Width="0.8" Pattern="Dashed">MD33/XQH</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="CF33">CF33</Point>
+      <Point Name="D117J">D117J</Point>
+      <Point Name="D161O">D161O</Point>
+      <Point Name="FD33">FD33</Point>
+      <Point Name="KIKEG">KIKEG</Point>
+      <Point Name="MD33">MD33</Point>
+      <Point Name="THA">THA</Point>
+      <Point Name="UXALO">UXALO</Point>
+      <Point Name="XQH">XQH</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · BIP01D 15" Priority="4" Center="+315918.000+1165836.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">OF102/OF214</Line>
+    <Line Width="0.8" Pattern="Dashed">OF214/HFC</Line>
+    <Line Width="0.8" Pattern="Dashed">HFC/OF217</Line>
+    <Line Width="0.8" Pattern="Dashed">OF217/OF218</Line>
+    <Line Width="0.8" Pattern="Dashed">OF218/BIPIM</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="BIPIM">BIPIM</Point>
+      <Point Name="HFC">HFC</Point>
+      <Point Name="OF102">OF102</Point>
+      <Point Name="OF214">OF214</Point>
+      <Point Name="OF217">OF217</Point>
+      <Point Name="OF218">OF218</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · BIP02D 33" Priority="4" Center="+315918.000+1165836.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">OF209/NOKUL</Line>
+    <Line Width="0.8" Pattern="Dashed">NOKUL/GUXUV</Line>
+    <Line Width="0.8" Pattern="Dashed">GUXUV/BIPIM</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="BIPIM">BIPIM</Point>
+      <Point Name="GUXUV">GUXUV</Point>
+      <Point Name="NOKUL">NOKUL</Point>
+      <Point Name="OF209">OF209</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · BIP03D 15" Priority="4" Center="+315918.000+1165836.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">OF102/OF214</Line>
+    <Line Width="0.8" Pattern="Dashed">OF214/OF215</Line>
+    <Line Width="0.8" Pattern="Dashed">OF215/OF218</Line>
+    <Line Width="0.8" Pattern="Dashed">OF218/BIPIM</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="BIPIM">BIPIM</Point>
+      <Point Name="OF102">OF102</Point>
+      <Point Name="OF214">OF214</Point>
+      <Point Name="OF215">OF215</Point>
+      <Point Name="OF218">OF218</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · BIP91D 15" Priority="4" Center="+315918.000+1165836.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">HFC/GUXUV</Line>
+    <Line Width="0.8" Pattern="Dashed">GUXUV/BIPIM</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="BIPIM">BIPIM</Point>
+      <Point Name="GUXUV">GUXUV</Point>
+      <Point Name="HFC">HFC</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · BIP92D 33" Priority="4" Center="+315918.000+1165836.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">NOKUL/GUXUV</Line>
+    <Line Width="0.8" Pattern="Dashed">GUXUV/BIPIM</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="BIPIM">BIPIM</Point>
+      <Point Name="GUXUV">GUXUV</Point>
+      <Point Name="NOKUL">NOKUL</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · IKU01D 15" Priority="4" Center="+315918.000+1165836.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">OF102/OF108</Line>
+    <Line Width="0.8" Pattern="Dashed">OF108/KIKEG</Line>
+    <Line Width="0.8" Pattern="Dashed">KIKEG/ADGOL</Line>
+    <Line Width="0.8" Pattern="Dashed">ADGOL/IKUBA</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="ADGOL">ADGOL</Point>
+      <Point Name="IKUBA">IKUBA</Point>
+      <Point Name="KIKEG">KIKEG</Point>
+      <Point Name="OF102">OF102</Point>
+      <Point Name="OF108">OF108</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · IKU02D 33" Priority="4" Center="+315918.000+1165836.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">OF209/OF208</Line>
+    <Line Width="0.8" Pattern="Dashed">OF208/OF109</Line>
+    <Line Width="0.8" Pattern="Dashed">OF109/OF111</Line>
+    <Line Width="0.8" Pattern="Dashed">OF111/OF112</Line>
+    <Line Width="0.8" Pattern="Dashed">OF112/ADGOL</Line>
+    <Line Width="0.8" Pattern="Dashed">ADGOL/IKUBA</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="ADGOL">ADGOL</Point>
+      <Point Name="IKUBA">IKUBA</Point>
+      <Point Name="OF109">OF109</Point>
+      <Point Name="OF111">OF111</Point>
+      <Point Name="OF112">OF112</Point>
+      <Point Name="OF208">OF208</Point>
+      <Point Name="OF209">OF209</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · IKU04D 33" Priority="4" Center="+315918.000+1165836.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">OF209/OF210</Line>
+    <Line Width="0.8" Pattern="Dashed">OF210/OF105</Line>
+    <Line Width="0.8" Pattern="Dashed">OF105/HFE</Line>
+    <Line Width="0.8" Pattern="Dashed">HFE/OF111</Line>
+    <Line Width="0.8" Pattern="Dashed">OF111/OF112</Line>
+    <Line Width="0.8" Pattern="Dashed">OF112/ADGOL</Line>
+    <Line Width="0.8" Pattern="Dashed">ADGOL/IKUBA</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="ADGOL">ADGOL</Point>
+      <Point Name="HFE">HFE</Point>
+      <Point Name="IKUBA">IKUBA</Point>
+      <Point Name="OF105">OF105</Point>
+      <Point Name="OF111">OF111</Point>
+      <Point Name="OF112">OF112</Point>
+      <Point Name="OF209">OF209</Point>
+      <Point Name="OF210">OF210</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · IKU06D 33" Priority="4" Center="+315918.000+1165836.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">OF209/OF208</Line>
+    <Line Width="0.8" Pattern="Dashed">OF208/OF207</Line>
+    <Line Width="0.8" Pattern="Dashed">OF207/OF110</Line>
+    <Line Width="0.8" Pattern="Dashed">OF110/OF112</Line>
+    <Line Width="0.8" Pattern="Dashed">OF112/ADGOL</Line>
+    <Line Width="0.8" Pattern="Dashed">ADGOL/IKUBA</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="ADGOL">ADGOL</Point>
+      <Point Name="IKUBA">IKUBA</Point>
+      <Point Name="OF110">OF110</Point>
+      <Point Name="OF112">OF112</Point>
+      <Point Name="OF207">OF207</Point>
+      <Point Name="OF208">OF208</Point>
+      <Point Name="OF209">OF209</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · IKU91D 15" Priority="4" Center="+315918.000+1165836.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">THA/KIKEG</Line>
+    <Line Width="0.8" Pattern="Dashed">KIKEG/ADGOL</Line>
+    <Line Width="0.8" Pattern="Dashed">ADGOL/IKUBA</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="ADGOL">ADGOL</Point>
+      <Point Name="IKUBA">IKUBA</Point>
+      <Point Name="KIKEG">KIKEG</Point>
+      <Point Name="THA">THA</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · IKU92D 33" Priority="4" Center="+315918.000+1165836.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">HFC27/HFC31</Line>
+    <Line Width="0.8" Pattern="Dashed">HFC31/ADGOL</Line>
+    <Line Width="0.8" Pattern="Dashed">ADGOL/IKUBA</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="ADGOL">ADGOL</Point>
+      <Point Name="HFC27">HFC27</Point>
+      <Point Name="HFC31">HFC31</Point>
+      <Point Name="IKUBA">IKUBA</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · KAG01D 15" Priority="4" Center="+315918.000+1165836.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">OF102/OF213</Line>
+    <Line Width="0.8" Pattern="Dashed">OF213/OF216</Line>
+    <Line Width="0.8" Pattern="Dashed">OF216/SEGPI</Line>
+    <Line Width="0.8" Pattern="Dashed">SEGPI/KAGVO</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="KAGVO">KAGVO</Point>
+      <Point Name="OF102">OF102</Point>
+      <Point Name="OF213">OF213</Point>
+      <Point Name="OF216">OF216</Point>
+      <Point Name="SEGPI">SEGPI</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · KAG02D 33" Priority="4" Center="+315918.000+1165836.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">OF209/NOKUL</Line>
+    <Line Width="0.8" Pattern="Dashed">NOKUL/AKAMI</Line>
+    <Line Width="0.8" Pattern="Dashed">AKAMI/SEGPI</Line>
+    <Line Width="0.8" Pattern="Dashed">SEGPI/KAGVO</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="AKAMI">AKAMI</Point>
+      <Point Name="KAGVO">KAGVO</Point>
+      <Point Name="NOKUL">NOKUL</Point>
+      <Point Name="OF209">OF209</Point>
+      <Point Name="SEGPI">SEGPI</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · KAG03D 15" Priority="4" Center="+315918.000+1165836.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">OF102/OF214</Line>
+    <Line Width="0.8" Pattern="Dashed">OF214/HFC</Line>
+    <Line Width="0.8" Pattern="Dashed">HFC/OF216</Line>
+    <Line Width="0.8" Pattern="Dashed">OF216/SEGPI</Line>
+    <Line Width="0.8" Pattern="Dashed">SEGPI/KAGVO</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="HFC">HFC</Point>
+      <Point Name="KAGVO">KAGVO</Point>
+      <Point Name="OF102">OF102</Point>
+      <Point Name="OF214">OF214</Point>
+      <Point Name="OF216">OF216</Point>
+      <Point Name="SEGPI">SEGPI</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · KAG91D 15" Priority="4" Center="+315918.000+1165836.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">HFC/D047L</Line>
+    <Line Width="0.8" Pattern="Dashed">D047L/SEGPI</Line>
+    <Line Width="0.8" Pattern="Dashed">SEGPI/KAGVO</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D047L">D047L</Point>
+      <Point Name="HFC">HFC</Point>
+      <Point Name="KAGVO">KAGVO</Point>
+      <Point Name="SEGPI">SEGPI</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · KAG92D 33" Priority="4" Center="+315918.000+1165836.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">NOKUL/AKAMI</Line>
+    <Line Width="0.8" Pattern="Dashed">AKAMI/SEGPI</Line>
+    <Line Width="0.8" Pattern="Dashed">SEGPI/KAGVO</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="AKAMI">AKAMI</Point>
+      <Point Name="KAGVO">KAGVO</Point>
+      <Point Name="NOKUL">NOKUL</Point>
+      <Point Name="SEGPI">SEGPI</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · KAG93D 15" Priority="4" Center="+315918.000+1165836.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">D047L/SEGPI</Line>
+    <Line Width="0.8" Pattern="Dashed">SEGPI/KAGVO</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D047L">D047L</Point>
+      <Point Name="KAGVO">KAGVO</Point>
+      <Point Name="SEGPI">SEGPI</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · MAD01D 15" Priority="4" Center="+315918.000+1165836.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">OF102/OF108</Line>
+    <Line Width="0.8" Pattern="Dashed">OF108/OF211</Line>
+    <Line Width="0.8" Pattern="Dashed">OF211/OF212</Line>
+    <Line Width="0.8" Pattern="Dashed">OF212/LEGIV</Line>
+    <Line Width="0.8" Pattern="Dashed">LEGIV/MADUK</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="LEGIV">LEGIV</Point>
+      <Point Name="MADUK">MADUK</Point>
+      <Point Name="OF102">OF102</Point>
+      <Point Name="OF108">OF108</Point>
+      <Point Name="OF211">OF211</Point>
+      <Point Name="OF212">OF212</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · MAD02D 33" Priority="4" Center="+315918.000+1165836.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">OF209/OF210</Line>
+    <Line Width="0.8" Pattern="Dashed">OF210/OF105</Line>
+    <Line Width="0.8" Pattern="Dashed">OF105/HFE</Line>
+    <Line Width="0.8" Pattern="Dashed">HFE/LEGIV</Line>
+    <Line Width="0.8" Pattern="Dashed">LEGIV/MADUK</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="HFE">HFE</Point>
+      <Point Name="LEGIV">LEGIV</Point>
+      <Point Name="MADUK">MADUK</Point>
+      <Point Name="OF105">OF105</Point>
+      <Point Name="OF209">OF209</Point>
+      <Point Name="OF210">OF210</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · MAD03D 15" Priority="4" Center="+315918.000+1165836.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">OF102/OF108</Line>
+    <Line Width="0.8" Pattern="Dashed">OF108/HFE</Line>
+    <Line Width="0.8" Pattern="Dashed">HFE/MADUK</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="HFE">HFE</Point>
+      <Point Name="MADUK">MADUK</Point>
+      <Point Name="OF102">OF102</Point>
+      <Point Name="OF108">OF108</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · MAD04D 33" Priority="4" Center="+315918.000+1165836.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">OF209/OF208</Line>
+    <Line Width="0.8" Pattern="Dashed">OF208/OF109</Line>
+    <Line Width="0.8" Pattern="Dashed">OF109/OF111</Line>
+    <Line Width="0.8" Pattern="Dashed">OF111/LEGIV</Line>
+    <Line Width="0.8" Pattern="Dashed">LEGIV/MADUK</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="LEGIV">LEGIV</Point>
+      <Point Name="MADUK">MADUK</Point>
+      <Point Name="OF109">OF109</Point>
+      <Point Name="OF111">OF111</Point>
+      <Point Name="OF208">OF208</Point>
+      <Point Name="OF209">OF209</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · MAD91D 15" Priority="4" Center="+315918.000+1165836.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">THA/D117J</Line>
+    <Line Width="0.8" Pattern="Dashed">D117J/D117R</Line>
+    <Line Width="0.8" Pattern="Dashed">D117R/LEGIV</Line>
+    <Line Width="0.8" Pattern="Dashed">LEGIV/MADUK</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D117J">D117J</Point>
+      <Point Name="D117R">D117R</Point>
+      <Point Name="LEGIV">LEGIV</Point>
+      <Point Name="MADUK">MADUK</Point>
+      <Point Name="THA">THA</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · MAD92D 33" Priority="4" Center="+315918.000+1165836.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">THA/D117J</Line>
+    <Line Width="0.8" Pattern="Dashed">D117J/D117R</Line>
+    <Line Width="0.8" Pattern="Dashed">D117R/LEGIV</Line>
+    <Line Width="0.8" Pattern="Dashed">LEGIV/MADUK</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D117J">D117J</Point>
+      <Point Name="D117R">D117R</Point>
+      <Point Name="LEGIV">LEGIV</Point>
+      <Point Name="MADUK">MADUK</Point>
+      <Point Name="THA">THA</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · MAD94D 33" Priority="4" Center="+315918.000+1165836.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">THA/HFE</Line>
+    <Line Width="0.8" Pattern="Dashed">HFE/MADUK</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="HFE">HFE</Point>
+      <Point Name="MADUK">MADUK</Point>
+      <Point Name="THA">THA</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · MID01D 15" Priority="4" Center="+315918.000+1165836.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">OF102/OF108</Line>
+    <Line Width="0.8" Pattern="Dashed">OF108/UXALO</Line>
+    <Line Width="0.8" Pattern="Dashed">UXALO/MIDOX</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="MIDOX">MIDOX</Point>
+      <Point Name="OF102">OF102</Point>
+      <Point Name="OF108">OF108</Point>
+      <Point Name="UXALO">UXALO</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · MID02D 33" Priority="4" Center="+315918.000+1165836.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">OF209/OF208</Line>
+    <Line Width="0.8" Pattern="Dashed">OF208/OF109</Line>
+    <Line Width="0.8" Pattern="Dashed">OF109/OF110</Line>
+    <Line Width="0.8" Pattern="Dashed">OF110/MIDOX</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="MIDOX">MIDOX</Point>
+      <Point Name="OF109">OF109</Point>
+      <Point Name="OF110">OF110</Point>
+      <Point Name="OF208">OF208</Point>
+      <Point Name="OF209">OF209</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · MID91D 15" Priority="4" Center="+315918.000+1165836.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">THA/UXALO</Line>
+    <Line Width="0.8" Pattern="Dashed">UXALO/MIDOX</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="MIDOX">MIDOX</Point>
+      <Point Name="THA">THA</Point>
+      <Point Name="UXALO">UXALO</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · MID92D 33" Priority="4" Center="+315918.000+1165836.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">HFC27/MIDOX</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="HFC27">HFC27</Point>
+      <Point Name="MIDOX">MIDOX</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · ORE01D 15" Priority="4" Center="+315918.000+1165836.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">OF102/OF108</Line>
+    <Line Width="0.8" Pattern="Dashed">OF108/OF211</Line>
+    <Line Width="0.8" Pattern="Dashed">OF211/OF212</Line>
+    <Line Width="0.8" Pattern="Dashed">OF212/LEGIV</Line>
+    <Line Width="0.8" Pattern="Dashed">LEGIV/OREVO</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="LEGIV">LEGIV</Point>
+      <Point Name="OF102">OF102</Point>
+      <Point Name="OF108">OF108</Point>
+      <Point Name="OF211">OF211</Point>
+      <Point Name="OF212">OF212</Point>
+      <Point Name="OREVO">OREVO</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · ORE02D 33" Priority="4" Center="+315918.000+1165836.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">OF209/OF210</Line>
+    <Line Width="0.8" Pattern="Dashed">OF210/OF105</Line>
+    <Line Width="0.8" Pattern="Dashed">OF105/HFE</Line>
+    <Line Width="0.8" Pattern="Dashed">HFE/LEGIV</Line>
+    <Line Width="0.8" Pattern="Dashed">LEGIV/OREVO</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="HFE">HFE</Point>
+      <Point Name="LEGIV">LEGIV</Point>
+      <Point Name="OF105">OF105</Point>
+      <Point Name="OF209">OF209</Point>
+      <Point Name="OF210">OF210</Point>
+      <Point Name="OREVO">OREVO</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · ORE91D 15" Priority="4" Center="+315918.000+1165836.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">THA/D117J</Line>
+    <Line Width="0.8" Pattern="Dashed">D117J/D117R</Line>
+    <Line Width="0.8" Pattern="Dashed">D117R/LEGIV</Line>
+    <Line Width="0.8" Pattern="Dashed">LEGIV/OREVO</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D117J">D117J</Point>
+      <Point Name="D117R">D117R</Point>
+      <Point Name="LEGIV">LEGIV</Point>
+      <Point Name="OREVO">OREVO</Point>
+      <Point Name="THA">THA</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · ORE92D 33" Priority="4" Center="+315918.000+1165836.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">THA/D117J</Line>
+    <Line Width="0.8" Pattern="Dashed">D117J/D117R</Line>
+    <Line Width="0.8" Pattern="Dashed">D117R/LEGIV</Line>
+    <Line Width="0.8" Pattern="Dashed">LEGIV/OREVO</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D117J">D117J</Point>
+      <Point Name="D117R">D117R</Point>
+      <Point Name="LEGIV">LEGIV</Point>
+      <Point Name="OREVO">OREVO</Point>
+      <Point Name="THA">THA</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · BIP01A 15" Priority="4" Center="+315918.000+1165836.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">BIPIM/OF217</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="BIPIM">BIPIM</Point>
+      <Point Name="OF217">OF217</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · BIP02A 33" Priority="4" Center="+315918.000+1165836.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">BIPIM/OF217</Line>
+    <Line Width="0.8">OF217/OF119</Line>
+    <Line Width="0.8">OF119/OF106</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="BIPIM">BIPIM</Point>
+      <Point Name="OF106">OF106</Point>
+      <Point Name="OF119">OF119</Point>
+      <Point Name="OF217">OF217</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · BIP04A 33" Priority="4" Center="+315918.000+1165836.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">BIPIM/OF218</Line>
+    <Line Width="0.8">OF218/OF120</Line>
+    <Line Width="0.8">OF120/OF107</Line>
+    <Line Width="0.8">OF107/OF106</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="BIPIM">BIPIM</Point>
+      <Point Name="OF106">OF106</Point>
+      <Point Name="OF107">OF107</Point>
+      <Point Name="OF120">OF120</Point>
+      <Point Name="OF218">OF218</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · BIP91A 15" Priority="4" Center="+315918.000+1165836.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">BIPIM/HFE42</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="BIPIM">BIPIM</Point>
+      <Point Name="HFE42">HFE42</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · BIP92A 33" Priority="4" Center="+315918.000+1165836.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">BIPIM/HFE42</Line>
+    <Line Width="0.8">HFE42/GUXUV</Line>
+    <Line Width="0.8">GUXUV/HFC</Line>
+    <Line Width="0.8">HFC/D154I</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="BIPIM">BIPIM</Point>
+      <Point Name="D154I">D154I</Point>
+      <Point Name="GUXUV">GUXUV</Point>
+      <Point Name="HFC">HFC</Point>
+      <Point Name="HFE42">HFE42</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · IKU01A 15" Priority="4" Center="+315918.000+1165836.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">IKUBA/ADGOL</Line>
+    <Line Width="0.8">ADGOL/OF111</Line>
+    <Line Width="0.8">OF111/OF109</Line>
+    <Line Width="0.8">OF109/OF119</Line>
+    <Line Width="0.8">OF119/OF204</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="ADGOL">ADGOL</Point>
+      <Point Name="IKUBA">IKUBA</Point>
+      <Point Name="OF109">OF109</Point>
+      <Point Name="OF111">OF111</Point>
+      <Point Name="OF119">OF119</Point>
+      <Point Name="OF204">OF204</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · IKU02A 33" Priority="4" Center="+315918.000+1165836.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">IKUBA/ADGOL</Line>
+    <Line Width="0.8">ADGOL/OF111</Line>
+    <Line Width="0.8">OF111/OF108</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="ADGOL">ADGOL</Point>
+      <Point Name="IKUBA">IKUBA</Point>
+      <Point Name="OF108">OF108</Point>
+      <Point Name="OF111">OF111</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · IKU91A 15" Priority="4" Center="+315918.000+1165836.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">IKUBA/ADGOL</Line>
+    <Line Width="0.8">ADGOL/HFC31</Line>
+    <Line Width="0.8">HFC31/HFC27</Line>
+    <Line Width="0.8">HFC27/D297K</Line>
+    <Line Width="0.8">D297K/D154I</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="ADGOL">ADGOL</Point>
+      <Point Name="D154I">D154I</Point>
+      <Point Name="D297K">D297K</Point>
+      <Point Name="HFC27">HFC27</Point>
+      <Point Name="HFC31">HFC31</Point>
+      <Point Name="IKUBA">IKUBA</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · IKU92A 33" Priority="4" Center="+315918.000+1165836.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">IKUBA/ADGOL</Line>
+    <Line Width="0.8">ADGOL/KIKEG</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="ADGOL">ADGOL</Point>
+      <Point Name="IKUBA">IKUBA</Point>
+      <Point Name="KIKEG">KIKEG</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · KAG01A 15" Priority="4" Center="+315918.000+1165836.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">KAGVO/SEGPI</Line>
+    <Line Width="0.8">SEGPI/OF216</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="KAGVO">KAGVO</Point>
+      <Point Name="OF216">OF216</Point>
+      <Point Name="SEGPI">SEGPI</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · KAG02A 33" Priority="4" Center="+315918.000+1165836.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">KAGVO/SEGPI</Line>
+    <Line Width="0.8">SEGPI/OF216</Line>
+    <Line Width="0.8">OF216/OF105</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="KAGVO">KAGVO</Point>
+      <Point Name="OF105">OF105</Point>
+      <Point Name="OF216">OF216</Point>
+      <Point Name="SEGPI">SEGPI</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · KAG04A 33" Priority="4" Center="+315918.000+1165836.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">KAGVO/SEGPI</Line>
+    <Line Width="0.8">SEGPI/OF216</Line>
+    <Line Width="0.8">OF216/HFC</Line>
+    <Line Width="0.8">HFC/OF119</Line>
+    <Line Width="0.8">OF119/OF106</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="HFC">HFC</Point>
+      <Point Name="KAGVO">KAGVO</Point>
+      <Point Name="OF106">OF106</Point>
+      <Point Name="OF119">OF119</Point>
+      <Point Name="OF216">OF216</Point>
+      <Point Name="SEGPI">SEGPI</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · KAG06A 33" Priority="4" Center="+315918.000+1165836.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">KAGVO/SEGPI</Line>
+    <Line Width="0.8">SEGPI/OF118</Line>
+    <Line Width="0.8">OF118/OF105</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="KAGVO">KAGVO</Point>
+      <Point Name="OF105">OF105</Point>
+      <Point Name="OF118">OF118</Point>
+      <Point Name="SEGPI">SEGPI</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · KAG91A 15" Priority="4" Center="+315918.000+1165836.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">KAGVO/SEGPI</Line>
+    <Line Width="0.8">SEGPI/AKAMI</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="AKAMI">AKAMI</Point>
+      <Point Name="KAGVO">KAGVO</Point>
+      <Point Name="SEGPI">SEGPI</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · KAG92A 33" Priority="4" Center="+315918.000+1165836.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">KAGVO/SEGPI</Line>
+    <Line Width="0.8">SEGPI/AKAMI</Line>
+    <Line Width="0.8">AKAMI/HFC</Line>
+    <Line Width="0.8">HFC/D154I</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="AKAMI">AKAMI</Point>
+      <Point Name="D154I">D154I</Point>
+      <Point Name="HFC">HFC</Point>
+      <Point Name="KAGVO">KAGVO</Point>
+      <Point Name="SEGPI">SEGPI</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · MAD01A 15" Priority="4" Center="+315918.000+1165836.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">MADUK/LEGIV</Line>
+    <Line Width="0.8">LEGIV/HFE</Line>
+    <Line Width="0.8">HFE/OF105</Line>
+    <Line Width="0.8">OF105/OF205</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="HFE">HFE</Point>
+      <Point Name="LEGIV">LEGIV</Point>
+      <Point Name="MADUK">MADUK</Point>
+      <Point Name="OF105">OF105</Point>
+      <Point Name="OF205">OF205</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · MAD02A 33" Priority="4" Center="+315918.000+1165836.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">MADUK/LEGIV</Line>
+    <Line Width="0.8">LEGIV/OF212</Line>
+    <Line Width="0.8">OF212/OF211</Line>
+    <Line Width="0.8">OF211/OF108</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="LEGIV">LEGIV</Point>
+      <Point Name="MADUK">MADUK</Point>
+      <Point Name="OF108">OF108</Point>
+      <Point Name="OF211">OF211</Point>
+      <Point Name="OF212">OF212</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · MAD91A 15" Priority="4" Center="+315918.000+1165836.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">MADUK/LEGIV</Line>
+    <Line Width="0.8">LEGIV/D117R</Line>
+    <Line Width="0.8">D117R/D117J</Line>
+    <Line Width="0.8">D117J/THA</Line>
+    <Line Width="0.8">THA/D297K</Line>
+    <Line Width="0.8">D297K/D154I</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D117J">D117J</Point>
+      <Point Name="D117R">D117R</Point>
+      <Point Name="D154I">D154I</Point>
+      <Point Name="D297K">D297K</Point>
+      <Point Name="LEGIV">LEGIV</Point>
+      <Point Name="MADUK">MADUK</Point>
+      <Point Name="THA">THA</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · MAD92A 33" Priority="4" Center="+315918.000+1165836.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">MADUK/LEGIV</Line>
+    <Line Width="0.8">LEGIV/D117R</Line>
+    <Line Width="0.8">D117R/D117J</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D117J">D117J</Point>
+      <Point Name="D117R">D117R</Point>
+      <Point Name="LEGIV">LEGIV</Point>
+      <Point Name="MADUK">MADUK</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · MID01A 15" Priority="4" Center="+315918.000+1165836.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">MIDOX/OF109</Line>
+    <Line Width="0.8">OF109/OF119</Line>
+    <Line Width="0.8">OF119/OF204</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="MIDOX">MIDOX</Point>
+      <Point Name="OF109">OF109</Point>
+      <Point Name="OF119">OF119</Point>
+      <Point Name="OF204">OF204</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · MID02A 33" Priority="4" Center="+315918.000+1165836.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">MIDOX/OF108</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="MIDOX">MIDOX</Point>
+      <Point Name="OF108">OF108</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · MID91A 15" Priority="4" Center="+315918.000+1165836.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">MIDOX/HFC27</Line>
+    <Line Width="0.8">HFC27/D297K</Line>
+    <Line Width="0.8">D297K/D154I</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D154I">D154I</Point>
+      <Point Name="D297K">D297K</Point>
+      <Point Name="HFC27">HFC27</Point>
+      <Point Name="MIDOX">MIDOX</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · MID92A 33" Priority="4" Center="+315918.000+1165836.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">MIDOX/UXALO</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="MIDOX">MIDOX</Point>
+      <Point Name="UXALO">UXALO</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · ORE01A 15" Priority="4" Center="+315918.000+1165836.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">OREVO/LEGIV</Line>
+    <Line Width="0.8">LEGIV/HFE</Line>
+    <Line Width="0.8">HFE/OF105</Line>
+    <Line Width="0.8">OF105/OF205</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="HFE">HFE</Point>
+      <Point Name="LEGIV">LEGIV</Point>
+      <Point Name="OF105">OF105</Point>
+      <Point Name="OF205">OF205</Point>
+      <Point Name="OREVO">OREVO</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · ORE02A 33" Priority="4" Center="+315918.000+1165836.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">OREVO/LEGIV</Line>
+    <Line Width="0.8">LEGIV/OF212</Line>
+    <Line Width="0.8">OF212/OF211</Line>
+    <Line Width="0.8">OF211/OF108</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="LEGIV">LEGIV</Point>
+      <Point Name="OF108">OF108</Point>
+      <Point Name="OF211">OF211</Point>
+      <Point Name="OF212">OF212</Point>
+      <Point Name="OREVO">OREVO</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · ORE91A 15" Priority="4" Center="+315918.000+1165836.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">OREVO/LEGIV</Line>
+    <Line Width="0.8">LEGIV/D117R</Line>
+    <Line Width="0.8">D117R/D117J</Line>
+    <Line Width="0.8">D117J/THA</Line>
+    <Line Width="0.8">THA/D297K</Line>
+    <Line Width="0.8">D297K/D154I</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D117J">D117J</Point>
+      <Point Name="D117R">D117R</Point>
+      <Point Name="D154I">D154I</Point>
+      <Point Name="D297K">D297K</Point>
+      <Point Name="LEGIV">LEGIV</Point>
+      <Point Name="OREVO">OREVO</Point>
+      <Point Name="THA">THA</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · ORE92A 33" Priority="4" Center="+315918.000+1165836.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">OREVO/LEGIV</Line>
+    <Line Width="0.8">LEGIV/D117R</Line>
+    <Line Width="0.8">D117R/D117J</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D117J">D117J</Point>
+      <Point Name="D117R">D117R</Point>
+      <Point Name="LEGIV">LEGIV</Point>
+      <Point Name="OREVO">OREVO</Point>
+    </Label>
+  </Map>
+</Maps>

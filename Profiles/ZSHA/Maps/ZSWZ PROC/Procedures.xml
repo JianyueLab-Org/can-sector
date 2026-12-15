@@ -1,0 +1,607 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Maps>
+  <Map Type="System2" Name="IAP · 03 ILS Y" Priority="3" Center="+275431.000+1205108.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">WZ503/FI03</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="FI03">FI03</Point>
+      <Point Name="WZ503">WZ503</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 03 ILS Z" Priority="3" Center="+275431.000+1205108.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">DST/WZ503</Line>
+    <Line Width="1.3">WZ504/WZ503</Line>
+    <Line Width="1.3">WZ503/FI03</Line>
+    <Line Width="1.3">WZ505/WZ504</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DST">DST</Point>
+      <Point Name="FI03">FI03</Point>
+      <Point Name="WZ503">WZ503</Point>
+      <Point Name="WZ504">WZ504</Point>
+      <Point Name="WZ505">WZ505</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 21 ILS Y" Priority="3" Center="+275431.000+1205108.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">D028O/CI21</Line>
+    <Line Width="1.3">CI21/FI21</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="CI21">CI21</Point>
+      <Point Name="D028O">D028O</Point>
+      <Point Name="FI21">FI21</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 21 ILS Z" Priority="3" Center="+275431.000+1205108.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">WZ604/WZ603</Line>
+    <Line Width="1.3">WZ605/WZ603</Line>
+    <Line Width="1.3">WZ603/FI21</Line>
+    <Line Width="1.3">WZ606/WZ605</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="FI21">FI21</Point>
+      <Point Name="WZ603">WZ603</Point>
+      <Point Name="WZ604">WZ604</Point>
+      <Point Name="WZ605">WZ605</Point>
+      <Point Name="WZ606">WZ606</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 21 VOR DME" Priority="3" Center="+275431.000+1205108.000" CustomColourName="ApproachOther">
+    <Line Width="1.3" Pattern="Dashed">D028O/CD21</Line>
+    <Line Width="1.3" Pattern="Dashed">29VOR/WNZ</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="29VOR">29VOR</Point>
+      <Point Name="CD21">CD21</Point>
+      <Point Name="D028O">D028O</Point>
+      <Point Name="WNZ">WNZ</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · BEGM5X 03" Priority="4" Center="+275431.000+1205108.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">WZ515/WZ506</Line>
+    <Line Width="0.8" Pattern="Dashed">WZ506/BEGMO</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="BEGMO">BEGMO</Point>
+      <Point Name="WZ506">WZ506</Point>
+      <Point Name="WZ515">WZ515</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · BEGM6E 21" Priority="4" Center="+275431.000+1205108.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">WZ609/WZ506</Line>
+    <Line Width="0.8" Pattern="Dashed">WZ506/BEGMO</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="BEGMO">BEGMO</Point>
+      <Point Name="WZ506">WZ506</Point>
+      <Point Name="WZ609">WZ609</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · BEGM7D 03" Priority="4" Center="+275431.000+1205108.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">WZ514/WNZ</Line>
+    <Line Width="0.8" Pattern="Dashed">WNZ/D144I</Line>
+    <Line Width="0.8" Pattern="Dashed">D144I/WZ506</Line>
+    <Line Width="0.8" Pattern="Dashed">WZ506/BEGMO</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="BEGMO">BEGMO</Point>
+      <Point Name="D144I">D144I</Point>
+      <Point Name="WNZ">WNZ</Point>
+      <Point Name="WZ506">WZ506</Point>
+      <Point Name="WZ514">WZ514</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · BEGM8T 21" Priority="4" Center="+275431.000+1205108.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">WZ506/BEGMO</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="BEGMO">BEGMO</Point>
+      <Point Name="WZ506">WZ506</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · BZ5X 03" Priority="4" Center="+275431.000+1205108.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">DER03/WZ514</Line>
+    <Line Width="0.8" Pattern="Dashed">WZ514/EPGIG</Line>
+    <Line Width="0.8" Pattern="Dashed">EPGIG/WZ513</Line>
+    <Line Width="0.8" Pattern="Dashed">WZ513/BZ</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="BZ">BZ</Point>
+      <Point Name="DER03">DER03</Point>
+      <Point Name="EPGIG">EPGIG</Point>
+      <Point Name="WZ513">WZ513</Point>
+      <Point Name="WZ514">WZ514</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · BZ6E 21" Priority="4" Center="+275431.000+1205108.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">WZ609/WNZ</Line>
+    <Line Width="0.8" Pattern="Dashed">WNZ/WZ516</Line>
+    <Line Width="0.8" Pattern="Dashed">WZ516/BZ</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="BZ">BZ</Point>
+      <Point Name="WNZ">WNZ</Point>
+      <Point Name="WZ516">WZ516</Point>
+      <Point Name="WZ609">WZ609</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · BZ7D 03" Priority="4" Center="+275431.000+1205108.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">WZ514/D034P</Line>
+    <Line Width="0.8" Pattern="Dashed">D034P/D284I</Line>
+    <Line Width="0.8" Pattern="Dashed">D284I/BZ</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="BZ">BZ</Point>
+      <Point Name="D034P">D034P</Point>
+      <Point Name="D284I">D284I</Point>
+      <Point Name="WZ514">WZ514</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · BZ8T 21" Priority="4" Center="+275431.000+1205108.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">WZ609/WNZ</Line>
+    <Line Width="0.8" Pattern="Dashed">WNZ/D284I</Line>
+    <Line Width="0.8" Pattern="Dashed">D284I/BZ</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="BZ">BZ</Point>
+      <Point Name="D284I">D284I</Point>
+      <Point Name="WNZ">WNZ</Point>
+      <Point Name="WZ609">WZ609</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · OKAT5X 03" Priority="4" Center="+275431.000+1205108.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">WZ515/WZ507</Line>
+    <Line Width="0.8" Pattern="Dashed">WZ507/OKATO</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="OKATO">OKATO</Point>
+      <Point Name="WZ507">WZ507</Point>
+      <Point Name="WZ515">WZ515</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · OKAT6E 21" Priority="4" Center="+275431.000+1205108.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">WZ609/WZ507</Line>
+    <Line Width="0.8" Pattern="Dashed">WZ507/OKATO</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="OKATO">OKATO</Point>
+      <Point Name="WZ507">WZ507</Point>
+      <Point Name="WZ609">WZ609</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · OKAT7D 03" Priority="4" Center="+275431.000+1205108.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">WZ514/WNZ</Line>
+    <Line Width="0.8" Pattern="Dashed">WNZ/D144I</Line>
+    <Line Width="0.8" Pattern="Dashed">D144I/WZ507</Line>
+    <Line Width="0.8" Pattern="Dashed">WZ507/OKATO</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D144I">D144I</Point>
+      <Point Name="OKATO">OKATO</Point>
+      <Point Name="WNZ">WNZ</Point>
+      <Point Name="WZ507">WZ507</Point>
+      <Point Name="WZ514">WZ514</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · OKAT8T 21" Priority="4" Center="+275431.000+1205108.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">WZ609/WZ507</Line>
+    <Line Width="0.8" Pattern="Dashed">WZ507/OKATO</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="OKATO">OKATO</Point>
+      <Point Name="WZ507">WZ507</Point>
+      <Point Name="WZ609">WZ609</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · REMM08 21" Priority="4" Center="+275431.000+1205108.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">WZ609/WNZ</Line>
+    <Line Width="0.8" Pattern="Dashed">WNZ/REMIM</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="REMIM">REMIM</Point>
+      <Point Name="WNZ">WNZ</Point>
+      <Point Name="WZ609">WZ609</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · REMM5X 03" Priority="4" Center="+275431.000+1205108.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">DER03/WZ514</Line>
+    <Line Width="0.8" Pattern="Dashed">WZ514/EPGIG</Line>
+    <Line Width="0.8" Pattern="Dashed">EPGIG/WZ511</Line>
+    <Line Width="0.8" Pattern="Dashed">WZ511/PEXIB</Line>
+    <Line Width="0.8" Pattern="Dashed">PEXIB/REMIM</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DER03">DER03</Point>
+      <Point Name="EPGIG">EPGIG</Point>
+      <Point Name="PEXIB">PEXIB</Point>
+      <Point Name="REMIM">REMIM</Point>
+      <Point Name="WZ511">WZ511</Point>
+      <Point Name="WZ514">WZ514</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · REMM6E 21" Priority="4" Center="+275431.000+1205108.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">WZ609/WNZ</Line>
+    <Line Width="0.8" Pattern="Dashed">WNZ/WZ516</Line>
+    <Line Width="0.8" Pattern="Dashed">WZ516/WZ511</Line>
+    <Line Width="0.8" Pattern="Dashed">WZ511/PEXIB</Line>
+    <Line Width="0.8" Pattern="Dashed">PEXIB/REMIM</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="PEXIB">PEXIB</Point>
+      <Point Name="REMIM">REMIM</Point>
+      <Point Name="WNZ">WNZ</Point>
+      <Point Name="WZ511">WZ511</Point>
+      <Point Name="WZ516">WZ516</Point>
+      <Point Name="WZ609">WZ609</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · REMM7D 03" Priority="4" Center="+275431.000+1205108.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">WZ514/D034P</Line>
+    <Line Width="0.8" Pattern="Dashed">D034P/D284I</Line>
+    <Line Width="0.8" Pattern="Dashed">D284I/D011P</Line>
+    <Line Width="0.8" Pattern="Dashed">D011P/WZ511</Line>
+    <Line Width="0.8" Pattern="Dashed">WZ511/PEXIB</Line>
+    <Line Width="0.8" Pattern="Dashed">PEXIB/REMIM</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D011P">D011P</Point>
+      <Point Name="D034P">D034P</Point>
+      <Point Name="D284I">D284I</Point>
+      <Point Name="PEXIB">PEXIB</Point>
+      <Point Name="REMIM">REMIM</Point>
+      <Point Name="WZ511">WZ511</Point>
+      <Point Name="WZ514">WZ514</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · REMM8T 21" Priority="4" Center="+275431.000+1205108.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">WZ609/WNZ</Line>
+    <Line Width="0.8" Pattern="Dashed">WNZ/D284I</Line>
+    <Line Width="0.8" Pattern="Dashed">D284I/D011P</Line>
+    <Line Width="0.8" Pattern="Dashed">D011P/WZ511</Line>
+    <Line Width="0.8" Pattern="Dashed">WZ511/PEXIB</Line>
+    <Line Width="0.8" Pattern="Dashed">PEXIB/REMIM</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D011P">D011P</Point>
+      <Point Name="D284I">D284I</Point>
+      <Point Name="PEXIB">PEXIB</Point>
+      <Point Name="REMIM">REMIM</Point>
+      <Point Name="WNZ">WNZ</Point>
+      <Point Name="WZ511">WZ511</Point>
+      <Point Name="WZ609">WZ609</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · REMM9B 21" Priority="4" Center="+275431.000+1205108.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">WZ609/WNZ</Line>
+    <Line Width="0.8" Pattern="Dashed">WNZ/EPGIG</Line>
+    <Line Width="0.8" Pattern="Dashed">EPGIG/IGLUR</Line>
+    <Line Width="0.8" Pattern="Dashed">IGLUR/REMIM</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="EPGIG">EPGIG</Point>
+      <Point Name="IGLUR">IGLUR</Point>
+      <Point Name="REMIM">REMIM</Point>
+      <Point Name="WNZ">WNZ</Point>
+      <Point Name="WZ609">WZ609</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · REMM9S 03" Priority="4" Center="+275431.000+1205108.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">DER03/WZ514</Line>
+    <Line Width="0.8" Pattern="Dashed">WZ514/EPGIG</Line>
+    <Line Width="0.8" Pattern="Dashed">EPGIG/IGLUR</Line>
+    <Line Width="0.8" Pattern="Dashed">IGLUR/REMIM</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DER03">DER03</Point>
+      <Point Name="EPGIG">EPGIG</Point>
+      <Point Name="IGLUR">IGLUR</Point>
+      <Point Name="REMIM">REMIM</Point>
+      <Point Name="WZ514">WZ514</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · RUPX5X 03" Priority="4" Center="+275431.000+1205108.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">DER03/WZ514</Line>
+    <Line Width="0.8" Pattern="Dashed">WZ514/EPGIG</Line>
+    <Line Width="0.8" Pattern="Dashed">EPGIG/WZ513</Line>
+    <Line Width="0.8" Pattern="Dashed">WZ513/DST</Line>
+    <Line Width="0.8" Pattern="Dashed">DST/UBDIX</Line>
+    <Line Width="0.8" Pattern="Dashed">UBDIX/RUPOX</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DER03">DER03</Point>
+      <Point Name="DST">DST</Point>
+      <Point Name="EPGIG">EPGIG</Point>
+      <Point Name="RUPOX">RUPOX</Point>
+      <Point Name="UBDIX">UBDIX</Point>
+      <Point Name="WZ513">WZ513</Point>
+      <Point Name="WZ514">WZ514</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · RUPX6E 21" Priority="4" Center="+275431.000+1205108.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">WZ609/DST</Line>
+    <Line Width="0.8" Pattern="Dashed">DST/UBDIX</Line>
+    <Line Width="0.8" Pattern="Dashed">UBDIX/RUPOX</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DST">DST</Point>
+      <Point Name="RUPOX">RUPOX</Point>
+      <Point Name="UBDIX">UBDIX</Point>
+      <Point Name="WZ609">WZ609</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · RUPX7D 03" Priority="4" Center="+275431.000+1205108.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">WZ514/D034P</Line>
+    <Line Width="0.8" Pattern="Dashed">D034P/DST</Line>
+    <Line Width="0.8" Pattern="Dashed">DST/UBDIX</Line>
+    <Line Width="0.8" Pattern="Dashed">UBDIX/RUPOX</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D034P">D034P</Point>
+      <Point Name="DST">DST</Point>
+      <Point Name="RUPOX">RUPOX</Point>
+      <Point Name="UBDIX">UBDIX</Point>
+      <Point Name="WZ514">WZ514</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · RUPX8T 21" Priority="4" Center="+275431.000+1205108.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">WZ609/DST</Line>
+    <Line Width="0.8" Pattern="Dashed">DST/UBDIX</Line>
+    <Line Width="0.8" Pattern="Dashed">UBDIX/RUPOX</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DST">DST</Point>
+      <Point Name="RUPOX">RUPOX</Point>
+      <Point Name="UBDIX">UBDIX</Point>
+      <Point Name="WZ609">WZ609</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · REMM07 03" Priority="4" Center="+275431.000+1205108.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">D359P/REMIM</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D359P">D359P</Point>
+      <Point Name="REMIM">REMIM</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · BEGM1F 03" Priority="4" Center="+275431.000+1205108.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">BEGMO/WZ506</Line>
+    <Line Width="0.8">WZ506/WZ505</Line>
+    <Line Width="0.8">WZ505/WZ504</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="BEGMO">BEGMO</Point>
+      <Point Name="WZ504">WZ504</Point>
+      <Point Name="WZ505">WZ505</Point>
+      <Point Name="WZ506">WZ506</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · BEGM2L 21" Priority="4" Center="+275431.000+1205108.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">BEGMO/WZ506</Line>
+    <Line Width="0.8">WZ506/WZ606</Line>
+    <Line Width="0.8">WZ606/WZ605</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="BEGMO">BEGMO</Point>
+      <Point Name="WZ506">WZ506</Point>
+      <Point Name="WZ605">WZ605</Point>
+      <Point Name="WZ606">WZ606</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · BEGM3A 03" Priority="4" Center="+275431.000+1205108.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">BEGMO/D082W</Line>
+    <Line Width="0.8">D082W/DST</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="BEGMO">BEGMO</Point>
+      <Point Name="D082W">D082W</Point>
+      <Point Name="DST">DST</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · BEGM4C 21" Priority="4" Center="+275431.000+1205108.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">BEGMO/D082W</Line>
+    <Line Width="0.8">D082W/DST</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="BEGMO">BEGMO</Point>
+      <Point Name="D082W">D082W</Point>
+      <Point Name="DST">DST</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · KAGE1F 03" Priority="4" Center="+275431.000+1205108.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">KAGED/WZ510</Line>
+    <Line Width="0.8">WZ510/WZ403</Line>
+    <Line Width="0.8">WZ403/WZ404</Line>
+    <Line Width="0.8">WZ404/WZ405</Line>
+    <Line Width="0.8">WZ405/WZ406</Line>
+    <Line Width="0.8">WZ406/WZ407</Line>
+    <Line Width="0.8">WZ407/DST</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DST">DST</Point>
+      <Point Name="KAGED">KAGED</Point>
+      <Point Name="WZ403">WZ403</Point>
+      <Point Name="WZ404">WZ404</Point>
+      <Point Name="WZ405">WZ405</Point>
+      <Point Name="WZ406">WZ406</Point>
+      <Point Name="WZ407">WZ407</Point>
+      <Point Name="WZ510">WZ510</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · KAGE2L 21" Priority="4" Center="+275431.000+1205108.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">KAGED/WZ510</Line>
+    <Line Width="0.8">WZ510/WZ608</Line>
+    <Line Width="0.8">WZ608/WZ413</Line>
+    <Line Width="0.8">WZ413/WZ414</Line>
+    <Line Width="0.8">WZ414/WZ415</Line>
+    <Line Width="0.8">WZ415/WZ416</Line>
+    <Line Width="0.8">WZ416/WZ417</Line>
+    <Line Width="0.8">WZ417/WZ604</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="KAGED">KAGED</Point>
+      <Point Name="WZ413">WZ413</Point>
+      <Point Name="WZ414">WZ414</Point>
+      <Point Name="WZ415">WZ415</Point>
+      <Point Name="WZ416">WZ416</Point>
+      <Point Name="WZ417">WZ417</Point>
+      <Point Name="WZ510">WZ510</Point>
+      <Point Name="WZ604">WZ604</Point>
+      <Point Name="WZ608">WZ608</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · KAGE3A 03" Priority="4" Center="+275431.000+1205108.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">KAGED/WZ510</Line>
+    <Line Width="0.8">WZ510/DST</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DST">DST</Point>
+      <Point Name="KAGED">KAGED</Point>
+      <Point Name="WZ510">WZ510</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · KAGE4C 21" Priority="4" Center="+275431.000+1205108.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">KAGED/WZ510</Line>
+    <Line Width="0.8">WZ510/DST</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DST">DST</Point>
+      <Point Name="KAGED">KAGED</Point>
+      <Point Name="WZ510">WZ510</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · OKAT1F 03" Priority="4" Center="+275431.000+1205108.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">OKATO/WZ507</Line>
+    <Line Width="0.8">WZ507/WZ504</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="OKATO">OKATO</Point>
+      <Point Name="WZ504">WZ504</Point>
+      <Point Name="WZ507">WZ507</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · OKAT2L 21" Priority="4" Center="+275431.000+1205108.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">OKATO/WZ507</Line>
+    <Line Width="0.8">WZ507/WZ607</Line>
+    <Line Width="0.8">WZ607/WZ606</Line>
+    <Line Width="0.8">WZ606/WZ605</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="OKATO">OKATO</Point>
+      <Point Name="WZ507">WZ507</Point>
+      <Point Name="WZ605">WZ605</Point>
+      <Point Name="WZ606">WZ606</Point>
+      <Point Name="WZ607">WZ607</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · OKAT3A 03" Priority="4" Center="+275431.000+1205108.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">OKATO/D105W</Line>
+    <Line Width="0.8">D105W/DST</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D105W">D105W</Point>
+      <Point Name="DST">DST</Point>
+      <Point Name="OKATO">OKATO</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · OKAT4C 21" Priority="4" Center="+275431.000+1205108.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">OKATO/D105W</Line>
+    <Line Width="0.8">D105W/DST</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D105W">D105W</Point>
+      <Point Name="DST">DST</Point>
+      <Point Name="OKATO">OKATO</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · REMM1F 03" Priority="4" Center="+275431.000+1205108.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">REMIM/PEXIB</Line>
+    <Line Width="0.8">PEXIB/WZ511</Line>
+    <Line Width="0.8">WZ511/WZ408</Line>
+    <Line Width="0.8">WZ408/WZ409</Line>
+    <Line Width="0.8">WZ409/WZ410</Line>
+    <Line Width="0.8">WZ410/WZ411</Line>
+    <Line Width="0.8">WZ411/WZ412</Line>
+    <Line Width="0.8">WZ412/DST</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DST">DST</Point>
+      <Point Name="PEXIB">PEXIB</Point>
+      <Point Name="REMIM">REMIM</Point>
+      <Point Name="WZ408">WZ408</Point>
+      <Point Name="WZ409">WZ409</Point>
+      <Point Name="WZ410">WZ410</Point>
+      <Point Name="WZ411">WZ411</Point>
+      <Point Name="WZ412">WZ412</Point>
+      <Point Name="WZ511">WZ511</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · REMM2L 21" Priority="4" Center="+275431.000+1205108.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">REMIM/PEXIB</Line>
+    <Line Width="0.8">PEXIB/WZ418</Line>
+    <Line Width="0.8">WZ418/WZ419</Line>
+    <Line Width="0.8">WZ419/WZ420</Line>
+    <Line Width="0.8">WZ420/WZ421</Line>
+    <Line Width="0.8">WZ421/WZ604</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="PEXIB">PEXIB</Point>
+      <Point Name="REMIM">REMIM</Point>
+      <Point Name="WZ418">WZ418</Point>
+      <Point Name="WZ419">WZ419</Point>
+      <Point Name="WZ420">WZ420</Point>
+      <Point Name="WZ421">WZ421</Point>
+      <Point Name="WZ604">WZ604</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · REMM3A 03" Priority="4" Center="+275431.000+1205108.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">REMIM/PEXIB</Line>
+    <Line Width="0.8">PEXIB/WZ511</Line>
+    <Line Width="0.8">WZ511/DST</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DST">DST</Point>
+      <Point Name="PEXIB">PEXIB</Point>
+      <Point Name="REMIM">REMIM</Point>
+      <Point Name="WZ511">WZ511</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · REMM4C 21" Priority="4" Center="+275431.000+1205108.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">REMIM/PEXIB</Line>
+    <Line Width="0.8">PEXIB/WZ418</Line>
+    <Line Width="0.8">WZ418/DST</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DST">DST</Point>
+      <Point Name="PEXIB">PEXIB</Point>
+      <Point Name="REMIM">REMIM</Point>
+      <Point Name="WZ418">WZ418</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · UNRU1F 03" Priority="4" Center="+275431.000+1205108.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">UNRUP/LEBUP</Line>
+    <Line Width="0.8">LEBUP/WZ508</Line>
+    <Line Width="0.8">WZ508/UPNUG</Line>
+    <Line Width="0.8">UPNUG/WZ402</Line>
+    <Line Width="0.8">WZ402/WZ403</Line>
+    <Line Width="0.8">WZ403/WZ404</Line>
+    <Line Width="0.8">WZ404/WZ405</Line>
+    <Line Width="0.8">WZ405/WZ406</Line>
+    <Line Width="0.8">WZ406/WZ407</Line>
+    <Line Width="0.8">WZ407/DST</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DST">DST</Point>
+      <Point Name="LEBUP">LEBUP</Point>
+      <Point Name="UNRUP">UNRUP</Point>
+      <Point Name="UPNUG">UPNUG</Point>
+      <Point Name="WZ402">WZ402</Point>
+      <Point Name="WZ403">WZ403</Point>
+      <Point Name="WZ404">WZ404</Point>
+      <Point Name="WZ405">WZ405</Point>
+      <Point Name="WZ406">WZ406</Point>
+      <Point Name="WZ407">WZ407</Point>
+      <Point Name="WZ508">WZ508</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · UNRU2L 21" Priority="4" Center="+275431.000+1205108.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">UNRUP/LEBUP</Line>
+    <Line Width="0.8">LEBUP/WZ508</Line>
+    <Line Width="0.8">WZ508/UPNUG</Line>
+    <Line Width="0.8">UPNUG/WZ608</Line>
+    <Line Width="0.8">WZ608/WZ413</Line>
+    <Line Width="0.8">WZ413/WZ414</Line>
+    <Line Width="0.8">WZ414/WZ415</Line>
+    <Line Width="0.8">WZ415/WZ416</Line>
+    <Line Width="0.8">WZ416/WZ417</Line>
+    <Line Width="0.8">WZ417/WZ604</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="LEBUP">LEBUP</Point>
+      <Point Name="UNRUP">UNRUP</Point>
+      <Point Name="UPNUG">UPNUG</Point>
+      <Point Name="WZ413">WZ413</Point>
+      <Point Name="WZ414">WZ414</Point>
+      <Point Name="WZ415">WZ415</Point>
+      <Point Name="WZ416">WZ416</Point>
+      <Point Name="WZ417">WZ417</Point>
+      <Point Name="WZ508">WZ508</Point>
+      <Point Name="WZ604">WZ604</Point>
+      <Point Name="WZ608">WZ608</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · UNRU3A 03" Priority="4" Center="+275431.000+1205108.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">UNRUP/LEBUP</Line>
+    <Line Width="0.8">LEBUP/UPNUG</Line>
+    <Line Width="0.8">UPNUG/DST</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DST">DST</Point>
+      <Point Name="LEBUP">LEBUP</Point>
+      <Point Name="UNRUP">UNRUP</Point>
+      <Point Name="UPNUG">UPNUG</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · UNRU4C 21" Priority="4" Center="+275431.000+1205108.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">UNRUP/LEBUP</Line>
+    <Line Width="0.8">LEBUP/UPNUG</Line>
+    <Line Width="0.8">UPNUG/DST</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DST">DST</Point>
+      <Point Name="LEBUP">LEBUP</Point>
+      <Point Name="UNRUP">UNRUP</Point>
+      <Point Name="UPNUG">UPNUG</Point>
+    </Label>
+  </Map>
+</Maps>

@@ -1,0 +1,208 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Maps>
+  <Map Type="System2" Name="IAP · 12 ILS" Priority="3" Center="+304153.000+1203947.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">D297O/CF12</Line>
+    <Line Width="1.3">CF12/FF12</Line>
+    <Line Width="0.8" Pattern="Dashed">D117I/XJX</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="CF12">CF12</Point>
+      <Point Name="D117I">D117I</Point>
+      <Point Name="D297O">D297O</Point>
+      <Point Name="FF12">FF12</Point>
+      <Point Name="XJX">XJX</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 12 VOR DME" Priority="3" Center="+304153.000+1203947.000" CustomColourName="ApproachOther">
+    <Line Width="1.3" Pattern="Dashed">D297O/CF12</Line>
+    <Line Width="1.3" Pattern="Dashed">CF12/FF12</Line>
+    <Line Width="1.3" Pattern="Dashed">FF12/15VOR</Line>
+    <Line Width="1.3" Pattern="Dashed">15VOR/XJX</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="15VOR">15VOR</Point>
+      <Point Name="CF12">CF12</Point>
+      <Point Name="D297O">D297O</Point>
+      <Point Name="FF12">FF12</Point>
+      <Point Name="XJX">XJX</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 30 ILS" Priority="3" Center="+304153.000+1203947.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">D122R/CF30</Line>
+    <Line Width="1.3">CF30/FF30</Line>
+    <Line Width="0.8" Pattern="Dashed">D297E/XJX</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="CF30">CF30</Point>
+      <Point Name="D122R">D122R</Point>
+      <Point Name="D297E">D297E</Point>
+      <Point Name="FF30">FF30</Point>
+      <Point Name="XJX">XJX</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 30 VOR DME" Priority="3" Center="+304153.000+1203947.000" CustomColourName="ApproachOther">
+    <Line Width="1.3" Pattern="Dashed">D122R/CF30</Line>
+    <Line Width="1.3" Pattern="Dashed">CF30/FF30</Line>
+    <Line Width="0.8" Pattern="Dashed">MD30/XJX</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="CF30">CF30</Point>
+      <Point Name="D122R">D122R</Point>
+      <Point Name="FF30">FF30</Point>
+      <Point Name="MD30">MD30</Point>
+      <Point Name="XJX">XJX</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · AKDM1D 30" Priority="4" Center="+304153.000+1203947.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">D297E/D297P</Line>
+    <Line Width="0.8" Pattern="Dashed">D297P/JX109</Line>
+    <Line Width="0.8" Pattern="Dashed">JX109/AKDIM</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="AKDIM">AKDIM</Point>
+      <Point Name="D297E">D297E</Point>
+      <Point Name="D297P">D297P</Point>
+      <Point Name="JX109">JX109</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · AKDM3B 12" Priority="4" Center="+304153.000+1203947.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">D117I/D121R</Line>
+    <Line Width="0.8" Pattern="Dashed">D121R/NXD</Line>
+    <Line Width="0.8" Pattern="Dashed">NXD/JX109</Line>
+    <Line Width="0.8" Pattern="Dashed">JX109/AKDIM</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="AKDIM">AKDIM</Point>
+      <Point Name="D117I">D117I</Point>
+      <Point Name="D121R">D121R</Point>
+      <Point Name="JX109">JX109</Point>
+      <Point Name="NXD">NXD</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · DADA1D 30" Priority="4" Center="+304153.000+1203947.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">D297E/XJX</Line>
+    <Line Width="0.8" Pattern="Dashed">XJX/DADAT</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D297E">D297E</Point>
+      <Point Name="DADAT">DADAT</Point>
+      <Point Name="XJX">XJX</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · DADA3B 12" Priority="4" Center="+304153.000+1203947.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">D117I/D117N</Line>
+    <Line Width="0.8" Pattern="Dashed">D117N/D122R</Line>
+    <Line Width="0.8" Pattern="Dashed">D122R/DADAT</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D117I">D117I</Point>
+      <Point Name="D117N">D117N</Point>
+      <Point Name="D122R">D122R</Point>
+      <Point Name="DADAT">DADAT</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · NIVK1D 30" Priority="4" Center="+304153.000+1203947.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">D297E/D297P</Line>
+    <Line Width="0.8" Pattern="Dashed">D297P/JX107</Line>
+    <Line Width="0.8" Pattern="Dashed">JX107/NIVIK</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D297E">D297E</Point>
+      <Point Name="D297P">D297P</Point>
+      <Point Name="JX107">JX107</Point>
+      <Point Name="NIVIK">NIVIK</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · NIVK3B 12" Priority="4" Center="+304153.000+1203947.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">D117I/D121R</Line>
+    <Line Width="0.8" Pattern="Dashed">D121R/NXD</Line>
+    <Line Width="0.8" Pattern="Dashed">NXD/NIVIK</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D117I">D117I</Point>
+      <Point Name="D121R">D121R</Point>
+      <Point Name="NIVIK">NIVIK</Point>
+      <Point Name="NXD">NXD</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · P526B3 12" Priority="4" Center="+304153.000+1203947.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">D117I/D121R</Line>
+    <Line Width="0.8" Pattern="Dashed">D121R/D037I</Line>
+    <Line Width="0.8" Pattern="Dashed">D037I/P526</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D037I">D037I</Point>
+      <Point Name="D117I">D117I</Point>
+      <Point Name="D121R">D121R</Point>
+      <Point Name="P526">P526</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · P526D1 30" Priority="4" Center="+304153.000+1203947.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">D037I/P526</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D037I">D037I</Point>
+      <Point Name="P526">P526</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · DADA2A 30" Priority="4" Center="+304153.000+1203947.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">DADAT/D122R</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D122R">D122R</Point>
+      <Point Name="DADAT">DADAT</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · DADA4C 12" Priority="4" Center="+304153.000+1203947.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">DADAT/XJX</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DADAT">DADAT</Point>
+      <Point Name="XJX">XJX</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · IGRA2A 30" Priority="4" Center="+304153.000+1203947.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">IGRAT/NIVIK</Line>
+    <Line Width="0.8">NIVIK/JX107</Line>
+    <Line Width="0.8">JX107/D297O</Line>
+    <Line Width="0.8">D297O/XJX</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D297O">D297O</Point>
+      <Point Name="IGRAT">IGRAT</Point>
+      <Point Name="JX107">JX107</Point>
+      <Point Name="NIVIK">NIVIK</Point>
+      <Point Name="XJX">XJX</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · IGRA4C 12" Priority="4" Center="+304153.000+1203947.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">IGRAT/NIVIK</Line>
+    <Line Width="0.8">NIVIK/JX107</Line>
+    <Line Width="0.8">JX107/D297O</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D297O">D297O</Point>
+      <Point Name="IGRAT">IGRAT</Point>
+      <Point Name="JX107">JX107</Point>
+      <Point Name="NIVIK">NIVIK</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · KAKS2A 30" Priority="4" Center="+304153.000+1203947.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">KAKIS/JX108</Line>
+    <Line Width="0.8">JX108/D297O</Line>
+    <Line Width="0.8">D297O/XJX</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D297O">D297O</Point>
+      <Point Name="JX108">JX108</Point>
+      <Point Name="KAKIS">KAKIS</Point>
+      <Point Name="XJX">XJX</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · KAKS4C 12" Priority="4" Center="+304153.000+1203947.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">KAKIS/JX108</Line>
+    <Line Width="0.8">JX108/D297O</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D297O">D297O</Point>
+      <Point Name="JX108">JX108</Point>
+      <Point Name="KAKIS">KAKIS</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR CONV · P526A2 30" Priority="4" Center="+304153.000+1203947.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">P526/XJX</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="P526">P526</Point>
+      <Point Name="XJX">XJX</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR CONV · P526C4 12" Priority="4" Center="+304153.000+1203947.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">P526/XJX</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="P526">P526</Point>
+      <Point Name="XJX">XJX</Point>
+    </Label>
+  </Map>
+</Maps>

@@ -1,0 +1,30 @@
+<Project>
+  <!--
+    扇区插件（CAN 客户端 ICanPlugin）共用设置。
+    编译引用客户端的 RadarClient.dll / vatSys.dll：默认取同级仓库 can-controller-client 的 Debug 输出，
+    可用 -p:CanClientDir=<客户端输出目录\> 指定（tools/build-plugins.ps1 会传入）。
+    Windows 上编译 net10.0-windows（与 Windows 版客户端相同），其他系统编译 net10.0。
+  -->
+  <PropertyGroup>
+    <TargetFramework Condition="'$(OS)' == 'Windows_NT'">net10.0-windows</TargetFramework>
+    <TargetFramework Condition="'$(OS)' != 'Windows_NT'">net10.0</TargetFramework>
+    <OutputType>Library</OutputType>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Version>0.1.0</Version>
+    <EnableDynamicLoading>true</EnableDynamicLoading>
+    <GenerateDependencyFile>false</GenerateDependencyFile>
+    <GenerateRuntimeConfigurationFiles>false</GenerateRuntimeConfigurationFiles>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <CanClientDir Condition="'$(CanClientDir)' == ''">$(MSBuildThisFileDirectory)../../can-controller-client/src/RadarClient/bin/Debug/$(TargetFramework)/</CanClientDir>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- 只用于编译：运行时由客户端提供同一套 Avalonia、RadarClient 和 vatSys 程序集 -->
+    <PackageReference Include="Avalonia" Version="12.1.0" ExcludeAssets="runtime" PrivateAssets="all" />
+    <Reference Include="RadarClient" HintPath="$(CanClientDir)RadarClient.dll" Private="false" />
+    <Reference Include="vatSys" HintPath="$(CanClientDir)vatSys.dll" Private="false" />
+    <None Include="plugin.json;README.md" CopyToOutputDirectory="PreserveNewest" Condition="Exists('README.md')" />
+    <None Include="plugin.json" CopyToOutputDirectory="PreserveNewest" Condition="!Exists('README.md')" />
+  </ItemGroup>
+</Project>

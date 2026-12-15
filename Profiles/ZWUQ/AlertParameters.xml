@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AlertParameters>
+  <ConflictAlerts>
+    <STCA Name="Approach" LateralNM="3.02" SecondsLookahead="60" AlertPriority="1">
+      <Vertical LowerLevel="1" UpperLevel="29099" Height="900" HeightWithRVSM="900" />
+      <Vertical LowerLevel="29100" UpperLevel="41100" Height="1800" HeightWithRVSM="900" />
+      <Vertical LowerLevel="41101" UpperLevel="99999" Height="1800" HeightWithRVSM="1800" />
+      <Volumes>ZWWW APP</Volumes>
+    </STCA>
+    <STCA Name="Area" LateralNM="5.02" SecondsLookahead="90" AlertPriority="1">
+      <Vertical LowerLevel="1" UpperLevel="29099" Height="900" HeightWithRVSM="900" />
+      <Vertical LowerLevel="29100" UpperLevel="41100" Height="1800" HeightWithRVSM="900" />
+      <Vertical LowerLevel="41101" UpperLevel="99999" Height="1800" HeightWithRVSM="1800" />
+      <Volumes>ZWWW_E_CTR,ZWWW_S1_CTR,ZWWW_S_CTR,ZWWW_W1_CTR,ZWWW_W_CTR</Volumes>
+    </STCA>
+    <MTCA Name="Area" LateralNM="5.02" SecondsLookahead="300" AlertPriority="3">
+      <Vertical LowerLevel="1" UpperLevel="29099" Height="900" HeightWithRVSM="900" />
+      <Vertical LowerLevel="29100" UpperLevel="41100" Height="1800" HeightWithRVSM="900" />
+      <Vertical LowerLevel="41101" UpperLevel="99999" Height="1800" HeightWithRVSM="1800" />
+      <Volumes>ZWWW_E_CTR,ZWWW_S1_CTR,ZWWW_S_CTR,ZWWW_W1_CTR,ZWWW_W_CTR</Volumes>
+    </MTCA>
+  </ConflictAlerts>
+  <EMG SSRCode="7700" AlertPriority="2" />
+  <RAD SSRCode="7600" AlertPriority="2" />
+  <MSAW Height="1000" SecondsLookahead="30" AlertPriority="1" />
+  <RAM CorridorWidth="9999" WaypointNodeRadius="9999" AirportRadius="9999" AlertPriority="4" />
+  <DAIW SecondsLookahead="90" LateralNM="1" AlertPriority="1" />
+</AlertParameters>

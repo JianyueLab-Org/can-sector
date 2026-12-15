@@ -1,0 +1,1334 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Maps>
+  <Map Type="System2" Name="IAP · 10 ILS Y" Priority="3" Center="+385756.000+1213220.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">FC/D265N</Line>
+    <Line Width="1.3">D265N/CI10</Line>
+    <Line Width="1.3">CI10/FI10</Line>
+    <Line Width="1.3">DBL/FC</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="CI10">CI10</Point>
+      <Point Name="D265N">D265N</Point>
+      <Point Name="DBL">DBL</Point>
+      <Point Name="FC">FC</Point>
+      <Point Name="FI10">FI10</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 10 ILS Z" Priority="3" Center="+385756.000+1213220.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">TL106/TL102</Line>
+    <Line Width="1.3">TL107/TL105</Line>
+    <Line Width="1.3">TL105/TL103</Line>
+    <Line Width="1.3">TL103/TL102</Line>
+    <Line Width="1.3">TL102/FI10</Line>
+    <Line Width="0.8" Pattern="Dashed">TL114/TL115</Line>
+    <Line Width="0.8" Pattern="Dashed">TL115/TL116</Line>
+    <Line Width="0.8" Pattern="Dashed">TL116/TL203</Line>
+    <Line Width="0.8" Pattern="Dashed">TL203/TL111</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="FI10">FI10</Point>
+      <Point Name="TL102">TL102</Point>
+      <Point Name="TL103">TL103</Point>
+      <Point Name="TL105">TL105</Point>
+      <Point Name="TL106">TL106</Point>
+      <Point Name="TL107">TL107</Point>
+      <Point Name="TL111">TL111</Point>
+      <Point Name="TL114">TL114</Point>
+      <Point Name="TL115">TL115</Point>
+      <Point Name="TL116">TL116</Point>
+      <Point Name="TL203">TL203</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 10 RNP Y" Priority="3" Center="+385756.000+1213220.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">TL106/TL102</Line>
+    <Line Width="1.3">TL107/TL105</Line>
+    <Line Width="1.3">TL105/TL103</Line>
+    <Line Width="1.3">TL103/TL102</Line>
+    <Line Width="1.3">TL102/TL503</Line>
+    <Line Width="1.3">TL503/TL501</Line>
+    <Line Width="1.3">TL501/TL500</Line>
+    <Line Width="0.8" Pattern="Dashed">TL500/TL114</Line>
+    <Line Width="0.8" Pattern="Dashed">TL114/TL115</Line>
+    <Line Width="0.8" Pattern="Dashed">TL115/TL116</Line>
+    <Line Width="0.8" Pattern="Dashed">TL116/TL203</Line>
+    <Line Width="0.8" Pattern="Dashed">TL203/TL111</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="TL102">TL102</Point>
+      <Point Name="TL103">TL103</Point>
+      <Point Name="TL105">TL105</Point>
+      <Point Name="TL106">TL106</Point>
+      <Point Name="TL107">TL107</Point>
+      <Point Name="TL111">TL111</Point>
+      <Point Name="TL114">TL114</Point>
+      <Point Name="TL115">TL115</Point>
+      <Point Name="TL116">TL116</Point>
+      <Point Name="TL203">TL203</Point>
+      <Point Name="TL500">TL500</Point>
+      <Point Name="TL501">TL501</Point>
+      <Point Name="TL503">TL503</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 10 RNP Z" Priority="3" Center="+385756.000+1213220.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">TL106/TL102</Line>
+    <Line Width="1.3">TL107/TL105</Line>
+    <Line Width="1.3">TL105/TL103</Line>
+    <Line Width="1.3">TL103/TL102</Line>
+    <Line Width="1.3">TL102/TL502</Line>
+    <Line Width="1.3">TL502/TL501</Line>
+    <Line Width="1.3">TL501/TL500</Line>
+    <Line Width="0.8" Pattern="Dashed">TL500/TL114</Line>
+    <Line Width="0.8" Pattern="Dashed">TL114/TL115</Line>
+    <Line Width="0.8" Pattern="Dashed">TL115/TL116</Line>
+    <Line Width="0.8" Pattern="Dashed">TL116/TL203</Line>
+    <Line Width="0.8" Pattern="Dashed">TL203/TL111</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="TL102">TL102</Point>
+      <Point Name="TL103">TL103</Point>
+      <Point Name="TL105">TL105</Point>
+      <Point Name="TL106">TL106</Point>
+      <Point Name="TL107">TL107</Point>
+      <Point Name="TL111">TL111</Point>
+      <Point Name="TL114">TL114</Point>
+      <Point Name="TL115">TL115</Point>
+      <Point Name="TL116">TL116</Point>
+      <Point Name="TL203">TL203</Point>
+      <Point Name="TL500">TL500</Point>
+      <Point Name="TL501">TL501</Point>
+      <Point Name="TL502">TL502</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 28 ILS Y" Priority="3" Center="+385756.000+1213220.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">D113J/CI28</Line>
+    <Line Width="1.3">X/CI28</Line>
+    <Line Width="1.3">CI28/FI28</Line>
+    <Line Width="1.3">DBL/FC</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="CI28">CI28</Point>
+      <Point Name="D113J">D113J</Point>
+      <Point Name="DBL">DBL</Point>
+      <Point Name="FC">FC</Point>
+      <Point Name="FI28">FI28</Point>
+      <Point Name="X">X</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 28 ILS Z" Priority="3" Center="+385756.000+1213220.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">TL304/TL303</Line>
+    <Line Width="1.3">TL303/TL302</Line>
+    <Line Width="1.3">TL307/TL303</Line>
+    <Line Width="1.3">TL309/TL307</Line>
+    <Line Width="1.3">TL307/TL305</Line>
+    <Line Width="1.3">TL305/TL304</Line>
+    <Line Width="1.3">TL302/FI28</Line>
+    <Line Width="0.8" Pattern="Dashed">TL401/TL313</Line>
+    <Line Width="0.8" Pattern="Dashed">TL313/TL314</Line>
+    <Line Width="0.8" Pattern="Dashed">TL314/TL112</Line>
+    <Line Width="0.8" Pattern="Dashed">TL112/TL311</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="FI28">FI28</Point>
+      <Point Name="TL112">TL112</Point>
+      <Point Name="TL302">TL302</Point>
+      <Point Name="TL303">TL303</Point>
+      <Point Name="TL304">TL304</Point>
+      <Point Name="TL305">TL305</Point>
+      <Point Name="TL307">TL307</Point>
+      <Point Name="TL309">TL309</Point>
+      <Point Name="TL311">TL311</Point>
+      <Point Name="TL313">TL313</Point>
+      <Point Name="TL314">TL314</Point>
+      <Point Name="TL401">TL401</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 28 VOR DME" Priority="3" Center="+385756.000+1213220.000" CustomColourName="ApproachOther">
+    <Line Width="1.3" Pattern="Dashed">D113J/CD28</Line>
+    <Line Width="1.3" Pattern="Dashed">X/CD28</Line>
+    <Line Width="1.3" Pattern="Dashed">CD28/FD28</Line>
+    <Line Width="1.3" Pattern="Dashed">FD28/DBL</Line>
+    <Line Width="0.8" Pattern="Dashed">DBL/FC</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="CD28">CD28</Point>
+      <Point Name="D113J">D113J</Point>
+      <Point Name="DBL">DBL</Point>
+      <Point Name="FC">FC</Point>
+      <Point Name="FD28">FD28</Point>
+      <Point Name="X">X</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · CHI01D 10" Priority="4" Center="+385756.000+1213220.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">VENOS/CHI</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="CHI">CHI</Point>
+      <Point Name="VENOS">VENOS</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · CHI08D 10" Priority="4" Center="+385756.000+1213220.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">TL201/VENOS</Line>
+    <Line Width="0.8" Pattern="Dashed">VENOS/CHI</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="CHI">CHI</Point>
+      <Point Name="TL201">TL201</Point>
+      <Point Name="VENOS">VENOS</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · CHI09D 10" Priority="4" Center="+385756.000+1213220.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">TL201/TL202</Line>
+    <Line Width="0.8" Pattern="Dashed">TL202/TL203</Line>
+    <Line Width="0.8" Pattern="Dashed">TL203/TL205</Line>
+    <Line Width="0.8" Pattern="Dashed">TL205/TL201</Line>
+    <Line Width="0.8" Pattern="Dashed">TL201/VENOS</Line>
+    <Line Width="0.8" Pattern="Dashed">VENOS/CHI</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="CHI">CHI</Point>
+      <Point Name="TL201">TL201</Point>
+      <Point Name="TL202">TL202</Point>
+      <Point Name="TL203">TL203</Point>
+      <Point Name="TL205">TL205</Point>
+      <Point Name="VENOS">VENOS</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · CHI11D 28" Priority="4" Center="+385756.000+1213220.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">DBL/VENOS</Line>
+    <Line Width="0.8" Pattern="Dashed">VENOS/CHI</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="CHI">CHI</Point>
+      <Point Name="DBL">DBL</Point>
+      <Point Name="VENOS">VENOS</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · CHI19D 28" Priority="4" Center="+385756.000+1213220.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">TL401/TL404</Line>
+    <Line Width="0.8" Pattern="Dashed">TL404/TL406</Line>
+    <Line Width="0.8" Pattern="Dashed">TL406/TL301</Line>
+    <Line Width="0.8" Pattern="Dashed">TL301/VENOS</Line>
+    <Line Width="0.8" Pattern="Dashed">VENOS/CHI</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="CHI">CHI</Point>
+      <Point Name="TL301">TL301</Point>
+      <Point Name="TL401">TL401</Point>
+      <Point Name="TL404">TL404</Point>
+      <Point Name="TL406">TL406</Point>
+      <Point Name="VENOS">VENOS</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · KAR01D 10" Priority="4" Center="+385756.000+1213220.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">DBL/EKULI</Line>
+    <Line Width="0.8" Pattern="Dashed">EKULI/KARPI</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DBL">DBL</Point>
+      <Point Name="EKULI">EKULI</Point>
+      <Point Name="KARPI">KARPI</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · KAR09D 10" Priority="4" Center="+385756.000+1213220.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">TL201/TL202</Line>
+    <Line Width="0.8" Pattern="Dashed">TL202/TL203</Line>
+    <Line Width="0.8" Pattern="Dashed">TL203/TL206</Line>
+    <Line Width="0.8" Pattern="Dashed">TL206/EKULI</Line>
+    <Line Width="0.8" Pattern="Dashed">EKULI/KARPI</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="EKULI">EKULI</Point>
+      <Point Name="KARPI">KARPI</Point>
+      <Point Name="TL201">TL201</Point>
+      <Point Name="TL202">TL202</Point>
+      <Point Name="TL203">TL203</Point>
+      <Point Name="TL206">TL206</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · KAR11D 28" Priority="4" Center="+385756.000+1213220.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">DBL/N</Line>
+    <Line Width="0.8" Pattern="Dashed">N/EKULI</Line>
+    <Line Width="0.8" Pattern="Dashed">EKULI/KARPI</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DBL">DBL</Point>
+      <Point Name="EKULI">EKULI</Point>
+      <Point Name="KARPI">KARPI</Point>
+      <Point Name="N">N</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · KAR12D 28" Priority="4" Center="+385756.000+1213220.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">N/EKULI</Line>
+    <Line Width="0.8" Pattern="Dashed">EKULI/KARPI</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="EKULI">EKULI</Point>
+      <Point Name="KARPI">KARPI</Point>
+      <Point Name="N">N</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · KAR19D 28" Priority="4" Center="+385756.000+1213220.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">TL401/TL404</Line>
+    <Line Width="0.8" Pattern="Dashed">TL404/TL406</Line>
+    <Line Width="0.8" Pattern="Dashed">TL406/TL112</Line>
+    <Line Width="0.8" Pattern="Dashed">TL112/TL408</Line>
+    <Line Width="0.8" Pattern="Dashed">TL408/TL411</Line>
+    <Line Width="0.8" Pattern="Dashed">TL411/EKULI</Line>
+    <Line Width="0.8" Pattern="Dashed">EKULI/KARPI</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="EKULI">EKULI</Point>
+      <Point Name="KARPI">KARPI</Point>
+      <Point Name="TL112">TL112</Point>
+      <Point Name="TL401">TL401</Point>
+      <Point Name="TL404">TL404</Point>
+      <Point Name="TL406">TL406</Point>
+      <Point Name="TL408">TL408</Point>
+      <Point Name="TL411">TL411</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · ORA01D 10" Priority="4" Center="+385756.000+1213220.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">DBL/EKULI</Line>
+    <Line Width="0.8" Pattern="Dashed">EKULI/BUBLO</Line>
+    <Line Width="0.8" Pattern="Dashed">BUBLO/ORAVA</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="BUBLO">BUBLO</Point>
+      <Point Name="DBL">DBL</Point>
+      <Point Name="EKULI">EKULI</Point>
+      <Point Name="ORAVA">ORAVA</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · ORA09D 10" Priority="4" Center="+385756.000+1213220.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">TL201/TL202</Line>
+    <Line Width="0.8" Pattern="Dashed">TL202/TL203</Line>
+    <Line Width="0.8" Pattern="Dashed">TL203/TL206</Line>
+    <Line Width="0.8" Pattern="Dashed">TL206/EKULI</Line>
+    <Line Width="0.8" Pattern="Dashed">EKULI/BUBLO</Line>
+    <Line Width="0.8" Pattern="Dashed">BUBLO/ORAVA</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="BUBLO">BUBLO</Point>
+      <Point Name="EKULI">EKULI</Point>
+      <Point Name="ORAVA">ORAVA</Point>
+      <Point Name="TL201">TL201</Point>
+      <Point Name="TL202">TL202</Point>
+      <Point Name="TL203">TL203</Point>
+      <Point Name="TL206">TL206</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · ORA11D 28" Priority="4" Center="+385756.000+1213220.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">DBL/N</Line>
+    <Line Width="0.8" Pattern="Dashed">N/EKULI</Line>
+    <Line Width="0.8" Pattern="Dashed">EKULI/BUBLO</Line>
+    <Line Width="0.8" Pattern="Dashed">BUBLO/ORAVA</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="BUBLO">BUBLO</Point>
+      <Point Name="DBL">DBL</Point>
+      <Point Name="EKULI">EKULI</Point>
+      <Point Name="N">N</Point>
+      <Point Name="ORAVA">ORAVA</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · ORA12D 28" Priority="4" Center="+385756.000+1213220.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">N/EKULI</Line>
+    <Line Width="0.8" Pattern="Dashed">EKULI/BUBLO</Line>
+    <Line Width="0.8" Pattern="Dashed">BUBLO/ORAVA</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="BUBLO">BUBLO</Point>
+      <Point Name="EKULI">EKULI</Point>
+      <Point Name="N">N</Point>
+      <Point Name="ORAVA">ORAVA</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · ORA19D 28" Priority="4" Center="+385756.000+1213220.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">TL401/TL404</Line>
+    <Line Width="0.8" Pattern="Dashed">TL404/TL406</Line>
+    <Line Width="0.8" Pattern="Dashed">TL406/TL112</Line>
+    <Line Width="0.8" Pattern="Dashed">TL112/TL408</Line>
+    <Line Width="0.8" Pattern="Dashed">TL408/TL411</Line>
+    <Line Width="0.8" Pattern="Dashed">TL411/EKULI</Line>
+    <Line Width="0.8" Pattern="Dashed">EKULI/BUBLO</Line>
+    <Line Width="0.8" Pattern="Dashed">BUBLO/ORAVA</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="BUBLO">BUBLO</Point>
+      <Point Name="EKULI">EKULI</Point>
+      <Point Name="ORAVA">ORAVA</Point>
+      <Point Name="TL112">TL112</Point>
+      <Point Name="TL401">TL401</Point>
+      <Point Name="TL404">TL404</Point>
+      <Point Name="TL406">TL406</Point>
+      <Point Name="TL408">TL408</Point>
+      <Point Name="TL411">TL411</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · SAN01D 10" Priority="4" Center="+385756.000+1213220.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">D013D/DBL</Line>
+    <Line Width="0.8" Pattern="Dashed">DBL/POVAG</Line>
+    <Line Width="0.8" Pattern="Dashed">POVAG/SANKO</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D013D">D013D</Point>
+      <Point Name="DBL">DBL</Point>
+      <Point Name="POVAG">POVAG</Point>
+      <Point Name="SANKO">SANKO</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · SAN09D 10" Priority="4" Center="+385756.000+1213220.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">TL201/TL202</Line>
+    <Line Width="0.8" Pattern="Dashed">TL202/TL203</Line>
+    <Line Width="0.8" Pattern="Dashed">TL203/TL205</Line>
+    <Line Width="0.8" Pattern="Dashed">TL205/TL208</Line>
+    <Line Width="0.8" Pattern="Dashed">TL208/POVAG</Line>
+    <Line Width="0.8" Pattern="Dashed">POVAG/SANKO</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="POVAG">POVAG</Point>
+      <Point Name="SANKO">SANKO</Point>
+      <Point Name="TL201">TL201</Point>
+      <Point Name="TL202">TL202</Point>
+      <Point Name="TL203">TL203</Point>
+      <Point Name="TL205">TL205</Point>
+      <Point Name="TL208">TL208</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · SAN11D 28" Priority="4" Center="+385756.000+1213220.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">DBL/POVAG</Line>
+    <Line Width="0.8" Pattern="Dashed">POVAG/SANKO</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DBL">DBL</Point>
+      <Point Name="POVAG">POVAG</Point>
+      <Point Name="SANKO">SANKO</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · SAN19D 28" Priority="4" Center="+385756.000+1213220.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">TL401/TL404</Line>
+    <Line Width="0.8" Pattern="Dashed">TL404/TL406</Line>
+    <Line Width="0.8" Pattern="Dashed">TL406/TL112</Line>
+    <Line Width="0.8" Pattern="Dashed">TL112/POVAG</Line>
+    <Line Width="0.8" Pattern="Dashed">POVAG/SANKO</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="POVAG">POVAG</Point>
+      <Point Name="SANKO">SANKO</Point>
+      <Point Name="TL112">TL112</Point>
+      <Point Name="TL401">TL401</Point>
+      <Point Name="TL404">TL404</Point>
+      <Point Name="TL406">TL406</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · CHI01A 10" Priority="4" Center="+385756.000+1213220.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">CHI/VENOS</Line>
+    <Line Width="0.8">VENOS/H</Line>
+    <Line Width="0.8">H/OGIPO</Line>
+    <Line Width="0.8">OGIPO/DBL</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="CHI">CHI</Point>
+      <Point Name="DBL">DBL</Point>
+      <Point Name="H">H</Point>
+      <Point Name="OGIPO">OGIPO</Point>
+      <Point Name="VENOS">VENOS</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · CHI02A 10" Priority="4" Center="+385756.000+1213220.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">CHI/VENOS</Line>
+    <Line Width="0.8">VENOS/H</Line>
+    <Line Width="0.8">H/OGIPO</Line>
+    <Line Width="0.8">OGIPO/FC</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="CHI">CHI</Point>
+      <Point Name="FC">FC</Point>
+      <Point Name="H">H</Point>
+      <Point Name="OGIPO">OGIPO</Point>
+      <Point Name="VENOS">VENOS</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · CHI05A 10" Priority="4" Center="+385756.000+1213220.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">CHI/VENOS</Line>
+    <Line Width="0.8">VENOS/TL113</Line>
+    <Line Width="0.8">TL113/TL802</Line>
+    <Line Width="0.8">TL802/TL605</Line>
+    <Line Width="0.8">TL605/TL604</Line>
+    <Line Width="0.8">TL604/TL603</Line>
+    <Line Width="0.8">TL603/TL602</Line>
+    <Line Width="0.8">TL602/TL601</Line>
+    <Line Width="0.8">TL601/TL111</Line>
+    <Line Width="0.8">TL111/TL107</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="CHI">CHI</Point>
+      <Point Name="TL107">TL107</Point>
+      <Point Name="TL111">TL111</Point>
+      <Point Name="TL113">TL113</Point>
+      <Point Name="TL601">TL601</Point>
+      <Point Name="TL602">TL602</Point>
+      <Point Name="TL603">TL603</Point>
+      <Point Name="TL604">TL604</Point>
+      <Point Name="TL605">TL605</Point>
+      <Point Name="TL802">TL802</Point>
+      <Point Name="VENOS">VENOS</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · CHI06A 10" Priority="4" Center="+385756.000+1213220.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">CHI/VENOS</Line>
+    <Line Width="0.8">VENOS/TL113</Line>
+    <Line Width="0.8">TL113/TL802</Line>
+    <Line Width="0.8">TL802/TL605</Line>
+    <Line Width="0.8">TL605/TL604</Line>
+    <Line Width="0.8">TL604/TL603</Line>
+    <Line Width="0.8">TL603/TL602</Line>
+    <Line Width="0.8">TL602/TL601</Line>
+    <Line Width="0.8">TL601/TL111</Line>
+    <Line Width="0.8">TL111/TL110</Line>
+    <Line Width="0.8">TL110/TL106</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="CHI">CHI</Point>
+      <Point Name="TL106">TL106</Point>
+      <Point Name="TL110">TL110</Point>
+      <Point Name="TL111">TL111</Point>
+      <Point Name="TL113">TL113</Point>
+      <Point Name="TL601">TL601</Point>
+      <Point Name="TL602">TL602</Point>
+      <Point Name="TL603">TL603</Point>
+      <Point Name="TL604">TL604</Point>
+      <Point Name="TL605">TL605</Point>
+      <Point Name="TL802">TL802</Point>
+      <Point Name="VENOS">VENOS</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · CHI07A 10" Priority="4" Center="+385756.000+1213220.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">CHI/VENOS</Line>
+    <Line Width="0.8">VENOS/TL113</Line>
+    <Line Width="0.8">TL113/TL802</Line>
+    <Line Width="0.8">TL802/TL111</Line>
+    <Line Width="0.8">TL111/TL107</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="CHI">CHI</Point>
+      <Point Name="TL107">TL107</Point>
+      <Point Name="TL111">TL111</Point>
+      <Point Name="TL113">TL113</Point>
+      <Point Name="TL802">TL802</Point>
+      <Point Name="VENOS">VENOS</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · CHI08A 10" Priority="4" Center="+385756.000+1213220.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">CHI/VENOS</Line>
+    <Line Width="0.8">VENOS/TL113</Line>
+    <Line Width="0.8">TL113/TL802</Line>
+    <Line Width="0.8">TL802/TL111</Line>
+    <Line Width="0.8">TL111/TL110</Line>
+    <Line Width="0.8">TL110/TL106</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="CHI">CHI</Point>
+      <Point Name="TL106">TL106</Point>
+      <Point Name="TL110">TL110</Point>
+      <Point Name="TL111">TL111</Point>
+      <Point Name="TL113">TL113</Point>
+      <Point Name="TL802">TL802</Point>
+      <Point Name="VENOS">VENOS</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · CHI11A 28" Priority="4" Center="+385756.000+1213220.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">CHI/VENOS</Line>
+    <Line Width="0.8">VENOS/X</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="CHI">CHI</Point>
+      <Point Name="VENOS">VENOS</Point>
+      <Point Name="X">X</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · CHI17A 28" Priority="4" Center="+385756.000+1213220.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">CHI/VENOS</Line>
+    <Line Width="0.8">VENOS/TL706</Line>
+    <Line Width="0.8">TL706/TL705</Line>
+    <Line Width="0.8">TL705/TL704</Line>
+    <Line Width="0.8">TL704/TL703</Line>
+    <Line Width="0.8">TL703/TL702</Line>
+    <Line Width="0.8">TL702/TL701</Line>
+    <Line Width="0.8">TL701/TL717</Line>
+    <Line Width="0.8">TL717/TL718</Line>
+    <Line Width="0.8">TL718/TL307</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="CHI">CHI</Point>
+      <Point Name="TL307">TL307</Point>
+      <Point Name="TL701">TL701</Point>
+      <Point Name="TL702">TL702</Point>
+      <Point Name="TL703">TL703</Point>
+      <Point Name="TL704">TL704</Point>
+      <Point Name="TL705">TL705</Point>
+      <Point Name="TL706">TL706</Point>
+      <Point Name="TL717">TL717</Point>
+      <Point Name="TL718">TL718</Point>
+      <Point Name="VENOS">VENOS</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · CHI19A 28" Priority="4" Center="+385756.000+1213220.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">CHI/VENOS</Line>
+    <Line Width="0.8">VENOS/TL304</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="CHI">CHI</Point>
+      <Point Name="TL304">TL304</Point>
+      <Point Name="VENOS">VENOS</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · INT01A 10" Priority="4" Center="+385756.000+1213220.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">INTIV/TANIB</Line>
+    <Line Width="0.8">TANIB/PATRI</Line>
+    <Line Width="0.8">PATRI/FC</Line>
+    <Line Width="0.8">FC/DBL</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DBL">DBL</Point>
+      <Point Name="FC">FC</Point>
+      <Point Name="INTIV">INTIV</Point>
+      <Point Name="PATRI">PATRI</Point>
+      <Point Name="TANIB">TANIB</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · INT02A 10" Priority="4" Center="+385756.000+1213220.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">INTIV/TANIB</Line>
+    <Line Width="0.8">TANIB/PATRI</Line>
+    <Line Width="0.8">PATRI/FC</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="FC">FC</Point>
+      <Point Name="INTIV">INTIV</Point>
+      <Point Name="PATRI">PATRI</Point>
+      <Point Name="TANIB">TANIB</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · INT04A 10" Priority="4" Center="+385756.000+1213220.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">INTIV/TL814</Line>
+    <Line Width="0.8">TL814/TL816</Line>
+    <Line Width="0.8">TL816/TL813</Line>
+    <Line Width="0.8">TL813/PATRI</Line>
+    <Line Width="0.8">PATRI/TL111</Line>
+    <Line Width="0.8">TL111/TL107</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="INTIV">INTIV</Point>
+      <Point Name="PATRI">PATRI</Point>
+      <Point Name="TL107">TL107</Point>
+      <Point Name="TL111">TL111</Point>
+      <Point Name="TL813">TL813</Point>
+      <Point Name="TL814">TL814</Point>
+      <Point Name="TL816">TL816</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · INT05A 10" Priority="4" Center="+385756.000+1213220.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">INTIV/TL814</Line>
+    <Line Width="0.8">TL814/TL816</Line>
+    <Line Width="0.8">TL816/TL813</Line>
+    <Line Width="0.8">TL813/TL616</Line>
+    <Line Width="0.8">TL616/TL615</Line>
+    <Line Width="0.8">TL615/TL614</Line>
+    <Line Width="0.8">TL614/TL613</Line>
+    <Line Width="0.8">TL613/TL612</Line>
+    <Line Width="0.8">TL612/TL611</Line>
+    <Line Width="0.8">TL611/TL111</Line>
+    <Line Width="0.8">TL111/TL107</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="INTIV">INTIV</Point>
+      <Point Name="TL107">TL107</Point>
+      <Point Name="TL111">TL111</Point>
+      <Point Name="TL611">TL611</Point>
+      <Point Name="TL612">TL612</Point>
+      <Point Name="TL613">TL613</Point>
+      <Point Name="TL614">TL614</Point>
+      <Point Name="TL615">TL615</Point>
+      <Point Name="TL616">TL616</Point>
+      <Point Name="TL813">TL813</Point>
+      <Point Name="TL814">TL814</Point>
+      <Point Name="TL816">TL816</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · INT06A 10" Priority="4" Center="+385756.000+1213220.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">INTIV/TL814</Line>
+    <Line Width="0.8">TL814/TL816</Line>
+    <Line Width="0.8">TL816/TL813</Line>
+    <Line Width="0.8">TL813/TL616</Line>
+    <Line Width="0.8">TL616/TL615</Line>
+    <Line Width="0.8">TL615/TL614</Line>
+    <Line Width="0.8">TL614/TL613</Line>
+    <Line Width="0.8">TL613/TL612</Line>
+    <Line Width="0.8">TL612/TL611</Line>
+    <Line Width="0.8">TL611/TL111</Line>
+    <Line Width="0.8">TL111/TL110</Line>
+    <Line Width="0.8">TL110/TL106</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="INTIV">INTIV</Point>
+      <Point Name="TL106">TL106</Point>
+      <Point Name="TL110">TL110</Point>
+      <Point Name="TL111">TL111</Point>
+      <Point Name="TL611">TL611</Point>
+      <Point Name="TL612">TL612</Point>
+      <Point Name="TL613">TL613</Point>
+      <Point Name="TL614">TL614</Point>
+      <Point Name="TL615">TL615</Point>
+      <Point Name="TL616">TL616</Point>
+      <Point Name="TL813">TL813</Point>
+      <Point Name="TL814">TL814</Point>
+      <Point Name="TL816">TL816</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · INT07A 10" Priority="4" Center="+385756.000+1213220.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">INTIV/TL814</Line>
+    <Line Width="0.8">TL814/TL816</Line>
+    <Line Width="0.8">TL816/TL813</Line>
+    <Line Width="0.8">TL813/PATRI</Line>
+    <Line Width="0.8">PATRI/TL111</Line>
+    <Line Width="0.8">TL111/TL107</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="INTIV">INTIV</Point>
+      <Point Name="PATRI">PATRI</Point>
+      <Point Name="TL107">TL107</Point>
+      <Point Name="TL111">TL111</Point>
+      <Point Name="TL813">TL813</Point>
+      <Point Name="TL814">TL814</Point>
+      <Point Name="TL816">TL816</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · INT08A 10" Priority="4" Center="+385756.000+1213220.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">INTIV/TL814</Line>
+    <Line Width="0.8">TL814/TL816</Line>
+    <Line Width="0.8">TL816/TL813</Line>
+    <Line Width="0.8">TL813/PATRI</Line>
+    <Line Width="0.8">PATRI/TL111</Line>
+    <Line Width="0.8">TL111/TL110</Line>
+    <Line Width="0.8">TL110/TL106</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="INTIV">INTIV</Point>
+      <Point Name="PATRI">PATRI</Point>
+      <Point Name="TL106">TL106</Point>
+      <Point Name="TL110">TL110</Point>
+      <Point Name="TL111">TL111</Point>
+      <Point Name="TL813">TL813</Point>
+      <Point Name="TL814">TL814</Point>
+      <Point Name="TL816">TL816</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · INT11A 28" Priority="4" Center="+385756.000+1213220.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">INTIV/TANIB</Line>
+    <Line Width="0.8">TANIB/PATRI</Line>
+    <Line Width="0.8">PATRI/FC</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="FC">FC</Point>
+      <Point Name="INTIV">INTIV</Point>
+      <Point Name="PATRI">PATRI</Point>
+      <Point Name="TANIB">TANIB</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · INT16A 28" Priority="4" Center="+385756.000+1213220.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">INTIV/TL814</Line>
+    <Line Width="0.8">TL814/TL815</Line>
+    <Line Width="0.8">TL815/TL812</Line>
+    <Line Width="0.8">TL812/PATRI</Line>
+    <Line Width="0.8">PATRI/TL312</Line>
+    <Line Width="0.8">TL312/TL309</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="INTIV">INTIV</Point>
+      <Point Name="PATRI">PATRI</Point>
+      <Point Name="TL309">TL309</Point>
+      <Point Name="TL312">TL312</Point>
+      <Point Name="TL812">TL812</Point>
+      <Point Name="TL814">TL814</Point>
+      <Point Name="TL815">TL815</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · INT17A 28" Priority="4" Center="+385756.000+1213220.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">INTIV/TL814</Line>
+    <Line Width="0.8">TL814/TL815</Line>
+    <Line Width="0.8">TL815/TL812</Line>
+    <Line Width="0.8">TL812/TL716</Line>
+    <Line Width="0.8">TL716/TL715</Line>
+    <Line Width="0.8">TL715/TL714</Line>
+    <Line Width="0.8">TL714/TL713</Line>
+    <Line Width="0.8">TL713/TL712</Line>
+    <Line Width="0.8">TL712/TL711</Line>
+    <Line Width="0.8">TL711/TL307</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="INTIV">INTIV</Point>
+      <Point Name="TL307">TL307</Point>
+      <Point Name="TL711">TL711</Point>
+      <Point Name="TL712">TL712</Point>
+      <Point Name="TL713">TL713</Point>
+      <Point Name="TL714">TL714</Point>
+      <Point Name="TL715">TL715</Point>
+      <Point Name="TL716">TL716</Point>
+      <Point Name="TL812">TL812</Point>
+      <Point Name="TL814">TL814</Point>
+      <Point Name="TL815">TL815</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · INT18A 28" Priority="4" Center="+385756.000+1213220.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">INTIV/TL814</Line>
+    <Line Width="0.8">TL814/TL815</Line>
+    <Line Width="0.8">TL815/TL812</Line>
+    <Line Width="0.8">TL812/PATRI</Line>
+    <Line Width="0.8">PATRI/TL311</Line>
+    <Line Width="0.8">TL311/TL309</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="INTIV">INTIV</Point>
+      <Point Name="PATRI">PATRI</Point>
+      <Point Name="TL309">TL309</Point>
+      <Point Name="TL311">TL311</Point>
+      <Point Name="TL812">TL812</Point>
+      <Point Name="TL814">TL814</Point>
+      <Point Name="TL815">TL815</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · INT19A 28" Priority="4" Center="+385756.000+1213220.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">INTIV/TL814</Line>
+    <Line Width="0.8">TL814/TL815</Line>
+    <Line Width="0.8">TL815/TL812</Line>
+    <Line Width="0.8">TL812/PATRI</Line>
+    <Line Width="0.8">PATRI/TL312</Line>
+    <Line Width="0.8">TL312/TL309</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="INTIV">INTIV</Point>
+      <Point Name="PATRI">PATRI</Point>
+      <Point Name="TL309">TL309</Point>
+      <Point Name="TL312">TL312</Point>
+      <Point Name="TL812">TL812</Point>
+      <Point Name="TL814">TL814</Point>
+      <Point Name="TL815">TL815</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · NIX01A 10" Priority="4" Center="+385756.000+1213220.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">NIXEP/DOBGA</Line>
+    <Line Width="0.8">DOBGA/PATRI</Line>
+    <Line Width="0.8">PATRI/FC</Line>
+    <Line Width="0.8">FC/DBL</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DBL">DBL</Point>
+      <Point Name="DOBGA">DOBGA</Point>
+      <Point Name="FC">FC</Point>
+      <Point Name="NIXEP">NIXEP</Point>
+      <Point Name="PATRI">PATRI</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · NIX02A 10" Priority="4" Center="+385756.000+1213220.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">NIXEP/DOBGA</Line>
+    <Line Width="0.8">DOBGA/PATRI</Line>
+    <Line Width="0.8">PATRI/FC</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DOBGA">DOBGA</Point>
+      <Point Name="FC">FC</Point>
+      <Point Name="NIXEP">NIXEP</Point>
+      <Point Name="PATRI">PATRI</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · NIX04A 10" Priority="4" Center="+385756.000+1213220.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">NIXEP/DOBGA</Line>
+    <Line Width="0.8">DOBGA/PATRI</Line>
+    <Line Width="0.8">PATRI/TL111</Line>
+    <Line Width="0.8">TL111/TL107</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DOBGA">DOBGA</Point>
+      <Point Name="NIXEP">NIXEP</Point>
+      <Point Name="PATRI">PATRI</Point>
+      <Point Name="TL107">TL107</Point>
+      <Point Name="TL111">TL111</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · NIX05A 10" Priority="4" Center="+385756.000+1213220.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">NIXEP/TL811</Line>
+    <Line Width="0.8">TL811/TL810</Line>
+    <Line Width="0.8">TL810/TL809</Line>
+    <Line Width="0.8">TL809/TL805</Line>
+    <Line Width="0.8">TL805/TL804</Line>
+    <Line Width="0.8">TL804/TL803</Line>
+    <Line Width="0.8">TL803/TL604</Line>
+    <Line Width="0.8">TL604/TL603</Line>
+    <Line Width="0.8">TL603/TL602</Line>
+    <Line Width="0.8">TL602/TL601</Line>
+    <Line Width="0.8">TL601/TL111</Line>
+    <Line Width="0.8">TL111/TL107</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="NIXEP">NIXEP</Point>
+      <Point Name="TL107">TL107</Point>
+      <Point Name="TL111">TL111</Point>
+      <Point Name="TL601">TL601</Point>
+      <Point Name="TL602">TL602</Point>
+      <Point Name="TL603">TL603</Point>
+      <Point Name="TL604">TL604</Point>
+      <Point Name="TL803">TL803</Point>
+      <Point Name="TL804">TL804</Point>
+      <Point Name="TL805">TL805</Point>
+      <Point Name="TL809">TL809</Point>
+      <Point Name="TL810">TL810</Point>
+      <Point Name="TL811">TL811</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · NIX06A 10" Priority="4" Center="+385756.000+1213220.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">NIXEP/TL811</Line>
+    <Line Width="0.8">TL811/TL810</Line>
+    <Line Width="0.8">TL810/TL809</Line>
+    <Line Width="0.8">TL809/TL805</Line>
+    <Line Width="0.8">TL805/TL804</Line>
+    <Line Width="0.8">TL804/TL803</Line>
+    <Line Width="0.8">TL803/TL604</Line>
+    <Line Width="0.8">TL604/TL603</Line>
+    <Line Width="0.8">TL603/TL602</Line>
+    <Line Width="0.8">TL602/TL601</Line>
+    <Line Width="0.8">TL601/TL111</Line>
+    <Line Width="0.8">TL111/TL110</Line>
+    <Line Width="0.8">TL110/TL106</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="NIXEP">NIXEP</Point>
+      <Point Name="TL106">TL106</Point>
+      <Point Name="TL110">TL110</Point>
+      <Point Name="TL111">TL111</Point>
+      <Point Name="TL601">TL601</Point>
+      <Point Name="TL602">TL602</Point>
+      <Point Name="TL603">TL603</Point>
+      <Point Name="TL604">TL604</Point>
+      <Point Name="TL803">TL803</Point>
+      <Point Name="TL804">TL804</Point>
+      <Point Name="TL805">TL805</Point>
+      <Point Name="TL809">TL809</Point>
+      <Point Name="TL810">TL810</Point>
+      <Point Name="TL811">TL811</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · NIX07A 10" Priority="4" Center="+385756.000+1213220.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">NIXEP/DOBGA</Line>
+    <Line Width="0.8">DOBGA/PATRI</Line>
+    <Line Width="0.8">PATRI/TL111</Line>
+    <Line Width="0.8">TL111/TL107</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DOBGA">DOBGA</Point>
+      <Point Name="NIXEP">NIXEP</Point>
+      <Point Name="PATRI">PATRI</Point>
+      <Point Name="TL107">TL107</Point>
+      <Point Name="TL111">TL111</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · NIX08A 10" Priority="4" Center="+385756.000+1213220.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">NIXEP/DOBGA</Line>
+    <Line Width="0.8">DOBGA/PATRI</Line>
+    <Line Width="0.8">PATRI/TL111</Line>
+    <Line Width="0.8">TL111/TL110</Line>
+    <Line Width="0.8">TL110/TL106</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DOBGA">DOBGA</Point>
+      <Point Name="NIXEP">NIXEP</Point>
+      <Point Name="PATRI">PATRI</Point>
+      <Point Name="TL106">TL106</Point>
+      <Point Name="TL110">TL110</Point>
+      <Point Name="TL111">TL111</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · NIX11A 28" Priority="4" Center="+385756.000+1213220.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">NIXEP/DOBGA</Line>
+    <Line Width="0.8">DOBGA/PATRI</Line>
+    <Line Width="0.8">PATRI/FC</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DOBGA">DOBGA</Point>
+      <Point Name="FC">FC</Point>
+      <Point Name="NIXEP">NIXEP</Point>
+      <Point Name="PATRI">PATRI</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · NIX16A 28" Priority="4" Center="+385756.000+1213220.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">NIXEP/DOBGA</Line>
+    <Line Width="0.8">DOBGA/TL312</Line>
+    <Line Width="0.8">TL312/TL309</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DOBGA">DOBGA</Point>
+      <Point Name="NIXEP">NIXEP</Point>
+      <Point Name="TL309">TL309</Point>
+      <Point Name="TL312">TL312</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · NIX17A 28" Priority="4" Center="+385756.000+1213220.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">NIXEP/TL811</Line>
+    <Line Width="0.8">TL811/TL810</Line>
+    <Line Width="0.8">TL810/TL808</Line>
+    <Line Width="0.8">TL808/TL807</Line>
+    <Line Width="0.8">TL807/TL806</Line>
+    <Line Width="0.8">TL806/TL705</Line>
+    <Line Width="0.8">TL705/TL704</Line>
+    <Line Width="0.8">TL704/TL703</Line>
+    <Line Width="0.8">TL703/TL702</Line>
+    <Line Width="0.8">TL702/TL701</Line>
+    <Line Width="0.8">TL701/TL717</Line>
+    <Line Width="0.8">TL717/TL718</Line>
+    <Line Width="0.8">TL718/TL307</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="NIXEP">NIXEP</Point>
+      <Point Name="TL307">TL307</Point>
+      <Point Name="TL701">TL701</Point>
+      <Point Name="TL702">TL702</Point>
+      <Point Name="TL703">TL703</Point>
+      <Point Name="TL704">TL704</Point>
+      <Point Name="TL705">TL705</Point>
+      <Point Name="TL717">TL717</Point>
+      <Point Name="TL718">TL718</Point>
+      <Point Name="TL806">TL806</Point>
+      <Point Name="TL807">TL807</Point>
+      <Point Name="TL808">TL808</Point>
+      <Point Name="TL810">TL810</Point>
+      <Point Name="TL811">TL811</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · NIX18A 28" Priority="4" Center="+385756.000+1213220.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">NIXEP/DOBGA</Line>
+    <Line Width="0.8">DOBGA/PATRI</Line>
+    <Line Width="0.8">PATRI/TL311</Line>
+    <Line Width="0.8">TL311/TL309</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DOBGA">DOBGA</Point>
+      <Point Name="NIXEP">NIXEP</Point>
+      <Point Name="PATRI">PATRI</Point>
+      <Point Name="TL309">TL309</Point>
+      <Point Name="TL311">TL311</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · NIX19A 28" Priority="4" Center="+385756.000+1213220.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">NIXEP/DOBGA</Line>
+    <Line Width="0.8">DOBGA/TL312</Line>
+    <Line Width="0.8">TL312/TL309</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DOBGA">DOBGA</Point>
+      <Point Name="NIXEP">NIXEP</Point>
+      <Point Name="TL309">TL309</Point>
+      <Point Name="TL312">TL312</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · ORI01A 10" Priority="4" Center="+385756.000+1213220.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">ORIXA/DOBGA</Line>
+    <Line Width="0.8">DOBGA/PATRI</Line>
+    <Line Width="0.8">PATRI/FC</Line>
+    <Line Width="0.8">FC/DBL</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DBL">DBL</Point>
+      <Point Name="DOBGA">DOBGA</Point>
+      <Point Name="FC">FC</Point>
+      <Point Name="ORIXA">ORIXA</Point>
+      <Point Name="PATRI">PATRI</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · ORI02A 10" Priority="4" Center="+385756.000+1213220.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">ORIXA/DOBGA</Line>
+    <Line Width="0.8">DOBGA/PATRI</Line>
+    <Line Width="0.8">PATRI/FC</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DOBGA">DOBGA</Point>
+      <Point Name="FC">FC</Point>
+      <Point Name="ORIXA">ORIXA</Point>
+      <Point Name="PATRI">PATRI</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · ORI04A 10" Priority="4" Center="+385756.000+1213220.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">ORIXA/DOBGA</Line>
+    <Line Width="0.8">DOBGA/PATRI</Line>
+    <Line Width="0.8">PATRI/TL111</Line>
+    <Line Width="0.8">TL111/TL107</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DOBGA">DOBGA</Point>
+      <Point Name="ORIXA">ORIXA</Point>
+      <Point Name="PATRI">PATRI</Point>
+      <Point Name="TL107">TL107</Point>
+      <Point Name="TL111">TL111</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · ORI05A 10" Priority="4" Center="+385756.000+1213220.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">ORIXA/TL810</Line>
+    <Line Width="0.8">TL810/TL809</Line>
+    <Line Width="0.8">TL809/TL805</Line>
+    <Line Width="0.8">TL805/TL804</Line>
+    <Line Width="0.8">TL804/TL803</Line>
+    <Line Width="0.8">TL803/TL604</Line>
+    <Line Width="0.8">TL604/TL603</Line>
+    <Line Width="0.8">TL603/TL602</Line>
+    <Line Width="0.8">TL602/TL601</Line>
+    <Line Width="0.8">TL601/TL111</Line>
+    <Line Width="0.8">TL111/TL107</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="ORIXA">ORIXA</Point>
+      <Point Name="TL107">TL107</Point>
+      <Point Name="TL111">TL111</Point>
+      <Point Name="TL601">TL601</Point>
+      <Point Name="TL602">TL602</Point>
+      <Point Name="TL603">TL603</Point>
+      <Point Name="TL604">TL604</Point>
+      <Point Name="TL803">TL803</Point>
+      <Point Name="TL804">TL804</Point>
+      <Point Name="TL805">TL805</Point>
+      <Point Name="TL809">TL809</Point>
+      <Point Name="TL810">TL810</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · ORI06A 10" Priority="4" Center="+385756.000+1213220.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">ORIXA/TL810</Line>
+    <Line Width="0.8">TL810/TL809</Line>
+    <Line Width="0.8">TL809/TL805</Line>
+    <Line Width="0.8">TL805/TL804</Line>
+    <Line Width="0.8">TL804/TL803</Line>
+    <Line Width="0.8">TL803/TL604</Line>
+    <Line Width="0.8">TL604/TL603</Line>
+    <Line Width="0.8">TL603/TL602</Line>
+    <Line Width="0.8">TL602/TL601</Line>
+    <Line Width="0.8">TL601/TL111</Line>
+    <Line Width="0.8">TL111/TL110</Line>
+    <Line Width="0.8">TL110/TL106</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="ORIXA">ORIXA</Point>
+      <Point Name="TL106">TL106</Point>
+      <Point Name="TL110">TL110</Point>
+      <Point Name="TL111">TL111</Point>
+      <Point Name="TL601">TL601</Point>
+      <Point Name="TL602">TL602</Point>
+      <Point Name="TL603">TL603</Point>
+      <Point Name="TL604">TL604</Point>
+      <Point Name="TL803">TL803</Point>
+      <Point Name="TL804">TL804</Point>
+      <Point Name="TL805">TL805</Point>
+      <Point Name="TL809">TL809</Point>
+      <Point Name="TL810">TL810</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · ORI07A 10" Priority="4" Center="+385756.000+1213220.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">ORIXA/DOBGA</Line>
+    <Line Width="0.8">DOBGA/PATRI</Line>
+    <Line Width="0.8">PATRI/TL111</Line>
+    <Line Width="0.8">TL111/TL107</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DOBGA">DOBGA</Point>
+      <Point Name="ORIXA">ORIXA</Point>
+      <Point Name="PATRI">PATRI</Point>
+      <Point Name="TL107">TL107</Point>
+      <Point Name="TL111">TL111</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · ORI08A 10" Priority="4" Center="+385756.000+1213220.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">ORIXA/DOBGA</Line>
+    <Line Width="0.8">DOBGA/PATRI</Line>
+    <Line Width="0.8">PATRI/TL111</Line>
+    <Line Width="0.8">TL111/TL110</Line>
+    <Line Width="0.8">TL110/TL106</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DOBGA">DOBGA</Point>
+      <Point Name="ORIXA">ORIXA</Point>
+      <Point Name="PATRI">PATRI</Point>
+      <Point Name="TL106">TL106</Point>
+      <Point Name="TL110">TL110</Point>
+      <Point Name="TL111">TL111</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · ORI11A 28" Priority="4" Center="+385756.000+1213220.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">ORIXA/DOBGA</Line>
+    <Line Width="0.8">DOBGA/PATRI</Line>
+    <Line Width="0.8">PATRI/FC</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DOBGA">DOBGA</Point>
+      <Point Name="FC">FC</Point>
+      <Point Name="ORIXA">ORIXA</Point>
+      <Point Name="PATRI">PATRI</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · ORI16A 28" Priority="4" Center="+385756.000+1213220.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">ORIXA/DOBGA</Line>
+    <Line Width="0.8">DOBGA/TL312</Line>
+    <Line Width="0.8">TL312/TL309</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DOBGA">DOBGA</Point>
+      <Point Name="ORIXA">ORIXA</Point>
+      <Point Name="TL309">TL309</Point>
+      <Point Name="TL312">TL312</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · ORI17A 28" Priority="4" Center="+385756.000+1213220.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">ORIXA/TL810</Line>
+    <Line Width="0.8">TL810/TL808</Line>
+    <Line Width="0.8">TL808/TL807</Line>
+    <Line Width="0.8">TL807/TL806</Line>
+    <Line Width="0.8">TL806/TL705</Line>
+    <Line Width="0.8">TL705/TL704</Line>
+    <Line Width="0.8">TL704/TL703</Line>
+    <Line Width="0.8">TL703/TL702</Line>
+    <Line Width="0.8">TL702/TL701</Line>
+    <Line Width="0.8">TL701/TL717</Line>
+    <Line Width="0.8">TL717/TL718</Line>
+    <Line Width="0.8">TL718/TL307</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="ORIXA">ORIXA</Point>
+      <Point Name="TL307">TL307</Point>
+      <Point Name="TL701">TL701</Point>
+      <Point Name="TL702">TL702</Point>
+      <Point Name="TL703">TL703</Point>
+      <Point Name="TL704">TL704</Point>
+      <Point Name="TL705">TL705</Point>
+      <Point Name="TL717">TL717</Point>
+      <Point Name="TL718">TL718</Point>
+      <Point Name="TL806">TL806</Point>
+      <Point Name="TL807">TL807</Point>
+      <Point Name="TL808">TL808</Point>
+      <Point Name="TL810">TL810</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · ORI18A 28" Priority="4" Center="+385756.000+1213220.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">ORIXA/DOBGA</Line>
+    <Line Width="0.8">DOBGA/PATRI</Line>
+    <Line Width="0.8">PATRI/TL311</Line>
+    <Line Width="0.8">TL311/TL309</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DOBGA">DOBGA</Point>
+      <Point Name="ORIXA">ORIXA</Point>
+      <Point Name="PATRI">PATRI</Point>
+      <Point Name="TL309">TL309</Point>
+      <Point Name="TL311">TL311</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · ORI19A 28" Priority="4" Center="+385756.000+1213220.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">ORIXA/DOBGA</Line>
+    <Line Width="0.8">DOBGA/TL312</Line>
+    <Line Width="0.8">TL312/TL309</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DOBGA">DOBGA</Point>
+      <Point Name="ORIXA">ORIXA</Point>
+      <Point Name="TL309">TL309</Point>
+      <Point Name="TL312">TL312</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · RUP01A 10" Priority="4" Center="+385756.000+1213220.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">RUPID/UDETI</Line>
+    <Line Width="0.8">UDETI/OGIPO</Line>
+    <Line Width="0.8">OGIPO/DBL</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DBL">DBL</Point>
+      <Point Name="OGIPO">OGIPO</Point>
+      <Point Name="RUPID">RUPID</Point>
+      <Point Name="UDETI">UDETI</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · RUP02A 10" Priority="4" Center="+385756.000+1213220.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">RUPID/UDETI</Line>
+    <Line Width="0.8">UDETI/OGIPO</Line>
+    <Line Width="0.8">OGIPO/FC</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="FC">FC</Point>
+      <Point Name="OGIPO">OGIPO</Point>
+      <Point Name="RUPID">RUPID</Point>
+      <Point Name="UDETI">UDETI</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · RUP04A 10" Priority="4" Center="+385756.000+1213220.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">RUPID/UDETI</Line>
+    <Line Width="0.8">UDETI/TL802</Line>
+    <Line Width="0.8">TL802/TL111</Line>
+    <Line Width="0.8">TL111/TL107</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="RUPID">RUPID</Point>
+      <Point Name="TL107">TL107</Point>
+      <Point Name="TL111">TL111</Point>
+      <Point Name="TL802">TL802</Point>
+      <Point Name="UDETI">UDETI</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · RUP05A 10" Priority="4" Center="+385756.000+1213220.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">RUPID/UDETI</Line>
+    <Line Width="0.8">UDETI/TL802</Line>
+    <Line Width="0.8">TL802/TL605</Line>
+    <Line Width="0.8">TL605/TL604</Line>
+    <Line Width="0.8">TL604/TL603</Line>
+    <Line Width="0.8">TL603/TL602</Line>
+    <Line Width="0.8">TL602/TL601</Line>
+    <Line Width="0.8">TL601/TL111</Line>
+    <Line Width="0.8">TL111/TL107</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="RUPID">RUPID</Point>
+      <Point Name="TL107">TL107</Point>
+      <Point Name="TL111">TL111</Point>
+      <Point Name="TL601">TL601</Point>
+      <Point Name="TL602">TL602</Point>
+      <Point Name="TL603">TL603</Point>
+      <Point Name="TL604">TL604</Point>
+      <Point Name="TL605">TL605</Point>
+      <Point Name="TL802">TL802</Point>
+      <Point Name="UDETI">UDETI</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · RUP06A 10" Priority="4" Center="+385756.000+1213220.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">RUPID/UDETI</Line>
+    <Line Width="0.8">UDETI/TL802</Line>
+    <Line Width="0.8">TL802/TL605</Line>
+    <Line Width="0.8">TL605/TL604</Line>
+    <Line Width="0.8">TL604/TL603</Line>
+    <Line Width="0.8">TL603/TL602</Line>
+    <Line Width="0.8">TL602/TL601</Line>
+    <Line Width="0.8">TL601/TL111</Line>
+    <Line Width="0.8">TL111/TL110</Line>
+    <Line Width="0.8">TL110/TL106</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="RUPID">RUPID</Point>
+      <Point Name="TL106">TL106</Point>
+      <Point Name="TL110">TL110</Point>
+      <Point Name="TL111">TL111</Point>
+      <Point Name="TL601">TL601</Point>
+      <Point Name="TL602">TL602</Point>
+      <Point Name="TL603">TL603</Point>
+      <Point Name="TL604">TL604</Point>
+      <Point Name="TL605">TL605</Point>
+      <Point Name="TL802">TL802</Point>
+      <Point Name="UDETI">UDETI</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · RUP07A 10" Priority="4" Center="+385756.000+1213220.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">RUPID/UDETI</Line>
+    <Line Width="0.8">UDETI/TL802</Line>
+    <Line Width="0.8">TL802/TL111</Line>
+    <Line Width="0.8">TL111/TL107</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="RUPID">RUPID</Point>
+      <Point Name="TL107">TL107</Point>
+      <Point Name="TL111">TL111</Point>
+      <Point Name="TL802">TL802</Point>
+      <Point Name="UDETI">UDETI</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · RUP08A 10" Priority="4" Center="+385756.000+1213220.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">RUPID/UDETI</Line>
+    <Line Width="0.8">UDETI/TL802</Line>
+    <Line Width="0.8">TL802/TL111</Line>
+    <Line Width="0.8">TL111/TL110</Line>
+    <Line Width="0.8">TL110/TL106</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="RUPID">RUPID</Point>
+      <Point Name="TL106">TL106</Point>
+      <Point Name="TL110">TL110</Point>
+      <Point Name="TL111">TL111</Point>
+      <Point Name="TL802">TL802</Point>
+      <Point Name="UDETI">UDETI</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · RUP11A 28" Priority="4" Center="+385756.000+1213220.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">RUPID/UDETI</Line>
+    <Line Width="0.8">UDETI/D128S</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D128S">D128S</Point>
+      <Point Name="RUPID">RUPID</Point>
+      <Point Name="UDETI">UDETI</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · RUP16A 28" Priority="4" Center="+385756.000+1213220.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">RUPID/UDETI</Line>
+    <Line Width="0.8">UDETI/TL305</Line>
+    <Line Width="0.8">TL305/TL304</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="RUPID">RUPID</Point>
+      <Point Name="TL304">TL304</Point>
+      <Point Name="TL305">TL305</Point>
+      <Point Name="UDETI">UDETI</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · RUP17A 28" Priority="4" Center="+385756.000+1213220.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">RUPID/TL706</Line>
+    <Line Width="0.8">TL706/TL705</Line>
+    <Line Width="0.8">TL705/TL704</Line>
+    <Line Width="0.8">TL704/TL703</Line>
+    <Line Width="0.8">TL703/TL702</Line>
+    <Line Width="0.8">TL702/TL701</Line>
+    <Line Width="0.8">TL701/TL717</Line>
+    <Line Width="0.8">TL717/TL718</Line>
+    <Line Width="0.8">TL718/TL307</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="RUPID">RUPID</Point>
+      <Point Name="TL307">TL307</Point>
+      <Point Name="TL701">TL701</Point>
+      <Point Name="TL702">TL702</Point>
+      <Point Name="TL703">TL703</Point>
+      <Point Name="TL704">TL704</Point>
+      <Point Name="TL705">TL705</Point>
+      <Point Name="TL706">TL706</Point>
+      <Point Name="TL717">TL717</Point>
+      <Point Name="TL718">TL718</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · RUP19A 28" Priority="4" Center="+385756.000+1213220.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">RUPID/UDETI</Line>
+    <Line Width="0.8">UDETI/TL305</Line>
+    <Line Width="0.8">TL305/TL304</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="RUPID">RUPID</Point>
+      <Point Name="TL304">TL304</Point>
+      <Point Name="TL305">TL305</Point>
+      <Point Name="UDETI">UDETI</Point>
+    </Label>
+  </Map>
+</Maps>

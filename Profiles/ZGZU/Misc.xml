@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Misc>
+  <RVSMBand Lower="29100" Upper="41100" />
+  <RVSMStatus FAAEquipment="L, W, Z" ICAOEquipment="W" />
+  <ADSBStatus FAAEquipment="I, L, G, Z" ICAOEquipment="L, E, B1, B2" Remark="ADSB" />
+  <Transition Altitude="9843" />
+  <FilterGroundTracks>ZGDY,ZGGG,ZGHA,ZGKL,ZGNN,ZGOW,ZGSD,ZGSZ,ZGYY,ZGZJ</FilterGroundTracks>
+</Misc>

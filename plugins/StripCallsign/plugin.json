@@ -1,0 +1,1 @@
+{"id":"can-sector-strip-callsign","name":"进程单无线电呼号","runtime":"dotnet","apiVersion":1,"entry":"StripCallsign.dll","type":"StripCallsign.Plugin"}

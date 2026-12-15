@@ -1,0 +1,139 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Airspace>
+  <SystemRunways>
+    <Airport Name="ZBLA">
+      <Runway Name="09" DataRunway="09">
+        <SID Name="^(ELP01D|ELP03D|ELP09D|KAG01D|KAG09D|TEP01D|TEP03D|TEP09D)$" />
+        <STAR Name="^(ELP01A|ELP02A|KAG01A|KAG02A|TEP01A)$" />
+      </Runway>
+      <Runway Name="27" DataRunway="27">
+        <SID Name="^(ELP11D|ELP13D|ELP19D|KAG11D|KAG19D|TEP11D|TEP13D|TEP19D)$" />
+        <STAR Name="^(ELP11A|ELP12A|KAG11A|TEP11A|TEP12A)$" />
+      </Runway>
+    </Airport>
+    <Airport Name="ZBMZ">
+      <Runway Name="12" DataRunway="12">
+        <SID Name="^(IKA01D|IKA91D|KAG01D|KAG91D|MAN01D|MAN91D|MAN92D)$" />
+        <STAR Name="^(IKA01A|IKA91A|KAG01A|KAG91A|MAN01A|MAN91A)$" />
+      </Runway>
+      <Runway Name="30" DataRunway="30">
+        <SID Name="^(IKA11D|IKA81D|KAG11D|KAG81D|MAN11D|MAN81D|MAN82D)$" />
+        <STAR Name="^(IKA11A|IKA81A|KAG11A|KAG81A|MAN11A|MAN81A)$" />
+      </Runway>
+    </Airport>
+    <Airport Name="ZYCC">
+      <Runway Name="06" DataRunway="06">
+        <SID Name="^(BUTE1L|BUTE2L|BUTE3D|BUTE4D|IDVO1L|IDVO4D|ISLU1L|ISLU4D|LEMO1L|LEMO3D|LEMO4D)$" />
+        <STAR Name="^(BUTE1M|DUKI1M|IDVO1M|LEMO1M|LEMO2M)$" />
+        <STAR Name="^(BUTE3A|BUTE4A|DUKI3A|DUKI4A|IDVO4A|LEMO3A|LEMO4A)$" ApproachName="ILSZ" />
+      </Runway>
+      <Runway Name="24" DataRunway="24">
+        <SID Name="^(BUTE5L|BUTE9D|IDVO5L|IDVO9D|ISLU5L|ISLU6L|ISLU8D|ISLU9D|LEMO5L|LEMO6L|LEMO8D|LEMO9D)$" />
+        <STAR Name="^(BUTE5M|DUKI5M|IDVO5M|LEMO5M)$" />
+        <STAR Name="^(BUTE7A|BUTE8A|BUTE9A|DUKI9A|IDVO9A|LEMO7A|LEMO9A)$" ApproachName="ILSZ" />
+      </Runway>
+    </Airport>
+    <Airport Name="ZYHB">
+      <Runway Name="05L" DataRunway="05L">
+        <SID Name="^(BUBD1D|BUBD1L|DUKR1D|DUKR1L|DUKR4D|IGAD1D|IGAD1L|KETV1D|KETV1L|KETV2D|LEGA1D|LEGA1L|ONIN1D|ONIN1L|ONIN2D)$" />
+        <STAR Name="^(BUBD1M|IGAD1M|KETV1M|LARU1M|LARU1Y|LARU2M|ONIN1M|PIGA1M|PIGA1Y|PIGA2M)$" />
+        <STAR Name="^(BUBD1A|BUBD2A|IGAD1A|IGAD2A|KETV1A|KETV2A|LARU1A|LARU2A|ONIN1A|PIGA1A|PIGA2A|PIGA3A)$" ApproachName="ILSZ" />
+      </Runway>
+      <Runway Name="05R" DataRunway="05R">
+        <SID Name="^(BUBD2D|BUBD2L|DUKR2D|DUKR2L|DUKR3D|IGAD2D|IGAD2L|KETV2L|KETV3D|KETV4D|LEGA2D|LEGA2L|LEGA3D|ONIN2L|ONIN3D|ONIN4D)$" />
+        <STAR Name="^(BUBD1M|IGAD1M|KETV1M|LARU1M|LARU1Y|LARU2M|ONIN1M|PIGA1M|PIGA1Y|PIGA2M)$" />
+        <STAR Name="^(BUBD1A|BUBD2A|IGAD1A|IGAD2A|KETV1A|KETV2A|LARU1A|LARU2A|ONIN1A|PIGA1A|PIGA2A|PIGA3A)$" ApproachName="ILSZ" />
+      </Runway>
+      <Runway Name="23L" DataRunway="23L">
+        <SID Name="^(BUBD8D|BUBD9D|BUBD9L|DUKR9D|DUKR9L|IGAD9D|IGAD9L|KETV8D|KETV9D|KETV9L|LEGA9D|LEGA9L|ONIN9D|ONIN9L)$" />
+        <STAR Name="^(BUBD9M|IGAD9M|KETV9M|LARU9M|LARU9Y|ONIN9M|PIGA9M|PIGA9Y)$" />
+        <STAR Name="^(BUBD9A|IGAD9A|KETV8A|KETV9A|LARU7A|LARU8A|LARU9A|ONIN9A|PIGA8A|PIGA9A)$" ApproachName="ILSZ" />
+      </Runway>
+      <Runway Name="23R" DataRunway="23R">
+        <SID Name="^(BUBD6D|BUBD7D|BUBD8L|DUKR8D|DUKR8L|IGAD8D|IGAD8L|KETV6D|KETV7D|KETV8L|LEGA8D|LEGA8L|ONIN8D|ONIN8L)$" />
+        <STAR Name="^(BUBD9M|IGAD9M|KETV9M|LARU9M|LARU9Y|ONIN9M|PIGA9M|PIGA9Y)$" />
+        <STAR Name="^(BUBD9A|IGAD9A|KETV8A|KETV9A|LARU7A|LARU8A|LARU9A|ONIN9A|PIGA8A|PIGA9A)$" ApproachName="ILSZ" />
+      </Runway>
+    </Airport>
+    <Airport Name="ZYJM">
+      <Runway Name="06" DataRunway="06">
+        <SID Name="^(HRB01D|HRB02D|HRB09D|IJ01D|IJ02D|IJ09D)$" />
+        <STAR Name="^(HRB01A|HRB02A|HRB03A|HRB04A|MAG01A|MAG02A)$" />
+      </Runway>
+      <Runway Name="24" DataRunway="24">
+        <SID Name="^(HRB11D|HRB12D|HRB19D|IJ11D|IJ12D|IJ19D)$" />
+        <STAR Name="^(HRB11A|HRB12A|MAG11A|MAG12A|MAG13A|MAG14A)$" />
+      </Runway>
+    </Airport>
+    <Airport Name="ZYJS">
+      <Runway Name="15" DataRunway="15" />
+      <Runway Name="33" DataRunway="33" />
+    </Airport>
+    <Airport Name="ZYMD">
+      <Runway Name="04" DataRunway="04">
+        <SID Name="^(UGA01D|UGA02D|UGA03D|UGA04D|UGA09D)$" />
+        <STAR Name="^(UGA01A|UGA02A)$" />
+      </Runway>
+      <Runway Name="22" DataRunway="22">
+        <SID Name="^(UGA11D|UGA12D|UGA13D|UGA19D)$" />
+        <STAR Name="^(UGA11A|UGA12A)$" />
+      </Runway>
+    </Airport>
+    <Airport Name="ZYQQ">
+      <Runway Name="17L" DataRunway="17L">
+        <SID Name="^(ONIN1L|ONIN4D|TEPO1L|TEPO2L|TEPO3D|TEPO4D)$" />
+        <STAR Name="^(ONIN1M|TEPO1M|TEPO2M)$" />
+      </Runway>
+      <Runway Name="35R" DataRunway="35R">
+        <SID Name="^(ONIN5L|ONIN6L|ONIN8D|ONIN9D|TEPO5L|TEPO9D)$" />
+        <STAR Name="^(ONIN5M|ONIN6M|TEPO5M)$" />
+      </Runway>
+    </Airport>
+    <Airport Name="ZYTL">
+      <Runway Name="10" DataRunway="10">
+        <SID Name="^(CHI01D|CHI08D|CHI09D|KAR01D|KAR09D|ORA01D|ORA09D|SAN01D|SAN09D)$" />
+        <STAR Name="^(CHI01A|CHI02A|CHI05A|CHI06A|CHI07A|CHI08A|INT01A|INT02A|INT04A|INT05A|INT06A|INT07A|INT08A|NIX01A|NIX02A|NIX04A|NIX05A|NIX06A|NIX07A|NIX08A|ORI01A|ORI02A|ORI04A|ORI05A|ORI06A|ORI07A|ORI08A|RUP01A|RUP02A|RUP04A|RUP05A|RUP06A|RUP07A|RUP08A)$" />
+      </Runway>
+      <Runway Name="28" DataRunway="28">
+        <SID Name="^(CHI11D|CHI19D|KAR11D|KAR12D|KAR19D|ORA11D|ORA12D|ORA19D|SAN11D|SAN19D)$" />
+        <STAR Name="^(CHI11A|CHI17A|CHI19A|INT11A|INT16A|INT17A|INT18A|INT19A|NIX11A|NIX16A|NIX17A|NIX18A|NIX19A|ORI11A|ORI16A|ORI17A|ORI18A|ORI19A|RUP11A|RUP16A|RUP17A|RUP19A)$" />
+      </Runway>
+    </Airport>
+    <Airport Name="ZYTX">
+      <Runway Name="06" DataRunway="06">
+        <SID Name="^(ANS01D|ANS02D|ANS61D|ANS62D|KYU01D|KYU61D|KYU62D|KYU63D|LEM01D|LEM61D|LEM62D|LUM01D|LUM61D|LUM62D|OMD01D|OMD61D|OMD62D|OMD63D|TOS01D|TOS02D|TOS61D|TOS62D)$" />
+        <STAR Name="^(ANS01A|ANS02A|ANS61A|ANS62A|KYU01A|KYU61A|LEM01A|LEM61A|NUB01A|NUB61A|OMD01A|OMD61A|OMD62A|TOS01A|TOS02A|TOS61A|TOS62A|TOS63A)$" />
+      </Runway>
+      <Runway Name="24" DataRunway="24">
+        <SID Name="^(ANS11D|ANS71D|KYU11D|KYU12D|KYU71D|KYU72D|LEM11D|LEM12D|LEM71D|LUM11D|LUM12D|LUM71D|OMD11D|OMD71D|TOS11D|TOS12D|TOS71D|TOS72D)$" />
+        <STAR Name="^(ANS11A|ANS71A|ANS72A|KYU11A|KYU71A|KYU72A|LEM11A|LEM71A|NUB11A|NUB71A|OMD11A|OMD71A|OMD73A|OMD74A|TOS11A|TOS71A|TOS72A|TOS73A)$" />
+      </Runway>
+    </Airport>
+    <Airport Name="ZYYJ">
+      <Runway Name="09" DataRunway="09">
+        <SID Name="^(KAN01D|KAN09D|OMB01D|OMB09D|WQG01D|WQG09D)$" />
+        <STAR Name="^(KAN01A|KAN02A|KAN04A|KAN09A|OMB01A|OMB02A|OMB09A|WQG01A|WQG09A)$" />
+      </Runway>
+      <Runway Name="27" DataRunway="27">
+        <SID Name="^(KAN11D|KAN19D|OMB11D|OMB19D|WQG11D|WQG19D)$" />
+        <STAR Name="^(KAN11A|KAN12A|KAN17A|KAN18A|KAN19A|OMB11A|OMB18A|OMB19A|WQG11A|WQG12A|WQG19A)$" />
+      </Runway>
+    </Airport>
+  </SystemRunways>
+  <Airports>
+    <Airport ICAO="ZBLA" FullName="呼伦贝尔/海拉尔" Elevation="2165" Position="+491222.000+1194941.000">
+      <Runway Name="09" Position="+491217.000+1194832.500" />
+      <Runway Name="27" Position="+491226.700+1195050.000" />
+    </Airport>
+    <Airport ICAO="ZBMZ" FullName="满洲里/西郊" Elevation="2231" Position="+493358.000+1171956.000" />
+    <Airport ICAO="ZYCC" FullName="长春/龙嘉" Elevation="705" Position="+435951.000+1254113.000" />
+    <Airport ICAO="ZYHB" FullName="哈尔滨/太平" Elevation="502" Position="+453725.000+1261501.000" />
+    <Airport ICAO="ZYJM" FullName="佳木斯/松江" Elevation="262" Position="+465033.000+1302750.000" />
+    <Airport ICAO="ZYJS" FullName="建三江/湿地" Elevation="194" Position="+470631.000+1323927.000" />
+    <Airport ICAO="ZYMD" FullName="牡丹江/海浪" Elevation="886" Position="+443129.000+1293409.000" />
+    <Airport ICAO="ZYQQ" FullName="齐齐哈尔/三家子" Elevation="495" Position="+471423.000+1235505.000" />
+    <Airport ICAO="ZYTL" FullName="大连/周水子" Elevation="108" Position="+385756.000+1213220.000" />
+    <Airport ICAO="ZYTX" FullName="沈阳/桃仙" Elevation="200" Position="+413824.000+1232900.000" />
+    <Airport ICAO="ZYYJ" FullName="延吉/朝阳川" Elevation="623" Position="+425258.000+1292705.000" />
+  </Airports>
+</Airspace>

@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- 进程单航空公司无线电呼号（共用设置见 ../Directory.Build.props） -->
+  <PropertyGroup>
+    <RootNamespace>StripCallsign</RootNamespace>
+    <AssemblyName>StripCallsign</AssemblyName>
+    <Description>进程单航空公司无线电呼号</Description>
+  </PropertyGroup>
+
+</Project>

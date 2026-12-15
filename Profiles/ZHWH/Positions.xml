@@ -1,0 +1,449 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Positions>
+  <Group Name="区域 ACC">
+    <Position Name="ZHCC_CTR" Type="ASD" DefaultCenter="+34.162493+113.786246" DefaultRange="1500" VisibilityRange="100" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="ZZ" />
+        <Sector Name="ZZW" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+36.035472+114.065496</Point>
+        <Point>+34.012094+112.076037</Point>
+        <Point>+32.592427+113.580667</Point>
+        <Point>+33.715710+115.382180</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ACC 区域/ZHCC_CTR 边界" />
+        <Map Name="ACC 区域/区域扇区 · 高空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+        <Map Name="ACC 区域/交接高度 · ZHCC" />
+        <Map Name="ACC 区域/交接高度 · ZHEC" />
+        <Map Name="ACC 区域/交接高度 · ZHHH" />
+      </Maps>
+      <ControllerInfo Callsign="ZHCC_CTR">
+        <Line>Zhengzhou Control</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Zhengzhou Control</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="ZHCC_W_CTR" Type="ASD" DefaultCenter="+33.914624+112.532796" DefaultRange="1500" VisibilityRange="100" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="ZZW" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+33.338926+113.000492</Point>
+        <Point>+34.429031+112.712586</Point>
+        <Point>+33.816007+112.397448</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ACC 区域/ZHCC_W_CTR 边界" />
+        <Map Name="ACC 区域/区域扇区 · 高空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+        <Map Name="ACC 区域/交接高度 · ZHCC" />
+        <Map Name="ACC 区域/交接高度 · ZHEC" />
+        <Map Name="ACC 区域/交接高度 · ZHHH" />
+      </Maps>
+      <ControllerInfo Callsign="ZHCC_W_CTR">
+        <Line>Zhengzhou Control</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Zhengzhou Control</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="ZHHH_CTR" Type="ASD" DefaultCenter="+31.097428+112.559719" DefaultRange="1500" VisibilityRange="200" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="WH" />
+        <Sector Name="WHW" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+31.108196+112.178306</Point>
+        <Point>+31.389906+112.807654</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ACC 区域/ZHHH_CTR 边界" />
+        <Map Name="ACC 区域/区域扇区 · 高空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+        <Map Name="ACC 区域/交接高度 · ZHCC" />
+        <Map Name="ACC 区域/交接高度 · ZHEC" />
+        <Map Name="ACC 区域/交接高度 · ZHHH" />
+      </Maps>
+      <ControllerInfo Callsign="ZHHH_CTR">
+        <Line>Wuhan Control</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Wuhan Control</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="ZHHH_W_CTR" Type="ASD" DefaultCenter="+31.047940+111.008775" DefaultRange="1500" VisibilityRange="100" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="WHW" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+30.614453+109.646349</Point>
+        <Point>+32.519470+111.162074</Point>
+        <Point>+30.287088+112.007332</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ACC 区域/ZHHH_W_CTR 边界" />
+        <Map Name="ACC 区域/区域扇区 · 高空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+        <Map Name="ACC 区域/交接高度 · ZHCC" />
+        <Map Name="ACC 区域/交接高度 · ZHEC" />
+        <Map Name="ACC 区域/交接高度 · ZHHH" />
+      </Maps>
+      <ControllerInfo Callsign="ZHHH_W_CTR">
+        <Line>Wuhan Control</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Wuhan Control</Line>
+      </ControllerInfo>
+    </Position>
+  </Group>
+  <Group Name="进近 APP">
+    <Position Name="ZHCC_APP" Type="ASD" DefaultCenter="+34.356759+113.672213" DefaultRange="300" VisibilityRange="100" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="ZZA" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+34.366735+113.680826</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ZHCC/进近 · 跑道延长线" />
+        <Map Name="TMA 终端/ZHCC_APP 边界" />
+        <Map Name="ACC 区域/区域扇区 · 高空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+      </Maps>
+      <ControllerInfo Callsign="ZHCC_APP">
+        <Line>Zhengzhou Approach</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Zhengzhou Approach</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="ZHHH_APP" Type="ASD" DefaultCenter="+30.765294+114.202960" DefaultRange="300" VisibilityRange="150" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="WHA" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+30.794572+114.231173</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ZHHH/进近 · 跑道延长线" />
+        <Map Name="TMA 终端/ZHHH_APP 边界" />
+        <Map Name="ACC 区域/区域扇区 · 高空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+      </Maps>
+      <ControllerInfo Callsign="ZHHH_APP">
+        <Line>Wuhan Approach</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Wuhan Approach</Line>
+      </ControllerInfo>
+    </Position>
+  </Group>
+  <Group Name="塔台 TWR">
+    <Position Name="ZHCC_TWR" Type="ASD" DefaultCenter="+34.519372+113.841133" DefaultRange="60" VisibilityRange="50" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="CCT" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+34.519372+113.841133</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ZHCC/塔台 · 跑道道面" />
+        <Map Name="ZHCC/进近 · 跑道延长线" />
+        <Map Name="ZHCC/塔台 · 跑道编号" />
+        <Map Name="TMA 终端/ZHCC_TWR 边界" />
+        <Map Name="TMA 终端/全部塔台扇区" />
+      </Maps>
+      <ControllerInfo Callsign="ZHCC_TWR">
+        <Line>Zhengzhou Tower</Line>
+      </ControllerInfo>
+      <ControllerInfo Callsign="ZHCC_A_GND">
+        <Line>Zhengzhou Apron</Line>
+      </ControllerInfo>
+      <ControllerInfo Callsign="ZHCC_DEL">
+        <Line>Zhengzhou Delivery</Line>
+      </ControllerInfo>
+      <ControllerInfo Callsign="ZHCC_GND">
+        <Line>Zhengzhou Ground</Line>
+      </ControllerInfo>
+      <ControllerInfo Callsign="ZHCC_RMP">
+        <Line>Zhengzhou Apron</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Zhengzhou Tower</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="ZHEC_TWR" Type="ASD" DefaultCenter="+30.341667+115.028333" DefaultRange="60" VisibilityRange="50" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="ECT" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+30.341667+115.028333</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ZHEC/塔台 · 跑道道面" />
+        <Map Name="ZHEC/进近 · 跑道延长线" />
+        <Map Name="ZHEC/塔台 · 跑道编号" />
+        <Map Name="TMA 终端/ZHEC_TWR 边界" />
+        <Map Name="TMA 终端/全部塔台扇区" />
+      </Maps>
+      <ControllerInfo Callsign="ZHEC_TWR">
+        <Line>Huahu Tower</Line>
+      </ControllerInfo>
+      <ControllerInfo Callsign="ZHEC_DEL">
+        <Line>Huahu Delivery</Line>
+      </ControllerInfo>
+      <ControllerInfo Callsign="ZHEC_GND">
+        <Line>Huahu Ground</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Huahu Tower</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="ZHES_TWR" Type="ASD" DefaultCenter="+30.321667+109.486667" DefaultRange="60" VisibilityRange="50" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="EST" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+30.321667+109.486667</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ZHES/塔台 · 跑道道面" />
+        <Map Name="ZHES/进近 · 跑道延长线" />
+        <Map Name="ZHES/塔台 · 跑道编号" />
+        <Map Name="TMA 终端/ZHES_TWR 边界" />
+        <Map Name="TMA 终端/全部塔台扇区" />
+      </Maps>
+      <ControllerInfo Callsign="ZHES_TWR">
+        <Line>Enshi Tower</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Enshi Tower</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="ZHHH_TWR" Type="ASD" DefaultCenter="+30.785000+114.206667" DefaultRange="60" VisibilityRange="50" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="HHT" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+30.785000+114.206667</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ZHHH/塔台 · 跑道道面" />
+        <Map Name="ZHHH/进近 · 跑道延长线" />
+        <Map Name="ZHHH/塔台 · 跑道编号" />
+        <Map Name="TMA 终端/ZHHH_TWR 边界" />
+        <Map Name="TMA 终端/全部塔台扇区" />
+      </Maps>
+      <ControllerInfo Callsign="ZHHH_TWR">
+        <Line>Wuhan Tower</Line>
+      </ControllerInfo>
+      <ControllerInfo Callsign="ZHHH_A_GND">
+        <Line>Wuhan Apron</Line>
+      </ControllerInfo>
+      <ControllerInfo Callsign="ZHHH_DEL">
+        <Line>Wuhan Delivery</Line>
+      </ControllerInfo>
+      <ControllerInfo Callsign="ZHHH_GND">
+        <Line>Wuhan Ground</Line>
+      </ControllerInfo>
+      <ControllerInfo Callsign="ZHHH_RMP">
+        <Line>Wuhan Apron</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Wuhan Tower</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="ZHYC_TWR" Type="ASD" DefaultCenter="+30.555000+111.481667" DefaultRange="60" VisibilityRange="50" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="YCT" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+30.555000+111.481667</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ZHYC/塔台 · 跑道道面" />
+        <Map Name="ZHYC/进近 · 跑道延长线" />
+        <Map Name="ZHYC/塔台 · 跑道编号" />
+        <Map Name="TMA 终端/ZHYC_TWR 边界" />
+        <Map Name="TMA 终端/全部塔台扇区" />
+      </Maps>
+      <ControllerInfo Callsign="ZHYC_TWR">
+        <Line>Yichang Tower</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Yichang Tower</Line>
+      </ControllerInfo>
+    </Position>
+  </Group>
+  <Group Name="机场地面 GND">
+    <Position Name="ZHCC" Type="ASMGCS" ASMGCSAirport="ZHCC" DefaultCenter="+343110.000+1135028.000" DefaultRange="4">
+      <Maps>
+        <Map Name="ZHCC/地面 · 机坪" />
+        <Map Name="ZHCC/地面 · 建筑" />
+        <Map Name="ZHCC/地面 · 跑道道面" />
+        <Map Name="ZHCC/地面 · 滑行线" />
+        <Map Name="ZHCC/地面 · 等待点" />
+        <Map Name="ZHCC/地面 · 热点" />
+        <Map Name="ZHCC/地面 · 跑道编号" />
+        <Map Name="ZHCC/地面 · 机位号" />
+        <Map Name="ZHCC/地面 · 滑行道名（全部）" />
+      </Maps>
+      <ControllerInfo Callsign="ZHCC_A_GND">
+        <Line>Zhengzhou Apron</Line>
+      </ControllerInfo>
+      <ControllerInfo Callsign="ZHCC_DEL">
+        <Line>Zhengzhou Delivery</Line>
+      </ControllerInfo>
+      <ControllerInfo Callsign="ZHCC_GND">
+        <Line>Zhengzhou Ground</Line>
+      </ControllerInfo>
+      <ControllerInfo Callsign="ZHCC_RMP">
+        <Line>Zhengzhou Apron</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Zhengzhou Ground</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="ZHEC" Type="ASMGCS" ASMGCSAirport="ZHEC" DefaultCenter="+302034.000+1150147.000" DefaultRange="4">
+      <Maps>
+        <Map Name="ZHEC/地面 · 机坪" />
+        <Map Name="ZHEC/地面 · 建筑" />
+        <Map Name="ZHEC/地面 · 跑道道面" />
+        <Map Name="ZHEC/地面 · 滑行线" />
+        <Map Name="ZHEC/地面 · 等待点" />
+        <Map Name="ZHEC/地面 · 热点" />
+        <Map Name="ZHEC/地面 · 跑道编号" />
+        <Map Name="ZHEC/地面 · 机位号" />
+        <Map Name="ZHEC/地面 · 滑行道名（全部）" />
+      </Maps>
+      <ControllerInfo Callsign="ZHEC_DEL">
+        <Line>Huahu Delivery</Line>
+      </ControllerInfo>
+      <ControllerInfo Callsign="ZHEC_GND">
+        <Line>Huahu Ground</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Huahu Ground</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="ZHES" Type="ASMGCS" ASMGCSAirport="ZHES" DefaultCenter="+301914.000+1092907.000" DefaultRange="4">
+      <Maps>
+        <Map Name="ZHES/地面 · 机坪" />
+        <Map Name="ZHES/地面 · 建筑" />
+        <Map Name="ZHES/地面 · 跑道道面" />
+        <Map Name="ZHES/地面 · 滑行线" />
+        <Map Name="ZHES/地面 · 等待点" />
+        <Map Name="ZHES/地面 · 跑道编号" />
+        <Map Name="ZHES/地面 · 机位号" />
+        <Map Name="ZHES/地面 · 滑行道名（全部）" />
+      </Maps>
+      <ControllerInfo>
+        <Line>Enshi Ground</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="ZHHH" Type="ASMGCS" ASMGCSAirport="ZHHH" DefaultCenter="+304701.000+1141229.000" DefaultRange="4">
+      <Maps>
+        <Map Name="ZHHH/地面 · 机坪" />
+        <Map Name="ZHHH/地面 · 建筑" />
+        <Map Name="ZHHH/地面 · 跑道道面" />
+        <Map Name="ZHHH/地面 · 滑行线" />
+        <Map Name="ZHHH/地面 · 等待点" />
+        <Map Name="ZHHH/地面 · 热点" />
+        <Map Name="ZHHH/地面 · 关闭区" />
+        <Map Name="ZHHH/地面 · 跑道编号" />
+        <Map Name="ZHHH/地面 · 机位号" />
+        <Map Name="ZHHH/地面 · 滑行道名（全部）" />
+      </Maps>
+      <ControllerInfo Callsign="ZHHH_A_GND">
+        <Line>Wuhan Apron</Line>
+      </ControllerInfo>
+      <ControllerInfo Callsign="ZHHH_DEL">
+        <Line>Wuhan Delivery</Line>
+      </ControllerInfo>
+      <ControllerInfo Callsign="ZHHH_GND">
+        <Line>Wuhan Ground</Line>
+      </ControllerInfo>
+      <ControllerInfo Callsign="ZHHH_RMP">
+        <Line>Wuhan Apron</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Wuhan Ground</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="ZHYC" Type="ASMGCS" ASMGCSAirport="ZHYC" DefaultCenter="+303323.000+1112848.000" DefaultRange="4">
+      <Maps>
+        <Map Name="ZHYC/地面 · 机坪" />
+        <Map Name="ZHYC/地面 · 建筑" />
+        <Map Name="ZHYC/地面 · 跑道道面" />
+        <Map Name="ZHYC/地面 · 滑行线" />
+        <Map Name="ZHYC/地面 · 等待点" />
+        <Map Name="ZHYC/地面 · 热点" />
+        <Map Name="ZHYC/地面 · 跑道编号" />
+        <Map Name="ZHYC/地面 · 机位号" />
+        <Map Name="ZHYC/地面 · 滑行道名（全部）" />
+      </Maps>
+      <ControllerInfo>
+        <Line>Yichang Ground</Line>
+      </ControllerInfo>
+    </Position>
+  </Group>
+</Positions>

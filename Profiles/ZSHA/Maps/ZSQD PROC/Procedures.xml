@@ -1,0 +1,747 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Maps>
+  <Map Type="System2" Name="IAP · 16 ILS Y" Priority="3" Center="+362157.000+1200557.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">JDG21/CI16Y</Line>
+    <Line Width="1.3">CI16Y/FI16</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="CI16Y">CI16Y</Point>
+      <Point Name="FI16">FI16</Point>
+      <Point Name="JDG21">JDG21</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 16 ILS Z" Priority="3" Center="+362157.000+1200557.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">QD105/QD304</Line>
+    <Line Width="1.3">QD305/QD304</Line>
+    <Line Width="1.3">QD304/FI16</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="FI16">FI16</Point>
+      <Point Name="QD105">QD105</Point>
+      <Point Name="QD304">QD304</Point>
+      <Point Name="QD305">QD305</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 17 ILS Y" Priority="3" Center="+362157.000+1200557.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">JDG21/CF17</Line>
+    <Line Width="1.3">CF17/FF17</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="CF17">CF17</Point>
+      <Point Name="FF17">FF17</Point>
+      <Point Name="JDG21">JDG21</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 17 ILS Z" Priority="3" Center="+362157.000+1200557.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">QD105/QD104</Line>
+    <Line Width="1.3">QD305/QD104</Line>
+    <Line Width="1.3">QD104/FF17</Line>
+    <Line Width="0.8" Pattern="Dashed">QD800/QD107</Line>
+    <Line Width="0.8" Pattern="Dashed">QD107/QD106</Line>
+    <Line Width="0.8" Pattern="Dashed">QD106/QD105</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="FF17">FF17</Point>
+      <Point Name="QD104">QD104</Point>
+      <Point Name="QD105">QD105</Point>
+      <Point Name="QD106">QD106</Point>
+      <Point Name="QD107">QD107</Point>
+      <Point Name="QD305">QD305</Point>
+      <Point Name="QD800">QD800</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 17 VOR DME" Priority="3" Center="+362157.000+1200557.000" CustomColourName="ApproachOther">
+    <Line Width="1.3" Pattern="Dashed">JDG21/CF17</Line>
+    <Line Width="1.3" Pattern="Dashed">CF17/FF17</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="CF17">CF17</Point>
+      <Point Name="FF17">FF17</Point>
+      <Point Name="JDG21">JDG21</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 34 ILS Y" Priority="3" Center="+362157.000+1200557.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">XDX/CI34Y</Line>
+    <Line Width="1.3">CI34Y/FI34</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="CI34Y">CI34Y</Point>
+      <Point Name="FI34">FI34</Point>
+      <Point Name="XDX">XDX</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 34 ILS Z" Priority="3" Center="+362157.000+1200557.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">QD205/QD404</Line>
+    <Line Width="1.3">QD405/QD404</Line>
+    <Line Width="1.3">QD700/QD404</Line>
+    <Line Width="1.3">QD404/FI34</Line>
+    <Line Width="0.8" Pattern="Dashed">QD900/QD405</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="FI34">FI34</Point>
+      <Point Name="QD205">QD205</Point>
+      <Point Name="QD404">QD404</Point>
+      <Point Name="QD405">QD405</Point>
+      <Point Name="QD700">QD700</Point>
+      <Point Name="QD900">QD900</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 35 ILS Y" Priority="3" Center="+362157.000+1200557.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">XDX/CF35</Line>
+    <Line Width="1.3">CF35/FF35</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="CF35">CF35</Point>
+      <Point Name="FF35">FF35</Point>
+      <Point Name="XDX">XDX</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 35 ILS Z" Priority="3" Center="+362157.000+1200557.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">QD205/QD204</Line>
+    <Line Width="1.3">QD405/QD204</Line>
+    <Line Width="1.3">QD700/QD204</Line>
+    <Line Width="1.3">QD204/FF35</Line>
+    <Line Width="0.8" Pattern="Dashed">QD800/QD205</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="FF35">FF35</Point>
+      <Point Name="QD204">QD204</Point>
+      <Point Name="QD205">QD205</Point>
+      <Point Name="QD405">QD405</Point>
+      <Point Name="QD700">QD700</Point>
+      <Point Name="QD800">QD800</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 35 VOR DME" Priority="3" Center="+362157.000+1200557.000" CustomColourName="ApproachOther">
+    <Line Width="1.3" Pattern="Dashed">XDX/CF35</Line>
+    <Line Width="1.3" Pattern="Dashed">CF35/FF35</Line>
+    <Line Width="1.3" Pattern="Dashed">FF35/53VOR</Line>
+    <Line Width="1.3" Pattern="Dashed">53VOR/MD35</Line>
+    <Line Width="0.8" Pattern="Dashed">MD35/JDG</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="53VOR">53VOR</Point>
+      <Point Name="CF35">CF35</Point>
+      <Point Name="FF35">FF35</Point>
+      <Point Name="JDG">JDG</Point>
+      <Point Name="MD35">MD35</Point>
+      <Point Name="XDX">XDX</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · DOV01D 35" Priority="4" Center="+362157.000+1200557.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">DER35/D329E</Line>
+    <Line Width="0.8" Pattern="Dashed">D329E/D350T</Line>
+    <Line Width="0.8" Pattern="Dashed">D350T/GUTVO</Line>
+    <Line Width="0.8" Pattern="Dashed">GUTVO/UPDAD</Line>
+    <Line Width="0.8" Pattern="Dashed">UPDAD/DOVIV</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D329E">D329E</Point>
+      <Point Name="D350T">D350T</Point>
+      <Point Name="DER35">DER35</Point>
+      <Point Name="DOVIV">DOVIV</Point>
+      <Point Name="GUTVO">GUTVO</Point>
+      <Point Name="UPDAD">UPDAD</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · DOV02D 34" Priority="4" Center="+362157.000+1200557.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">WF40B/GUTVO</Line>
+    <Line Width="0.8" Pattern="Dashed">GUTVO/UPDAD</Line>
+    <Line Width="0.8" Pattern="Dashed">UPDAD/DOVIV</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DOVIV">DOVIV</Point>
+      <Point Name="GUTVO">GUTVO</Point>
+      <Point Name="UPDAD">UPDAD</Point>
+      <Point Name="WF40B">WF40B</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · DOV11D 16 17" Priority="4" Center="+362157.000+1200557.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">JDW/GUTVO</Line>
+    <Line Width="0.8" Pattern="Dashed">GUTVO/UPDAD</Line>
+    <Line Width="0.8" Pattern="Dashed">UPDAD/DOVIV</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DOVIV">DOVIV</Point>
+      <Point Name="GUTVO">GUTVO</Point>
+      <Point Name="JDW">JDW</Point>
+      <Point Name="UPDAD">UPDAD</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · DOV12D 16 17" Priority="4" Center="+362157.000+1200557.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">JDE/JDE34</Line>
+    <Line Width="0.8" Pattern="Dashed">JDE34/GUTVO</Line>
+    <Line Width="0.8" Pattern="Dashed">GUTVO/UPDAD</Line>
+    <Line Width="0.8" Pattern="Dashed">UPDAD/DOVIV</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DOVIV">DOVIV</Point>
+      <Point Name="GUTVO">GUTVO</Point>
+      <Point Name="JDE">JDE</Point>
+      <Point Name="JDE34">JDE34</Point>
+      <Point Name="UPDAD">UPDAD</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · DOV81D 16 17" Priority="4" Center="+362157.000+1200557.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">QD502/QD504</Line>
+    <Line Width="0.8" Pattern="Dashed">QD504/GUTVO</Line>
+    <Line Width="0.8" Pattern="Dashed">GUTVO/UPDAD</Line>
+    <Line Width="0.8" Pattern="Dashed">UPDAD/DOVIV</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DOVIV">DOVIV</Point>
+      <Point Name="GUTVO">GUTVO</Point>
+      <Point Name="QD502">QD502</Point>
+      <Point Name="QD504">QD504</Point>
+      <Point Name="UPDAD">UPDAD</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · DOV82D 16 17" Priority="4" Center="+362157.000+1200557.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">DER17/QD501</Line>
+    <Line Width="0.8" Pattern="Dashed">QD501/QD512</Line>
+    <Line Width="0.8" Pattern="Dashed">QD512/QD514</Line>
+    <Line Width="0.8" Pattern="Dashed">QD514/GUTVO</Line>
+    <Line Width="0.8" Pattern="Dashed">GUTVO/UPDAD</Line>
+    <Line Width="0.8" Pattern="Dashed">UPDAD/DOVIV</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DER17">DER17</Point>
+      <Point Name="DOVIV">DOVIV</Point>
+      <Point Name="GUTVO">GUTVO</Point>
+      <Point Name="QD501">QD501</Point>
+      <Point Name="QD512">QD512</Point>
+      <Point Name="QD514">QD514</Point>
+      <Point Name="UPDAD">UPDAD</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · DOV91D 34 35" Priority="4" Center="+362157.000+1200557.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">DER34/QD611</Line>
+    <Line Width="0.8" Pattern="Dashed">QD611/QD614</Line>
+    <Line Width="0.8" Pattern="Dashed">QD601/QD602</Line>
+    <Line Width="0.8" Pattern="Dashed">QD602/GUTVO</Line>
+    <Line Width="0.8" Pattern="Dashed">GUTVO/UPDAD</Line>
+    <Line Width="0.8" Pattern="Dashed">UPDAD/DOVIV</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DER34">DER34</Point>
+      <Point Name="DOVIV">DOVIV</Point>
+      <Point Name="GUTVO">GUTVO</Point>
+      <Point Name="QD601">QD601</Point>
+      <Point Name="QD602">QD602</Point>
+      <Point Name="QD611">QD611</Point>
+      <Point Name="QD614">QD614</Point>
+      <Point Name="UPDAD">UPDAD</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · DYN01D 35" Priority="4" Center="+362157.000+1200557.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">DER35/D329E</Line>
+    <Line Width="0.8" Pattern="Dashed">D329E/D350T</Line>
+    <Line Width="0.8" Pattern="Dashed">D350T/GUTVO</Line>
+    <Line Width="0.8" Pattern="Dashed">GUTVO/UPDAD</Line>
+    <Line Width="0.8" Pattern="Dashed">UPDAD/DYN</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D329E">D329E</Point>
+      <Point Name="D350T">D350T</Point>
+      <Point Name="DER35">DER35</Point>
+      <Point Name="DYN">DYN</Point>
+      <Point Name="GUTVO">GUTVO</Point>
+      <Point Name="UPDAD">UPDAD</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · DYN02D 34" Priority="4" Center="+362157.000+1200557.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">WF40B/GUTVO</Line>
+    <Line Width="0.8" Pattern="Dashed">GUTVO/UPDAD</Line>
+    <Line Width="0.8" Pattern="Dashed">UPDAD/DYN</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DYN">DYN</Point>
+      <Point Name="GUTVO">GUTVO</Point>
+      <Point Name="UPDAD">UPDAD</Point>
+      <Point Name="WF40B">WF40B</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · DYN11D 16 17" Priority="4" Center="+362157.000+1200557.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">JDW/GUTVO</Line>
+    <Line Width="0.8" Pattern="Dashed">GUTVO/UPDAD</Line>
+    <Line Width="0.8" Pattern="Dashed">UPDAD/DYN</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DYN">DYN</Point>
+      <Point Name="GUTVO">GUTVO</Point>
+      <Point Name="JDW">JDW</Point>
+      <Point Name="UPDAD">UPDAD</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · DYN12D 16 17" Priority="4" Center="+362157.000+1200557.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">JDE/JDE34</Line>
+    <Line Width="0.8" Pattern="Dashed">JDE34/GUTVO</Line>
+    <Line Width="0.8" Pattern="Dashed">GUTVO/UPDAD</Line>
+    <Line Width="0.8" Pattern="Dashed">UPDAD/DYN</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DYN">DYN</Point>
+      <Point Name="GUTVO">GUTVO</Point>
+      <Point Name="JDE">JDE</Point>
+      <Point Name="JDE34">JDE34</Point>
+      <Point Name="UPDAD">UPDAD</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · DYN81D 16 17" Priority="4" Center="+362157.000+1200557.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">QD502/QD504</Line>
+    <Line Width="0.8" Pattern="Dashed">QD504/GUTVO</Line>
+    <Line Width="0.8" Pattern="Dashed">GUTVO/UPDAD</Line>
+    <Line Width="0.8" Pattern="Dashed">UPDAD/DYN</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DYN">DYN</Point>
+      <Point Name="GUTVO">GUTVO</Point>
+      <Point Name="QD502">QD502</Point>
+      <Point Name="QD504">QD504</Point>
+      <Point Name="UPDAD">UPDAD</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · DYN82D 16 17" Priority="4" Center="+362157.000+1200557.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">DER17/QD501</Line>
+    <Line Width="0.8" Pattern="Dashed">QD501/QD512</Line>
+    <Line Width="0.8" Pattern="Dashed">QD512/QD514</Line>
+    <Line Width="0.8" Pattern="Dashed">QD514/GUTVO</Line>
+    <Line Width="0.8" Pattern="Dashed">GUTVO/UPDAD</Line>
+    <Line Width="0.8" Pattern="Dashed">UPDAD/DYN</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DER17">DER17</Point>
+      <Point Name="DYN">DYN</Point>
+      <Point Name="GUTVO">GUTVO</Point>
+      <Point Name="QD501">QD501</Point>
+      <Point Name="QD512">QD512</Point>
+      <Point Name="QD514">QD514</Point>
+      <Point Name="UPDAD">UPDAD</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · DYN91D 34 35" Priority="4" Center="+362157.000+1200557.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">DER34/QD611</Line>
+    <Line Width="0.8" Pattern="Dashed">QD611/QD614</Line>
+    <Line Width="0.8" Pattern="Dashed">QD601/QD602</Line>
+    <Line Width="0.8" Pattern="Dashed">QD602/GUTVO</Line>
+    <Line Width="0.8" Pattern="Dashed">GUTVO/UPDAD</Line>
+    <Line Width="0.8" Pattern="Dashed">UPDAD/DYN</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DER34">DER34</Point>
+      <Point Name="DYN">DYN</Point>
+      <Point Name="GUTVO">GUTVO</Point>
+      <Point Name="QD601">QD601</Point>
+      <Point Name="QD602">QD602</Point>
+      <Point Name="QD611">QD611</Point>
+      <Point Name="QD614">QD614</Point>
+      <Point Name="UPDAD">UPDAD</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · LAT01D 34" Priority="4" Center="+362157.000+1200557.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">JDE/D159O</Line>
+    <Line Width="0.8" Pattern="Dashed">D159O/LAROP</Line>
+    <Line Width="0.8" Pattern="Dashed">LAROP/LATUX</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D159O">D159O</Point>
+      <Point Name="JDE">JDE</Point>
+      <Point Name="LAROP">LAROP</Point>
+      <Point Name="LATUX">LATUX</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · LAT11D 16 17" Priority="4" Center="+362157.000+1200557.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">JDE/D159O</Line>
+    <Line Width="0.8" Pattern="Dashed">D159O/LAROP</Line>
+    <Line Width="0.8" Pattern="Dashed">LAROP/LATUX</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D159O">D159O</Point>
+      <Point Name="JDE">JDE</Point>
+      <Point Name="LAROP">LAROP</Point>
+      <Point Name="LATUX">LATUX</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · LAT81D 16 17" Priority="4" Center="+362157.000+1200557.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">DER17/QD501</Line>
+    <Line Width="0.8" Pattern="Dashed">QD501/QD512</Line>
+    <Line Width="0.8" Pattern="Dashed">QD512/IPMIN</Line>
+    <Line Width="0.8" Pattern="Dashed">IPMIN/LAROP</Line>
+    <Line Width="0.8" Pattern="Dashed">LAROP/LATUX</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DER17">DER17</Point>
+      <Point Name="IPMIN">IPMIN</Point>
+      <Point Name="LAROP">LAROP</Point>
+      <Point Name="LATUX">LATUX</Point>
+      <Point Name="QD501">QD501</Point>
+      <Point Name="QD512">QD512</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · LAT91D 34 35" Priority="4" Center="+362157.000+1200557.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">DER34/QD611</Line>
+    <Line Width="0.8" Pattern="Dashed">QD601/QD612</Line>
+    <Line Width="0.8" Pattern="Dashed">QD612/IPMIN</Line>
+    <Line Width="0.8" Pattern="Dashed">IPMIN/LAROP</Line>
+    <Line Width="0.8" Pattern="Dashed">LAROP/LATUX</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DER34">DER34</Point>
+      <Point Name="IPMIN">IPMIN</Point>
+      <Point Name="LAROP">LAROP</Point>
+      <Point Name="LATUX">LATUX</Point>
+      <Point Name="QD601">QD601</Point>
+      <Point Name="QD611">QD611</Point>
+      <Point Name="QD612">QD612</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · TEK01D 34" Priority="4" Center="+362157.000+1200557.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">D024S/LUPSA</Line>
+    <Line Width="0.8" Pattern="Dashed">LUPSA/TEKAM</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D024S">D024S</Point>
+      <Point Name="LUPSA">LUPSA</Point>
+      <Point Name="TEKAM">TEKAM</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · TEK11D 16 17" Priority="4" Center="+362157.000+1200557.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">JDE/LUPSA</Line>
+    <Line Width="0.8" Pattern="Dashed">LUPSA/TEKAM</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="JDE">JDE</Point>
+      <Point Name="LUPSA">LUPSA</Point>
+      <Point Name="TEKAM">TEKAM</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · TEK81D 16 17" Priority="4" Center="+362157.000+1200557.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">DER17/QD501</Line>
+    <Line Width="0.8" Pattern="Dashed">QD501/QD512</Line>
+    <Line Width="0.8" Pattern="Dashed">QD512/QD513</Line>
+    <Line Width="0.8" Pattern="Dashed">QD513/LUPSA</Line>
+    <Line Width="0.8" Pattern="Dashed">LUPSA/TEKAM</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DER17">DER17</Point>
+      <Point Name="LUPSA">LUPSA</Point>
+      <Point Name="QD501">QD501</Point>
+      <Point Name="QD512">QD512</Point>
+      <Point Name="QD513">QD513</Point>
+      <Point Name="TEKAM">TEKAM</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · TEK91D 34 35" Priority="4" Center="+362157.000+1200557.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">DER34/QD611</Line>
+    <Line Width="0.8" Pattern="Dashed">QD601/QD612</Line>
+    <Line Width="0.8" Pattern="Dashed">QD612/QD613</Line>
+    <Line Width="0.8" Pattern="Dashed">QD613/LUPSA</Line>
+    <Line Width="0.8" Pattern="Dashed">LUPSA/TEKAM</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DER34">DER34</Point>
+      <Point Name="LUPSA">LUPSA</Point>
+      <Point Name="QD601">QD601</Point>
+      <Point Name="QD611">QD611</Point>
+      <Point Name="QD612">QD612</Point>
+      <Point Name="QD613">QD613</Point>
+      <Point Name="TEKAM">TEKAM</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · WFG01D 35" Priority="4" Center="+362157.000+1200557.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">DER35/D329E</Line>
+    <Line Width="0.8" Pattern="Dashed">D329E/D350T</Line>
+    <Line Width="0.8" Pattern="Dashed">D350T/GUTVO</Line>
+    <Line Width="0.8" Pattern="Dashed">GUTVO/D080L</Line>
+    <Line Width="0.8" Pattern="Dashed">D080L/WFG</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D080L">D080L</Point>
+      <Point Name="D329E">D329E</Point>
+      <Point Name="D350T">D350T</Point>
+      <Point Name="DER35">DER35</Point>
+      <Point Name="GUTVO">GUTVO</Point>
+      <Point Name="WFG">WFG</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · WFG02D 34" Priority="4" Center="+362157.000+1200557.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">WF40B/GUTVO</Line>
+    <Line Width="0.8" Pattern="Dashed">GUTVO/D080L</Line>
+    <Line Width="0.8" Pattern="Dashed">D080L/WFG</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D080L">D080L</Point>
+      <Point Name="GUTVO">GUTVO</Point>
+      <Point Name="WF40B">WF40B</Point>
+      <Point Name="WFG">WFG</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · WFG11D 16 17" Priority="4" Center="+362157.000+1200557.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">JDW/YO</Line>
+    <Line Width="0.8" Pattern="Dashed">YO/WFG</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="JDW">JDW</Point>
+      <Point Name="WFG">WFG</Point>
+      <Point Name="YO">YO</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · WFG81D 16 17" Priority="4" Center="+362157.000+1200557.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">QD502/QD503</Line>
+    <Line Width="0.8" Pattern="Dashed">QD503/YO</Line>
+    <Line Width="0.8" Pattern="Dashed">YO/WFG</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="QD502">QD502</Point>
+      <Point Name="QD503">QD503</Point>
+      <Point Name="WFG">WFG</Point>
+      <Point Name="YO">YO</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · WFG91D 34 35" Priority="4" Center="+362157.000+1200557.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">DER34/QD611</Line>
+    <Line Width="0.8" Pattern="Dashed">QD611/QD614</Line>
+    <Line Width="0.8" Pattern="Dashed">QD601/QD602</Line>
+    <Line Width="0.8" Pattern="Dashed">QD602/GUTVO</Line>
+    <Line Width="0.8" Pattern="Dashed">GUTVO/QD113</Line>
+    <Line Width="0.8" Pattern="Dashed">QD113/WFG</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DER34">DER34</Point>
+      <Point Name="GUTVO">GUTVO</Point>
+      <Point Name="QD113">QD113</Point>
+      <Point Name="QD601">QD601</Point>
+      <Point Name="QD602">QD602</Point>
+      <Point Name="QD611">QD611</Point>
+      <Point Name="QD614">QD614</Point>
+      <Point Name="WFG">WFG</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · DYN01A 34 35" Priority="4" Center="+362157.000+1200557.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">DYN/UPDAD</Line>
+    <Line Width="0.8">UPDAD/GUTVO</Line>
+    <Line Width="0.8">GUTVO/JDW</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DYN">DYN</Point>
+      <Point Name="GUTVO">GUTVO</Point>
+      <Point Name="JDW">JDW</Point>
+      <Point Name="UPDAD">UPDAD</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · DYN11A 16 17" Priority="4" Center="+362157.000+1200557.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">DYN/UPDAD</Line>
+    <Line Width="0.8">UPDAD/GUTVO</Line>
+    <Line Width="0.8">GUTVO/WFG37</Line>
+    <Line Width="0.8">WFG37/JDG21</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DYN">DYN</Point>
+      <Point Name="GUTVO">GUTVO</Point>
+      <Point Name="JDG21">JDG21</Point>
+      <Point Name="UPDAD">UPDAD</Point>
+      <Point Name="WFG37">WFG37</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · DYN81A 16 17" Priority="4" Center="+362157.000+1200557.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">DYN/UPDAD</Line>
+    <Line Width="0.8">UPDAD/GUTVO</Line>
+    <Line Width="0.8">GUTVO/QD110</Line>
+    <Line Width="0.8">QD110/QD105</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DYN">DYN</Point>
+      <Point Name="GUTVO">GUTVO</Point>
+      <Point Name="QD105">QD105</Point>
+      <Point Name="QD110">QD110</Point>
+      <Point Name="UPDAD">UPDAD</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · DYN91A 34 35" Priority="4" Center="+362157.000+1200557.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">DYN/UPDAD</Line>
+    <Line Width="0.8">UPDAD/GUTVO</Line>
+    <Line Width="0.8">GUTVO/QD602</Line>
+    <Line Width="0.8">QD602/QD800</Line>
+    <Line Width="0.8">QD800/QD205</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DYN">DYN</Point>
+      <Point Name="GUTVO">GUTVO</Point>
+      <Point Name="QD205">QD205</Point>
+      <Point Name="QD602">QD602</Point>
+      <Point Name="QD800">QD800</Point>
+      <Point Name="UPDAD">UPDAD</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · HCH01A 34 35" Priority="4" Center="+362157.000+1200557.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">HCH/NOKUD</Line>
+    <Line Width="0.8">NOKUD/WFG48</Line>
+    <Line Width="0.8">WFG48/JDE</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="HCH">HCH</Point>
+      <Point Name="JDE">JDE</Point>
+      <Point Name="NOKUD">NOKUD</Point>
+      <Point Name="WFG48">WFG48</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · HCH11A 16 17" Priority="4" Center="+362157.000+1200557.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">HCH/NOKUD</Line>
+    <Line Width="0.8">NOKUD/WF40A</Line>
+    <Line Width="0.8">WF40A/JDG21</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="HCH">HCH</Point>
+      <Point Name="JDG21">JDG21</Point>
+      <Point Name="NOKUD">NOKUD</Point>
+      <Point Name="WF40A">WF40A</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · HCH81A 16 17" Priority="4" Center="+362157.000+1200557.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">HCH/NOKUD</Line>
+    <Line Width="0.8">NOKUD/QD306</Line>
+    <Line Width="0.8">QD306/QD307</Line>
+    <Line Width="0.8">QD307/QD305</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="HCH">HCH</Point>
+      <Point Name="NOKUD">NOKUD</Point>
+      <Point Name="QD305">QD305</Point>
+      <Point Name="QD306">QD306</Point>
+      <Point Name="QD307">QD307</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · HCH91A 34 35" Priority="4" Center="+362157.000+1200557.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">HCH/NOKUD</Line>
+    <Line Width="0.8">NOKUD/QD306</Line>
+    <Line Width="0.8">QD306/QD900</Line>
+    <Line Width="0.8">QD900/QD405</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="HCH">HCH</Point>
+      <Point Name="NOKUD">NOKUD</Point>
+      <Point Name="QD306">QD306</Point>
+      <Point Name="QD405">QD405</Point>
+      <Point Name="QD900">QD900</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · IDV01A 34 35" Priority="4" Center="+362157.000+1200557.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">IDVEL/AVLOK</Line>
+    <Line Width="0.8">AVLOK/XDX</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="AVLOK">AVLOK</Point>
+      <Point Name="IDVEL">IDVEL</Point>
+      <Point Name="XDX">XDX</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · IDV11A 16 17" Priority="4" Center="+362157.000+1200557.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">IDVEL/AVLOK</Line>
+    <Line Width="0.8">AVLOK/XDX</Line>
+    <Line Width="0.8">XDX/JDE</Line>
+    <Line Width="0.8">JDE/JDE21</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="AVLOK">AVLOK</Point>
+      <Point Name="IDVEL">IDVEL</Point>
+      <Point Name="JDE">JDE</Point>
+      <Point Name="JDE21">JDE21</Point>
+      <Point Name="XDX">XDX</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · IDV81A 16 17" Priority="4" Center="+362157.000+1200557.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">IDVEL/AVLOK</Line>
+    <Line Width="0.8">AVLOK/QD700</Line>
+    <Line Width="0.8">QD700/QD900</Line>
+    <Line Width="0.8">QD900/QD305</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="AVLOK">AVLOK</Point>
+      <Point Name="IDVEL">IDVEL</Point>
+      <Point Name="QD305">QD305</Point>
+      <Point Name="QD700">QD700</Point>
+      <Point Name="QD900">QD900</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · IDV91A 34 35" Priority="4" Center="+362157.000+1200557.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">IDVEL/AVLOK</Line>
+    <Line Width="0.8">AVLOK/QD700</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="AVLOK">AVLOK</Point>
+      <Point Name="IDVEL">IDVEL</Point>
+      <Point Name="QD700">QD700</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · LAT01A 34 35" Priority="4" Center="+362157.000+1200557.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">LATUX/AVLOK</Line>
+    <Line Width="0.8">AVLOK/XDX</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="AVLOK">AVLOK</Point>
+      <Point Name="LATUX">LATUX</Point>
+      <Point Name="XDX">XDX</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · LAT11A 16 17" Priority="4" Center="+362157.000+1200557.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">LATUX/AVLOK</Line>
+    <Line Width="0.8">AVLOK/XDX</Line>
+    <Line Width="0.8">XDX/JDE</Line>
+    <Line Width="0.8">JDE/JDE21</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="AVLOK">AVLOK</Point>
+      <Point Name="JDE">JDE</Point>
+      <Point Name="JDE21">JDE21</Point>
+      <Point Name="LATUX">LATUX</Point>
+      <Point Name="XDX">XDX</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · LAT81A 16 17" Priority="4" Center="+362157.000+1200557.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">LATUX/AVLOK</Line>
+    <Line Width="0.8">AVLOK/QD700</Line>
+    <Line Width="0.8">QD700/QD900</Line>
+    <Line Width="0.8">QD900/QD305</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="AVLOK">AVLOK</Point>
+      <Point Name="LATUX">LATUX</Point>
+      <Point Name="QD305">QD305</Point>
+      <Point Name="QD700">QD700</Point>
+      <Point Name="QD900">QD900</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · LAT91A 34 35" Priority="4" Center="+362157.000+1200557.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">LATUX/AVLOK</Line>
+    <Line Width="0.8">AVLOK/QD700</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="AVLOK">AVLOK</Point>
+      <Point Name="LATUX">LATUX</Point>
+      <Point Name="QD700">QD700</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · WFG01A 34 35" Priority="4" Center="+362157.000+1200557.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">WFG/YO</Line>
+    <Line Width="0.8">YO/JDW</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="JDW">JDW</Point>
+      <Point Name="WFG">WFG</Point>
+      <Point Name="YO">YO</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · WFG11A 16 17" Priority="4" Center="+362157.000+1200557.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">WFG/D080L</Line>
+    <Line Width="0.8">D080L/GUTVO</Line>
+    <Line Width="0.8">GUTVO/WFG37</Line>
+    <Line Width="0.8">WFG37/JDG21</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D080L">D080L</Point>
+      <Point Name="GUTVO">GUTVO</Point>
+      <Point Name="JDG21">JDG21</Point>
+      <Point Name="WFG">WFG</Point>
+      <Point Name="WFG37">WFG37</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · WFG81A 16 17" Priority="4" Center="+362157.000+1200557.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">WFG/QD113</Line>
+    <Line Width="0.8">QD113/GUTVO</Line>
+    <Line Width="0.8">GUTVO/QD110</Line>
+    <Line Width="0.8">QD110/QD105</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="GUTVO">GUTVO</Point>
+      <Point Name="QD105">QD105</Point>
+      <Point Name="QD110">QD110</Point>
+      <Point Name="QD113">QD113</Point>
+      <Point Name="WFG">WFG</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · WFG82A 16 17" Priority="4" Center="+362157.000+1200557.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">WFG/QD113</Line>
+    <Line Width="0.8">QD113/GUTVO</Line>
+    <Line Width="0.8">GUTVO/QD110</Line>
+    <Line Width="0.8">QD110/QD306</Line>
+    <Line Width="0.8">QD306/QD307</Line>
+    <Line Width="0.8">QD307/QD305</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="GUTVO">GUTVO</Point>
+      <Point Name="QD110">QD110</Point>
+      <Point Name="QD113">QD113</Point>
+      <Point Name="QD305">QD305</Point>
+      <Point Name="QD306">QD306</Point>
+      <Point Name="QD307">QD307</Point>
+      <Point Name="WFG">WFG</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · WFG91A 34 35" Priority="4" Center="+362157.000+1200557.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">WFG/YO</Line>
+    <Line Width="0.8">YO/QD800</Line>
+    <Line Width="0.8">QD800/QD205</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="QD205">QD205</Point>
+      <Point Name="QD800">QD800</Point>
+      <Point Name="WFG">WFG</Point>
+      <Point Name="YO">YO</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · WFG92A 34 35" Priority="4" Center="+362157.000+1200557.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">WFG/YO</Line>
+    <Line Width="0.8">YO/QD800</Line>
+    <Line Width="0.8">QD800/QD900</Line>
+    <Line Width="0.8">QD900/QD405</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="QD405">QD405</Point>
+      <Point Name="QD800">QD800</Point>
+      <Point Name="QD900">QD900</Point>
+      <Point Name="WFG">WFG</Point>
+      <Point Name="YO">YO</Point>
+    </Label>
+  </Map>
+</Maps>

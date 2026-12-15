@@ -1,0 +1,122 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Maps>
+  <Map Type="System2" Name="IAP · 16 VOR DME" Priority="3" Center="+215825.000+1004545.000" CustomColourName="ApproachOther">
+    <Line Width="1.3" Pattern="Dashed">D354U/CD16</Line>
+    <Line Width="1.3" Pattern="Dashed">CD16/VOR14</Line>
+    <Line Width="1.3" Pattern="Dashed">VOR14/FD16</Line>
+    <Line Width="1.3" Pattern="Dashed">FD16/61VOR</Line>
+    <Line Width="1.3" Pattern="Dashed">61VOR/47VOR</Line>
+    <Line Width="1.3" Pattern="Dashed">47VOR/MD16</Line>
+    <Line Width="0.8" Pattern="Dashed">MD16/BNN</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="47VOR">47VOR</Point>
+      <Point Name="61VOR">61VOR</Point>
+      <Point Name="BNN">BNN</Point>
+      <Point Name="CD16">CD16</Point>
+      <Point Name="D354U">D354U</Point>
+      <Point Name="FD16">FD16</Point>
+      <Point Name="MD16">MD16</Point>
+      <Point Name="VOR14">VOR14</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 34 VOR DME" Priority="3" Center="+215825.000+1004545.000" CustomColourName="ApproachOther">
+    <Line Width="1.3" Pattern="Dashed">CD34/FD34</Line>
+    <Line Width="1.3" Pattern="Dashed">FD34/MD34</Line>
+    <Line Width="0.8" Pattern="Dashed">MD34/BNN</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="BNN">BNN</Point>
+      <Point Name="CD34">CD34</Point>
+      <Point Name="FD34">FD34</Point>
+      <Point Name="MD34">MD34</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · BIDR6U 16" Priority="4" Center="+215825.000+1004545.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">JHG/BIDRU</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="BIDRU">BIDRU</Point>
+      <Point Name="JHG">JHG</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · BIDR7W 34" Priority="4" Center="+215825.000+1004545.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">JH810/BIDRU</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="BIDRU">BIDRU</Point>
+      <Point Name="JH810">JH810</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · BIDR8X 16" Priority="4" Center="+215825.000+1004545.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">JH401/JH405</Line>
+    <Line Width="0.8" Pattern="Dashed">JH405/JH406</Line>
+    <Line Width="0.8" Pattern="Dashed">JH406/BIDRU</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="BIDRU">BIDRU</Point>
+      <Point Name="JH401">JH401</Point>
+      <Point Name="JH405">JH405</Point>
+      <Point Name="JH406">JH406</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · BIDR9Y 16" Priority="4" Center="+215825.000+1004545.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">JH401/JH402</Line>
+    <Line Width="0.8" Pattern="Dashed">JH402/JH811</Line>
+    <Line Width="0.8" Pattern="Dashed">JH811/BIDRU</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="BIDRU">BIDRU</Point>
+      <Point Name="JH401">JH401</Point>
+      <Point Name="JH402">JH402</Point>
+      <Point Name="JH811">JH811</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · GUKR5T 34" Priority="4" Center="+215825.000+1004545.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">JHG/GUKRU</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="GUKRU">GUKRU</Point>
+      <Point Name="JHG">JHG</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · GUKR9Y 16" Priority="4" Center="+215825.000+1004545.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">JH401/JH402</Line>
+    <Line Width="0.8" Pattern="Dashed">JH402/GUKRU</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="GUKRU">GUKRU</Point>
+      <Point Name="JH401">JH401</Point>
+      <Point Name="JH402">JH402</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · BIDR0F 34" Priority="4" Center="+215825.000+1004545.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">BIDRU/JHG</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="BIDRU">BIDRU</Point>
+      <Point Name="JHG">JHG</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · BIDR1E 16" Priority="4" Center="+215825.000+1004545.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">BIDRU/D007Q</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="BIDRU">BIDRU</Point>
+      <Point Name="D007Q">D007Q</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · GUKR0F 34" Priority="4" Center="+215825.000+1004545.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">GUKRU/JHG</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="GUKRU">GUKRU</Point>
+      <Point Name="JHG">JHG</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · GUKR1E 16" Priority="4" Center="+215825.000+1004545.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">GUKRU/JHG</Line>
+    <Line Width="0.8">JHG/D333M</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D333M">D333M</Point>
+      <Point Name="GUKRU">GUKRU</Point>
+      <Point Name="JHG">JHG</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR CONV · GUKRH0 34" Priority="4" Center="+215825.000+1004545.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">GUKRU/D109J</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D109J">D109J</Point>
+      <Point Name="GUKRU">GUKRU</Point>
+    </Label>
+  </Map>
+</Maps>

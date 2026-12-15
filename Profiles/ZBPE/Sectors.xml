@@ -1,0 +1,90 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Sectors>
+  <Sector Name="SDA" Callsign="ZBAA_AA_APP" FullName="Capital Approach" Frequency="119.000">
+    <Volumes>ZBAA AA APP A,ZBAA AA APP B,ZBAA AA APP C</Volumes>
+  </Sector>
+  <Sector Name="DXA" Callsign="ZBAA_AD_APP" FullName="Daxing Approach" Frequency="126.500">
+    <Volumes>ZBAA AD APP A,ZBAA AD APP B,ZBAA AD APP C</Volumes>
+  </Sector>
+  <Sector Name="BJA" Callsign="ZBAA_APP" FullName="Beijing Approach" Frequency="120.600">
+    <Volumes>ZBAA APP E A,ZBAA APP E B,ZBAA APP E C</Volumes>
+    <ResponsibleSectors>BJAW,SDA,TAP</ResponsibleSectors>
+  </Sector>
+  <Sector Name="BJ" Callsign="ZBAA_CTR" FullName="Beijing Control" Frequency="128.300">
+    <ResponsibleSectors>BJE,BJN,BJS,BJW</ResponsibleSectors>
+  </Sector>
+  <Sector Name="BJE" Callsign="ZBAA_E_CTR" FullName="Beijing Control" Frequency="120.350">
+    <Volumes>ZBAA_E_CTR,ZBAA_E1_CTR,ZBAA_E1_CTR B,ZBAA_E2_CTR</Volumes>
+  </Sector>
+  <Sector Name="AATE" Callsign="ZBAA_E_TWR" FullName="Beijing Tower" Frequency="118.600" />
+  <Sector Name="BJN" Callsign="ZBAA_N_CTR" FullName="Beijing Control" Frequency="133.025">
+    <Volumes>ZBAA_N_CTR,ZBAA_N1_CTR</Volumes>
+  </Sector>
+  <Sector Name="BJAS" Callsign="ZBAA_S_APP" FullName="Beijing Approach" Frequency="119.850">
+    <Volumes>ZBAA APP S A,ZBAA APP S B,ZBAA APP S C</Volumes>
+    <ResponsibleSectors>DXA</ResponsibleSectors>
+  </Sector>
+  <Sector Name="BJS" Callsign="ZBAA_S_CTR" FullName="Beijing Control" Frequency="127.350">
+    <Volumes>ZBAA_S_CTR,ZBAA_S1_CTR</Volumes>
+  </Sector>
+  <Sector Name="AAT" Callsign="ZBAA_TWR" FullName="Beijing Tower" Frequency="118.500">
+    <Volumes>ZBAA TWR</Volumes>
+  </Sector>
+  <Sector Name="BJAW" Callsign="ZBAA_W_APP" FullName="Beijing Approach" Frequency="121.100">
+    <Volumes>ZBAA APP W A,ZBAA APP W B,ZBAA APP W C</Volumes>
+    <ResponsibleSectors>BJAS</ResponsibleSectors>
+  </Sector>
+  <Sector Name="BJW" Callsign="ZBAA_W_CTR" FullName="Beijing Control" Frequency="128.100">
+    <Volumes>ZBAA_W_CTR,ZBAA_W1_CTR,ZBAA_W2_CTR</Volumes>
+  </Sector>
+  <Sector Name="AATW" Callsign="ZBAA_W_TWR" FullName="Beijing Tower" Frequency="124.300" />
+  <Sector Name="ADT" Callsign="ZBAD_TWR" FullName="Daxing Tower" Frequency="118.375">
+    <Volumes>ZBAD TWR</Volumes>
+  </Sector>
+  <Sector Name="DST" Callsign="ZBDS_TWR" FullName="Ordos Tower" Frequency="118.150">
+    <Volumes>ZBDS TWR</Volumes>
+  </Sector>
+  <Sector Name="DTT" Callsign="ZBDT_TWR" FullName="Datong Tower" Frequency="118.650">
+    <Volumes>ZBDT TWR</Volumes>
+  </Sector>
+  <Sector Name="ERT" Callsign="ZBER_TWR" FullName="Erenhot Tower" Frequency="118.250">
+    <Volumes>ZBER TWR</Volumes>
+  </Sector>
+  <Sector Name="HHAP" Callsign="ZBHH_APP" FullName="Hohhot Approach" Frequency="124.850">
+    <Volumes>ZBHH APP</Volumes>
+  </Sector>
+  <Sector Name="HH" Callsign="ZBHH_CTR" FullName="Hohhot Control" Frequency="133.700">
+    <Volumes>ZBHH_CTR</Volumes>
+    <ResponsibleSectors>HHW</ResponsibleSectors>
+  </Sector>
+  <Sector Name="HHT" Callsign="ZBHH_TWR" FullName="Hohhot Tower" Frequency="118.100">
+    <Volumes>ZBHH TWR</Volumes>
+  </Sector>
+  <Sector Name="HHW" Callsign="ZBHH_W_CTR" FullName="Hohhot Control" Frequency="119.325">
+    <Volumes>ZBHH_W_CTR</Volumes>
+  </Sector>
+  <Sector Name="OWT" Callsign="ZBOW_TWR" FullName="Baotou Tower" Frequency="118.200">
+    <Volumes>ZBOW TWR</Volumes>
+  </Sector>
+  <Sector Name="SJA" Callsign="ZBSJ_APP" FullName="Shijiazhuang Approach" Frequency="120.450">
+    <Volumes>ZBSJ APP</Volumes>
+  </Sector>
+  <Sector Name="SJT" Callsign="ZBSJ_TWR" FullName="Shijiazhuang Tower" Frequency="118.350">
+    <Volumes>ZBSJ TWR</Volumes>
+  </Sector>
+  <Sector Name="TAP" Callsign="ZBTJ_APP" FullName="Tianjin Approach" Frequency="119.275">
+    <Volumes>ZBTJ APP</Volumes>
+  </Sector>
+  <Sector Name="TJT" Callsign="ZBTJ_TWR" FullName="Tianjin Tower" Frequency="118.200">
+    <Volumes>ZBTJ TWR</Volumes>
+  </Sector>
+  <Sector Name="YCT" Callsign="ZBYC_TWR" FullName="Yuncheng Tower" Frequency="118.700">
+    <Volumes>ZBYC TWR</Volumes>
+  </Sector>
+  <Sector Name="TYA" Callsign="ZBYN_APP" FullName="Taiyuan Approach" Frequency="119.200">
+    <Volumes>ZBYN APP</Volumes>
+  </Sector>
+  <Sector Name="YNT" Callsign="ZBYN_TWR" FullName="Taiyuan Tower" Frequency="118.250">
+    <Volumes>ZBYN TWR</Volumes>
+  </Sector>
+</Sectors>

@@ -1,0 +1,68 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Airspace>
+  <SystemRunways>
+    <Airport Name="ZWSH">
+      <Runway Name="08" DataRunway="08">
+        <SID Name="^(MAGI8D|MAGI8Z|OGIG8D|OGIG8Z|PUBU8D|PUBU8Z)$" />
+        <STAR Name="^(MAGI8A|OGIG8A|PUBU8A)$" />
+        <STAR Name="^(MAGI8R|OGIG8R|PUBU8R)$" ApproachName="ILSY" />
+      </Runway>
+      <Runway Name="26" DataRunway="26">
+        <SID Name="^(MAGI6D|MAGI6Z|OGIG6D|OGIG6Z|PUBU6D|PUBU6Z)$" />
+        <STAR Name="^(MAGI6A|MAGI6B|OGIG6A|PUBU6A|PUBU6B)$" />
+        <STAR Name="^(MAGI6R|OGIG6R|PUBU6R)$" ApproachName="ILSY" />
+      </Runway>
+    </Airport>
+    <Airport Name="ZWTN">
+      <Runway Name="11L" DataRunway="11L">
+        <SID Name="^(VIDU1H|VIDU9Z)$" />
+        <STAR Name="^(VIDU1A)$" />
+      </Runway>
+      <Runway Name="29R" DataRunway="29R">
+        <SID Name="^(VIDU2H|VIDU8Z)$" />
+        <STAR Name="^(VIDU2A)$" />
+      </Runway>
+    </Airport>
+    <Airport Name="ZWWW">
+      <Runway Name="08L" DataRunway="08L">
+        <SID Name="^(FKGB1|NIXE0H|NIXE2N|NIXE3M|NIXE4L|NIXEB1|UGPE4L|VARM4L|VARMB1)$" />
+        <STAR Name="^(EPDAD3|FKGD3|NIXED3)$" />
+        <STAR Name="^(AGOX5U|AGOX6T|DUMA5U|DUMA6T|EPDA5U|EPDA6T|FKG7W|NIXE5U|NIXE6T|UGPE5U|UGPE6T)$" ApproachName="ILSZ" />
+      </Runway>
+      <Runway Name="08R" DataRunway="08R">
+        <SID Name="^(FKGB1|NIXE0H|NIXE2N|NIXE3M|NIXE4L|NIXEB1|UGPE4L|VARM4L|VARMB1)$" />
+        <STAR Name="^(EPDAD3|FKGD3|NIXED3)$" />
+        <STAR Name="^(AGOX5U|AGOX6T|DUMA5U|DUMA6T|EPDA5U|EPDA6T|FKG7W|NIXE5U|NIXE6T|UGPE5U|UGPE6T)$" ApproachName="ILSZ" />
+      </Runway>
+      <Runway Name="26L" DataRunway="26L">
+        <SID Name="^(FKGA0|NIXE1R|NIXE7W|NIXEA0|UGPE7W|VARM0H|VARM1R|VARM7W|VARMA0)$" />
+        <STAR Name="^(EPDAC2|FKGC2|NIXEC2)$" />
+        <STAR Name="^(AGOX8Y|AGOX9Z|DUMA8Y|DUMA9Z|EPDA8Y|EPDA9Z|FKG5L|NIXE8Y|NIXE9Z|UGPE8Y|UGPE9Z)$" ApproachName="ILSZ" />
+      </Runway>
+      <Runway Name="26R" DataRunway="26R">
+        <SID Name="^(FKGA0|NIXE1R|NIXE7W|NIXEA0|UGPE7W|VARM0H|VARM1R|VARM7W|VARMA0)$" />
+        <STAR Name="^(EPDAC2|FKGC2|NIXEC2)$" />
+        <STAR Name="^(AGOX8Y|AGOX9Z|DUMA8Y|DUMA9Z|EPDA8Y|EPDA9Z|FKG5L|NIXE8Y|NIXE9Z|UGPE8Y|UGPE9Z)$" ApproachName="ILSZ" />
+      </Runway>
+    </Airport>
+    <Airport Name="ZWYN">
+      <Runway Name="06" DataRunway="06">
+        <SID Name="^(IGLO6D)$" />
+        <STAR Name="^(IGLO6A)$" />
+      </Runway>
+      <Runway Name="24" DataRunway="24">
+        <SID Name="^(IGLO9D)$" />
+        <STAR Name="^(IGLO9A)$" />
+      </Runway>
+    </Airport>
+  </SystemRunways>
+  <Airports>
+    <Airport ICAO="ZWSH" FullName="喀什/徕宁" Elevation="4528" Position="+393233.000+0760112.000" />
+    <Airport ICAO="ZWTN" FullName="和田/昆冈" Elevation="4747" Position="+370218.000+0795150.000" />
+    <Airport ICAO="ZWWW" FullName="乌鲁木齐/天山" Elevation="2126" Position="+435426.000+0872827.000" />
+    <Airport ICAO="ZWYN" FullName="伊犁/伊宁" Elevation="2244" Position="+435722.000+0811950.000">
+      <Runway Name="06" Position="+435703.300+0811902.900" />
+      <Runway Name="24" Position="+435740.600+0812037.300" />
+    </Airport>
+  </Airports>
+</Airspace>

@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ATIS>
+  <Frequencies>
+    <Frequency Airport="ZPJH" Frequency="126.225" />
+    <Frequency Airport="ZPLJ" Frequency="126.675" />
+    <Frequency Airport="ZPMS" Frequency="126.200" />
+    <Frequency Airport="ZPPP" Frequency="128.450" />
+    <Frequency Airport="ZUCK" Frequency="126.400" />
+    <Frequency Airport="ZUGY" Frequency="126.825" />
+    <Frequency Airport="ZULS" Frequency="131.450" />
+    <Frequency Airport="ZUTF" Frequency="127.075" />
+    <Frequency Airport="ZUUU" Frequency="128.600" />
+    <Frequency Airport="ZUXC" Frequency="127.400" />
+  </Frequencies>
+  <Editor>
+    <Input name="RWY" InputType="Edit" NameIsSpoken="true" />
+    <Input name="APCH" InputType="Edit" NameIsSpoken="true" />
+    <Input name="WIND" InputType="Edit" NameIsSpoken="true" />
+    <Input name="VIS" InputType="Edit" NameIsSpoken="true" />
+    <Input name="WX" InputType="Edit" NameIsSpoken="true" />
+    <Input name="CLD" InputType="Edit" NameIsSpoken="true" />
+    <Input name="TMP" InputType="Edit" NameIsSpoken="true" />
+    <Input name="QNH" InputType="Edit" NameIsSpoken="true" />
+    <Input name="RMK" InputType="Edit" NameIsSpoken="true" />
+  </Editor>
+</ATIS>

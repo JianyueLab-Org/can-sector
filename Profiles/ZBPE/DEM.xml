@@ -1,0 +1,4 @@
+<?xml version='1.0' encoding='utf-8'?>
+<DEM DownloadURL="https://sawbe.com/DEM">
+  <RequiredDataRegions>e100n40,e100n50,e110n40,e110n50,e120n40,e120n50</RequiredDataRegions>
+</DEM>

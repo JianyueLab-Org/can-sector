@@ -1,0 +1,191 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Maps>
+  <Map Type="System2" Name="IAP · 17L ILS" Priority="3" Center="+471423.000+1235505.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">CI17L/FI17L</Line>
+    <Line Width="0.8" Pattern="Dashed">D169F/NDG</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="CI17L">CI17L</Point>
+      <Point Name="D169F">D169F</Point>
+      <Point Name="FI17L">FI17L</Point>
+      <Point Name="NDG">NDG</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 17L VOR DME" Priority="3" Center="+471423.000+1235505.000" CustomColourName="ApproachOther">
+    <Line Width="1.3" Pattern="Dashed">CD17L/FD17L</Line>
+    <Line Width="1.3" Pattern="Dashed">FD17L/MD17L</Line>
+    <Line Width="0.8" Pattern="Dashed">MD17L/NDG</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="CD17L">CD17L</Point>
+      <Point Name="FD17L">FD17L</Point>
+      <Point Name="MD17L">MD17L</Point>
+      <Point Name="NDG">NDG</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 35R VOR DME" Priority="3" Center="+471423.000+1235505.000" CustomColourName="ApproachOther">
+    <Line Width="1.3" Pattern="Dashed">CD35R/FD35R</Line>
+    <Line Width="1.3" Pattern="Dashed">FD35R/MD35R</Line>
+    <Line Width="0.8" Pattern="Dashed">MD35R/NDG</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="CD35R">CD35R</Point>
+      <Point Name="FD35R">FD35R</Point>
+      <Point Name="MD35R">MD35R</Point>
+      <Point Name="NDG">NDG</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · ONIN4D 17L" Priority="4" Center="+471423.000+1235505.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">QQ570/QQ414</Line>
+    <Line Width="0.8" Pattern="Dashed">QQ414/QQ401</Line>
+    <Line Width="0.8" Pattern="Dashed">QQ401/ONINA</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="ONINA">ONINA</Point>
+      <Point Name="QQ401">QQ401</Point>
+      <Point Name="QQ414">QQ414</Point>
+      <Point Name="QQ570">QQ570</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · ONIN5L 35R" Priority="4" Center="+471423.000+1235505.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">NDG/ONINA</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="NDG">NDG</Point>
+      <Point Name="ONINA">ONINA</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · ONIN6L 35R" Priority="4" Center="+471423.000+1235505.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">NDG/ONINA</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="NDG">NDG</Point>
+      <Point Name="ONINA">ONINA</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · ONIN8D 35R" Priority="4" Center="+471423.000+1235505.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">QQ670/QQ418</Line>
+    <Line Width="0.8" Pattern="Dashed">QQ418/QQ415</Line>
+    <Line Width="0.8" Pattern="Dashed">QQ415/QQ414</Line>
+    <Line Width="0.8" Pattern="Dashed">QQ414/QQ401</Line>
+    <Line Width="0.8" Pattern="Dashed">QQ401/ONINA</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="ONINA">ONINA</Point>
+      <Point Name="QQ401">QQ401</Point>
+      <Point Name="QQ414">QQ414</Point>
+      <Point Name="QQ415">QQ415</Point>
+      <Point Name="QQ418">QQ418</Point>
+      <Point Name="QQ670">QQ670</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · ONIN9D 35R" Priority="4" Center="+471423.000+1235505.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">QQ670/QQ671</Line>
+    <Line Width="0.8" Pattern="Dashed">QQ671/QQ672</Line>
+    <Line Width="0.8" Pattern="Dashed">QQ672/QQ411</Line>
+    <Line Width="0.8" Pattern="Dashed">QQ411/QQ414</Line>
+    <Line Width="0.8" Pattern="Dashed">QQ414/QQ401</Line>
+    <Line Width="0.8" Pattern="Dashed">QQ401/ONINA</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="ONINA">ONINA</Point>
+      <Point Name="QQ401">QQ401</Point>
+      <Point Name="QQ411">QQ411</Point>
+      <Point Name="QQ414">QQ414</Point>
+      <Point Name="QQ670">QQ670</Point>
+      <Point Name="QQ671">QQ671</Point>
+      <Point Name="QQ672">QQ672</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · TEPO1L 17L" Priority="4" Center="+471423.000+1235505.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">NDG/TEPOD</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="NDG">NDG</Point>
+      <Point Name="TEPOD">TEPOD</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · TEPO2L 17L" Priority="4" Center="+471423.000+1235505.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">NDG/TEPOD</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="NDG">NDG</Point>
+      <Point Name="TEPOD">TEPOD</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · TEPO3D 17L" Priority="4" Center="+471423.000+1235505.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">QQ570/QQ418</Line>
+    <Line Width="0.8" Pattern="Dashed">QQ418/QQ416</Line>
+    <Line Width="0.8" Pattern="Dashed">QQ416/QQ403</Line>
+    <Line Width="0.8" Pattern="Dashed">QQ403/TEPOD</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="QQ403">QQ403</Point>
+      <Point Name="QQ416">QQ416</Point>
+      <Point Name="QQ418">QQ418</Point>
+      <Point Name="QQ570">QQ570</Point>
+      <Point Name="TEPOD">TEPOD</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · TEPO4D 17L" Priority="4" Center="+471423.000+1235505.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">QQ570/QQ405</Line>
+    <Line Width="0.8" Pattern="Dashed">QQ405/QQ416</Line>
+    <Line Width="0.8" Pattern="Dashed">QQ416/QQ403</Line>
+    <Line Width="0.8" Pattern="Dashed">QQ403/TEPOD</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="QQ403">QQ403</Point>
+      <Point Name="QQ405">QQ405</Point>
+      <Point Name="QQ416">QQ416</Point>
+      <Point Name="QQ570">QQ570</Point>
+      <Point Name="TEPOD">TEPOD</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · TEPO9D 35R" Priority="4" Center="+471423.000+1235505.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">QQ670/QQ416</Line>
+    <Line Width="0.8" Pattern="Dashed">QQ416/QQ403</Line>
+    <Line Width="0.8" Pattern="Dashed">QQ403/TEPOD</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="QQ403">QQ403</Point>
+      <Point Name="QQ416">QQ416</Point>
+      <Point Name="QQ670">QQ670</Point>
+      <Point Name="TEPOD">TEPOD</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · ONIN1M 17L" Priority="4" Center="+471423.000+1235505.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">ONINA/D145Y</Line>
+    <Line Width="0.8">D145Y/NDG</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D145Y">D145Y</Point>
+      <Point Name="NDG">NDG</Point>
+      <Point Name="ONINA">ONINA</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · ONIN5M 35R" Priority="4" Center="+471423.000+1235505.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">ONINA/D145Y</Line>
+    <Line Width="0.8">D145Y/D145P</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D145P">D145P</Point>
+      <Point Name="D145Y">D145Y</Point>
+      <Point Name="ONINA">ONINA</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · ONIN6M 35R" Priority="4" Center="+471423.000+1235505.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">ONINA/D145Y</Line>
+    <Line Width="0.8">D145Y/NDG</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D145Y">D145Y</Point>
+      <Point Name="NDG">NDG</Point>
+      <Point Name="ONINA">ONINA</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · TEPO1M 17L" Priority="4" Center="+471423.000+1235505.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">TEPOD/D316P</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D316P">D316P</Point>
+      <Point Name="TEPOD">TEPOD</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · TEPO2M 17L" Priority="4" Center="+471423.000+1235505.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">TEPOD/NDG</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="NDG">NDG</Point>
+      <Point Name="TEPOD">TEPOD</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · TEPO5M 35R" Priority="4" Center="+471423.000+1235505.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">TEPOD/NDG</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="NDG">NDG</Point>
+      <Point Name="TEPOD">TEPOD</Point>
+    </Label>
+  </Map>
+</Maps>

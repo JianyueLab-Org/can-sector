@@ -1,0 +1,119 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Radars>
+  <Radar Name="SIM ZBAA SSR_ModeC" Type="SSR_ModeC" Elevation="215" MaxRange="200">
+    <Lat>40.072500</Lat>
+    <Long>116.597500</Long>
+  </Radar>
+  <Radar Name="SIM ZBAA SMR_ADSB" Type="SMR_ADSB" Elevation="130" MaxRange="6">
+    <Lat>40.072500</Lat>
+    <Long>116.597500</Long>
+  </Radar>
+  <Radar Name="SIM ZBAD SSR_ModeC" Type="SSR_ModeC" Elevation="182" MaxRange="200">
+    <Lat>39.500833</Lat>
+    <Long>116.398889</Long>
+  </Radar>
+  <Radar Name="SIM ZBAD SMR_ADSB" Type="SMR_ADSB" Elevation="97" MaxRange="6">
+    <Lat>39.500833</Lat>
+    <Long>116.398889</Long>
+  </Radar>
+  <Radar Name="SIM ZBDS SSR_ModeC" Type="SSR_ModeC" Elevation="4693" MaxRange="200">
+    <Lat>39.491667</Lat>
+    <Long>109.863889</Long>
+  </Radar>
+  <Radar Name="SIM ZBDS SMR_ADSB" Type="SMR_ADSB" Elevation="4608" MaxRange="6">
+    <Lat>39.491667</Lat>
+    <Long>109.863889</Long>
+  </Radar>
+  <Radar Name="SIM ZBDT SSR_ModeC" Type="SSR_ModeC" Elevation="3568" MaxRange="200">
+    <Lat>40.060278</Lat>
+    <Long>113.482222</Long>
+  </Radar>
+  <Radar Name="SIM ZBDT SMR_ADSB" Type="SMR_ADSB" Elevation="3483" MaxRange="6">
+    <Lat>40.060278</Lat>
+    <Long>113.482222</Long>
+  </Radar>
+  <Radar Name="SIM ZBER SSR_ModeC" Type="SSR_ModeC" Elevation="3427" MaxRange="200">
+    <Lat>43.423889</Lat>
+    <Long>112.091944</Long>
+  </Radar>
+  <Radar Name="SIM ZBER SMR_ADSB" Type="SMR_ADSB" Elevation="3342" MaxRange="6">
+    <Lat>43.423889</Lat>
+    <Long>112.091944</Long>
+  </Radar>
+  <Radar Name="SIM ZBHH SSR_ModeC" Type="SSR_ModeC" Elevation="3509" MaxRange="200">
+    <Lat>40.488056</Lat>
+    <Long>111.568889</Long>
+  </Radar>
+  <Radar Name="SIM ZBHH SMR_ADSB" Type="SMR_ADSB" Elevation="3424" MaxRange="6">
+    <Lat>40.488056</Lat>
+    <Long>111.568889</Long>
+  </Radar>
+  <Radar Name="SIM ZBOW SSR_ModeC" Type="SSR_ModeC" Elevation="3420" MaxRange="200">
+    <Lat>40.559444</Lat>
+    <Long>109.998333</Long>
+  </Radar>
+  <Radar Name="SIM ZBOW SMR_ADSB" Type="SMR_ADSB" Elevation="3335" MaxRange="6">
+    <Lat>40.559444</Lat>
+    <Long>109.998333</Long>
+  </Radar>
+  <Radar Name="SIM ZBSJ SSR_ModeC" Type="SSR_ModeC" Elevation="333" MaxRange="200">
+    <Lat>38.280833</Lat>
+    <Long>114.697222</Long>
+  </Radar>
+  <Radar Name="SIM ZBSJ SMR_ADSB" Type="SMR_ADSB" Elevation="248" MaxRange="6">
+    <Lat>38.280833</Lat>
+    <Long>114.697222</Long>
+  </Radar>
+  <Radar Name="SIM ZBTJ SSR_ModeC" Type="SSR_ModeC" Elevation="107" MaxRange="200">
+    <Lat>39.124444</Lat>
+    <Long>117.346111</Long>
+  </Radar>
+  <Radar Name="SIM ZBTJ SMR_ADSB" Type="SMR_ADSB" Elevation="22" MaxRange="6">
+    <Lat>39.124444</Lat>
+    <Long>117.346111</Long>
+  </Radar>
+  <Radar Name="SIM ZBYC SSR_ModeC" Type="SSR_ModeC" Elevation="1353" MaxRange="200">
+    <Lat>35.118056</Lat>
+    <Long>111.031389</Long>
+  </Radar>
+  <Radar Name="SIM ZBYC SMR_ADSB" Type="SMR_ADSB" Elevation="1268" MaxRange="6">
+    <Lat>35.118056</Lat>
+    <Long>111.031389</Long>
+  </Radar>
+  <Radar Name="SIM ZBYN SSR_ModeC" Type="SSR_ModeC" Elevation="2685" MaxRange="200">
+    <Lat>37.746667</Lat>
+    <Long>112.628611</Long>
+  </Radar>
+  <Radar Name="SIM ZBYN SMR_ADSB" Type="SMR_ADSB" Elevation="2600" MaxRange="6">
+    <Lat>37.746667</Lat>
+    <Long>112.628611</Long>
+  </Radar>
+  <Radar Name="SIM ZBPE GAP01" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>34.6278</Lat>
+    <Long>115.4792</Long>
+  </Radar>
+  <Radar Name="SIM ZBPE GAP02" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>43.6278</Lat>
+    <Long>115.9792</Long>
+  </Radar>
+  <Radar Name="SIM ZBPE GAP03" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>36.8778</Lat>
+    <Long>118.4792</Long>
+  </Radar>
+  <Radar Name="SIM ZBPE GAP04" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>41.3778</Lat>
+    <Long>106.4792</Long>
+  </Radar>
+  <Radar Name="SIM ZBPE GAP05" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>32.8778</Lat>
+    <Long>112.7292</Long>
+  </Radar>
+  <Radar Name="SIM ZBPE GAP06" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>41.1278</Lat>
+    <Long>115.9792</Long>
+  </Radar>
+  <Radar Name="SIM ZBPE GAP07" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>34.3778</Lat>
+    <Long>115.7292</Long>
+  </Radar>
+</Radars>

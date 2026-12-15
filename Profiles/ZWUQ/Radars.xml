@@ -1,0 +1,123 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Radars>
+  <Radar Name="SIM ZWSH SSR_ModeC" Type="SSR_ModeC" Elevation="4628" MaxRange="200">
+    <Lat>39.542500</Lat>
+    <Long>76.020000</Long>
+  </Radar>
+  <Radar Name="SIM ZWSH SMR_ADSB" Type="SMR_ADSB" Elevation="4543" MaxRange="6">
+    <Lat>39.542500</Lat>
+    <Long>76.020000</Long>
+  </Radar>
+  <Radar Name="SIM ZWTN SSR_ModeC" Type="SSR_ModeC" Elevation="4847" MaxRange="200">
+    <Lat>37.038333</Lat>
+    <Long>79.863889</Long>
+  </Radar>
+  <Radar Name="SIM ZWTN SMR_ADSB" Type="SMR_ADSB" Elevation="4762" MaxRange="6">
+    <Lat>37.038333</Lat>
+    <Long>79.863889</Long>
+  </Radar>
+  <Radar Name="SIM ZWWW SSR_ModeC" Type="SSR_ModeC" Elevation="2226" MaxRange="200">
+    <Lat>43.907222</Lat>
+    <Long>87.474167</Long>
+  </Radar>
+  <Radar Name="SIM ZWWW SMR_ADSB" Type="SMR_ADSB" Elevation="2141" MaxRange="6">
+    <Lat>43.907222</Lat>
+    <Long>87.474167</Long>
+  </Radar>
+  <Radar Name="SIM ZWYN SSR_ModeC" Type="SSR_ModeC" Elevation="2344" MaxRange="200">
+    <Lat>43.956111</Lat>
+    <Long>81.330556</Long>
+  </Radar>
+  <Radar Name="SIM ZWYN SMR_ADSB" Type="SMR_ADSB" Elevation="2259" MaxRange="6">
+    <Lat>43.956111</Lat>
+    <Long>81.330556</Long>
+  </Radar>
+  <Radar Name="SIM ZWUQ GAP01" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>42.8000</Lat>
+    <Long>92.6000</Long>
+  </Radar>
+  <Radar Name="SIM ZWUQ GAP02" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>40.3000</Lat>
+    <Long>83.6000</Long>
+  </Radar>
+  <Radar Name="SIM ZWUQ GAP03" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>40.0500</Lat>
+    <Long>88.8500</Long>
+  </Radar>
+  <Radar Name="SIM ZWUQ GAP04" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>33.3000</Lat>
+    <Long>81.6000</Long>
+  </Radar>
+  <Radar Name="SIM ZWUQ GAP05" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>36.5500</Lat>
+    <Long>84.6000</Long>
+  </Radar>
+  <Radar Name="SIM ZWUQ GAP06" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>46.8000</Lat>
+    <Long>87.8500</Long>
+  </Radar>
+  <Radar Name="SIM ZWUQ GAP07" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>40.0500</Lat>
+    <Long>80.3500</Long>
+  </Radar>
+  <Radar Name="SIM ZWUQ GAP08" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>45.0500</Lat>
+    <Long>83.6000</Long>
+  </Radar>
+  <Radar Name="SIM ZWUQ GAP09" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>37.8000</Lat>
+    <Long>87.1000</Long>
+  </Radar>
+  <Radar Name="SIM ZWUQ GAP10" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>31.8000</Lat>
+    <Long>80.6000</Long>
+  </Radar>
+  <Radar Name="SIM ZWUQ GAP11" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>36.0500</Lat>
+    <Long>76.6000</Long>
+  </Radar>
+  <Radar Name="SIM ZWUQ GAP12" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>41.3000</Lat>
+    <Long>84.8500</Long>
+  </Radar>
+  <Radar Name="SIM ZWUQ GAP13" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>34.3000</Lat>
+    <Long>83.1000</Long>
+  </Radar>
+  <Radar Name="SIM ZWUQ GAP14" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>45.0500</Lat>
+    <Long>92.1000</Long>
+  </Radar>
+  <Radar Name="SIM ZWUQ GAP15" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>41.0500</Lat>
+    <Long>90.8500</Long>
+  </Radar>
+  <Radar Name="SIM ZWUQ GAP16" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>42.5500</Lat>
+    <Long>93.6000</Long>
+  </Radar>
+  <Radar Name="SIM ZWUQ GAP17" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>35.3000</Lat>
+    <Long>78.1000</Long>
+  </Radar>
+  <Radar Name="SIM ZWUQ GAP18" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>38.0500</Lat>
+    <Long>80.8500</Long>
+  </Radar>
+  <Radar Name="SIM ZWUQ GAP19" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>47.8000</Lat>
+    <Long>85.6000</Long>
+  </Radar>
+  <Radar Name="SIM ZWUQ GAP20" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>33.3000</Lat>
+    <Long>83.8500</Long>
+  </Radar>
+  <Radar Name="SIM ZWUQ GAP21" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>41.0500</Lat>
+    <Long>78.1000</Long>
+  </Radar>
+  <Radar Name="SIM ZWUQ GAP22" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>38.8000</Lat>
+    <Long>88.6000</Long>
+  </Radar>
+</Radars>

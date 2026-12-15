@@ -1,0 +1,205 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Maps>
+  <Map Type="System2" Name="IAP · 03 ILS Y" Priority="3" Center="+342447.000+1191043.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">LG107/CI03</Line>
+    <Line Width="1.3">CI03/FF03</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="CI03">CI03</Point>
+      <Point Name="FF03">FF03</Point>
+      <Point Name="LG107">LG107</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 03 ILS Z" Priority="3" Center="+342447.000+1191043.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">LG104/LG103</Line>
+    <Line Width="1.3">LG107/LG103</Line>
+    <Line Width="1.3">LG103/FF03</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="FF03">FF03</Point>
+      <Point Name="LG103">LG103</Point>
+      <Point Name="LG104">LG104</Point>
+      <Point Name="LG107">LG107</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 03 VOR DME" Priority="3" Center="+342447.000+1191043.000" CustomColourName="ApproachOther">
+    <Line Width="1.3" Pattern="Dashed">LG107/CD03</Line>
+    <Line Width="1.3" Pattern="Dashed">CD03/FF03</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="CD03">CD03</Point>
+      <Point Name="FF03">FF03</Point>
+      <Point Name="LG107">LG107</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 21 ILS Y" Priority="3" Center="+342447.000+1191043.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">CF21/FF21</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="CF21">CF21</Point>
+      <Point Name="FF21">FF21</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 21 ILS Z" Priority="3" Center="+342447.000+1191043.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">LG204/LG203</Line>
+    <Line Width="1.3">LG203/FF21</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="FF21">FF21</Point>
+      <Point Name="LG203">LG203</Point>
+      <Point Name="LG204">LG204</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 21 VOR DME" Priority="3" Center="+342447.000+1191043.000" CustomColourName="ApproachOther">
+    <Line Width="1.3" Pattern="Dashed">CF21/FF21</Line>
+    <Line Width="0.8" Pattern="Dashed">MD21/GFK</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="CF21">CF21</Point>
+      <Point Name="FF21">FF21</Point>
+      <Point Name="GFK">GFK</Point>
+      <Point Name="MD21">MD21</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · RUX01D 03" Priority="4" Center="+342447.000+1191043.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">GFK/LG107</Line>
+    <Line Width="0.8" Pattern="Dashed">LG107/RUXEL</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="GFK">GFK</Point>
+      <Point Name="LG107">LG107</Point>
+      <Point Name="RUXEL">RUXEL</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · RUX11D 21" Priority="4" Center="+342447.000+1191043.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">KAPGU/LG107</Line>
+    <Line Width="0.8" Pattern="Dashed">LG107/RUXEL</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="KAPGU">KAPGU</Point>
+      <Point Name="LG107">LG107</Point>
+      <Point Name="RUXEL">RUXEL</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · RUX81D 21" Priority="4" Center="+342447.000+1191043.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">KAPGU/RUXEL</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="KAPGU">KAPGU</Point>
+      <Point Name="RUXEL">RUXEL</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · RUX91D 03" Priority="4" Center="+342447.000+1191043.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">LG206/LG208</Line>
+    <Line Width="0.8" Pattern="Dashed">LG208/RUXEL</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="LG206">LG206</Point>
+      <Point Name="LG208">LG208</Point>
+      <Point Name="RUXEL">RUXEL</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · RUX92D 03" Priority="4" Center="+342447.000+1191043.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">LG106/RUXEL</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="LG106">LG106</Point>
+      <Point Name="RUXEL">RUXEL</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · YCH01D 03" Priority="4" Center="+342447.000+1191043.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">GFK/LG108</Line>
+    <Line Width="0.8" Pattern="Dashed">LG108/YCH</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="GFK">GFK</Point>
+      <Point Name="LG108">LG108</Point>
+      <Point Name="YCH">YCH</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · YCH11D 21" Priority="4" Center="+342447.000+1191043.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">KAPGU/LG108</Line>
+    <Line Width="0.8" Pattern="Dashed">LG108/YCH</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="KAPGU">KAPGU</Point>
+      <Point Name="LG108">LG108</Point>
+      <Point Name="YCH">YCH</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · YCH81D 21" Priority="4" Center="+342447.000+1191043.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">LG108/YCH</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="LG108">LG108</Point>
+      <Point Name="YCH">YCH</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · YCH91D 03" Priority="4" Center="+342447.000+1191043.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">LG206/LG108</Line>
+    <Line Width="0.8" Pattern="Dashed">LG108/YCH</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="LG108">LG108</Point>
+      <Point Name="LG206">LG206</Point>
+      <Point Name="YCH">YCH</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · RUX01A 03" Priority="4" Center="+342447.000+1191043.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">RUXEL/LG107</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="LG107">LG107</Point>
+      <Point Name="RUXEL">RUXEL</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · RUX11A 21" Priority="4" Center="+342447.000+1191043.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">RUXEL/LG107</Line>
+    <Line Width="0.8">LG107/GFK</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="GFK">GFK</Point>
+      <Point Name="LG107">LG107</Point>
+      <Point Name="RUXEL">RUXEL</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · RUX81A 21" Priority="4" Center="+342447.000+1191043.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">RUXEL/LG208</Line>
+    <Line Width="0.8">LG208/LG206</Line>
+    <Line Width="0.8">LG206/LG204</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="LG204">LG204</Point>
+      <Point Name="LG206">LG206</Point>
+      <Point Name="LG208">LG208</Point>
+      <Point Name="RUXEL">RUXEL</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · RUX91A 03" Priority="4" Center="+342447.000+1191043.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">RUXEL/LG107</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="LG107">LG107</Point>
+      <Point Name="RUXEL">RUXEL</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · YCH01A 03" Priority="4" Center="+342447.000+1191043.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">YCH/LG108</Line>
+    <Line Width="0.8">LG108/LG208</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="LG108">LG108</Point>
+      <Point Name="LG208">LG208</Point>
+      <Point Name="YCH">YCH</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · YCH11A 21" Priority="4" Center="+342447.000+1191043.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">YCH/LG108</Line>
+    <Line Width="0.8">LG108/GFK</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="GFK">GFK</Point>
+      <Point Name="LG108">LG108</Point>
+      <Point Name="YCH">YCH</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · YCH81A 21" Priority="4" Center="+342447.000+1191043.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">YCH/LG108</Line>
+    <Line Width="0.8">LG108/LG206</Line>
+    <Line Width="0.8">LG206/LG204</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="LG108">LG108</Point>
+      <Point Name="LG204">LG204</Point>
+      <Point Name="LG206">LG206</Point>
+      <Point Name="YCH">YCH</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · YCH91A 03" Priority="4" Center="+342447.000+1191043.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">YCH/LG108</Line>
+    <Line Width="0.8">LG108/LG107</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="LG107">LG107</Point>
+      <Point Name="LG108">LG108</Point>
+      <Point Name="YCH">YCH</Point>
+    </Label>
+  </Map>
+</Maps>

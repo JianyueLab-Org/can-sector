@@ -1,0 +1,251 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Maps>
+  <Map Type="System2" Name="IAP · 15 ILS Y" Priority="3" Center="+212901.000+1103538.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">D332Q/CI15</Line>
+    <Line Width="1.3">CI15/FI15</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="CI15">CI15</Point>
+      <Point Name="D332Q">D332Q</Point>
+      <Point Name="FI15">FI15</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 15 ILS Z" Priority="3" Center="+212901.000+1103538.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">ZJ403/ZJ402</Line>
+    <Line Width="1.3">ZJ402/FI15</Line>
+    <Line Width="0.8" Pattern="Dashed">ZJ411/WUQ</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="FI15">FI15</Point>
+      <Point Name="WUQ">WUQ</Point>
+      <Point Name="ZJ402">ZJ402</Point>
+      <Point Name="ZJ403">ZJ403</Point>
+      <Point Name="ZJ411">ZJ411</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 33 ILS Y" Priority="3" Center="+212901.000+1103538.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">D177T/CI33</Line>
+    <Line Width="1.3">CI33/FI33</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="CI33">CI33</Point>
+      <Point Name="D177T">D177T</Point>
+      <Point Name="FI33">FI33</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 33 ILS Z" Priority="3" Center="+212901.000+1103538.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">ZJ506/ZJ502</Line>
+    <Line Width="1.3">ZJ502/FI33</Line>
+    <Line Width="0.8" Pattern="Dashed">ZJ513/WUQ</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="FI33">FI33</Point>
+      <Point Name="WUQ">WUQ</Point>
+      <Point Name="ZJ502">ZJ502</Point>
+      <Point Name="ZJ506">ZJ506</Point>
+      <Point Name="ZJ513">ZJ513</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · AGTEL8 15 33" Priority="4" Center="+212901.000+1103538.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">ZJ513/WUQ</Line>
+    <Line Width="0.8" Pattern="Dashed">WUQ/IDALI</Line>
+    <Line Width="0.8" Pattern="Dashed">IDALI/AGTEL</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="AGTEL">AGTEL</Point>
+      <Point Name="IDALI">IDALI</Point>
+      <Point Name="WUQ">WUQ</Point>
+      <Point Name="ZJ513">ZJ513</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · BHY2 15 33" Priority="4" Center="+212901.000+1103538.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">WU28A/WUQ33</Line>
+    <Line Width="0.8" Pattern="Dashed">LH/BHY55</Line>
+    <Line Width="0.8" Pattern="Dashed">BHY55/BHY34</Line>
+    <Line Width="0.8" Pattern="Dashed">BHY34/BHY</Line>
+    <Line Width="0.8" Pattern="Dashed">WUQ/WU28A</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="BHY">BHY</Point>
+      <Point Name="BHY34">BHY34</Point>
+      <Point Name="BHY55">BHY55</Point>
+      <Point Name="LH">LH</Point>
+      <Point Name="WU28A">WU28A</Point>
+      <Point Name="WUQ">WUQ</Point>
+      <Point Name="WUQ33">WUQ33</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · BHY8 15 33" Priority="4" Center="+212901.000+1103538.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">ZJ513/WUQ</Line>
+    <Line Width="0.8" Pattern="Dashed">WUQ/IDALI</Line>
+    <Line Width="0.8" Pattern="Dashed">IDALI/IGPUK</Line>
+    <Line Width="0.8" Pattern="Dashed">IGPUK/ZJ553</Line>
+    <Line Width="0.8" Pattern="Dashed">ZJ553/ZJ554</Line>
+    <Line Width="0.8" Pattern="Dashed">ZJ554/BHY</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="BHY">BHY</Point>
+      <Point Name="IDALI">IDALI</Point>
+      <Point Name="IGPUK">IGPUK</Point>
+      <Point Name="WUQ">WUQ</Point>
+      <Point Name="ZJ513">ZJ513</Point>
+      <Point Name="ZJ553">ZJ553</Point>
+      <Point Name="ZJ554">ZJ554</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · SIKOU2 15 33" Priority="4" Center="+212901.000+1103538.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">WU28A/GIVIV</Line>
+    <Line Width="0.8" Pattern="Dashed">GIVIV/SIKOU</Line>
+    <Line Width="0.8" Pattern="Dashed">WUQ/WU28A</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="GIVIV">GIVIV</Point>
+      <Point Name="SIKOU">SIKOU</Point>
+      <Point Name="WU28A">WU28A</Point>
+      <Point Name="WUQ">WUQ</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · SIKOU8 15 33" Priority="4" Center="+212901.000+1103538.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">ZJ513/WUQ</Line>
+    <Line Width="0.8" Pattern="Dashed">WUQ/ZJ417</Line>
+    <Line Width="0.8" Pattern="Dashed">ZJ417/GIVIV</Line>
+    <Line Width="0.8" Pattern="Dashed">GIVIV/SIKOU</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="GIVIV">GIVIV</Point>
+      <Point Name="SIKOU">SIKOU</Point>
+      <Point Name="WUQ">WUQ</Point>
+      <Point Name="ZJ417">ZJ417</Point>
+      <Point Name="ZJ513">ZJ513</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR CONV · AGTEL1 15 33" Priority="4" Center="+212901.000+1103538.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">AGTEL/LH</Line>
+    <Line Width="0.8">LH/D201Z</Line>
+    <Line Width="0.8">D201Z/D195Z</Line>
+    <Line Width="0.8">D195Z/WUQ</Line>
+    <Line Width="0.8">WUQ/D332Q</Line>
+    <Line Width="0.8">WU28B/D177T</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="AGTEL">AGTEL</Point>
+      <Point Name="D177T">D177T</Point>
+      <Point Name="D195Z">D195Z</Point>
+      <Point Name="D201Z">D201Z</Point>
+      <Point Name="D332Q">D332Q</Point>
+      <Point Name="LH">LH</Point>
+      <Point Name="WU28B">WU28B</Point>
+      <Point Name="WUQ">WUQ</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR CONV · AGTEL9 15 33" Priority="4" Center="+212901.000+1103538.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">AGTEL/RULOR</Line>
+    <Line Width="0.8">RULOR/ODODU</Line>
+    <Line Width="0.8">ODODU/ZJ405</Line>
+    <Line Width="0.8">ZJ405/ZJ404</Line>
+    <Line Width="0.8">ZJ404/WUQ</Line>
+    <Line Width="0.8">WUQ/ZJ403</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="AGTEL">AGTEL</Point>
+      <Point Name="ODODU">ODODU</Point>
+      <Point Name="RULOR">RULOR</Point>
+      <Point Name="WUQ">WUQ</Point>
+      <Point Name="ZJ403">ZJ403</Point>
+      <Point Name="ZJ404">ZJ404</Point>
+      <Point Name="ZJ405">ZJ405</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR CONV · BHY1 15 33" Priority="4" Center="+212901.000+1103538.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">BHY/BHY34</Line>
+    <Line Width="0.8">BHY34/LH</Line>
+    <Line Width="0.8">LH/D201Z</Line>
+    <Line Width="0.8">D201Z/D195Z</Line>
+    <Line Width="0.8">D195Z/WUQ</Line>
+    <Line Width="0.8">WUQ/D332Q</Line>
+    <Line Width="0.8">WU28B/D177T</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="BHY">BHY</Point>
+      <Point Name="BHY34">BHY34</Point>
+      <Point Name="D177T">D177T</Point>
+      <Point Name="D195Z">D195Z</Point>
+      <Point Name="D201Z">D201Z</Point>
+      <Point Name="D332Q">D332Q</Point>
+      <Point Name="LH">LH</Point>
+      <Point Name="WU28B">WU28B</Point>
+      <Point Name="WUQ">WUQ</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR CONV · BHY9 15 33" Priority="4" Center="+212901.000+1103538.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">BHY/KIMOG</Line>
+    <Line Width="0.8">KIMOG/ZJ509</Line>
+    <Line Width="0.8">ZJ509/RULOR</Line>
+    <Line Width="0.8">RULOR/ODODU</Line>
+    <Line Width="0.8">ODODU/ZJ405</Line>
+    <Line Width="0.8">ZJ405/ZJ404</Line>
+    <Line Width="0.8">ZJ404/WUQ</Line>
+    <Line Width="0.8">WUQ/ZJ403</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="BHY">BHY</Point>
+      <Point Name="KIMOG">KIMOG</Point>
+      <Point Name="ODODU">ODODU</Point>
+      <Point Name="RULOR">RULOR</Point>
+      <Point Name="WUQ">WUQ</Point>
+      <Point Name="ZJ403">ZJ403</Point>
+      <Point Name="ZJ404">ZJ404</Point>
+      <Point Name="ZJ405">ZJ405</Point>
+      <Point Name="ZJ509">ZJ509</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR CONV · BIGR3 15 33" Priority="4" Center="+212901.000+1103538.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">BIGRO/GIVIV</Line>
+    <Line Width="0.8">GIVIV/D195Z</Line>
+    <Line Width="0.8">D195Z/WUQ</Line>
+    <Line Width="0.8">WUQ/D332Q</Line>
+    <Line Width="0.8">WU28B/D177T</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="BIGRO">BIGRO</Point>
+      <Point Name="D177T">D177T</Point>
+      <Point Name="D195Z">D195Z</Point>
+      <Point Name="D332Q">D332Q</Point>
+      <Point Name="GIVIV">GIVIV</Point>
+      <Point Name="WU28B">WU28B</Point>
+      <Point Name="WUQ">WUQ</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR CONV · BIGR9 15 33" Priority="4" Center="+212901.000+1103538.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">BIGRO/GIVIV</Line>
+    <Line Width="0.8">GIVIV/ZJ405</Line>
+    <Line Width="0.8">ZJ405/ZJ404</Line>
+    <Line Width="0.8">ZJ404/WUQ</Line>
+    <Line Width="0.8">WUQ/ZJ403</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="BIGRO">BIGRO</Point>
+      <Point Name="GIVIV">GIVIV</Point>
+      <Point Name="WUQ">WUQ</Point>
+      <Point Name="ZJ403">ZJ403</Point>
+      <Point Name="ZJ404">ZJ404</Point>
+      <Point Name="ZJ405">ZJ405</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR CONV · SIKOU1 15 33" Priority="4" Center="+212901.000+1103538.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">SIKOU/GIVIV</Line>
+    <Line Width="0.8">GIVIV/D195Z</Line>
+    <Line Width="0.8">D195Z/WUQ</Line>
+    <Line Width="0.8">WUQ/D332Q</Line>
+    <Line Width="0.8">WU28B/D177T</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D177T">D177T</Point>
+      <Point Name="D195Z">D195Z</Point>
+      <Point Name="D332Q">D332Q</Point>
+      <Point Name="GIVIV">GIVIV</Point>
+      <Point Name="SIKOU">SIKOU</Point>
+      <Point Name="WU28B">WU28B</Point>
+      <Point Name="WUQ">WUQ</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR CONV · SIKOU9 15 33" Priority="4" Center="+212901.000+1103538.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">SIKOU/GIVIV</Line>
+    <Line Width="0.8">GIVIV/ZJ405</Line>
+    <Line Width="0.8">ZJ405/ZJ404</Line>
+    <Line Width="0.8">ZJ404/WUQ</Line>
+    <Line Width="0.8">WUQ/ZJ403</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="GIVIV">GIVIV</Point>
+      <Point Name="SIKOU">SIKOU</Point>
+      <Point Name="WUQ">WUQ</Point>
+      <Point Name="ZJ403">ZJ403</Point>
+      <Point Name="ZJ404">ZJ404</Point>
+      <Point Name="ZJ405">ZJ405</Point>
+    </Label>
+  </Map>
+</Maps>

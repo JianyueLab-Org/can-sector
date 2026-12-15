@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Sectors>
+  <Sector Name="HKAP" Callsign="ZJHK_APP" FullName="Haikou Approach" Frequency="119.150">
+    <Volumes>ZJHK APP</Volumes>
+  </Sector>
+  <Sector Name="HKT" Callsign="ZJHK_TWR" FullName="Haikou Tower" Frequency="118.550">
+    <Volumes>ZJHK TWR</Volumes>
+  </Sector>
+  <Sector Name="QHT" Callsign="ZJQH_TWR" FullName="Boao Tower" Frequency="118.025">
+    <Volumes>ZJQH TWR</Volumes>
+  </Sector>
+  <Sector Name="SYAP" Callsign="ZJSY_APP" FullName="Sanya Approach" Frequency="125.550">
+    <Volumes>ZJSY APP</Volumes>
+  </Sector>
+  <Sector Name="SA" Callsign="ZJSY_CTR" FullName="Sanya Control" Frequency="120.500">
+    <ResponsibleSectors>SAN,SAS</ResponsibleSectors>
+  </Sector>
+  <Sector Name="SAN" Callsign="ZJSY_N_CTR" FullName="Sanya Control" Frequency="133.200">
+    <Volumes>ZJSY_N_CTR,ZJSY_N1_CTR A,ZJSY_N1_CTR B</Volumes>
+  </Sector>
+  <Sector Name="SAS" Callsign="ZJSY_S_CTR" FullName="Sanya Control" Frequency="130.200">
+    <Volumes>ZJSY_S_CTR</Volumes>
+  </Sector>
+  <Sector Name="SYT" Callsign="ZJSY_TWR" FullName="Fenghuang Tower" Frequency="118.150">
+    <Volumes>ZJSY TWR</Volumes>
+  </Sector>
+</Sectors>

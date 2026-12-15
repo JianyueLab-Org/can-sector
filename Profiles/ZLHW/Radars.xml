@@ -1,0 +1,131 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Radars>
+  <Radar Name="SIM ZLDH SSR_ModeC" Type="SSR_ModeC" Elevation="3791" MaxRange="200">
+    <Lat>40.161667</Lat>
+    <Long>94.808889</Long>
+  </Radar>
+  <Radar Name="SIM ZLDH SMR_ADSB" Type="SMR_ADSB" Elevation="3706" MaxRange="6">
+    <Lat>40.161667</Lat>
+    <Long>94.808889</Long>
+  </Radar>
+  <Radar Name="SIM ZLIC SSR_ModeC" Type="SSR_ModeC" Elevation="3843" MaxRange="200">
+    <Lat>38.321111</Lat>
+    <Long>106.392222</Long>
+  </Radar>
+  <Radar Name="SIM ZLIC SMR_ADSB" Type="SMR_ADSB" Elevation="3758" MaxRange="6">
+    <Lat>38.321111</Lat>
+    <Long>106.392222</Long>
+  </Radar>
+  <Radar Name="SIM ZLLL SSR_ModeC" Type="SSR_ModeC" Elevation="6494" MaxRange="200">
+    <Lat>36.513333</Lat>
+    <Long>103.620833</Long>
+  </Radar>
+  <Radar Name="SIM ZLLL SMR_ADSB" Type="SMR_ADSB" Elevation="6409" MaxRange="6">
+    <Lat>36.513333</Lat>
+    <Long>103.620833</Long>
+  </Radar>
+  <Radar Name="SIM ZLXN SSR_ModeC" Type="SSR_ModeC" Elevation="7265" MaxRange="200">
+    <Lat>36.530278</Lat>
+    <Long>102.039444</Long>
+  </Radar>
+  <Radar Name="SIM ZLXN SMR_ADSB" Type="SMR_ADSB" Elevation="7180" MaxRange="6">
+    <Lat>36.530278</Lat>
+    <Long>102.039444</Long>
+  </Radar>
+  <Radar Name="SIM ZLXY SSR_ModeC" Type="SSR_ModeC" Elevation="1685" MaxRange="200">
+    <Lat>34.453333</Lat>
+    <Long>108.751111</Long>
+  </Radar>
+  <Radar Name="SIM ZLXY SMR_ADSB" Type="SMR_ADSB" Elevation="1600" MaxRange="6">
+    <Lat>34.453333</Lat>
+    <Long>108.751111</Long>
+  </Radar>
+  <Radar Name="SIM ZLHW GAP01" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>40.4000</Lat>
+    <Long>100.1192</Long>
+  </Radar>
+  <Radar Name="SIM ZLHW GAP02" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>36.1500</Lat>
+    <Long>91.1192</Long>
+  </Radar>
+  <Radar Name="SIM ZLHW GAP03" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>35.1500</Lat>
+    <Long>95.8692</Long>
+  </Radar>
+  <Radar Name="SIM ZLHW GAP04" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>37.4000</Lat>
+    <Long>97.6192</Long>
+  </Radar>
+  <Radar Name="SIM ZLHW GAP05" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>34.1500</Lat>
+    <Long>100.3692</Long>
+  </Radar>
+  <Radar Name="SIM ZLHW GAP06" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>37.1500</Lat>
+    <Long>110.1192</Long>
+  </Radar>
+  <Radar Name="SIM ZLHW GAP07" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>33.9000</Lat>
+    <Long>105.1192</Long>
+  </Radar>
+  <Radar Name="SIM ZLHW GAP08" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>40.4000</Lat>
+    <Long>103.3692</Long>
+  </Radar>
+  <Radar Name="SIM ZLHW GAP09" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>37.9000</Lat>
+    <Long>92.6192</Long>
+  </Radar>
+  <Radar Name="SIM ZLHW GAP10" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>33.6500</Lat>
+    <Long>92.6192</Long>
+  </Radar>
+  <Radar Name="SIM ZLHW GAP11" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>41.9000</Lat>
+    <Long>98.3692</Long>
+  </Radar>
+  <Radar Name="SIM ZLHW GAP12" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>36.1500</Lat>
+    <Long>88.8692</Long>
+  </Radar>
+  <Radar Name="SIM ZLHW GAP13" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>33.4000</Lat>
+    <Long>108.8692</Long>
+  </Radar>
+  <Radar Name="SIM ZLHW GAP14" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>34.4000</Lat>
+    <Long>96.3692</Long>
+  </Radar>
+  <Radar Name="SIM ZLHW GAP15" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>35.6500</Lat>
+    <Long>109.8692</Long>
+  </Radar>
+  <Radar Name="SIM ZLHW GAP16" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>38.4000</Lat>
+    <Long>99.3692</Long>
+  </Radar>
+  <Radar Name="SIM ZLHW GAP17" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>37.4000</Lat>
+    <Long>107.3692</Long>
+  </Radar>
+  <Radar Name="SIM ZLHW GAP18" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>41.9000</Lat>
+    <Long>99.3692</Long>
+  </Radar>
+  <Radar Name="SIM ZLHW GAP19" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>32.9000</Lat>
+    <Long>100.6192</Long>
+  </Radar>
+  <Radar Name="SIM ZLHW GAP20" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>39.9000</Lat>
+    <Long>103.8692</Long>
+  </Radar>
+  <Radar Name="SIM ZLHW GAP21" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>37.1500</Lat>
+    <Long>92.6192</Long>
+  </Radar>
+  <Radar Name="SIM ZLHW GAP22" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>40.6500</Lat>
+    <Long>93.8692</Long>
+  </Radar>
+</Radars>

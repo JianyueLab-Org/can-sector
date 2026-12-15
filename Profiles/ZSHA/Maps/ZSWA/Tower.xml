@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Maps>
+  <Map Type="System" Name="塔台 · 跑道编号" Priority="1" Center="+31.104167+118.666667" CustomColourName="RunwayMark">
+    <Label HasLeader="False" Alignment="Center" VerticalAlignment="Middle">
+      <Point Name="06">+31.096450+118.655144</Point>
+    </Label>
+  </Map>
+</Maps>

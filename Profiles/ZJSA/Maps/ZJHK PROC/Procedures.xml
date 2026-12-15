@@ -1,0 +1,1797 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Maps>
+  <Map Type="System2" Name="IAP · 09 ILS X" Priority="3" Center="+195605.000+1102732.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">MLT55/IHH35</Line>
+    <Line Width="1.3">IHH35/IHH28</Line>
+    <Line Width="1.3">CI09/FI09</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="CI09">CI09</Point>
+      <Point Name="FI09">FI09</Point>
+      <Point Name="IHH28">IHH28</Point>
+      <Point Name="IHH35">IHH35</Point>
+      <Point Name="MLT55">MLT55</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 09 ILS Y" Priority="3" Center="+195605.000+1102732.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">D260W/IHH35</Line>
+    <Line Width="1.3">IHH35/IHH28</Line>
+    <Line Width="1.3">CI09/FI09</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="CI09">CI09</Point>
+      <Point Name="D260W">D260W</Point>
+      <Point Name="FI09">FI09</Point>
+      <Point Name="IHH28">IHH28</Point>
+      <Point Name="IHH35">IHH35</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 09 ILS Z" Priority="3" Center="+195605.000+1102732.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">HK410/HK404</Line>
+    <Line Width="1.3">HK417/HK416</Line>
+    <Line Width="1.3">HK416/HK406</Line>
+    <Line Width="1.3">HK406/HK405</Line>
+    <Line Width="1.3">HK405/HK404</Line>
+    <Line Width="1.3">HK430/HK404</Line>
+    <Line Width="1.3">HK470/HK416</Line>
+    <Line Width="1.3">HK480/HK406</Line>
+    <Line Width="1.3">HK404/FI09</Line>
+    <Line Width="0.8" Pattern="Dashed">HK441/HK411</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="FI09">FI09</Point>
+      <Point Name="HK404">HK404</Point>
+      <Point Name="HK405">HK405</Point>
+      <Point Name="HK406">HK406</Point>
+      <Point Name="HK410">HK410</Point>
+      <Point Name="HK411">HK411</Point>
+      <Point Name="HK416">HK416</Point>
+      <Point Name="HK417">HK417</Point>
+      <Point Name="HK430">HK430</Point>
+      <Point Name="HK441">HK441</Point>
+      <Point Name="HK470">HK470</Point>
+      <Point Name="HK480">HK480</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 10 ILS X" Priority="3" Center="+195605.000+1102732.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">MLT55/IJK35</Line>
+    <Line Width="1.3">IJK35/IJK29</Line>
+    <Line Width="1.3">CI10/FI10</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="CI10">CI10</Point>
+      <Point Name="FI10">FI10</Point>
+      <Point Name="IJK29">IJK29</Point>
+      <Point Name="IJK35">IJK35</Point>
+      <Point Name="MLT55">MLT55</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 10 ILS Y" Priority="3" Center="+195605.000+1102732.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">D260W/IJK35</Line>
+    <Line Width="1.3">IJK35/IJK29</Line>
+    <Line Width="1.3">CI10/FI10</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="CI10">CI10</Point>
+      <Point Name="D260W">D260W</Point>
+      <Point Name="FI10">FI10</Point>
+      <Point Name="IJK29">IJK29</Point>
+      <Point Name="IJK35">IJK35</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 10 ILS Z" Priority="3" Center="+195605.000+1102732.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">HK410/HK424</Line>
+    <Line Width="1.3">HK417/HK436</Line>
+    <Line Width="1.3">HK436/HK426</Line>
+    <Line Width="1.3">HK426/HK425</Line>
+    <Line Width="1.3">HK425/HK424</Line>
+    <Line Width="1.3">HK430/HK424</Line>
+    <Line Width="1.3">HK470/HK436</Line>
+    <Line Width="1.3">HK480/HK426</Line>
+    <Line Width="1.3">HK424/FI10</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="FI10">FI10</Point>
+      <Point Name="HK410">HK410</Point>
+      <Point Name="HK417">HK417</Point>
+      <Point Name="HK424">HK424</Point>
+      <Point Name="HK425">HK425</Point>
+      <Point Name="HK426">HK426</Point>
+      <Point Name="HK430">HK430</Point>
+      <Point Name="HK436">HK436</Point>
+      <Point Name="HK470">HK470</Point>
+      <Point Name="HK480">HK480</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 27 ILS X" Priority="3" Center="+195605.000+1102732.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">CI27/FI27</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="CI27">CI27</Point>
+      <Point Name="FI27">FI27</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 27 ILS Y" Priority="3" Center="+195605.000+1102732.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">CI27/FI27</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="CI27">CI27</Point>
+      <Point Name="FI27">FI27</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 27 ILS Z" Priority="3" Center="+195605.000+1102732.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">HK506/HK505</Line>
+    <Line Width="1.3">HK505/HK504</Line>
+    <Line Width="1.3">HK517/HK516</Line>
+    <Line Width="1.3">HK516/HK515</Line>
+    <Line Width="1.3">HK515/HK505</Line>
+    <Line Width="1.3">HK526/HK505</Line>
+    <Line Width="1.3">HK537/HK516</Line>
+    <Line Width="1.3">HK504/FI27</Line>
+    <Line Width="0.8" Pattern="Dashed">HK443/HK412</Line>
+    <Line Width="0.8" Pattern="Dashed">HK412/HK506</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="FI27">FI27</Point>
+      <Point Name="HK412">HK412</Point>
+      <Point Name="HK443">HK443</Point>
+      <Point Name="HK504">HK504</Point>
+      <Point Name="HK505">HK505</Point>
+      <Point Name="HK506">HK506</Point>
+      <Point Name="HK515">HK515</Point>
+      <Point Name="HK516">HK516</Point>
+      <Point Name="HK517">HK517</Point>
+      <Point Name="HK526">HK526</Point>
+      <Point Name="HK537">HK537</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 28 ILS X" Priority="3" Center="+195605.000+1102732.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">CI28/FI28</Line>
+    <Line Width="0.8" Pattern="Dashed">MLT/D006L</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="CI28">CI28</Point>
+      <Point Name="D006L">D006L</Point>
+      <Point Name="FI28">FI28</Point>
+      <Point Name="MLT">MLT</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 28 ILS Y" Priority="3" Center="+195605.000+1102732.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">CI28/FI28</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="CI28">CI28</Point>
+      <Point Name="FI28">FI28</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 28 ILS Z" Priority="3" Center="+195605.000+1102732.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">HK506/HK525</Line>
+    <Line Width="1.3">HK525/HK524</Line>
+    <Line Width="1.3">HK517/HK536</Line>
+    <Line Width="1.3">HK536/HK535</Line>
+    <Line Width="1.3">HK535/HK525</Line>
+    <Line Width="1.3">HK526/HK525</Line>
+    <Line Width="1.3">HK537/HK536</Line>
+    <Line Width="1.3">HK524/FI28</Line>
+    <Line Width="0.8" Pattern="Dashed">HK442/HK530</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="FI28">FI28</Point>
+      <Point Name="HK442">HK442</Point>
+      <Point Name="HK506">HK506</Point>
+      <Point Name="HK517">HK517</Point>
+      <Point Name="HK524">HK524</Point>
+      <Point Name="HK525">HK525</Point>
+      <Point Name="HK526">HK526</Point>
+      <Point Name="HK530">HK530</Point>
+      <Point Name="HK535">HK535</Point>
+      <Point Name="HK536">HK536</Point>
+      <Point Name="HK537">HK537</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · AGT9WD 09" Priority="4" Center="+195605.000+1102732.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">HK602/HK692</Line>
+    <Line Width="0.8" Pattern="Dashed">HK692/HK693</Line>
+    <Line Width="0.8" Pattern="Dashed">HK693/HK626</Line>
+    <Line Width="0.8" Pattern="Dashed">HK626/AGTEL</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="AGTEL">AGTEL</Point>
+      <Point Name="HK602">HK602</Point>
+      <Point Name="HK626">HK626</Point>
+      <Point Name="HK692">HK692</Point>
+      <Point Name="HK693">HK693</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · AGT9XD 10" Priority="4" Center="+195605.000+1102732.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">HK626/AGTEL</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="AGTEL">AGTEL</Point>
+      <Point Name="HK626">HK626</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · AGT9YD 27" Priority="4" Center="+195605.000+1102732.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">DER27/HK607</Line>
+    <Line Width="0.8" Pattern="Dashed">HK607/HK618</Line>
+    <Line Width="0.8" Pattern="Dashed">HK618/HK619</Line>
+    <Line Width="0.8" Pattern="Dashed">HK619/AGTEL</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="AGTEL">AGTEL</Point>
+      <Point Name="DER27">DER27</Point>
+      <Point Name="HK607">HK607</Point>
+      <Point Name="HK618">HK618</Point>
+      <Point Name="HK619">HK619</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · AGT9ZD 28" Priority="4" Center="+195605.000+1102732.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">DER28/HK617</Line>
+    <Line Width="0.8" Pattern="Dashed">HK617/HK618</Line>
+    <Line Width="0.8" Pattern="Dashed">HK618/HK619</Line>
+    <Line Width="0.8" Pattern="Dashed">HK619/AGTEL</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="AGTEL">AGTEL</Point>
+      <Point Name="DER28">DER28</Point>
+      <Point Name="HK617">HK617</Point>
+      <Point Name="HK618">HK618</Point>
+      <Point Name="HK619">HK619</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · ASS9WD 09" Priority="4" Center="+195605.000+1102732.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">HK602/HK692</Line>
+    <Line Width="0.8" Pattern="Dashed">HK692/HK693</Line>
+    <Line Width="0.8" Pattern="Dashed">HK693/HK626</Line>
+    <Line Width="0.8" Pattern="Dashed">HK626/HK450</Line>
+    <Line Width="0.8" Pattern="Dashed">HK450/DABUB</Line>
+    <Line Width="0.8" Pattern="Dashed">DABUB/ASSAD</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="ASSAD">ASSAD</Point>
+      <Point Name="DABUB">DABUB</Point>
+      <Point Name="HK450">HK450</Point>
+      <Point Name="HK602">HK602</Point>
+      <Point Name="HK626">HK626</Point>
+      <Point Name="HK692">HK692</Point>
+      <Point Name="HK693">HK693</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · ASS9XD 10" Priority="4" Center="+195605.000+1102732.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">HK626/HK450</Line>
+    <Line Width="0.8" Pattern="Dashed">HK450/DABUB</Line>
+    <Line Width="0.8" Pattern="Dashed">DABUB/ASSAD</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="ASSAD">ASSAD</Point>
+      <Point Name="DABUB">DABUB</Point>
+      <Point Name="HK450">HK450</Point>
+      <Point Name="HK626">HK626</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · ASS9YD 27" Priority="4" Center="+195605.000+1102732.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">DER27/HK607</Line>
+    <Line Width="0.8" Pattern="Dashed">HK607/HK618</Line>
+    <Line Width="0.8" Pattern="Dashed">HK618/HK619</Line>
+    <Line Width="0.8" Pattern="Dashed">HK619/HK628</Line>
+    <Line Width="0.8" Pattern="Dashed">HK628/HK580</Line>
+    <Line Width="0.8" Pattern="Dashed">HK580/DABUB</Line>
+    <Line Width="0.8" Pattern="Dashed">DABUB/ASSAD</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="ASSAD">ASSAD</Point>
+      <Point Name="DABUB">DABUB</Point>
+      <Point Name="DER27">DER27</Point>
+      <Point Name="HK580">HK580</Point>
+      <Point Name="HK607">HK607</Point>
+      <Point Name="HK618">HK618</Point>
+      <Point Name="HK619">HK619</Point>
+      <Point Name="HK628">HK628</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · ASS9ZD 28" Priority="4" Center="+195605.000+1102732.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">DER28/HK617</Line>
+    <Line Width="0.8" Pattern="Dashed">HK617/HK618</Line>
+    <Line Width="0.8" Pattern="Dashed">HK618/HK619</Line>
+    <Line Width="0.8" Pattern="Dashed">HK619/HK628</Line>
+    <Line Width="0.8" Pattern="Dashed">HK628/HK580</Line>
+    <Line Width="0.8" Pattern="Dashed">HK580/DABUB</Line>
+    <Line Width="0.8" Pattern="Dashed">DABUB/ASSAD</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="ASSAD">ASSAD</Point>
+      <Point Name="DABUB">DABUB</Point>
+      <Point Name="DER28">DER28</Point>
+      <Point Name="HK580">HK580</Point>
+      <Point Name="HK617">HK617</Point>
+      <Point Name="HK618">HK618</Point>
+      <Point Name="HK619">HK619</Point>
+      <Point Name="HK628">HK628</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · SAM8ZD 28" Priority="4" Center="+195605.000+1102732.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">HK624/HK625</Line>
+    <Line Width="0.8" Pattern="Dashed">HK625/SAMAS</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="HK624">HK624</Point>
+      <Point Name="HK625">HK625</Point>
+      <Point Name="SAMAS">SAMAS</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · SAM9WD 09" Priority="4" Center="+195605.000+1102732.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">HK602/HK692</Line>
+    <Line Width="0.8" Pattern="Dashed">HK692/HK693</Line>
+    <Line Width="0.8" Pattern="Dashed">HK693/SAMAS</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="HK602">HK602</Point>
+      <Point Name="HK692">HK692</Point>
+      <Point Name="HK693">HK693</Point>
+      <Point Name="SAMAS">SAMAS</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · SAM9XD 10" Priority="4" Center="+195605.000+1102732.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">HK692/HK693</Line>
+    <Line Width="0.8" Pattern="Dashed">HK693/SAMAS</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="HK692">HK692</Point>
+      <Point Name="HK693">HK693</Point>
+      <Point Name="SAMAS">SAMAS</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · SAM9YD 27" Priority="4" Center="+195605.000+1102732.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">DER27/HK607</Line>
+    <Line Width="0.8" Pattern="Dashed">HK607/HK618</Line>
+    <Line Width="0.8" Pattern="Dashed">HK618/HK624</Line>
+    <Line Width="0.8" Pattern="Dashed">HK624/HK625</Line>
+    <Line Width="0.8" Pattern="Dashed">HK625/SAMAS</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DER27">DER27</Point>
+      <Point Name="HK607">HK607</Point>
+      <Point Name="HK618">HK618</Point>
+      <Point Name="HK624">HK624</Point>
+      <Point Name="HK625">HK625</Point>
+      <Point Name="SAMAS">SAMAS</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · SAM9ZD 28" Priority="4" Center="+195605.000+1102732.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">DER28/HK617</Line>
+    <Line Width="0.8" Pattern="Dashed">HK617/HK618</Line>
+    <Line Width="0.8" Pattern="Dashed">HK618/HK624</Line>
+    <Line Width="0.8" Pattern="Dashed">HK624/HK625</Line>
+    <Line Width="0.8" Pattern="Dashed">HK625/SAMAS</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DER28">DER28</Point>
+      <Point Name="HK617">HK617</Point>
+      <Point Name="HK618">HK618</Point>
+      <Point Name="HK624">HK624</Point>
+      <Point Name="HK625">HK625</Point>
+      <Point Name="SAMAS">SAMAS</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · UPR2ZD 28" Priority="4" Center="+195605.000+1102732.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">NYB/UPRIS</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="NYB">NYB</Point>
+      <Point Name="UPRIS">UPRIS</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · UPR8WD 09" Priority="4" Center="+195605.000+1102732.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">HK602/HK694</Line>
+    <Line Width="0.8" Pattern="Dashed">HK694/HK603</Line>
+    <Line Width="0.8" Pattern="Dashed">HK603/UPRIS</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="HK602">HK602</Point>
+      <Point Name="HK603">HK603</Point>
+      <Point Name="HK694">HK694</Point>
+      <Point Name="UPRIS">UPRIS</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · UPR8XD 10" Priority="4" Center="+195605.000+1102732.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">DER10/HK601</Line>
+    <Line Width="0.8" Pattern="Dashed">HK601/HK694</Line>
+    <Line Width="0.8" Pattern="Dashed">HK694/HK603</Line>
+    <Line Width="0.8" Pattern="Dashed">HK603/UPRIS</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DER10">DER10</Point>
+      <Point Name="HK601">HK601</Point>
+      <Point Name="HK603">HK603</Point>
+      <Point Name="HK694">HK694</Point>
+      <Point Name="UPRIS">UPRIS</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · UPR8YD 27" Priority="4" Center="+195605.000+1102732.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">DER27/HK607</Line>
+    <Line Width="0.8" Pattern="Dashed">HK607/HK570</Line>
+    <Line Width="0.8" Pattern="Dashed">HK570/UPRIS</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DER27">DER27</Point>
+      <Point Name="HK570">HK570</Point>
+      <Point Name="HK607">HK607</Point>
+      <Point Name="UPRIS">UPRIS</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · UPR8ZD 28" Priority="4" Center="+195605.000+1102732.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">DER28/HK617</Line>
+    <Line Width="0.8" Pattern="Dashed">HK617/NYB</Line>
+    <Line Width="0.8" Pattern="Dashed">NYB/UPRIS</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DER28">DER28</Point>
+      <Point Name="HK617">HK617</Point>
+      <Point Name="NYB">NYB</Point>
+      <Point Name="UPRIS">UPRIS</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · UPR9WD 09" Priority="4" Center="+195605.000+1102732.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">HK602/HK692</Line>
+    <Line Width="0.8" Pattern="Dashed">HK692/HK693</Line>
+    <Line Width="0.8" Pattern="Dashed">HK693/HK626</Line>
+    <Line Width="0.8" Pattern="Dashed">HK626/NYB</Line>
+    <Line Width="0.8" Pattern="Dashed">NYB/UPRIS</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="HK602">HK602</Point>
+      <Point Name="HK626">HK626</Point>
+      <Point Name="HK692">HK692</Point>
+      <Point Name="HK693">HK693</Point>
+      <Point Name="NYB">NYB</Point>
+      <Point Name="UPRIS">UPRIS</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · UPR9XD 10" Priority="4" Center="+195605.000+1102732.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">HK626/NYB</Line>
+    <Line Width="0.8" Pattern="Dashed">NYB/UPRIS</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="HK626">HK626</Point>
+      <Point Name="NYB">NYB</Point>
+      <Point Name="UPRIS">UPRIS</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · UPR9YD 27" Priority="4" Center="+195605.000+1102732.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">DER27/HK607</Line>
+    <Line Width="0.8" Pattern="Dashed">HK607/HK618</Line>
+    <Line Width="0.8" Pattern="Dashed">HK618/HK619</Line>
+    <Line Width="0.8" Pattern="Dashed">HK619/HK628</Line>
+    <Line Width="0.8" Pattern="Dashed">HK628/NYB</Line>
+    <Line Width="0.8" Pattern="Dashed">NYB/HK570</Line>
+    <Line Width="0.8" Pattern="Dashed">HK570/UPRIS</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DER27">DER27</Point>
+      <Point Name="HK570">HK570</Point>
+      <Point Name="HK607">HK607</Point>
+      <Point Name="HK618">HK618</Point>
+      <Point Name="HK619">HK619</Point>
+      <Point Name="HK628">HK628</Point>
+      <Point Name="NYB">NYB</Point>
+      <Point Name="UPRIS">UPRIS</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · UPR9ZD 28" Priority="4" Center="+195605.000+1102732.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">DER28/HK617</Line>
+    <Line Width="0.8" Pattern="Dashed">HK617/HK618</Line>
+    <Line Width="0.8" Pattern="Dashed">HK618/HK619</Line>
+    <Line Width="0.8" Pattern="Dashed">HK619/HK628</Line>
+    <Line Width="0.8" Pattern="Dashed">HK628/NYB</Line>
+    <Line Width="0.8" Pattern="Dashed">NYB/UPRIS</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DER28">DER28</Point>
+      <Point Name="HK617">HK617</Point>
+      <Point Name="HK618">HK618</Point>
+      <Point Name="HK619">HK619</Point>
+      <Point Name="HK628">HK628</Point>
+      <Point Name="NYB">NYB</Point>
+      <Point Name="UPRIS">UPRIS</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · AGT1WD 09" Priority="4" Center="+195605.000+1102732.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">D292F/D046T</Line>
+    <Line Width="0.8" Pattern="Dashed">D046T/AGTEL</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="AGTEL">AGTEL</Point>
+      <Point Name="D046T">D046T</Point>
+      <Point Name="D292F">D292F</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · AGT1XD 10" Priority="4" Center="+195605.000+1102732.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">D164H/D046T</Line>
+    <Line Width="0.8" Pattern="Dashed">D046T/AGTEL</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="AGTEL">AGTEL</Point>
+      <Point Name="D046T">D046T</Point>
+      <Point Name="D164H">D164H</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · AGT1YD 27" Priority="4" Center="+195605.000+1102732.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">D257X/D031P</Line>
+    <Line Width="0.8" Pattern="Dashed">D031P/AGTEL</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="AGTEL">AGTEL</Point>
+      <Point Name="D031P">D031P</Point>
+      <Point Name="D257X">D257X</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · AGT1ZD 28" Priority="4" Center="+195605.000+1102732.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">D257X/D031P</Line>
+    <Line Width="0.8" Pattern="Dashed">D031P/AGTEL</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="AGTEL">AGTEL</Point>
+      <Point Name="D031P">D031P</Point>
+      <Point Name="D257X">D257X</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · AGT2WD 09" Priority="4" Center="+195605.000+1102732.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">D292F/D292R</Line>
+    <Line Width="0.8" Pattern="Dashed">D292R/AGTEL</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="AGTEL">AGTEL</Point>
+      <Point Name="D292F">D292F</Point>
+      <Point Name="D292R">D292R</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · AGT2XD 10" Priority="4" Center="+195605.000+1102732.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">D323P/D331W</Line>
+    <Line Width="0.8" Pattern="Dashed">D331W/D292R</Line>
+    <Line Width="0.8" Pattern="Dashed">D292R/AGTEL</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="AGTEL">AGTEL</Point>
+      <Point Name="D292R">D292R</Point>
+      <Point Name="D323P">D323P</Point>
+      <Point Name="D331W">D331W</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · AGT2YD 27" Priority="4" Center="+195605.000+1102732.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">D257X/D287W</Line>
+    <Line Width="0.8" Pattern="Dashed">D287W/AGTEL</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="AGTEL">AGTEL</Point>
+      <Point Name="D257X">D257X</Point>
+      <Point Name="D287W">D287W</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · AGT2ZD 28" Priority="4" Center="+195605.000+1102732.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">D257X/D287W</Line>
+    <Line Width="0.8" Pattern="Dashed">D287W/AGTEL</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="AGTEL">AGTEL</Point>
+      <Point Name="D257X">D257X</Point>
+      <Point Name="D287W">D287W</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · ASS1WD 09" Priority="4" Center="+195605.000+1102732.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">D292F/D046T</Line>
+    <Line Width="0.8" Pattern="Dashed">D046T/D327J</Line>
+    <Line Width="0.8" Pattern="Dashed">D327J/DABUB</Line>
+    <Line Width="0.8" Pattern="Dashed">DABUB/ASSAD</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="ASSAD">ASSAD</Point>
+      <Point Name="D046T">D046T</Point>
+      <Point Name="D292F">D292F</Point>
+      <Point Name="D327J">D327J</Point>
+      <Point Name="DABUB">DABUB</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · ASS1XD 10" Priority="4" Center="+195605.000+1102732.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">D164H/D046T</Line>
+    <Line Width="0.8" Pattern="Dashed">D046T/D327J</Line>
+    <Line Width="0.8" Pattern="Dashed">D327J/DABUB</Line>
+    <Line Width="0.8" Pattern="Dashed">DABUB/ASSAD</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="ASSAD">ASSAD</Point>
+      <Point Name="D046T">D046T</Point>
+      <Point Name="D164H">D164H</Point>
+      <Point Name="D327J">D327J</Point>
+      <Point Name="DABUB">DABUB</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · ASS1YD 27" Priority="4" Center="+195605.000+1102732.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">D257X/D031P</Line>
+    <Line Width="0.8" Pattern="Dashed">D031P/D012P</Line>
+    <Line Width="0.8" Pattern="Dashed">D012P/NYB31</Line>
+    <Line Width="0.8" Pattern="Dashed">NYB31/DABUB</Line>
+    <Line Width="0.8" Pattern="Dashed">DABUB/ASSAD</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="ASSAD">ASSAD</Point>
+      <Point Name="D012P">D012P</Point>
+      <Point Name="D031P">D031P</Point>
+      <Point Name="D257X">D257X</Point>
+      <Point Name="DABUB">DABUB</Point>
+      <Point Name="NYB31">NYB31</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · ASS1ZD 28" Priority="4" Center="+195605.000+1102732.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">D257X/D031P</Line>
+    <Line Width="0.8" Pattern="Dashed">D031P/D012P</Line>
+    <Line Width="0.8" Pattern="Dashed">D012P/NYB31</Line>
+    <Line Width="0.8" Pattern="Dashed">NYB31/DABUB</Line>
+    <Line Width="0.8" Pattern="Dashed">DABUB/ASSAD</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="ASSAD">ASSAD</Point>
+      <Point Name="D012P">D012P</Point>
+      <Point Name="D031P">D031P</Point>
+      <Point Name="D257X">D257X</Point>
+      <Point Name="DABUB">DABUB</Point>
+      <Point Name="NYB31">NYB31</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · ASS2WD 09" Priority="4" Center="+195605.000+1102732.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">D292F/D292R</Line>
+    <Line Width="0.8" Pattern="Dashed">D292R/D257N</Line>
+    <Line Width="0.8" Pattern="Dashed">D257N/NYB</Line>
+    <Line Width="0.8" Pattern="Dashed">NYB/MLT58</Line>
+    <Line Width="0.8" Pattern="Dashed">MLT58/DABUB</Line>
+    <Line Width="0.8" Pattern="Dashed">DABUB/ASSAD</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="ASSAD">ASSAD</Point>
+      <Point Name="D257N">D257N</Point>
+      <Point Name="D292F">D292F</Point>
+      <Point Name="D292R">D292R</Point>
+      <Point Name="DABUB">DABUB</Point>
+      <Point Name="MLT58">MLT58</Point>
+      <Point Name="NYB">NYB</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · ASS2XD 10" Priority="4" Center="+195605.000+1102732.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">D323P/D331W</Line>
+    <Line Width="0.8" Pattern="Dashed">D331W/D292R</Line>
+    <Line Width="0.8" Pattern="Dashed">D292R/D257N</Line>
+    <Line Width="0.8" Pattern="Dashed">D257N/NYB</Line>
+    <Line Width="0.8" Pattern="Dashed">NYB/MLT58</Line>
+    <Line Width="0.8" Pattern="Dashed">MLT58/DABUB</Line>
+    <Line Width="0.8" Pattern="Dashed">DABUB/ASSAD</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="ASSAD">ASSAD</Point>
+      <Point Name="D257N">D257N</Point>
+      <Point Name="D292R">D292R</Point>
+      <Point Name="D323P">D323P</Point>
+      <Point Name="D331W">D331W</Point>
+      <Point Name="DABUB">DABUB</Point>
+      <Point Name="MLT58">MLT58</Point>
+      <Point Name="NYB">NYB</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · ASS2YD 27" Priority="4" Center="+195605.000+1102732.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">D257X/D287W</Line>
+    <Line Width="0.8" Pattern="Dashed">D287W/ML29B</Line>
+    <Line Width="0.8" Pattern="Dashed">ML29B/WCF66</Line>
+    <Line Width="0.8" Pattern="Dashed">WCF66/DABUB</Line>
+    <Line Width="0.8" Pattern="Dashed">DABUB/ASSAD</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="ASSAD">ASSAD</Point>
+      <Point Name="D257X">D257X</Point>
+      <Point Name="D287W">D287W</Point>
+      <Point Name="DABUB">DABUB</Point>
+      <Point Name="ML29B">ML29B</Point>
+      <Point Name="WCF66">WCF66</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · ASS2ZD 28" Priority="4" Center="+195605.000+1102732.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">D257X/D287W</Line>
+    <Line Width="0.8" Pattern="Dashed">D287W/ML29B</Line>
+    <Line Width="0.8" Pattern="Dashed">ML29B/WCF66</Line>
+    <Line Width="0.8" Pattern="Dashed">WCF66/DABUB</Line>
+    <Line Width="0.8" Pattern="Dashed">DABUB/ASSAD</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="ASSAD">ASSAD</Point>
+      <Point Name="D257X">D257X</Point>
+      <Point Name="D287W">D287W</Point>
+      <Point Name="DABUB">DABUB</Point>
+      <Point Name="ML29B">ML29B</Point>
+      <Point Name="WCF66">WCF66</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · SAM1WD 09" Priority="4" Center="+195605.000+1102732.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">D292F/SAMAS</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D292F">D292F</Point>
+      <Point Name="SAMAS">SAMAS</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · SAM1XD 10" Priority="4" Center="+195605.000+1102732.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">D323P/D331W</Line>
+    <Line Width="0.8" Pattern="Dashed">D331W/SAMAS</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D323P">D323P</Point>
+      <Point Name="D331W">D331W</Point>
+      <Point Name="SAMAS">SAMAS</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · SAM1YD 27" Priority="4" Center="+195605.000+1102732.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">D257X/D257K</Line>
+    <Line Width="0.8" Pattern="Dashed">D257K/D317O</Line>
+    <Line Width="0.8" Pattern="Dashed">D317O/SAMAS</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D257K">D257K</Point>
+      <Point Name="D257X">D257X</Point>
+      <Point Name="D317O">D317O</Point>
+      <Point Name="SAMAS">SAMAS</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · SAM1ZD 28" Priority="4" Center="+195605.000+1102732.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">D257X/D257K</Line>
+    <Line Width="0.8" Pattern="Dashed">D257K/D317O</Line>
+    <Line Width="0.8" Pattern="Dashed">D317O/SAMAS</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D257K">D257K</Point>
+      <Point Name="D257X">D257X</Point>
+      <Point Name="D317O">D317O</Point>
+      <Point Name="SAMAS">SAMAS</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · SAM2ZD 28" Priority="4" Center="+195605.000+1102732.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">D257K/D317O</Line>
+    <Line Width="0.8" Pattern="Dashed">D317O/SAMAS</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D257K">D257K</Point>
+      <Point Name="D317O">D317O</Point>
+      <Point Name="SAMAS">SAMAS</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · UPR1WD 09" Priority="4" Center="+195605.000+1102732.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">D292F/D046T</Line>
+    <Line Width="0.8" Pattern="Dashed">D046T/NYB</Line>
+    <Line Width="0.8" Pattern="Dashed">NYB/UPRIS</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D046T">D046T</Point>
+      <Point Name="D292F">D292F</Point>
+      <Point Name="NYB">NYB</Point>
+      <Point Name="UPRIS">UPRIS</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · UPR1XD 10" Priority="4" Center="+195605.000+1102732.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">D164H/D046T</Line>
+    <Line Width="0.8" Pattern="Dashed">D046T/NYB</Line>
+    <Line Width="0.8" Pattern="Dashed">NYB/UPRIS</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D046T">D046T</Point>
+      <Point Name="D164H">D164H</Point>
+      <Point Name="NYB">NYB</Point>
+      <Point Name="UPRIS">UPRIS</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · UPR1YD 27" Priority="4" Center="+195605.000+1102732.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">D257X/D031P</Line>
+    <Line Width="0.8" Pattern="Dashed">D031P/D012P</Line>
+    <Line Width="0.8" Pattern="Dashed">D012P/NYB</Line>
+    <Line Width="0.8" Pattern="Dashed">NYB/D206K</Line>
+    <Line Width="0.8" Pattern="Dashed">D206K/UPRIS</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D012P">D012P</Point>
+      <Point Name="D031P">D031P</Point>
+      <Point Name="D206K">D206K</Point>
+      <Point Name="D257X">D257X</Point>
+      <Point Name="NYB">NYB</Point>
+      <Point Name="UPRIS">UPRIS</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · UPR1ZD 28" Priority="4" Center="+195605.000+1102732.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">D257X/D031P</Line>
+    <Line Width="0.8" Pattern="Dashed">D031P/D012P</Line>
+    <Line Width="0.8" Pattern="Dashed">D012P/NYB</Line>
+    <Line Width="0.8" Pattern="Dashed">NYB/UPRIS</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D012P">D012P</Point>
+      <Point Name="D031P">D031P</Point>
+      <Point Name="D257X">D257X</Point>
+      <Point Name="NYB">NYB</Point>
+      <Point Name="UPRIS">UPRIS</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · UPR2XD 10" Priority="4" Center="+195605.000+1102732.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">D272P/D272X</Line>
+    <Line Width="0.8" Pattern="Dashed">D272X/UPRIS</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D272P">D272P</Point>
+      <Point Name="D272X">D272X</Point>
+      <Point Name="UPRIS">UPRIS</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · UPR2YD 27" Priority="4" Center="+195605.000+1102732.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">WC30A/D206K</Line>
+    <Line Width="0.8" Pattern="Dashed">D206K/UPRIS</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D206K">D206K</Point>
+      <Point Name="UPRIS">UPRIS</Point>
+      <Point Name="WC30A">WC30A</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · UPR3WD 09" Priority="4" Center="+195605.000+1102732.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">D292F/D292R</Line>
+    <Line Width="0.8" Pattern="Dashed">D292R/D257N</Line>
+    <Line Width="0.8" Pattern="Dashed">D257N/NYB</Line>
+    <Line Width="0.8" Pattern="Dashed">NYB/UPRIS</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D257N">D257N</Point>
+      <Point Name="D292F">D292F</Point>
+      <Point Name="D292R">D292R</Point>
+      <Point Name="NYB">NYB</Point>
+      <Point Name="UPRIS">UPRIS</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · UPR3XD 10" Priority="4" Center="+195605.000+1102732.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">D323P/D331W</Line>
+    <Line Width="0.8" Pattern="Dashed">D331W/D292R</Line>
+    <Line Width="0.8" Pattern="Dashed">D292R/D257N</Line>
+    <Line Width="0.8" Pattern="Dashed">D257N/NYB</Line>
+    <Line Width="0.8" Pattern="Dashed">NYB/UPRIS</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D257N">D257N</Point>
+      <Point Name="D292R">D292R</Point>
+      <Point Name="D323P">D323P</Point>
+      <Point Name="D331W">D331W</Point>
+      <Point Name="NYB">NYB</Point>
+      <Point Name="UPRIS">UPRIS</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · UPR3YD 27" Priority="4" Center="+195605.000+1102732.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">D257X/D287W</Line>
+    <Line Width="0.8" Pattern="Dashed">D287W/ML29B</Line>
+    <Line Width="0.8" Pattern="Dashed">ML29B/MLT28</Line>
+    <Line Width="0.8" Pattern="Dashed">MLT28/ML29A</Line>
+    <Line Width="0.8" Pattern="Dashed">ML29A/UPRIS</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D257X">D257X</Point>
+      <Point Name="D287W">D287W</Point>
+      <Point Name="ML29A">ML29A</Point>
+      <Point Name="ML29B">ML29B</Point>
+      <Point Name="MLT28">MLT28</Point>
+      <Point Name="UPRIS">UPRIS</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · UPR3ZD 28" Priority="4" Center="+195605.000+1102732.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">D257X/D287W</Line>
+    <Line Width="0.8" Pattern="Dashed">D287W/ML29B</Line>
+    <Line Width="0.8" Pattern="Dashed">ML29B/MLT28</Line>
+    <Line Width="0.8" Pattern="Dashed">MLT28/ML29A</Line>
+    <Line Width="0.8" Pattern="Dashed">ML29A/UPRIS</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D257X">D257X</Point>
+      <Point Name="D287W">D287W</Point>
+      <Point Name="ML29A">ML29A</Point>
+      <Point Name="ML29B">ML29B</Point>
+      <Point Name="MLT28">MLT28</Point>
+      <Point Name="UPRIS">UPRIS</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · ASS4XA 09 10" Priority="4" Center="+195605.000+1102732.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">ASSAD/DABUB</Line>
+    <Line Width="0.8">DABUB/MLT55</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="ASSAD">ASSAD</Point>
+      <Point Name="DABUB">DABUB</Point>
+      <Point Name="MLT55">MLT55</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · ASS6ZA 27 28" Priority="4" Center="+195605.000+1102732.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">ASSAD/DABUB</Line>
+    <Line Width="0.8">DABUB/HK580</Line>
+    <Line Width="0.8">HK580/HK570</Line>
+    <Line Width="0.8">HK570/HK510</Line>
+    <Line Width="0.8">HK510/HK412</Line>
+    <Line Width="0.8">HK412/HK506</Line>
+    <Line Width="0.8">HK506/HK509</Line>
+    <Line Width="0.8">HK509/HK517</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="ASSAD">ASSAD</Point>
+      <Point Name="DABUB">DABUB</Point>
+      <Point Name="HK412">HK412</Point>
+      <Point Name="HK506">HK506</Point>
+      <Point Name="HK509">HK509</Point>
+      <Point Name="HK510">HK510</Point>
+      <Point Name="HK517">HK517</Point>
+      <Point Name="HK570">HK570</Point>
+      <Point Name="HK580">HK580</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · ASS7ZA 27 28" Priority="4" Center="+195605.000+1102732.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">ASSAD/DABUB</Line>
+    <Line Width="0.8">DABUB/HK580</Line>
+    <Line Width="0.8">HK580/HK450</Line>
+    <Line Width="0.8">HK450/HK430</Line>
+    <Line Width="0.8">HK430/HK431</Line>
+    <Line Width="0.8">HK431/HK530</Line>
+    <Line Width="0.8">HK530/HK526</Line>
+    <Line Width="0.8">HK526/HK540</Line>
+    <Line Width="0.8">HK540/HK537</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="ASSAD">ASSAD</Point>
+      <Point Name="DABUB">DABUB</Point>
+      <Point Name="HK430">HK430</Point>
+      <Point Name="HK431">HK431</Point>
+      <Point Name="HK450">HK450</Point>
+      <Point Name="HK526">HK526</Point>
+      <Point Name="HK530">HK530</Point>
+      <Point Name="HK537">HK537</Point>
+      <Point Name="HK540">HK540</Point>
+      <Point Name="HK580">HK580</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · ASS8XA 09 10" Priority="4" Center="+195605.000+1102732.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">ASSAD/DABUB</Line>
+    <Line Width="0.8">DABUB/HK470</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="ASSAD">ASSAD</Point>
+      <Point Name="DABUB">DABUB</Point>
+      <Point Name="HK470">HK470</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · ASS8ZA 27 28" Priority="4" Center="+195605.000+1102732.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">ASSAD/DABUB</Line>
+    <Line Width="0.8">DABUB/HK580</Line>
+    <Line Width="0.8">HK580/HK570</Line>
+    <Line Width="0.8">HK570/HK510</Line>
+    <Line Width="0.8">HK510/HK412</Line>
+    <Line Width="0.8">HK412/HK506</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="ASSAD">ASSAD</Point>
+      <Point Name="DABUB">DABUB</Point>
+      <Point Name="HK412">HK412</Point>
+      <Point Name="HK506">HK506</Point>
+      <Point Name="HK510">HK510</Point>
+      <Point Name="HK570">HK570</Point>
+      <Point Name="HK580">HK580</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · ASS9XA 09 10" Priority="4" Center="+195605.000+1102732.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">ASSAD/DABUB</Line>
+    <Line Width="0.8">DABUB/HK470</Line>
+    <Line Width="0.8">HK470/HK450</Line>
+    <Line Width="0.8">HK450/HK430</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="ASSAD">ASSAD</Point>
+      <Point Name="DABUB">DABUB</Point>
+      <Point Name="HK430">HK430</Point>
+      <Point Name="HK450">HK450</Point>
+      <Point Name="HK470">HK470</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · ASS9ZA 27 28" Priority="4" Center="+195605.000+1102732.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">ASSAD/DABUB</Line>
+    <Line Width="0.8">DABUB/HK580</Line>
+    <Line Width="0.8">HK580/HK450</Line>
+    <Line Width="0.8">HK450/HK430</Line>
+    <Line Width="0.8">HK430/HK431</Line>
+    <Line Width="0.8">HK431/HK530</Line>
+    <Line Width="0.8">HK530/HK526</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="ASSAD">ASSAD</Point>
+      <Point Name="DABUB">DABUB</Point>
+      <Point Name="HK430">HK430</Point>
+      <Point Name="HK431">HK431</Point>
+      <Point Name="HK450">HK450</Point>
+      <Point Name="HK526">HK526</Point>
+      <Point Name="HK530">HK530</Point>
+      <Point Name="HK580">HK580</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · DOM5XA 09 10" Priority="4" Center="+195605.000+1102732.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">DOMGO/HK560</Line>
+    <Line Width="0.8">HK560/HK460</Line>
+    <Line Width="0.8">HK460/WCF</Line>
+    <Line Width="0.8">WCF/HK461</Line>
+    <Line Width="0.8">HK461/HK413</Line>
+    <Line Width="0.8">HK413/HK440</Line>
+    <Line Width="0.8">HK440/HK410</Line>
+    <Line Width="0.8">HK410/HK408</Line>
+    <Line Width="0.8">HK408/HK407</Line>
+    <Line Width="0.8">HK407/HK417</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DOMGO">DOMGO</Point>
+      <Point Name="HK407">HK407</Point>
+      <Point Name="HK408">HK408</Point>
+      <Point Name="HK410">HK410</Point>
+      <Point Name="HK413">HK413</Point>
+      <Point Name="HK417">HK417</Point>
+      <Point Name="HK440">HK440</Point>
+      <Point Name="HK460">HK460</Point>
+      <Point Name="HK461">HK461</Point>
+      <Point Name="HK560">HK560</Point>
+      <Point Name="WCF">WCF</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · DOM6XA 09 10" Priority="4" Center="+195605.000+1102732.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">DOMGO/HK560</Line>
+    <Line Width="0.8">HK560/HK460</Line>
+    <Line Width="0.8">HK460/WCF</Line>
+    <Line Width="0.8">WCF/HK412</Line>
+    <Line Width="0.8">HK412/HK411</Line>
+    <Line Width="0.8">HK411/HK410</Line>
+    <Line Width="0.8">HK410/HK408</Line>
+    <Line Width="0.8">HK408/HK407</Line>
+    <Line Width="0.8">HK407/HK417</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DOMGO">DOMGO</Point>
+      <Point Name="HK407">HK407</Point>
+      <Point Name="HK408">HK408</Point>
+      <Point Name="HK410">HK410</Point>
+      <Point Name="HK411">HK411</Point>
+      <Point Name="HK412">HK412</Point>
+      <Point Name="HK417">HK417</Point>
+      <Point Name="HK460">HK460</Point>
+      <Point Name="HK560">HK560</Point>
+      <Point Name="WCF">WCF</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · DOM7XA 09 10" Priority="4" Center="+195605.000+1102732.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">DOMGO/HK560</Line>
+    <Line Width="0.8">HK560/HK460</Line>
+    <Line Width="0.8">HK460/WCF</Line>
+    <Line Width="0.8">WCF/HK461</Line>
+    <Line Width="0.8">HK461/HK413</Line>
+    <Line Width="0.8">HK413/HK440</Line>
+    <Line Width="0.8">HK440/HK410</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DOMGO">DOMGO</Point>
+      <Point Name="HK410">HK410</Point>
+      <Point Name="HK413">HK413</Point>
+      <Point Name="HK440">HK440</Point>
+      <Point Name="HK460">HK460</Point>
+      <Point Name="HK461">HK461</Point>
+      <Point Name="HK560">HK560</Point>
+      <Point Name="WCF">WCF</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · DOM8XA 09 10" Priority="4" Center="+195605.000+1102732.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">DOMGO/HK560</Line>
+    <Line Width="0.8">HK560/MLT</Line>
+    <Line Width="0.8">MLT/HK432</Line>
+    <Line Width="0.8">HK432/HK430</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DOMGO">DOMGO</Point>
+      <Point Name="HK430">HK430</Point>
+      <Point Name="HK432">HK432</Point>
+      <Point Name="HK560">HK560</Point>
+      <Point Name="MLT">MLT</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · DOM8ZA 27 28" Priority="4" Center="+195605.000+1102732.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">DOMGO/HK560</Line>
+    <Line Width="0.8">HK560/HK526</Line>
+    <Line Width="0.8">HK526/HK540</Line>
+    <Line Width="0.8">HK540/HK537</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DOMGO">DOMGO</Point>
+      <Point Name="HK526">HK526</Point>
+      <Point Name="HK537">HK537</Point>
+      <Point Name="HK540">HK540</Point>
+      <Point Name="HK560">HK560</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · DOM9XA 09 10" Priority="4" Center="+195605.000+1102732.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">DOMGO/HK560</Line>
+    <Line Width="0.8">HK560/HK460</Line>
+    <Line Width="0.8">HK460/WCF</Line>
+    <Line Width="0.8">WCF/HK412</Line>
+    <Line Width="0.8">HK412/HK411</Line>
+    <Line Width="0.8">HK411/HK410</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DOMGO">DOMGO</Point>
+      <Point Name="HK410">HK410</Point>
+      <Point Name="HK411">HK411</Point>
+      <Point Name="HK412">HK412</Point>
+      <Point Name="HK460">HK460</Point>
+      <Point Name="HK560">HK560</Point>
+      <Point Name="WCF">WCF</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · DOM9ZA 27 28" Priority="4" Center="+195605.000+1102732.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">DOMGO/HK560</Line>
+    <Line Width="0.8">HK560/HK526</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DOMGO">DOMGO</Point>
+      <Point Name="HK526">HK526</Point>
+      <Point Name="HK560">HK560</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · LID4ZA 27 28" Priority="4" Center="+195605.000+1102732.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">LIDLU/HK451</Line>
+    <Line Width="0.8">HK451/HK450</Line>
+    <Line Width="0.8">HK450/HK430</Line>
+    <Line Width="0.8">HK430/HK510</Line>
+    <Line Width="0.8">HK510/HK550</Line>
+    <Line Width="0.8">HK550/HK507</Line>
+    <Line Width="0.8">HK507/HK506</Line>
+    <Line Width="0.8">HK506/HK509</Line>
+    <Line Width="0.8">HK509/HK517</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="HK430">HK430</Point>
+      <Point Name="HK450">HK450</Point>
+      <Point Name="HK451">HK451</Point>
+      <Point Name="HK506">HK506</Point>
+      <Point Name="HK507">HK507</Point>
+      <Point Name="HK509">HK509</Point>
+      <Point Name="HK510">HK510</Point>
+      <Point Name="HK517">HK517</Point>
+      <Point Name="HK550">HK550</Point>
+      <Point Name="LIDLU">LIDLU</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · LID5ZA 27 28" Priority="4" Center="+195605.000+1102732.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">LIDLU/HK451</Line>
+    <Line Width="0.8">HK451/HK450</Line>
+    <Line Width="0.8">HK450/HK430</Line>
+    <Line Width="0.8">HK430/HK431</Line>
+    <Line Width="0.8">HK431/HK530</Line>
+    <Line Width="0.8">HK530/HK526</Line>
+    <Line Width="0.8">HK526/HK540</Line>
+    <Line Width="0.8">HK540/HK537</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="HK430">HK430</Point>
+      <Point Name="HK431">HK431</Point>
+      <Point Name="HK450">HK450</Point>
+      <Point Name="HK451">HK451</Point>
+      <Point Name="HK526">HK526</Point>
+      <Point Name="HK530">HK530</Point>
+      <Point Name="HK537">HK537</Point>
+      <Point Name="HK540">HK540</Point>
+      <Point Name="LIDLU">LIDLU</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · LID6ZA 27 28" Priority="4" Center="+195605.000+1102732.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">LIDLU/HK451</Line>
+    <Line Width="0.8">HK451/HK450</Line>
+    <Line Width="0.8">HK450/HK430</Line>
+    <Line Width="0.8">HK430/HK510</Line>
+    <Line Width="0.8">HK510/HK412</Line>
+    <Line Width="0.8">HK412/HK506</Line>
+    <Line Width="0.8">HK506/HK509</Line>
+    <Line Width="0.8">HK509/HK517</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="HK412">HK412</Point>
+      <Point Name="HK430">HK430</Point>
+      <Point Name="HK450">HK450</Point>
+      <Point Name="HK451">HK451</Point>
+      <Point Name="HK506">HK506</Point>
+      <Point Name="HK509">HK509</Point>
+      <Point Name="HK510">HK510</Point>
+      <Point Name="HK517">HK517</Point>
+      <Point Name="LIDLU">LIDLU</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · LID7ZA 27 28" Priority="4" Center="+195605.000+1102732.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">LIDLU/HK451</Line>
+    <Line Width="0.8">HK451/HK450</Line>
+    <Line Width="0.8">HK450/HK430</Line>
+    <Line Width="0.8">HK430/HK510</Line>
+    <Line Width="0.8">HK510/HK550</Line>
+    <Line Width="0.8">HK550/HK507</Line>
+    <Line Width="0.8">HK507/HK506</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="HK430">HK430</Point>
+      <Point Name="HK450">HK450</Point>
+      <Point Name="HK451">HK451</Point>
+      <Point Name="HK506">HK506</Point>
+      <Point Name="HK507">HK507</Point>
+      <Point Name="HK510">HK510</Point>
+      <Point Name="HK550">HK550</Point>
+      <Point Name="LIDLU">LIDLU</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · LID8ZA 27 28" Priority="4" Center="+195605.000+1102732.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">LIDLU/HK451</Line>
+    <Line Width="0.8">HK451/HK450</Line>
+    <Line Width="0.8">HK450/HK430</Line>
+    <Line Width="0.8">HK430/HK431</Line>
+    <Line Width="0.8">HK431/HK530</Line>
+    <Line Width="0.8">HK530/HK526</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="HK430">HK430</Point>
+      <Point Name="HK431">HK431</Point>
+      <Point Name="HK450">HK450</Point>
+      <Point Name="HK451">HK451</Point>
+      <Point Name="HK526">HK526</Point>
+      <Point Name="HK530">HK530</Point>
+      <Point Name="LIDLU">LIDLU</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · LID9XA 09 10" Priority="4" Center="+195605.000+1102732.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">LIDLU/HK451</Line>
+    <Line Width="0.8">HK451/HK450</Line>
+    <Line Width="0.8">HK450/HK430</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="HK430">HK430</Point>
+      <Point Name="HK450">HK450</Point>
+      <Point Name="HK451">HK451</Point>
+      <Point Name="LIDLU">LIDLU</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · LID9ZA 27 28" Priority="4" Center="+195605.000+1102732.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">LIDLU/HK451</Line>
+    <Line Width="0.8">HK451/HK450</Line>
+    <Line Width="0.8">HK450/HK430</Line>
+    <Line Width="0.8">HK430/HK510</Line>
+    <Line Width="0.8">HK510/HK412</Line>
+    <Line Width="0.8">HK412/HK506</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="HK412">HK412</Point>
+      <Point Name="HK430">HK430</Point>
+      <Point Name="HK450">HK450</Point>
+      <Point Name="HK451">HK451</Point>
+      <Point Name="HK506">HK506</Point>
+      <Point Name="HK510">HK510</Point>
+      <Point Name="LIDLU">LIDLU</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · POR4XA 09 10" Priority="4" Center="+195605.000+1102732.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">PORAP/WC30B</Line>
+    <Line Width="0.8">WC30B/WCF37</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="PORAP">PORAP</Point>
+      <Point Name="WC30B">WC30B</Point>
+      <Point Name="WCF37">WCF37</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · POR6ZA 27 28" Priority="4" Center="+195605.000+1102732.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">PORAP/HK440</Line>
+    <Line Width="0.8">HK440/HK550</Line>
+    <Line Width="0.8">HK550/HK507</Line>
+    <Line Width="0.8">HK507/HK506</Line>
+    <Line Width="0.8">HK506/HK509</Line>
+    <Line Width="0.8">HK509/HK517</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="HK440">HK440</Point>
+      <Point Name="HK506">HK506</Point>
+      <Point Name="HK507">HK507</Point>
+      <Point Name="HK509">HK509</Point>
+      <Point Name="HK517">HK517</Point>
+      <Point Name="HK550">HK550</Point>
+      <Point Name="PORAP">PORAP</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · POR7XA 09 10" Priority="4" Center="+195605.000+1102732.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">PORAP/HK440</Line>
+    <Line Width="0.8">HK440/HK410</Line>
+    <Line Width="0.8">HK410/HK408</Line>
+    <Line Width="0.8">HK408/HK407</Line>
+    <Line Width="0.8">HK407/HK417</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="HK407">HK407</Point>
+      <Point Name="HK408">HK408</Point>
+      <Point Name="HK410">HK410</Point>
+      <Point Name="HK417">HK417</Point>
+      <Point Name="HK440">HK440</Point>
+      <Point Name="PORAP">PORAP</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · POR7ZA 27 28" Priority="4" Center="+195605.000+1102732.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">PORAP/HK440</Line>
+    <Line Width="0.8">HK440/HK431</Line>
+    <Line Width="0.8">HK431/HK530</Line>
+    <Line Width="0.8">HK530/HK526</Line>
+    <Line Width="0.8">HK526/HK540</Line>
+    <Line Width="0.8">HK540/HK537</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="HK431">HK431</Point>
+      <Point Name="HK440">HK440</Point>
+      <Point Name="HK526">HK526</Point>
+      <Point Name="HK530">HK530</Point>
+      <Point Name="HK537">HK537</Point>
+      <Point Name="HK540">HK540</Point>
+      <Point Name="PORAP">PORAP</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · POR8XA 09 10" Priority="4" Center="+195605.000+1102732.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">PORAP/HK440</Line>
+    <Line Width="0.8">HK440/HK410</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="HK410">HK410</Point>
+      <Point Name="HK440">HK440</Point>
+      <Point Name="PORAP">PORAP</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · POR8ZA 27 28" Priority="4" Center="+195605.000+1102732.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">PORAP/HK440</Line>
+    <Line Width="0.8">HK440/HK550</Line>
+    <Line Width="0.8">HK550/HK507</Line>
+    <Line Width="0.8">HK507/HK506</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="HK440">HK440</Point>
+      <Point Name="HK506">HK506</Point>
+      <Point Name="HK507">HK507</Point>
+      <Point Name="HK550">HK550</Point>
+      <Point Name="PORAP">PORAP</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · POR9XA 09 10" Priority="4" Center="+195605.000+1102732.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">PORAP/HK440</Line>
+    <Line Width="0.8">HK440/HK432</Line>
+    <Line Width="0.8">HK432/HK430</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="HK430">HK430</Point>
+      <Point Name="HK432">HK432</Point>
+      <Point Name="HK440">HK440</Point>
+      <Point Name="PORAP">PORAP</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · POR9ZA 27 28" Priority="4" Center="+195605.000+1102732.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">PORAP/HK440</Line>
+    <Line Width="0.8">HK440/HK431</Line>
+    <Line Width="0.8">HK431/HK530</Line>
+    <Line Width="0.8">HK530/HK526</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="HK431">HK431</Point>
+      <Point Name="HK440">HK440</Point>
+      <Point Name="HK526">HK526</Point>
+      <Point Name="HK530">HK530</Point>
+      <Point Name="PORAP">PORAP</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · RUN4ZA 27 28" Priority="4" Center="+195605.000+1102732.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">RUNEG/HK490</Line>
+    <Line Width="0.8">HK490/HK480</Line>
+    <Line Width="0.8">HK480/HK430</Line>
+    <Line Width="0.8">HK430/HK510</Line>
+    <Line Width="0.8">HK510/HK412</Line>
+    <Line Width="0.8">HK412/HK506</Line>
+    <Line Width="0.8">HK506/HK509</Line>
+    <Line Width="0.8">HK509/HK517</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="HK412">HK412</Point>
+      <Point Name="HK430">HK430</Point>
+      <Point Name="HK480">HK480</Point>
+      <Point Name="HK490">HK490</Point>
+      <Point Name="HK506">HK506</Point>
+      <Point Name="HK509">HK509</Point>
+      <Point Name="HK510">HK510</Point>
+      <Point Name="HK517">HK517</Point>
+      <Point Name="RUNEG">RUNEG</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · RUN5ZA 27 28" Priority="4" Center="+195605.000+1102732.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">RUNEG/HK490</Line>
+    <Line Width="0.8">HK490/HK480</Line>
+    <Line Width="0.8">HK480/HK430</Line>
+    <Line Width="0.8">HK430/HK510</Line>
+    <Line Width="0.8">HK510/HK550</Line>
+    <Line Width="0.8">HK550/HK507</Line>
+    <Line Width="0.8">HK507/HK506</Line>
+    <Line Width="0.8">HK506/HK509</Line>
+    <Line Width="0.8">HK509/HK517</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="HK430">HK430</Point>
+      <Point Name="HK480">HK480</Point>
+      <Point Name="HK490">HK490</Point>
+      <Point Name="HK506">HK506</Point>
+      <Point Name="HK507">HK507</Point>
+      <Point Name="HK509">HK509</Point>
+      <Point Name="HK510">HK510</Point>
+      <Point Name="HK517">HK517</Point>
+      <Point Name="HK550">HK550</Point>
+      <Point Name="RUNEG">RUNEG</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · RUN6ZA 27 28" Priority="4" Center="+195605.000+1102732.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">RUNEG/HK490</Line>
+    <Line Width="0.8">HK490/HK480</Line>
+    <Line Width="0.8">HK480/HK430</Line>
+    <Line Width="0.8">HK430/HK510</Line>
+    <Line Width="0.8">HK510/HK412</Line>
+    <Line Width="0.8">HK412/HK506</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="HK412">HK412</Point>
+      <Point Name="HK430">HK430</Point>
+      <Point Name="HK480">HK480</Point>
+      <Point Name="HK490">HK490</Point>
+      <Point Name="HK506">HK506</Point>
+      <Point Name="HK510">HK510</Point>
+      <Point Name="RUNEG">RUNEG</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · RUN7ZA 27 28" Priority="4" Center="+195605.000+1102732.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">RUNEG/HK490</Line>
+    <Line Width="0.8">HK490/HK480</Line>
+    <Line Width="0.8">HK480/HK430</Line>
+    <Line Width="0.8">HK430/HK510</Line>
+    <Line Width="0.8">HK510/HK550</Line>
+    <Line Width="0.8">HK550/HK507</Line>
+    <Line Width="0.8">HK507/HK506</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="HK430">HK430</Point>
+      <Point Name="HK480">HK480</Point>
+      <Point Name="HK490">HK490</Point>
+      <Point Name="HK506">HK506</Point>
+      <Point Name="HK507">HK507</Point>
+      <Point Name="HK510">HK510</Point>
+      <Point Name="HK550">HK550</Point>
+      <Point Name="RUNEG">RUNEG</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · RUN8ZA 27 28" Priority="4" Center="+195605.000+1102732.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">RUNEG/HK490</Line>
+    <Line Width="0.8">HK490/HK480</Line>
+    <Line Width="0.8">HK480/HK430</Line>
+    <Line Width="0.8">HK430/HK431</Line>
+    <Line Width="0.8">HK431/HK530</Line>
+    <Line Width="0.8">HK530/HK526</Line>
+    <Line Width="0.8">HK526/HK540</Line>
+    <Line Width="0.8">HK540/HK537</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="HK430">HK430</Point>
+      <Point Name="HK431">HK431</Point>
+      <Point Name="HK480">HK480</Point>
+      <Point Name="HK490">HK490</Point>
+      <Point Name="HK526">HK526</Point>
+      <Point Name="HK530">HK530</Point>
+      <Point Name="HK537">HK537</Point>
+      <Point Name="HK540">HK540</Point>
+      <Point Name="RUNEG">RUNEG</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · RUN9XA 09 10" Priority="4" Center="+195605.000+1102732.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">RUNEG/HK490</Line>
+    <Line Width="0.8">HK490/HK480</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="HK480">HK480</Point>
+      <Point Name="HK490">HK490</Point>
+      <Point Name="RUNEG">RUNEG</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · RUN9ZA 27 28" Priority="4" Center="+195605.000+1102732.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">RUNEG/HK490</Line>
+    <Line Width="0.8">HK490/HK480</Line>
+    <Line Width="0.8">HK480/HK430</Line>
+    <Line Width="0.8">HK430/HK431</Line>
+    <Line Width="0.8">HK431/HK530</Line>
+    <Line Width="0.8">HK530/HK526</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="HK430">HK430</Point>
+      <Point Name="HK431">HK431</Point>
+      <Point Name="HK480">HK480</Point>
+      <Point Name="HK490">HK490</Point>
+      <Point Name="HK526">HK526</Point>
+      <Point Name="HK530">HK530</Point>
+      <Point Name="RUNEG">RUNEG</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR CONV · ASS1XA 09 10" Priority="4" Center="+195605.000+1102732.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">ASSAD/DABUB</Line>
+    <Line Width="0.8">DABUB/D260W</Line>
+    <Line Width="0.8">D260W/D322J</Line>
+    <Line Width="0.8">D322J/NYB</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="ASSAD">ASSAD</Point>
+      <Point Name="D260W">D260W</Point>
+      <Point Name="D322J">D322J</Point>
+      <Point Name="DABUB">DABUB</Point>
+      <Point Name="NYB">NYB</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR CONV · ASS1ZA 27 28" Priority="4" Center="+195605.000+1102732.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">ASSAD/DABUB</Line>
+    <Line Width="0.8">DABUB/NYB31</Line>
+    <Line Width="0.8">NYB31/D322J</Line>
+    <Line Width="0.8">D322J/NYB</Line>
+    <Line Width="0.8">NYB/D089X</Line>
+    <Line Width="0.8">D089X/D006L</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="ASSAD">ASSAD</Point>
+      <Point Name="D006L">D006L</Point>
+      <Point Name="D089X">D089X</Point>
+      <Point Name="D322J">D322J</Point>
+      <Point Name="DABUB">DABUB</Point>
+      <Point Name="NYB">NYB</Point>
+      <Point Name="NYB31">NYB31</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR CONV · ASS2XA 09 10" Priority="4" Center="+195605.000+1102732.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">ASSAD/DABUB</Line>
+    <Line Width="0.8">DABUB/D260W</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="ASSAD">ASSAD</Point>
+      <Point Name="D260W">D260W</Point>
+      <Point Name="DABUB">DABUB</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR CONV · ASS2ZA 27 28" Priority="4" Center="+195605.000+1102732.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">ASSAD/DABUB</Line>
+    <Line Width="0.8">DABUB/NYB31</Line>
+    <Line Width="0.8">NYB31/D193J</Line>
+    <Line Width="0.8">D193J/D218V</Line>
+    <Line Width="0.8">D218V/WCF</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="ASSAD">ASSAD</Point>
+      <Point Name="D193J">D193J</Point>
+      <Point Name="D218V">D218V</Point>
+      <Point Name="DABUB">DABUB</Point>
+      <Point Name="NYB31">NYB31</Point>
+      <Point Name="WCF">WCF</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR CONV · ASS3XA 09 10" Priority="4" Center="+195605.000+1102732.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">ASSAD/DABUB</Line>
+    <Line Width="0.8">DABUB/MLT55</Line>
+    <Line Width="0.8">MLT55/MLT37</Line>
+    <Line Width="0.8">MLT37/MLT</Line>
+    <Line Width="0.8">MLT/D006L</Line>
+    <Line Width="0.8">D006L/WCF</Line>
+    <Line Width="0.8">WCF/D272M</Line>
+    <Line Width="0.8">D272M/WC30B</Line>
+    <Line Width="0.8">WC30B/WCF37</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="ASSAD">ASSAD</Point>
+      <Point Name="D006L">D006L</Point>
+      <Point Name="D272M">D272M</Point>
+      <Point Name="DABUB">DABUB</Point>
+      <Point Name="MLT">MLT</Point>
+      <Point Name="MLT37">MLT37</Point>
+      <Point Name="MLT55">MLT55</Point>
+      <Point Name="WC30B">WC30B</Point>
+      <Point Name="WCF">WCF</Point>
+      <Point Name="WCF37">WCF37</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR CONV · ASS3ZA 27 28" Priority="4" Center="+195605.000+1102732.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">ASSAD/DABUB</Line>
+    <Line Width="0.8">DABUB/WCF66</Line>
+    <Line Width="0.8">WCF66/MLT37</Line>
+    <Line Width="0.8">MLT37/D272O</Line>
+    <Line Width="0.8">D272O/MLT</Line>
+    <Line Width="0.8">MLT/D006L</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="ASSAD">ASSAD</Point>
+      <Point Name="D006L">D006L</Point>
+      <Point Name="D272O">D272O</Point>
+      <Point Name="DABUB">DABUB</Point>
+      <Point Name="MLT">MLT</Point>
+      <Point Name="MLT37">MLT37</Point>
+      <Point Name="WCF66">WCF66</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR CONV · ASS4ZA 27 28" Priority="4" Center="+195605.000+1102732.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">ASSAD/DABUB</Line>
+    <Line Width="0.8">DABUB/WCF66</Line>
+    <Line Width="0.8">WCF66/WC30B</Line>
+    <Line Width="0.8">WC30B/D218V</Line>
+    <Line Width="0.8">D218V/WCF</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="ASSAD">ASSAD</Point>
+      <Point Name="D218V">D218V</Point>
+      <Point Name="DABUB">DABUB</Point>
+      <Point Name="WC30B">WC30B</Point>
+      <Point Name="WCF">WCF</Point>
+      <Point Name="WCF66">WCF66</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR CONV · DOM1XA 09 10" Priority="4" Center="+195605.000+1102732.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">DOMGO/D006T</Line>
+    <Line Width="0.8">D006T/WCF</Line>
+    <Line Width="0.8">WCF/D272M</Line>
+    <Line Width="0.8">D272M/WC30A</Line>
+    <Line Width="0.8">WC30A/D193J</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D006T">D006T</Point>
+      <Point Name="D193J">D193J</Point>
+      <Point Name="D272M">D272M</Point>
+      <Point Name="DOMGO">DOMGO</Point>
+      <Point Name="WC30A">WC30A</Point>
+      <Point Name="WCF">WCF</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR CONV · DOM1ZA 27 28" Priority="4" Center="+195605.000+1102732.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">DOMGO/D006T</Line>
+    <Line Width="0.8">D006T/D006L</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D006L">D006L</Point>
+      <Point Name="D006T">D006T</Point>
+      <Point Name="DOMGO">DOMGO</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR CONV · DOM2XA 09 10" Priority="4" Center="+195605.000+1102732.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">DOMGO/D006T</Line>
+    <Line Width="0.8">D006T/MLT</Line>
+    <Line Width="0.8">MLT/D260Q</Line>
+    <Line Width="0.8">D260Q/MLT30</Line>
+    <Line Width="0.8">MLT30/NYB</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D006T">D006T</Point>
+      <Point Name="D260Q">D260Q</Point>
+      <Point Name="DOMGO">DOMGO</Point>
+      <Point Name="MLT">MLT</Point>
+      <Point Name="MLT30">MLT30</Point>
+      <Point Name="NYB">NYB</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR CONV · DOM2ZA 27 28" Priority="4" Center="+195605.000+1102732.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">DOMGO/D006T</Line>
+    <Line Width="0.8">D006T/D006L</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D006L">D006L</Point>
+      <Point Name="D006T">D006T</Point>
+      <Point Name="DOMGO">DOMGO</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR CONV · DOM3XA 09 10" Priority="4" Center="+195605.000+1102732.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">DOMGO/D006T</Line>
+    <Line Width="0.8">D006T/D006L</Line>
+    <Line Width="0.8">D006L/WCF</Line>
+    <Line Width="0.8">WCF/D272M</Line>
+    <Line Width="0.8">D272M/WC30B</Line>
+    <Line Width="0.8">WC30B/WCF37</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D006L">D006L</Point>
+      <Point Name="D006T">D006T</Point>
+      <Point Name="D272M">D272M</Point>
+      <Point Name="DOMGO">DOMGO</Point>
+      <Point Name="WC30B">WC30B</Point>
+      <Point Name="WCF">WCF</Point>
+      <Point Name="WCF37">WCF37</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR CONV · DOM4XA 09 10" Priority="4" Center="+195605.000+1102732.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">DOMGO/D006T</Line>
+    <Line Width="0.8">D006T/MLT</Line>
+    <Line Width="0.8">MLT/D260Q</Line>
+    <Line Width="0.8">D260Q/MLT31</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D006T">D006T</Point>
+      <Point Name="D260Q">D260Q</Point>
+      <Point Name="DOMGO">DOMGO</Point>
+      <Point Name="MLT">MLT</Point>
+      <Point Name="MLT31">MLT31</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR CONV · LID1XA 09 10" Priority="4" Center="+195605.000+1102732.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">LIDLU/D322J</Line>
+    <Line Width="0.8">D322J/NYB</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D322J">D322J</Point>
+      <Point Name="LIDLU">LIDLU</Point>
+      <Point Name="NYB">NYB</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR CONV · LID1ZA 27 28" Priority="4" Center="+195605.000+1102732.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">LIDLU/D322S</Line>
+    <Line Width="0.8">D322S/D322J</Line>
+    <Line Width="0.8">D322J/NYB</Line>
+    <Line Width="0.8">NYB/D089X</Line>
+    <Line Width="0.8">D089X/D006L</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D006L">D006L</Point>
+      <Point Name="D089X">D089X</Point>
+      <Point Name="D322J">D322J</Point>
+      <Point Name="D322S">D322S</Point>
+      <Point Name="LIDLU">LIDLU</Point>
+      <Point Name="NYB">NYB</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR CONV · LID2XA 09 10" Priority="4" Center="+195605.000+1102732.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">LIDLU/MLT39</Line>
+    <Line Width="0.8">MLT39/MLT</Line>
+    <Line Width="0.8">MLT/D006L</Line>
+    <Line Width="0.8">D006L/WCF</Line>
+    <Line Width="0.8">WCF/D272M</Line>
+    <Line Width="0.8">D272M/WC30B</Line>
+    <Line Width="0.8">WC30B/WCF37</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D006L">D006L</Point>
+      <Point Name="D272M">D272M</Point>
+      <Point Name="LIDLU">LIDLU</Point>
+      <Point Name="MLT">MLT</Point>
+      <Point Name="MLT39">MLT39</Point>
+      <Point Name="WC30B">WC30B</Point>
+      <Point Name="WCF">WCF</Point>
+      <Point Name="WCF37">WCF37</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR CONV · LID2ZA 27 28" Priority="4" Center="+195605.000+1102732.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">LIDLU/MLT39</Line>
+    <Line Width="0.8">MLT39/MLT</Line>
+    <Line Width="0.8">MLT/D006L</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D006L">D006L</Point>
+      <Point Name="LIDLU">LIDLU</Point>
+      <Point Name="MLT">MLT</Point>
+      <Point Name="MLT39">MLT39</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR CONV · POR1XA 09 10" Priority="4" Center="+195605.000+1102732.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">PORAP/D193J</Line>
+    <Line Width="0.8">D193J/NYB</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D193J">D193J</Point>
+      <Point Name="NYB">NYB</Point>
+      <Point Name="PORAP">PORAP</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR CONV · POR1ZA 27 28" Priority="4" Center="+195605.000+1102732.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">PORAP/D193J</Line>
+    <Line Width="0.8">D193J/NYB</Line>
+    <Line Width="0.8">NYB/D089X</Line>
+    <Line Width="0.8">D089X/D006L</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D006L">D006L</Point>
+      <Point Name="D089X">D089X</Point>
+      <Point Name="D193J">D193J</Point>
+      <Point Name="NYB">NYB</Point>
+      <Point Name="PORAP">PORAP</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR CONV · POR2XA 09 10" Priority="4" Center="+195605.000+1102732.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">PORAP/D193J</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D193J">D193J</Point>
+      <Point Name="PORAP">PORAP</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR CONV · POR2ZA 27 28" Priority="4" Center="+195605.000+1102732.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">PORAP/D218V</Line>
+    <Line Width="0.8">D218V/WCF</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D218V">D218V</Point>
+      <Point Name="PORAP">PORAP</Point>
+      <Point Name="WCF">WCF</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR CONV · POR3XA 09 10" Priority="4" Center="+195605.000+1102732.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">PORAP/WC30B</Line>
+    <Line Width="0.8">WC30B/D260Q</Line>
+    <Line Width="0.8">D260Q/MLT31</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D260Q">D260Q</Point>
+      <Point Name="MLT31">MLT31</Point>
+      <Point Name="PORAP">PORAP</Point>
+      <Point Name="WC30B">WC30B</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR CONV · POR3ZA 27 28" Priority="4" Center="+195605.000+1102732.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">PORAP/WC30B</Line>
+    <Line Width="0.8">WC30B/D272O</Line>
+    <Line Width="0.8">D272O/MLT</Line>
+    <Line Width="0.8">MLT/D006L</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D006L">D006L</Point>
+      <Point Name="D272O">D272O</Point>
+      <Point Name="MLT">MLT</Point>
+      <Point Name="PORAP">PORAP</Point>
+      <Point Name="WC30B">WC30B</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR CONV · RUN1XA 09 10" Priority="4" Center="+195605.000+1102732.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">RUNEG/NYB63</Line>
+    <Line Width="0.8">NYB63/D287M</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D287M">D287M</Point>
+      <Point Name="NYB63">NYB63</Point>
+      <Point Name="RUNEG">RUNEG</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR CONV · RUN1ZA 27 28" Priority="4" Center="+195605.000+1102732.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">RUNEG/NYB63</Line>
+    <Line Width="0.8">NYB63/NYB</Line>
+    <Line Width="0.8">NYB/D089X</Line>
+    <Line Width="0.8">D089X/D006L</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D006L">D006L</Point>
+      <Point Name="D089X">D089X</Point>
+      <Point Name="NYB">NYB</Point>
+      <Point Name="NYB63">NYB63</Point>
+      <Point Name="RUNEG">RUNEG</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR CONV · RUN2XA 09 10" Priority="4" Center="+195605.000+1102732.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">RUNEG/MLT60</Line>
+    <Line Width="0.8">MLT60/MLT37</Line>
+    <Line Width="0.8">MLT37/MLT</Line>
+    <Line Width="0.8">MLT/D006L</Line>
+    <Line Width="0.8">D006L/WCF</Line>
+    <Line Width="0.8">WCF/D272M</Line>
+    <Line Width="0.8">D272M/WC30B</Line>
+    <Line Width="0.8">WC30B/WCF37</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D006L">D006L</Point>
+      <Point Name="D272M">D272M</Point>
+      <Point Name="MLT">MLT</Point>
+      <Point Name="MLT37">MLT37</Point>
+      <Point Name="MLT60">MLT60</Point>
+      <Point Name="RUNEG">RUNEG</Point>
+      <Point Name="WC30B">WC30B</Point>
+      <Point Name="WCF">WCF</Point>
+      <Point Name="WCF37">WCF37</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR CONV · RUN2ZA 27 28" Priority="4" Center="+195605.000+1102732.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">RUNEG/NYB63</Line>
+    <Line Width="0.8">NYB63/NYB</Line>
+    <Line Width="0.8">NYB/D218V</Line>
+    <Line Width="0.8">D218V/WCF</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D218V">D218V</Point>
+      <Point Name="NYB">NYB</Point>
+      <Point Name="NYB63">NYB63</Point>
+      <Point Name="RUNEG">RUNEG</Point>
+      <Point Name="WCF">WCF</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR CONV · RUN3ZA 27 28" Priority="4" Center="+195605.000+1102732.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">RUNEG/MLT60</Line>
+    <Line Width="0.8">MLT60/MLT37</Line>
+    <Line Width="0.8">MLT37/D272O</Line>
+    <Line Width="0.8">D272O/MLT</Line>
+    <Line Width="0.8">MLT/D006L</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D006L">D006L</Point>
+      <Point Name="D272O">D272O</Point>
+      <Point Name="MLT">MLT</Point>
+      <Point Name="MLT37">MLT37</Point>
+      <Point Name="MLT60">MLT60</Point>
+      <Point Name="RUNEG">RUNEG</Point>
+    </Label>
+  </Map>
+</Maps>

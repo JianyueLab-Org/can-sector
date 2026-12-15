@@ -1,0 +1,270 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Maps>
+  <Map Type="System2" Name="IAP · 12 ILS Y" Priority="3" Center="+493358.000+1171956.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">MZL/D307Z</Line>
+    <Line Width="1.3">D307Z/D291H</Line>
+    <Line Width="1.3">D291H/CF12</Line>
+    <Line Width="1.3">CF12/FF12</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="CF12">CF12</Point>
+      <Point Name="D291H">D291H</Point>
+      <Point Name="D307Z">D307Z</Point>
+      <Point Name="FF12">FF12</Point>
+      <Point Name="MZL">MZL</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 12 ILS Z" Priority="3" Center="+493358.000+1171956.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">MZ306/MZ304</Line>
+    <Line Width="1.3">MZ304/FF12</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="FF12">FF12</Point>
+      <Point Name="MZ304">MZ304</Point>
+      <Point Name="MZ306">MZ306</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 12 NDB DME" Priority="3" Center="+493358.000+1171956.000" CustomColourName="ApproachOther">
+    <Line Width="1.3" Pattern="Dashed">MZL/D307Z</Line>
+    <Line Width="1.3" Pattern="Dashed">D307Z/D291H</Line>
+    <Line Width="1.3" Pattern="Dashed">D291H/CF12</Line>
+    <Line Width="1.3" Pattern="Dashed">CF12/FF12</Line>
+    <Line Width="1.3" Pattern="Dashed">FF12/24DME</Line>
+    <Line Width="1.3" Pattern="Dashed">24DME/G</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="24DME">24DME</Point>
+      <Point Name="CF12">CF12</Point>
+      <Point Name="D291H">D291H</Point>
+      <Point Name="D307Z">D307Z</Point>
+      <Point Name="FF12">FF12</Point>
+      <Point Name="G">G</Point>
+      <Point Name="MZL">MZL</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 30 ILS Y" Priority="3" Center="+493358.000+1171956.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">MZL/D007J</Line>
+    <Line Width="1.3">D007J/CF30</Line>
+    <Line Width="1.3">CF30/FI30</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="CF30">CF30</Point>
+      <Point Name="D007J">D007J</Point>
+      <Point Name="FI30">FI30</Point>
+      <Point Name="MZL">MZL</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 30 ILS Z" Priority="3" Center="+493358.000+1171956.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">MZ406/MZ404</Line>
+    <Line Width="1.3">MZ404/FI30</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="FI30">FI30</Point>
+      <Point Name="MZ404">MZ404</Point>
+      <Point Name="MZ406">MZ406</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 30 NDB DME" Priority="3" Center="+493358.000+1171956.000" CustomColourName="ApproachOther">
+    <Line Width="1.3" Pattern="Dashed">MZL/D007J</Line>
+    <Line Width="1.3" Pattern="Dashed">D007J/CF30</Line>
+    <Line Width="1.3" Pattern="Dashed">CF30/FQ30</Line>
+    <Line Width="1.3" Pattern="Dashed">FQ30/37DME</Line>
+    <Line Width="1.3" Pattern="Dashed">37DME/27DME</Line>
+    <Line Width="1.3" Pattern="Dashed">27DME/Z</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="27DME">27DME</Point>
+      <Point Name="37DME">37DME</Point>
+      <Point Name="CF30">CF30</Point>
+      <Point Name="D007J">D007J</Point>
+      <Point Name="FQ30">FQ30</Point>
+      <Point Name="MZL">MZL</Point>
+      <Point Name="Z">Z</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · IKA01D 12" Priority="4" Center="+493358.000+1171956.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">MZL/IKARU</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="IKARU">IKARU</Point>
+      <Point Name="MZL">MZL</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · IKA11D 30" Priority="4" Center="+493358.000+1171956.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">MZL/IKARU</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="IKARU">IKARU</Point>
+      <Point Name="MZL">MZL</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · IKA81D 30" Priority="4" Center="+493358.000+1171956.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">MZL/IKARU</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="IKARU">IKARU</Point>
+      <Point Name="MZL">MZL</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · IKA91D 12" Priority="4" Center="+493358.000+1171956.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">MZL/IKARU</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="IKARU">IKARU</Point>
+      <Point Name="MZL">MZL</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · KAG01D 12" Priority="4" Center="+493358.000+1171956.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">MZL/KAGAK</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="KAGAK">KAGAK</Point>
+      <Point Name="MZL">MZL</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · KAG11D 30" Priority="4" Center="+493358.000+1171956.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">MZL/KAGAK</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="KAGAK">KAGAK</Point>
+      <Point Name="MZL">MZL</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · KAG81D 30" Priority="4" Center="+493358.000+1171956.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">MZL/KAGAK</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="KAGAK">KAGAK</Point>
+      <Point Name="MZL">MZL</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · KAG91D 12" Priority="4" Center="+493358.000+1171956.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">MZL/KAGAK</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="KAGAK">KAGAK</Point>
+      <Point Name="MZL">MZL</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · MAN01D 12" Priority="4" Center="+493358.000+1171956.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">MZL/MANLI</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="MANLI">MANLI</Point>
+      <Point Name="MZL">MZL</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · MAN11D 30" Priority="4" Center="+493358.000+1171956.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">MZL/MANLI</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="MANLI">MANLI</Point>
+      <Point Name="MZL">MZL</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · MAN82D 30" Priority="4" Center="+493358.000+1171956.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">MZL/MANLI</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="MANLI">MANLI</Point>
+      <Point Name="MZL">MZL</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · MAN91D 12" Priority="4" Center="+493358.000+1171956.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">MZ402/MANLI</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="MANLI">MANLI</Point>
+      <Point Name="MZ402">MZ402</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · MAN92D 12" Priority="4" Center="+493358.000+1171956.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">MZL/MANLI</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="MANLI">MANLI</Point>
+      <Point Name="MZL">MZL</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · IKA01A 12" Priority="4" Center="+493358.000+1171956.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">IKARU/MZL</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="IKARU">IKARU</Point>
+      <Point Name="MZL">MZL</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · IKA11A 30" Priority="4" Center="+493358.000+1171956.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">IKARU/MZL</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="IKARU">IKARU</Point>
+      <Point Name="MZL">MZL</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · IKA81A 30" Priority="4" Center="+493358.000+1171956.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">IKARU/MZL</Line>
+    <Line Width="0.8">MZL/MZ406</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="IKARU">IKARU</Point>
+      <Point Name="MZ406">MZ406</Point>
+      <Point Name="MZL">MZL</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · IKA91A 12" Priority="4" Center="+493358.000+1171956.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">IKARU/MZL</Line>
+    <Line Width="0.8">MZL/MZ308</Line>
+    <Line Width="0.8">MZ308/MZ306</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="IKARU">IKARU</Point>
+      <Point Name="MZ306">MZ306</Point>
+      <Point Name="MZ308">MZ308</Point>
+      <Point Name="MZL">MZL</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · KAG01A 12" Priority="4" Center="+493358.000+1171956.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">KAGAK/MZL</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="KAGAK">KAGAK</Point>
+      <Point Name="MZL">MZL</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · KAG11A 30" Priority="4" Center="+493358.000+1171956.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">KAGAK/MZL</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="KAGAK">KAGAK</Point>
+      <Point Name="MZL">MZL</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · KAG81A 30" Priority="4" Center="+493358.000+1171956.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">KAGAK/MZL</Line>
+    <Line Width="0.8">MZL/MZ406</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="KAGAK">KAGAK</Point>
+      <Point Name="MZ406">MZ406</Point>
+      <Point Name="MZL">MZL</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · KAG91A 12" Priority="4" Center="+493358.000+1171956.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">KAGAK/MZL</Line>
+    <Line Width="0.8">MZL/MZ308</Line>
+    <Line Width="0.8">MZ308/MZ306</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="KAGAK">KAGAK</Point>
+      <Point Name="MZ306">MZ306</Point>
+      <Point Name="MZ308">MZ308</Point>
+      <Point Name="MZL">MZL</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · MAN01A 12" Priority="4" Center="+493358.000+1171956.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">MANLI/MZL</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="MANLI">MANLI</Point>
+      <Point Name="MZL">MZL</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · MAN11A 30" Priority="4" Center="+493358.000+1171956.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">MANLI/MZL</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="MANLI">MANLI</Point>
+      <Point Name="MZL">MZL</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · MAN81A 30" Priority="4" Center="+493358.000+1171956.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">MANLI/MZ308</Line>
+    <Line Width="0.8">MZ308/MZ406</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="MANLI">MANLI</Point>
+      <Point Name="MZ308">MZ308</Point>
+      <Point Name="MZ406">MZ406</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · MAN91A 12" Priority="4" Center="+493358.000+1171956.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">MANLI/MZ308</Line>
+    <Line Width="0.8">MZ308/MZ306</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="MANLI">MANLI</Point>
+      <Point Name="MZ306">MZ306</Point>
+      <Point Name="MZ308">MZ308</Point>
+    </Label>
+  </Map>
+</Maps>

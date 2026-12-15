@@ -1,0 +1,1367 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Maps>
+  <Map Type="System2" Name="IAP · 06 ILS Y" Priority="3" Center="+413824.000+1232900.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">F01/D146E</Line>
+    <Line Width="1.3">D146E/PU</Line>
+    <Line Width="1.3">F02/D162E</Line>
+    <Line Width="1.3">D162E/PU</Line>
+    <Line Width="1.3">PU/FI06</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D146E">D146E</Point>
+      <Point Name="D162E">D162E</Point>
+      <Point Name="F01">F01</Point>
+      <Point Name="F02">F02</Point>
+      <Point Name="FI06">FI06</Point>
+      <Point Name="PU">PU</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 06 ILS Z" Priority="3" Center="+413824.000+1232900.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">GUMOD/TX503</Line>
+    <Line Width="1.3">TX504/TX503</Line>
+    <Line Width="1.3">TX503/FI06</Line>
+    <Line Width="0.8" Pattern="Dashed">TX506/TX504</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="FI06">FI06</Point>
+      <Point Name="GUMOD">GUMOD</Point>
+      <Point Name="TX503">TX503</Point>
+      <Point Name="TX504">TX504</Point>
+      <Point Name="TX506">TX506</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 06 VOR DME" Priority="3" Center="+413824.000+1232900.000" CustomColourName="ApproachOther">
+    <Line Width="1.3" Pattern="Dashed">F01/D146E</Line>
+    <Line Width="1.3" Pattern="Dashed">D146E/D232L</Line>
+    <Line Width="1.3" Pattern="Dashed">D232L/CD06</Line>
+    <Line Width="1.3" Pattern="Dashed">F02/D162E</Line>
+    <Line Width="1.3" Pattern="Dashed">D162E/D232L</Line>
+    <Line Width="1.3" Pattern="Dashed">PU/CD06</Line>
+    <Line Width="1.3" Pattern="Dashed">CD06/FD06</Line>
+    <Line Width="1.3" Pattern="Dashed">FD06/48VOR</Line>
+    <Line Width="1.3" Pattern="Dashed">48VOR/MD06</Line>
+    <Line Width="0.8" Pattern="Dashed">MD06/SEY</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="48VOR">48VOR</Point>
+      <Point Name="CD06">CD06</Point>
+      <Point Name="D146E">D146E</Point>
+      <Point Name="D162E">D162E</Point>
+      <Point Name="D232L">D232L</Point>
+      <Point Name="F01">F01</Point>
+      <Point Name="F02">F02</Point>
+      <Point Name="FD06">FD06</Point>
+      <Point Name="MD06">MD06</Point>
+      <Point Name="PU">PU</Point>
+      <Point Name="SEY">SEY</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 24 ILS Y" Priority="3" Center="+413824.000+1232900.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">D079Q/D061K</Line>
+    <Line Width="1.3">D061K/CI24Y</Line>
+    <Line Width="1.3">F15/D067L</Line>
+    <Line Width="1.3">D067L/D061K</Line>
+    <Line Width="1.3">CI24Y/FI24</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="CI24Y">CI24Y</Point>
+      <Point Name="D061K">D061K</Point>
+      <Point Name="D067L">D067L</Point>
+      <Point Name="D079Q">D079Q</Point>
+      <Point Name="F15">F15</Point>
+      <Point Name="FI24">FI24</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 24 ILS Z" Priority="3" Center="+413824.000+1232900.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">TX603/TX602</Line>
+    <Line Width="1.3">TX602/FI24</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="FI24">FI24</Point>
+      <Point Name="TX602">TX602</Point>
+      <Point Name="TX603">TX603</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 24 VOR DME" Priority="3" Center="+413824.000+1232900.000" CustomColourName="ApproachOther">
+    <Line Width="1.3" Pattern="Dashed">D079Q/D062K</Line>
+    <Line Width="1.3" Pattern="Dashed">D062K/CD24</Line>
+    <Line Width="1.3" Pattern="Dashed">F15/D069L</Line>
+    <Line Width="1.3" Pattern="Dashed">D069L/D062K</Line>
+    <Line Width="1.3" Pattern="Dashed">CD24/FD24</Line>
+    <Line Width="1.3" Pattern="Dashed">FD24/MD24</Line>
+    <Line Width="0.8" Pattern="Dashed">MD24/SEY</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="CD24">CD24</Point>
+      <Point Name="D062K">D062K</Point>
+      <Point Name="D069L">D069L</Point>
+      <Point Name="D079Q">D079Q</Point>
+      <Point Name="F15">F15</Point>
+      <Point Name="FD24">FD24</Point>
+      <Point Name="MD24">MD24</Point>
+      <Point Name="SEY">SEY</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · ANS01D 06" Priority="4" Center="+413824.000+1232900.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">TX562/BIDIB</Line>
+    <Line Width="0.8" Pattern="Dashed">BIDIB/VILIX</Line>
+    <Line Width="0.8" Pattern="Dashed">VILIX/ANSUK</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="ANSUK">ANSUK</Point>
+      <Point Name="BIDIB">BIDIB</Point>
+      <Point Name="TX562">TX562</Point>
+      <Point Name="VILIX">VILIX</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · ANS02D 06" Priority="4" Center="+413824.000+1232900.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">KY/F06</Line>
+    <Line Width="0.8" Pattern="Dashed">TX562/BIDIB</Line>
+    <Line Width="0.8" Pattern="Dashed">BIDIB/VILIX</Line>
+    <Line Width="0.8" Pattern="Dashed">VILIX/ANSUK</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="ANSUK">ANSUK</Point>
+      <Point Name="BIDIB">BIDIB</Point>
+      <Point Name="F06">F06</Point>
+      <Point Name="KY">KY</Point>
+      <Point Name="TX562">TX562</Point>
+      <Point Name="VILIX">VILIX</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · ANS11D 24" Priority="4" Center="+413824.000+1232900.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">F16/VILIX</Line>
+    <Line Width="0.8" Pattern="Dashed">VILIX/ANSUK</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="ANSUK">ANSUK</Point>
+      <Point Name="F16">F16</Point>
+      <Point Name="VILIX">VILIX</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · ANS61D 06" Priority="4" Center="+413824.000+1232900.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">TX551/TX552</Line>
+    <Line Width="0.8" Pattern="Dashed">TX552/EKVOK</Line>
+    <Line Width="0.8" Pattern="Dashed">EKVOK/TX561</Line>
+    <Line Width="0.8" Pattern="Dashed">TX561/TX562</Line>
+    <Line Width="0.8" Pattern="Dashed">TX562/BIDIB</Line>
+    <Line Width="0.8" Pattern="Dashed">BIDIB/VILIX</Line>
+    <Line Width="0.8" Pattern="Dashed">VILIX/ANSUK</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="ANSUK">ANSUK</Point>
+      <Point Name="BIDIB">BIDIB</Point>
+      <Point Name="EKVOK">EKVOK</Point>
+      <Point Name="TX551">TX551</Point>
+      <Point Name="TX552">TX552</Point>
+      <Point Name="TX561">TX561</Point>
+      <Point Name="TX562">TX562</Point>
+      <Point Name="VILIX">VILIX</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · ANS62D 06" Priority="4" Center="+413824.000+1232900.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">TX551/TX508</Line>
+    <Line Width="0.8" Pattern="Dashed">TX508/TX565</Line>
+    <Line Width="0.8" Pattern="Dashed">TX565/EKVOK</Line>
+    <Line Width="0.8" Pattern="Dashed">EKVOK/TX561</Line>
+    <Line Width="0.8" Pattern="Dashed">TX561/TX562</Line>
+    <Line Width="0.8" Pattern="Dashed">TX562/BIDIB</Line>
+    <Line Width="0.8" Pattern="Dashed">BIDIB/VILIX</Line>
+    <Line Width="0.8" Pattern="Dashed">VILIX/ANSUK</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="ANSUK">ANSUK</Point>
+      <Point Name="BIDIB">BIDIB</Point>
+      <Point Name="EKVOK">EKVOK</Point>
+      <Point Name="TX508">TX508</Point>
+      <Point Name="TX551">TX551</Point>
+      <Point Name="TX561">TX561</Point>
+      <Point Name="TX562">TX562</Point>
+      <Point Name="TX565">TX565</Point>
+      <Point Name="VILIX">VILIX</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · ANS71D 24" Priority="4" Center="+413824.000+1232900.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">TX651/TX653</Line>
+    <Line Width="0.8" Pattern="Dashed">TX653/TX654</Line>
+    <Line Width="0.8" Pattern="Dashed">TX654/TX510</Line>
+    <Line Width="0.8" Pattern="Dashed">TX510/VILIX</Line>
+    <Line Width="0.8" Pattern="Dashed">VILIX/ANSUK</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="ANSUK">ANSUK</Point>
+      <Point Name="TX510">TX510</Point>
+      <Point Name="TX651">TX651</Point>
+      <Point Name="TX653">TX653</Point>
+      <Point Name="TX654">TX654</Point>
+      <Point Name="VILIX">VILIX</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · KYU01D 06" Priority="4" Center="+413824.000+1232900.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">KY/F14</Line>
+    <Line Width="0.8" Pattern="Dashed">TX557/KYU</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="F14">F14</Point>
+      <Point Name="KY">KY</Point>
+      <Point Name="KYU">KYU</Point>
+      <Point Name="TX557">TX557</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · KYU11D 24" Priority="4" Center="+413824.000+1232900.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">D236M/F17</Line>
+    <Line Width="0.8" Pattern="Dashed">EKVOK/KYU</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D236M">D236M</Point>
+      <Point Name="EKVOK">EKVOK</Point>
+      <Point Name="F17">F17</Point>
+      <Point Name="KYU">KYU</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · KYU12D 24" Priority="4" Center="+413824.000+1232900.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">TX555/KY</Line>
+    <Line Width="0.8" Pattern="Dashed">KY/EKVOK</Line>
+    <Line Width="0.8" Pattern="Dashed">EKVOK/KYU</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="EKVOK">EKVOK</Point>
+      <Point Name="KY">KY</Point>
+      <Point Name="KYU">KYU</Point>
+      <Point Name="TX555">TX555</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · KYU61D 06" Priority="4" Center="+413824.000+1232900.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">TX551/TX552</Line>
+    <Line Width="0.8" Pattern="Dashed">TX552/EKVOK</Line>
+    <Line Width="0.8" Pattern="Dashed">EKVOK/TX557</Line>
+    <Line Width="0.8" Pattern="Dashed">TX557/KYU</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="EKVOK">EKVOK</Point>
+      <Point Name="KYU">KYU</Point>
+      <Point Name="TX551">TX551</Point>
+      <Point Name="TX552">TX552</Point>
+      <Point Name="TX557">TX557</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · KYU62D 06" Priority="4" Center="+413824.000+1232900.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">TX551/TX508</Line>
+    <Line Width="0.8" Pattern="Dashed">TX508/TX565</Line>
+    <Line Width="0.8" Pattern="Dashed">TX565/EKVOK</Line>
+    <Line Width="0.8" Pattern="Dashed">EKVOK/TX557</Line>
+    <Line Width="0.8" Pattern="Dashed">TX557/KYU</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="EKVOK">EKVOK</Point>
+      <Point Name="KYU">KYU</Point>
+      <Point Name="TX508">TX508</Point>
+      <Point Name="TX551">TX551</Point>
+      <Point Name="TX557">TX557</Point>
+      <Point Name="TX565">TX565</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · KYU63D 06" Priority="4" Center="+413824.000+1232900.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">TX551/TX552</Line>
+    <Line Width="0.8" Pattern="Dashed">TX552/TX556</Line>
+    <Line Width="0.8" Pattern="Dashed">TX556/TX557</Line>
+    <Line Width="0.8" Pattern="Dashed">TX557/KYU</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="KYU">KYU</Point>
+      <Point Name="TX551">TX551</Point>
+      <Point Name="TX552">TX552</Point>
+      <Point Name="TX556">TX556</Point>
+      <Point Name="TX557">TX557</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · KYU71D 24" Priority="4" Center="+413824.000+1232900.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">TX651/TX653</Line>
+    <Line Width="0.8" Pattern="Dashed">TX653/TX654</Line>
+    <Line Width="0.8" Pattern="Dashed">TX654/TX655</Line>
+    <Line Width="0.8" Pattern="Dashed">TX655/TX656</Line>
+    <Line Width="0.8" Pattern="Dashed">TX656/EKVOK</Line>
+    <Line Width="0.8" Pattern="Dashed">EKVOK/TX557</Line>
+    <Line Width="0.8" Pattern="Dashed">TX557/KYU</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="EKVOK">EKVOK</Point>
+      <Point Name="KYU">KYU</Point>
+      <Point Name="TX557">TX557</Point>
+      <Point Name="TX651">TX651</Point>
+      <Point Name="TX653">TX653</Point>
+      <Point Name="TX654">TX654</Point>
+      <Point Name="TX655">TX655</Point>
+      <Point Name="TX656">TX656</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · KYU72D 24" Priority="4" Center="+413824.000+1232900.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">TX651/TX652</Line>
+    <Line Width="0.8" Pattern="Dashed">TX652/TX555</Line>
+    <Line Width="0.8" Pattern="Dashed">TX555/TX554</Line>
+    <Line Width="0.8" Pattern="Dashed">TX554/TX553</Line>
+    <Line Width="0.8" Pattern="Dashed">TX553/TX557</Line>
+    <Line Width="0.8" Pattern="Dashed">TX557/KYU</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="KYU">KYU</Point>
+      <Point Name="TX553">TX553</Point>
+      <Point Name="TX554">TX554</Point>
+      <Point Name="TX555">TX555</Point>
+      <Point Name="TX557">TX557</Point>
+      <Point Name="TX651">TX651</Point>
+      <Point Name="TX652">TX652</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · LEM01D 06" Priority="4" Center="+413824.000+1232900.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">KY/F06</Line>
+    <Line Width="0.8" Pattern="Dashed">F06/OSUTU</Line>
+    <Line Width="0.8" Pattern="Dashed">OSUTU/TX414</Line>
+    <Line Width="0.8" Pattern="Dashed">TX414/TX560</Line>
+    <Line Width="0.8" Pattern="Dashed">TX560/TX416</Line>
+    <Line Width="0.8" Pattern="Dashed">TX416/LEMOT</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="F06">F06</Point>
+      <Point Name="KY">KY</Point>
+      <Point Name="LEMOT">LEMOT</Point>
+      <Point Name="OSUTU">OSUTU</Point>
+      <Point Name="TX414">TX414</Point>
+      <Point Name="TX416">TX416</Point>
+      <Point Name="TX560">TX560</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · LEM11D 24" Priority="4" Center="+413824.000+1232900.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">F16/BIDIB</Line>
+    <Line Width="0.8" Pattern="Dashed">BIDIB/TX657</Line>
+    <Line Width="0.8" Pattern="Dashed">TX657/OSUTU</Line>
+    <Line Width="0.8" Pattern="Dashed">OSUTU/TX414</Line>
+    <Line Width="0.8" Pattern="Dashed">TX414/TX560</Line>
+    <Line Width="0.8" Pattern="Dashed">TX560/TX416</Line>
+    <Line Width="0.8" Pattern="Dashed">TX416/LEMOT</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="BIDIB">BIDIB</Point>
+      <Point Name="F16">F16</Point>
+      <Point Name="LEMOT">LEMOT</Point>
+      <Point Name="OSUTU">OSUTU</Point>
+      <Point Name="TX414">TX414</Point>
+      <Point Name="TX416">TX416</Point>
+      <Point Name="TX560">TX560</Point>
+      <Point Name="TX657">TX657</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · LEM12D 24" Priority="4" Center="+413824.000+1232900.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">D236M/F17</Line>
+    <Line Width="0.8" Pattern="Dashed">F17/OSUTU</Line>
+    <Line Width="0.8" Pattern="Dashed">OSUTU/TX414</Line>
+    <Line Width="0.8" Pattern="Dashed">TX414/TX560</Line>
+    <Line Width="0.8" Pattern="Dashed">TX560/TX416</Line>
+    <Line Width="0.8" Pattern="Dashed">TX416/LEMOT</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D236M">D236M</Point>
+      <Point Name="F17">F17</Point>
+      <Point Name="LEMOT">LEMOT</Point>
+      <Point Name="OSUTU">OSUTU</Point>
+      <Point Name="TX414">TX414</Point>
+      <Point Name="TX416">TX416</Point>
+      <Point Name="TX560">TX560</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · LEM61D 06" Priority="4" Center="+413824.000+1232900.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">TX551/TX552</Line>
+    <Line Width="0.8" Pattern="Dashed">TX552/EKVOK</Line>
+    <Line Width="0.8" Pattern="Dashed">EKVOK/TX414</Line>
+    <Line Width="0.8" Pattern="Dashed">TX414/TX560</Line>
+    <Line Width="0.8" Pattern="Dashed">TX560/TX416</Line>
+    <Line Width="0.8" Pattern="Dashed">TX416/LEMOT</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="EKVOK">EKVOK</Point>
+      <Point Name="LEMOT">LEMOT</Point>
+      <Point Name="TX414">TX414</Point>
+      <Point Name="TX416">TX416</Point>
+      <Point Name="TX551">TX551</Point>
+      <Point Name="TX552">TX552</Point>
+      <Point Name="TX560">TX560</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · LEM62D 06" Priority="4" Center="+413824.000+1232900.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">TX551/TX508</Line>
+    <Line Width="0.8" Pattern="Dashed">TX508/TX565</Line>
+    <Line Width="0.8" Pattern="Dashed">TX565/EKVOK</Line>
+    <Line Width="0.8" Pattern="Dashed">EKVOK/TX414</Line>
+    <Line Width="0.8" Pattern="Dashed">TX414/TX560</Line>
+    <Line Width="0.8" Pattern="Dashed">TX560/TX416</Line>
+    <Line Width="0.8" Pattern="Dashed">TX416/LEMOT</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="EKVOK">EKVOK</Point>
+      <Point Name="LEMOT">LEMOT</Point>
+      <Point Name="TX414">TX414</Point>
+      <Point Name="TX416">TX416</Point>
+      <Point Name="TX508">TX508</Point>
+      <Point Name="TX551">TX551</Point>
+      <Point Name="TX560">TX560</Point>
+      <Point Name="TX565">TX565</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · LEM71D 24" Priority="4" Center="+413824.000+1232900.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">TX651/TX653</Line>
+    <Line Width="0.8" Pattern="Dashed">TX653/TX654</Line>
+    <Line Width="0.8" Pattern="Dashed">TX654/TX510</Line>
+    <Line Width="0.8" Pattern="Dashed">TX510/BIDIB</Line>
+    <Line Width="0.8" Pattern="Dashed">BIDIB/TX657</Line>
+    <Line Width="0.8" Pattern="Dashed">TX657/OSUTU</Line>
+    <Line Width="0.8" Pattern="Dashed">OSUTU/TX414</Line>
+    <Line Width="0.8" Pattern="Dashed">TX414/TX560</Line>
+    <Line Width="0.8" Pattern="Dashed">TX560/TX416</Line>
+    <Line Width="0.8" Pattern="Dashed">TX416/LEMOT</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="BIDIB">BIDIB</Point>
+      <Point Name="LEMOT">LEMOT</Point>
+      <Point Name="OSUTU">OSUTU</Point>
+      <Point Name="TX414">TX414</Point>
+      <Point Name="TX416">TX416</Point>
+      <Point Name="TX510">TX510</Point>
+      <Point Name="TX560">TX560</Point>
+      <Point Name="TX651">TX651</Point>
+      <Point Name="TX653">TX653</Point>
+      <Point Name="TX654">TX654</Point>
+      <Point Name="TX657">TX657</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · LUM01D 06" Priority="4" Center="+413824.000+1232900.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">KY/F06</Line>
+    <Line Width="0.8" Pattern="Dashed">F06/OSUTU</Line>
+    <Line Width="0.8" Pattern="Dashed">OSUTU/LUMKU</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="F06">F06</Point>
+      <Point Name="KY">KY</Point>
+      <Point Name="LUMKU">LUMKU</Point>
+      <Point Name="OSUTU">OSUTU</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · LUM11D 24" Priority="4" Center="+413824.000+1232900.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">F16/BIDIB</Line>
+    <Line Width="0.8" Pattern="Dashed">BIDIB/TX657</Line>
+    <Line Width="0.8" Pattern="Dashed">TX657/OSUTU</Line>
+    <Line Width="0.8" Pattern="Dashed">OSUTU/LUMKU</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="BIDIB">BIDIB</Point>
+      <Point Name="F16">F16</Point>
+      <Point Name="LUMKU">LUMKU</Point>
+      <Point Name="OSUTU">OSUTU</Point>
+      <Point Name="TX657">TX657</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · LUM12D 24" Priority="4" Center="+413824.000+1232900.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">D236M/F17</Line>
+    <Line Width="0.8" Pattern="Dashed">F17/OSUTU</Line>
+    <Line Width="0.8" Pattern="Dashed">OSUTU/LUMKU</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D236M">D236M</Point>
+      <Point Name="F17">F17</Point>
+      <Point Name="LUMKU">LUMKU</Point>
+      <Point Name="OSUTU">OSUTU</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · LUM61D 06" Priority="4" Center="+413824.000+1232900.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">TX551/TX552</Line>
+    <Line Width="0.8" Pattern="Dashed">TX552/EKVOK</Line>
+    <Line Width="0.8" Pattern="Dashed">EKVOK/TX414</Line>
+    <Line Width="0.8" Pattern="Dashed">TX414/LUMKU</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="EKVOK">EKVOK</Point>
+      <Point Name="LUMKU">LUMKU</Point>
+      <Point Name="TX414">TX414</Point>
+      <Point Name="TX551">TX551</Point>
+      <Point Name="TX552">TX552</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · LUM62D 06" Priority="4" Center="+413824.000+1232900.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">TX551/TX508</Line>
+    <Line Width="0.8" Pattern="Dashed">TX508/TX565</Line>
+    <Line Width="0.8" Pattern="Dashed">TX565/EKVOK</Line>
+    <Line Width="0.8" Pattern="Dashed">EKVOK/TX414</Line>
+    <Line Width="0.8" Pattern="Dashed">TX414/LUMKU</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="EKVOK">EKVOK</Point>
+      <Point Name="LUMKU">LUMKU</Point>
+      <Point Name="TX414">TX414</Point>
+      <Point Name="TX508">TX508</Point>
+      <Point Name="TX551">TX551</Point>
+      <Point Name="TX565">TX565</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · LUM71D 24" Priority="4" Center="+413824.000+1232900.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">TX651/TX653</Line>
+    <Line Width="0.8" Pattern="Dashed">TX653/TX654</Line>
+    <Line Width="0.8" Pattern="Dashed">TX654/TX510</Line>
+    <Line Width="0.8" Pattern="Dashed">TX510/BIDIB</Line>
+    <Line Width="0.8" Pattern="Dashed">BIDIB/TX657</Line>
+    <Line Width="0.8" Pattern="Dashed">TX657/OSUTU</Line>
+    <Line Width="0.8" Pattern="Dashed">OSUTU/LUMKU</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="BIDIB">BIDIB</Point>
+      <Point Name="LUMKU">LUMKU</Point>
+      <Point Name="OSUTU">OSUTU</Point>
+      <Point Name="TX510">TX510</Point>
+      <Point Name="TX651">TX651</Point>
+      <Point Name="TX653">TX653</Point>
+      <Point Name="TX654">TX654</Point>
+      <Point Name="TX657">TX657</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · OMD01D 06" Priority="4" Center="+413824.000+1232900.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">LOVKA/TX402</Line>
+    <Line Width="0.8" Pattern="Dashed">TX402/OMDUS</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="LOVKA">LOVKA</Point>
+      <Point Name="OMDUS">OMDUS</Point>
+      <Point Name="TX402">TX402</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · OMD11D 24" Priority="4" Center="+413824.000+1232900.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">LOVKA/F18</Line>
+    <Line Width="0.8" Pattern="Dashed">F18/TX402</Line>
+    <Line Width="0.8" Pattern="Dashed">TX402/OMDUS</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="F18">F18</Point>
+      <Point Name="LOVKA">LOVKA</Point>
+      <Point Name="OMDUS">OMDUS</Point>
+      <Point Name="TX402">TX402</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · OMD61D 06" Priority="4" Center="+413824.000+1232900.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">TX551/TX552</Line>
+    <Line Width="0.8" Pattern="Dashed">TX552/TX508</Line>
+    <Line Width="0.8" Pattern="Dashed">TX508/TX506</Line>
+    <Line Width="0.8" Pattern="Dashed">TX506/TX564</Line>
+    <Line Width="0.8" Pattern="Dashed">TX564/LOVKA</Line>
+    <Line Width="0.8" Pattern="Dashed">LOVKA/TX402</Line>
+    <Line Width="0.8" Pattern="Dashed">TX402/OMDUS</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="LOVKA">LOVKA</Point>
+      <Point Name="OMDUS">OMDUS</Point>
+      <Point Name="TX402">TX402</Point>
+      <Point Name="TX506">TX506</Point>
+      <Point Name="TX508">TX508</Point>
+      <Point Name="TX551">TX551</Point>
+      <Point Name="TX552">TX552</Point>
+      <Point Name="TX564">TX564</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · OMD62D 06" Priority="4" Center="+413824.000+1232900.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">TX551/TX508</Line>
+    <Line Width="0.8" Pattern="Dashed">TX508/TX565</Line>
+    <Line Width="0.8" Pattern="Dashed">TX565/TX568</Line>
+    <Line Width="0.8" Pattern="Dashed">TX568/TX559</Line>
+    <Line Width="0.8" Pattern="Dashed">TX559/TX506</Line>
+    <Line Width="0.8" Pattern="Dashed">TX506/TX564</Line>
+    <Line Width="0.8" Pattern="Dashed">TX564/LOVKA</Line>
+    <Line Width="0.8" Pattern="Dashed">LOVKA/TX402</Line>
+    <Line Width="0.8" Pattern="Dashed">TX402/OMDUS</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="LOVKA">LOVKA</Point>
+      <Point Name="OMDUS">OMDUS</Point>
+      <Point Name="TX402">TX402</Point>
+      <Point Name="TX506">TX506</Point>
+      <Point Name="TX508">TX508</Point>
+      <Point Name="TX551">TX551</Point>
+      <Point Name="TX559">TX559</Point>
+      <Point Name="TX564">TX564</Point>
+      <Point Name="TX565">TX565</Point>
+      <Point Name="TX568">TX568</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · OMD63D 06" Priority="4" Center="+413824.000+1232900.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">TX551/TX552</Line>
+    <Line Width="0.8" Pattern="Dashed">TX552/TX553</Line>
+    <Line Width="0.8" Pattern="Dashed">TX553/TX554</Line>
+    <Line Width="0.8" Pattern="Dashed">TX554/TX555</Line>
+    <Line Width="0.8" Pattern="Dashed">TX555/LOVKA</Line>
+    <Line Width="0.8" Pattern="Dashed">LOVKA/TX402</Line>
+    <Line Width="0.8" Pattern="Dashed">TX402/OMDUS</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="LOVKA">LOVKA</Point>
+      <Point Name="OMDUS">OMDUS</Point>
+      <Point Name="TX402">TX402</Point>
+      <Point Name="TX551">TX551</Point>
+      <Point Name="TX552">TX552</Point>
+      <Point Name="TX553">TX553</Point>
+      <Point Name="TX554">TX554</Point>
+      <Point Name="TX555">TX555</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · OMD71D 24" Priority="4" Center="+413824.000+1232900.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">TX651/LOVKA</Line>
+    <Line Width="0.8" Pattern="Dashed">LOVKA/TX402</Line>
+    <Line Width="0.8" Pattern="Dashed">TX402/OMDUS</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="LOVKA">LOVKA</Point>
+      <Point Name="OMDUS">OMDUS</Point>
+      <Point Name="TX402">TX402</Point>
+      <Point Name="TX651">TX651</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · TOS01D 06" Priority="4" Center="+413824.000+1232900.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">TX562/TX411</Line>
+    <Line Width="0.8" Pattern="Dashed">TX411/TX409</Line>
+    <Line Width="0.8" Pattern="Dashed">TX409/TOSID</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="TOSID">TOSID</Point>
+      <Point Name="TX409">TX409</Point>
+      <Point Name="TX411">TX411</Point>
+      <Point Name="TX562">TX562</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · TOS02D 06" Priority="4" Center="+413824.000+1232900.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">KY/F06</Line>
+    <Line Width="0.8" Pattern="Dashed">TX562/TX411</Line>
+    <Line Width="0.8" Pattern="Dashed">TX411/TX409</Line>
+    <Line Width="0.8" Pattern="Dashed">TX409/TOSID</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="F06">F06</Point>
+      <Point Name="KY">KY</Point>
+      <Point Name="TOSID">TOSID</Point>
+      <Point Name="TX409">TX409</Point>
+      <Point Name="TX411">TX411</Point>
+      <Point Name="TX562">TX562</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · TOS11D 24" Priority="4" Center="+413824.000+1232900.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">TX409/TOSID</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="TOSID">TOSID</Point>
+      <Point Name="TX409">TX409</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · TOS12D 24" Priority="4" Center="+413824.000+1232900.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">PU/ISKEM</Line>
+    <Line Width="0.8" Pattern="Dashed">ISKEM/TOSID</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="ISKEM">ISKEM</Point>
+      <Point Name="PU">PU</Point>
+      <Point Name="TOSID">TOSID</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · TOS61D 06" Priority="4" Center="+413824.000+1232900.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">TX551/TX552</Line>
+    <Line Width="0.8" Pattern="Dashed">TX552/EKVOK</Line>
+    <Line Width="0.8" Pattern="Dashed">EKVOK/TX561</Line>
+    <Line Width="0.8" Pattern="Dashed">TX561/TX562</Line>
+    <Line Width="0.8" Pattern="Dashed">TX562/TX411</Line>
+    <Line Width="0.8" Pattern="Dashed">TX411/TX563</Line>
+    <Line Width="0.8" Pattern="Dashed">TX563/TX409</Line>
+    <Line Width="0.8" Pattern="Dashed">TX409/TOSID</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="EKVOK">EKVOK</Point>
+      <Point Name="TOSID">TOSID</Point>
+      <Point Name="TX409">TX409</Point>
+      <Point Name="TX411">TX411</Point>
+      <Point Name="TX551">TX551</Point>
+      <Point Name="TX552">TX552</Point>
+      <Point Name="TX561">TX561</Point>
+      <Point Name="TX562">TX562</Point>
+      <Point Name="TX563">TX563</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · TOS62D 06" Priority="4" Center="+413824.000+1232900.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">TX551/TX508</Line>
+    <Line Width="0.8" Pattern="Dashed">TX508/TX565</Line>
+    <Line Width="0.8" Pattern="Dashed">TX565/EKVOK</Line>
+    <Line Width="0.8" Pattern="Dashed">EKVOK/TX561</Line>
+    <Line Width="0.8" Pattern="Dashed">TX561/TX562</Line>
+    <Line Width="0.8" Pattern="Dashed">TX562/TX411</Line>
+    <Line Width="0.8" Pattern="Dashed">TX411/TX563</Line>
+    <Line Width="0.8" Pattern="Dashed">TX563/TX409</Line>
+    <Line Width="0.8" Pattern="Dashed">TX409/TOSID</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="EKVOK">EKVOK</Point>
+      <Point Name="TOSID">TOSID</Point>
+      <Point Name="TX409">TX409</Point>
+      <Point Name="TX411">TX411</Point>
+      <Point Name="TX508">TX508</Point>
+      <Point Name="TX551">TX551</Point>
+      <Point Name="TX561">TX561</Point>
+      <Point Name="TX562">TX562</Point>
+      <Point Name="TX563">TX563</Point>
+      <Point Name="TX565">TX565</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · TOS71D 24" Priority="4" Center="+413824.000+1232900.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">TX651/TX653</Line>
+    <Line Width="0.8" Pattern="Dashed">TX653/TX654</Line>
+    <Line Width="0.8" Pattern="Dashed">TX654/TX510</Line>
+    <Line Width="0.8" Pattern="Dashed">TX510/NUTVA</Line>
+    <Line Width="0.8" Pattern="Dashed">NUTVA/TX661</Line>
+    <Line Width="0.8" Pattern="Dashed">TX661/TX409</Line>
+    <Line Width="0.8" Pattern="Dashed">TX409/TOSID</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="NUTVA">NUTVA</Point>
+      <Point Name="TOSID">TOSID</Point>
+      <Point Name="TX409">TX409</Point>
+      <Point Name="TX510">TX510</Point>
+      <Point Name="TX651">TX651</Point>
+      <Point Name="TX653">TX653</Point>
+      <Point Name="TX654">TX654</Point>
+      <Point Name="TX661">TX661</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · TOS72D 24" Priority="4" Center="+413824.000+1232900.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">TX651/TX659</Line>
+    <Line Width="0.8" Pattern="Dashed">TX659/TX661</Line>
+    <Line Width="0.8" Pattern="Dashed">TX661/TX409</Line>
+    <Line Width="0.8" Pattern="Dashed">TX409/TOSID</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="TOSID">TOSID</Point>
+      <Point Name="TX409">TX409</Point>
+      <Point Name="TX651">TX651</Point>
+      <Point Name="TX659">TX659</Point>
+      <Point Name="TX661">TX661</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · ANS01A 06" Priority="4" Center="+413824.000+1232900.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">ANSUK/VILIX</Line>
+    <Line Width="0.8">VILIX/TX412</Line>
+    <Line Width="0.8">TX412/TX513</Line>
+    <Line Width="0.8">TX513/KYU55</Line>
+    <Line Width="0.8">KYU55/KYU54</Line>
+    <Line Width="0.8">KYU54/F01</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="ANSUK">ANSUK</Point>
+      <Point Name="F01">F01</Point>
+      <Point Name="KYU54">KYU54</Point>
+      <Point Name="KYU55">KYU55</Point>
+      <Point Name="TX412">TX412</Point>
+      <Point Name="TX513">TX513</Point>
+      <Point Name="VILIX">VILIX</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · ANS02A 06" Priority="4" Center="+413824.000+1232900.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">ANSUK/VILIX</Line>
+    <Line Width="0.8">VILIX/F03</Line>
+    <Line Width="0.8">F03/F02</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="ANSUK">ANSUK</Point>
+      <Point Name="F02">F02</Point>
+      <Point Name="F03">F03</Point>
+      <Point Name="VILIX">VILIX</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · ANS11A 24" Priority="4" Center="+413824.000+1232900.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">ANSUK/VILIX</Line>
+    <Line Width="0.8">VILIX/TX412</Line>
+    <Line Width="0.8">TX412/OSUTU</Line>
+    <Line Width="0.8">OSUTU/F20</Line>
+    <Line Width="0.8">F20/EKVOK</Line>
+    <Line Width="0.8">EKVOK/D077Y</Line>
+    <Line Width="0.8">D077Y/D079Q</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="ANSUK">ANSUK</Point>
+      <Point Name="D077Y">D077Y</Point>
+      <Point Name="D079Q">D079Q</Point>
+      <Point Name="EKVOK">EKVOK</Point>
+      <Point Name="F20">F20</Point>
+      <Point Name="OSUTU">OSUTU</Point>
+      <Point Name="TX412">TX412</Point>
+      <Point Name="VILIX">VILIX</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · ANS61A 06" Priority="4" Center="+413824.000+1232900.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">ANSUK/VILIX</Line>
+    <Line Width="0.8">VILIX/TX412</Line>
+    <Line Width="0.8">TX412/TX514</Line>
+    <Line Width="0.8">TX514/TX513</Line>
+    <Line Width="0.8">TX513/TX561</Line>
+    <Line Width="0.8">TX561/TX511</Line>
+    <Line Width="0.8">TX511/TX509</Line>
+    <Line Width="0.8">TX509/TX507</Line>
+    <Line Width="0.8">TX507/TX505</Line>
+    <Line Width="0.8">TX505/TX504</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="ANSUK">ANSUK</Point>
+      <Point Name="TX412">TX412</Point>
+      <Point Name="TX504">TX504</Point>
+      <Point Name="TX505">TX505</Point>
+      <Point Name="TX507">TX507</Point>
+      <Point Name="TX509">TX509</Point>
+      <Point Name="TX511">TX511</Point>
+      <Point Name="TX513">TX513</Point>
+      <Point Name="TX514">TX514</Point>
+      <Point Name="TX561">TX561</Point>
+      <Point Name="VILIX">VILIX</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · ANS62A 06" Priority="4" Center="+413824.000+1232900.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">ANSUK/VILIX</Line>
+    <Line Width="0.8">VILIX/TX510</Line>
+    <Line Width="0.8">TX510/TX507</Line>
+    <Line Width="0.8">TX507/TX505</Line>
+    <Line Width="0.8">TX505/TX504</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="ANSUK">ANSUK</Point>
+      <Point Name="TX504">TX504</Point>
+      <Point Name="TX505">TX505</Point>
+      <Point Name="TX507">TX507</Point>
+      <Point Name="TX510">TX510</Point>
+      <Point Name="VILIX">VILIX</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · ANS71A 24" Priority="4" Center="+413824.000+1232900.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">ANSUK/VILIX</Line>
+    <Line Width="0.8">VILIX/TX412</Line>
+    <Line Width="0.8">TX412/TX566</Line>
+    <Line Width="0.8">TX566/TX609</Line>
+    <Line Width="0.8">TX609/OSUTU</Line>
+    <Line Width="0.8">OSUTU/IVPUV</Line>
+    <Line Width="0.8">IVPUV/EKVOK</Line>
+    <Line Width="0.8">EKVOK/TX707</Line>
+    <Line Width="0.8">TX707/TX708</Line>
+    <Line Width="0.8">TX708/TX603</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="ANSUK">ANSUK</Point>
+      <Point Name="EKVOK">EKVOK</Point>
+      <Point Name="IVPUV">IVPUV</Point>
+      <Point Name="OSUTU">OSUTU</Point>
+      <Point Name="TX412">TX412</Point>
+      <Point Name="TX566">TX566</Point>
+      <Point Name="TX603">TX603</Point>
+      <Point Name="TX609">TX609</Point>
+      <Point Name="TX707">TX707</Point>
+      <Point Name="TX708">TX708</Point>
+      <Point Name="VILIX">VILIX</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · ANS72A 24" Priority="4" Center="+413824.000+1232900.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">ANSUK/VILIX</Line>
+    <Line Width="0.8">VILIX/TX412</Line>
+    <Line Width="0.8">TX412/TX566</Line>
+    <Line Width="0.8">TX566/TX716</Line>
+    <Line Width="0.8">TX716/TX707</Line>
+    <Line Width="0.8">TX707/TX708</Line>
+    <Line Width="0.8">TX708/TX603</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="ANSUK">ANSUK</Point>
+      <Point Name="TX412">TX412</Point>
+      <Point Name="TX566">TX566</Point>
+      <Point Name="TX603">TX603</Point>
+      <Point Name="TX707">TX707</Point>
+      <Point Name="TX708">TX708</Point>
+      <Point Name="TX716">TX716</Point>
+      <Point Name="VILIX">VILIX</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · KYU01A 06" Priority="4" Center="+413824.000+1232900.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">KYU/TX557</Line>
+    <Line Width="0.8">TX557/EKVOK</Line>
+    <Line Width="0.8">EKVOK/KYU54</Line>
+    <Line Width="0.8">KYU54/F01</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="EKVOK">EKVOK</Point>
+      <Point Name="F01">F01</Point>
+      <Point Name="KYU">KYU</Point>
+      <Point Name="KYU54">KYU54</Point>
+      <Point Name="TX557">TX557</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · KYU11A 24" Priority="4" Center="+413824.000+1232900.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">KYU/TX557</Line>
+    <Line Width="0.8">TX557/EKVOK</Line>
+    <Line Width="0.8">EKVOK/D077Y</Line>
+    <Line Width="0.8">D077Y/D079Q</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D077Y">D077Y</Point>
+      <Point Name="D079Q">D079Q</Point>
+      <Point Name="EKVOK">EKVOK</Point>
+      <Point Name="KYU">KYU</Point>
+      <Point Name="TX557">TX557</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · KYU61A 06" Priority="4" Center="+413824.000+1232900.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">KYU/TX557</Line>
+    <Line Width="0.8">TX557/EKVOK</Line>
+    <Line Width="0.8">EKVOK/TX511</Line>
+    <Line Width="0.8">TX511/TX509</Line>
+    <Line Width="0.8">TX509/TX507</Line>
+    <Line Width="0.8">TX507/TX505</Line>
+    <Line Width="0.8">TX505/TX504</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="EKVOK">EKVOK</Point>
+      <Point Name="KYU">KYU</Point>
+      <Point Name="TX504">TX504</Point>
+      <Point Name="TX505">TX505</Point>
+      <Point Name="TX507">TX507</Point>
+      <Point Name="TX509">TX509</Point>
+      <Point Name="TX511">TX511</Point>
+      <Point Name="TX557">TX557</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · KYU71A 24" Priority="4" Center="+413824.000+1232900.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">KYU/TX557</Line>
+    <Line Width="0.8">TX557/EKVOK</Line>
+    <Line Width="0.8">EKVOK/TX707</Line>
+    <Line Width="0.8">TX707/TX708</Line>
+    <Line Width="0.8">TX708/TX603</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="EKVOK">EKVOK</Point>
+      <Point Name="KYU">KYU</Point>
+      <Point Name="TX557">TX557</Point>
+      <Point Name="TX603">TX603</Point>
+      <Point Name="TX707">TX707</Point>
+      <Point Name="TX708">TX708</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · KYU72A 24" Priority="4" Center="+413824.000+1232900.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">KYU/TX557</Line>
+    <Line Width="0.8">TX557/TX708</Line>
+    <Line Width="0.8">TX708/TX603</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="KYU">KYU</Point>
+      <Point Name="TX557">TX557</Point>
+      <Point Name="TX603">TX603</Point>
+      <Point Name="TX708">TX708</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · LEM01A 06" Priority="4" Center="+413824.000+1232900.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">LEMOT/TX415</Line>
+    <Line Width="0.8">TX415/TX515</Line>
+    <Line Width="0.8">TX515/TX413</Line>
+    <Line Width="0.8">TX413/IVPUV</Line>
+    <Line Width="0.8">KYU54/F01</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="F01">F01</Point>
+      <Point Name="IVPUV">IVPUV</Point>
+      <Point Name="KYU54">KYU54</Point>
+      <Point Name="LEMOT">LEMOT</Point>
+      <Point Name="TX413">TX413</Point>
+      <Point Name="TX415">TX415</Point>
+      <Point Name="TX515">TX515</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · LEM11A 24" Priority="4" Center="+413824.000+1232900.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">LEMOT/TX415</Line>
+    <Line Width="0.8">TX415/TX515</Line>
+    <Line Width="0.8">TX515/TX413</Line>
+    <Line Width="0.8">TX413/IVPUV</Line>
+    <Line Width="0.8">IVPUV/EKVOK</Line>
+    <Line Width="0.8">EKVOK/D077Y</Line>
+    <Line Width="0.8">D077Y/D079Q</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D077Y">D077Y</Point>
+      <Point Name="D079Q">D079Q</Point>
+      <Point Name="EKVOK">EKVOK</Point>
+      <Point Name="IVPUV">IVPUV</Point>
+      <Point Name="LEMOT">LEMOT</Point>
+      <Point Name="TX413">TX413</Point>
+      <Point Name="TX415">TX415</Point>
+      <Point Name="TX515">TX515</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · LEM61A 06" Priority="4" Center="+413824.000+1232900.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">LEMOT/TX415</Line>
+    <Line Width="0.8">TX415/TX515</Line>
+    <Line Width="0.8">TX515/TX413</Line>
+    <Line Width="0.8">TX413/IVPUV</Line>
+    <Line Width="0.8">IVPUV/TX561</Line>
+    <Line Width="0.8">TX561/TX511</Line>
+    <Line Width="0.8">TX511/TX509</Line>
+    <Line Width="0.8">TX509/TX507</Line>
+    <Line Width="0.8">TX507/TX505</Line>
+    <Line Width="0.8">TX505/TX504</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="IVPUV">IVPUV</Point>
+      <Point Name="LEMOT">LEMOT</Point>
+      <Point Name="TX413">TX413</Point>
+      <Point Name="TX415">TX415</Point>
+      <Point Name="TX504">TX504</Point>
+      <Point Name="TX505">TX505</Point>
+      <Point Name="TX507">TX507</Point>
+      <Point Name="TX509">TX509</Point>
+      <Point Name="TX511">TX511</Point>
+      <Point Name="TX515">TX515</Point>
+      <Point Name="TX561">TX561</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · LEM71A 24" Priority="4" Center="+413824.000+1232900.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">LEMOT/TX415</Line>
+    <Line Width="0.8">TX415/TX515</Line>
+    <Line Width="0.8">TX515/TX413</Line>
+    <Line Width="0.8">TX413/IVPUV</Line>
+    <Line Width="0.8">IVPUV/EKVOK</Line>
+    <Line Width="0.8">EKVOK/TX707</Line>
+    <Line Width="0.8">TX707/TX708</Line>
+    <Line Width="0.8">TX708/TX603</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="EKVOK">EKVOK</Point>
+      <Point Name="IVPUV">IVPUV</Point>
+      <Point Name="LEMOT">LEMOT</Point>
+      <Point Name="TX413">TX413</Point>
+      <Point Name="TX415">TX415</Point>
+      <Point Name="TX515">TX515</Point>
+      <Point Name="TX603">TX603</Point>
+      <Point Name="TX707">TX707</Point>
+      <Point Name="TX708">TX708</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · NUB01A 06" Priority="4" Center="+413824.000+1232900.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">NUBKI/IVPUV</Line>
+    <Line Width="0.8">KYU54/F01</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="F01">F01</Point>
+      <Point Name="IVPUV">IVPUV</Point>
+      <Point Name="KYU54">KYU54</Point>
+      <Point Name="NUBKI">NUBKI</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · NUB11A 24" Priority="4" Center="+413824.000+1232900.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">NUBKI/IVPUV</Line>
+    <Line Width="0.8">IVPUV/EKVOK</Line>
+    <Line Width="0.8">EKVOK/D077Y</Line>
+    <Line Width="0.8">D077Y/D079Q</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D077Y">D077Y</Point>
+      <Point Name="D079Q">D079Q</Point>
+      <Point Name="EKVOK">EKVOK</Point>
+      <Point Name="IVPUV">IVPUV</Point>
+      <Point Name="NUBKI">NUBKI</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · NUB61A 06" Priority="4" Center="+413824.000+1232900.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">NUBKI/IVPUV</Line>
+    <Line Width="0.8">IVPUV/TX561</Line>
+    <Line Width="0.8">TX561/TX511</Line>
+    <Line Width="0.8">TX511/TX509</Line>
+    <Line Width="0.8">TX509/TX507</Line>
+    <Line Width="0.8">TX507/TX505</Line>
+    <Line Width="0.8">TX505/TX504</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="IVPUV">IVPUV</Point>
+      <Point Name="NUBKI">NUBKI</Point>
+      <Point Name="TX504">TX504</Point>
+      <Point Name="TX505">TX505</Point>
+      <Point Name="TX507">TX507</Point>
+      <Point Name="TX509">TX509</Point>
+      <Point Name="TX511">TX511</Point>
+      <Point Name="TX561">TX561</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · NUB71A 24" Priority="4" Center="+413824.000+1232900.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">NUBKI/IVPUV</Line>
+    <Line Width="0.8">IVPUV/EKVOK</Line>
+    <Line Width="0.8">EKVOK/TX707</Line>
+    <Line Width="0.8">TX707/TX708</Line>
+    <Line Width="0.8">TX708/TX603</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="EKVOK">EKVOK</Point>
+      <Point Name="IVPUV">IVPUV</Point>
+      <Point Name="NUBKI">NUBKI</Point>
+      <Point Name="TX603">TX603</Point>
+      <Point Name="TX707">TX707</Point>
+      <Point Name="TX708">TX708</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · OMD01A 06" Priority="4" Center="+413824.000+1232900.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">OMDUS/TX403</Line>
+    <Line Width="0.8">TX403/GUMOD</Line>
+    <Line Width="0.8">GUMOD/PU</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="GUMOD">GUMOD</Point>
+      <Point Name="OMDUS">OMDUS</Point>
+      <Point Name="PU">PU</Point>
+      <Point Name="TX403">TX403</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · OMD11A 24" Priority="4" Center="+413824.000+1232900.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">OMDUS/TX403</Line>
+    <Line Width="0.8">TX403/TX613</Line>
+    <Line Width="0.8">TX613/PU</Line>
+    <Line Width="0.8">PU/D146F</Line>
+    <Line Width="0.8">D146F/F15</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D146F">D146F</Point>
+      <Point Name="F15">F15</Point>
+      <Point Name="OMDUS">OMDUS</Point>
+      <Point Name="PU">PU</Point>
+      <Point Name="TX403">TX403</Point>
+      <Point Name="TX613">TX613</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · OMD61A 06" Priority="4" Center="+413824.000+1232900.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">OMDUS/TX403</Line>
+    <Line Width="0.8">TX403/TX516</Line>
+    <Line Width="0.8">TX516/GUMOD</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="GUMOD">GUMOD</Point>
+      <Point Name="OMDUS">OMDUS</Point>
+      <Point Name="TX403">TX403</Point>
+      <Point Name="TX516">TX516</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · OMD62A 06" Priority="4" Center="+413824.000+1232900.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">OMDUS/TX403</Line>
+    <Line Width="0.8">TX403/TX516</Line>
+    <Line Width="0.8">TX516/GUMOD</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="GUMOD">GUMOD</Point>
+      <Point Name="OMDUS">OMDUS</Point>
+      <Point Name="TX403">TX403</Point>
+      <Point Name="TX516">TX516</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · OMD71A 24" Priority="4" Center="+413824.000+1232900.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">OMDUS/TX403</Line>
+    <Line Width="0.8">TX403/TX516</Line>
+    <Line Width="0.8">TX516/TX613</Line>
+    <Line Width="0.8">TX613/GUMOD</Line>
+    <Line Width="0.8">GUMOD/TX567</Line>
+    <Line Width="0.8">TX567/TX615</Line>
+    <Line Width="0.8">TX615/TX612</Line>
+    <Line Width="0.8">TX612/TX705</Line>
+    <Line Width="0.8">TX705/TX758</Line>
+    <Line Width="0.8">TX758/TX707</Line>
+    <Line Width="0.8">TX707/TX708</Line>
+    <Line Width="0.8">TX708/TX603</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="GUMOD">GUMOD</Point>
+      <Point Name="OMDUS">OMDUS</Point>
+      <Point Name="TX403">TX403</Point>
+      <Point Name="TX516">TX516</Point>
+      <Point Name="TX567">TX567</Point>
+      <Point Name="TX603">TX603</Point>
+      <Point Name="TX612">TX612</Point>
+      <Point Name="TX613">TX613</Point>
+      <Point Name="TX615">TX615</Point>
+      <Point Name="TX705">TX705</Point>
+      <Point Name="TX707">TX707</Point>
+      <Point Name="TX708">TX708</Point>
+      <Point Name="TX758">TX758</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · OMD73A 24" Priority="4" Center="+413824.000+1232900.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">OMDUS/TX403</Line>
+    <Line Width="0.8">TX403/TX516</Line>
+    <Line Width="0.8">TX516/TX613</Line>
+    <Line Width="0.8">TX613/TX405</Line>
+    <Line Width="0.8">TX405/TX555</Line>
+    <Line Width="0.8">TX555/TX554</Line>
+    <Line Width="0.8">TX554/TX604</Line>
+    <Line Width="0.8">TX604/TX603</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="OMDUS">OMDUS</Point>
+      <Point Name="TX403">TX403</Point>
+      <Point Name="TX405">TX405</Point>
+      <Point Name="TX516">TX516</Point>
+      <Point Name="TX554">TX554</Point>
+      <Point Name="TX555">TX555</Point>
+      <Point Name="TX603">TX603</Point>
+      <Point Name="TX604">TX604</Point>
+      <Point Name="TX613">TX613</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · OMD74A 24" Priority="4" Center="+413824.000+1232900.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">OMDUS/TX403</Line>
+    <Line Width="0.8">TX403/TX516</Line>
+    <Line Width="0.8">TX516/TX613</Line>
+    <Line Width="0.8">TX613/GUMOD</Line>
+    <Line Width="0.8">GUMOD/TX567</Line>
+    <Line Width="0.8">TX567/TX610</Line>
+    <Line Width="0.8">TX610/TX615</Line>
+    <Line Width="0.8">TX615/TX612</Line>
+    <Line Width="0.8">TX612/TX705</Line>
+    <Line Width="0.8">TX705/TX758</Line>
+    <Line Width="0.8">TX758/TX603</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="GUMOD">GUMOD</Point>
+      <Point Name="OMDUS">OMDUS</Point>
+      <Point Name="TX403">TX403</Point>
+      <Point Name="TX516">TX516</Point>
+      <Point Name="TX567">TX567</Point>
+      <Point Name="TX603">TX603</Point>
+      <Point Name="TX610">TX610</Point>
+      <Point Name="TX612">TX612</Point>
+      <Point Name="TX613">TX613</Point>
+      <Point Name="TX615">TX615</Point>
+      <Point Name="TX705">TX705</Point>
+      <Point Name="TX758">TX758</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · TOS01A 06" Priority="4" Center="+413824.000+1232900.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">TOSID/TX410</Line>
+    <Line Width="0.8">TX410/TX512</Line>
+    <Line Width="0.8">TX512/VILIX</Line>
+    <Line Width="0.8">VILIX/TX412</Line>
+    <Line Width="0.8">TX412/TX513</Line>
+    <Line Width="0.8">TX513/KYU55</Line>
+    <Line Width="0.8">KYU55/KYU54</Line>
+    <Line Width="0.8">KYU54/F01</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="F01">F01</Point>
+      <Point Name="KYU54">KYU54</Point>
+      <Point Name="KYU55">KYU55</Point>
+      <Point Name="TOSID">TOSID</Point>
+      <Point Name="TX410">TX410</Point>
+      <Point Name="TX412">TX412</Point>
+      <Point Name="TX512">TX512</Point>
+      <Point Name="TX513">TX513</Point>
+      <Point Name="VILIX">VILIX</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · TOS02A 06" Priority="4" Center="+413824.000+1232900.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">TOSID/TX410</Line>
+    <Line Width="0.8">TX410/TX512</Line>
+    <Line Width="0.8">TX512/VILIX</Line>
+    <Line Width="0.8">VILIX/F03</Line>
+    <Line Width="0.8">F03/F02</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="F02">F02</Point>
+      <Point Name="F03">F03</Point>
+      <Point Name="TOSID">TOSID</Point>
+      <Point Name="TX410">TX410</Point>
+      <Point Name="TX512">TX512</Point>
+      <Point Name="VILIX">VILIX</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · TOS11A 24" Priority="4" Center="+413824.000+1232900.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">TOSID/TX410</Line>
+    <Line Width="0.8">TX410/TX512</Line>
+    <Line Width="0.8">TX512/VILIX</Line>
+    <Line Width="0.8">VILIX/TX412</Line>
+    <Line Width="0.8">TX412/OSUTU</Line>
+    <Line Width="0.8">OSUTU/F20</Line>
+    <Line Width="0.8">F20/EKVOK</Line>
+    <Line Width="0.8">EKVOK/D077Y</Line>
+    <Line Width="0.8">D077Y/D079Q</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D077Y">D077Y</Point>
+      <Point Name="D079Q">D079Q</Point>
+      <Point Name="EKVOK">EKVOK</Point>
+      <Point Name="F20">F20</Point>
+      <Point Name="OSUTU">OSUTU</Point>
+      <Point Name="TOSID">TOSID</Point>
+      <Point Name="TX410">TX410</Point>
+      <Point Name="TX412">TX412</Point>
+      <Point Name="TX512">TX512</Point>
+      <Point Name="VILIX">VILIX</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · TOS61A 06" Priority="4" Center="+413824.000+1232900.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">TOSID/TX410</Line>
+    <Line Width="0.8">TX410/TX512</Line>
+    <Line Width="0.8">TX512/VILIX</Line>
+    <Line Width="0.8">VILIX/TX412</Line>
+    <Line Width="0.8">TX412/TX514</Line>
+    <Line Width="0.8">TX514/TX513</Line>
+    <Line Width="0.8">TX513/TX561</Line>
+    <Line Width="0.8">TX561/TX511</Line>
+    <Line Width="0.8">TX511/TX509</Line>
+    <Line Width="0.8">TX509/TX507</Line>
+    <Line Width="0.8">TX507/TX505</Line>
+    <Line Width="0.8">TX505/TX504</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="TOSID">TOSID</Point>
+      <Point Name="TX410">TX410</Point>
+      <Point Name="TX412">TX412</Point>
+      <Point Name="TX504">TX504</Point>
+      <Point Name="TX505">TX505</Point>
+      <Point Name="TX507">TX507</Point>
+      <Point Name="TX509">TX509</Point>
+      <Point Name="TX511">TX511</Point>
+      <Point Name="TX512">TX512</Point>
+      <Point Name="TX513">TX513</Point>
+      <Point Name="TX514">TX514</Point>
+      <Point Name="TX561">TX561</Point>
+      <Point Name="VILIX">VILIX</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · TOS62A 06" Priority="4" Center="+413824.000+1232900.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">TOSID/TX410</Line>
+    <Line Width="0.8">TX410/TX512</Line>
+    <Line Width="0.8">TX512/VILIX</Line>
+    <Line Width="0.8">VILIX/TX510</Line>
+    <Line Width="0.8">TX510/TX507</Line>
+    <Line Width="0.8">TX507/TX505</Line>
+    <Line Width="0.8">TX505/TX504</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="TOSID">TOSID</Point>
+      <Point Name="TX410">TX410</Point>
+      <Point Name="TX504">TX504</Point>
+      <Point Name="TX505">TX505</Point>
+      <Point Name="TX507">TX507</Point>
+      <Point Name="TX510">TX510</Point>
+      <Point Name="TX512">TX512</Point>
+      <Point Name="VILIX">VILIX</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · TOS63A 06" Priority="4" Center="+413824.000+1232900.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">TOSID/TX410</Line>
+    <Line Width="0.8">TX410/TX512</Line>
+    <Line Width="0.8">TX512/VILIX</Line>
+    <Line Width="0.8">VILIX/TX510</Line>
+    <Line Width="0.8">TX510/TX507</Line>
+    <Line Width="0.8">TX507/TX505</Line>
+    <Line Width="0.8">TX505/TX504</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="TOSID">TOSID</Point>
+      <Point Name="TX410">TX410</Point>
+      <Point Name="TX504">TX504</Point>
+      <Point Name="TX505">TX505</Point>
+      <Point Name="TX507">TX507</Point>
+      <Point Name="TX510">TX510</Point>
+      <Point Name="TX512">TX512</Point>
+      <Point Name="VILIX">VILIX</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · TOS71A 24" Priority="4" Center="+413824.000+1232900.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">TOSID/TX410</Line>
+    <Line Width="0.8">TX410/TX512</Line>
+    <Line Width="0.8">TX512/VILIX</Line>
+    <Line Width="0.8">VILIX/TX412</Line>
+    <Line Width="0.8">TX412/TX566</Line>
+    <Line Width="0.8">TX566/TX609</Line>
+    <Line Width="0.8">TX609/OSUTU</Line>
+    <Line Width="0.8">OSUTU/IVPUV</Line>
+    <Line Width="0.8">IVPUV/EKVOK</Line>
+    <Line Width="0.8">EKVOK/TX707</Line>
+    <Line Width="0.8">TX707/TX708</Line>
+    <Line Width="0.8">TX708/TX603</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="EKVOK">EKVOK</Point>
+      <Point Name="IVPUV">IVPUV</Point>
+      <Point Name="OSUTU">OSUTU</Point>
+      <Point Name="TOSID">TOSID</Point>
+      <Point Name="TX410">TX410</Point>
+      <Point Name="TX412">TX412</Point>
+      <Point Name="TX512">TX512</Point>
+      <Point Name="TX566">TX566</Point>
+      <Point Name="TX603">TX603</Point>
+      <Point Name="TX609">TX609</Point>
+      <Point Name="TX707">TX707</Point>
+      <Point Name="TX708">TX708</Point>
+      <Point Name="VILIX">VILIX</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · TOS72A 24" Priority="4" Center="+413824.000+1232900.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">TOSID/TX410</Line>
+    <Line Width="0.8">TX410/TX512</Line>
+    <Line Width="0.8">TX512/VILIX</Line>
+    <Line Width="0.8">VILIX/TX412</Line>
+    <Line Width="0.8">TX412/TX566</Line>
+    <Line Width="0.8">TX566/TX716</Line>
+    <Line Width="0.8">TX716/TX707</Line>
+    <Line Width="0.8">TX707/TX708</Line>
+    <Line Width="0.8">TX708/TX603</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="TOSID">TOSID</Point>
+      <Point Name="TX410">TX410</Point>
+      <Point Name="TX412">TX412</Point>
+      <Point Name="TX512">TX512</Point>
+      <Point Name="TX566">TX566</Point>
+      <Point Name="TX603">TX603</Point>
+      <Point Name="TX707">TX707</Point>
+      <Point Name="TX708">TX708</Point>
+      <Point Name="TX716">TX716</Point>
+      <Point Name="VILIX">VILIX</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · TOS73A 24" Priority="4" Center="+413824.000+1232900.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">TOSID/TX410</Line>
+    <Line Width="0.8">TX410/TX512</Line>
+    <Line Width="0.8">TX512/VILIX</Line>
+    <Line Width="0.8">VILIX/TX412</Line>
+    <Line Width="0.8">TX412/TX566</Line>
+    <Line Width="0.8">TX566/TX716</Line>
+    <Line Width="0.8">TX716/TX707</Line>
+    <Line Width="0.8">TX707/TX708</Line>
+    <Line Width="0.8">TX708/TX603</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="TOSID">TOSID</Point>
+      <Point Name="TX410">TX410</Point>
+      <Point Name="TX412">TX412</Point>
+      <Point Name="TX512">TX512</Point>
+      <Point Name="TX566">TX566</Point>
+      <Point Name="TX603">TX603</Point>
+      <Point Name="TX707">TX707</Point>
+      <Point Name="TX708">TX708</Point>
+      <Point Name="TX716">TX716</Point>
+      <Point Name="VILIX">VILIX</Point>
+    </Label>
+  </Map>
+</Maps>

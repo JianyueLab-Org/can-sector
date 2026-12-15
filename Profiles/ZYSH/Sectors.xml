@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Sectors>
+  <Sector Name="HUA" Callsign="ZBLA_APP" FullName="Hulunbuir Approach" Frequency="119.025">
+    <Volumes>ZBLA APP</Volumes>
+  </Sector>
+  <Sector Name="LAT" Callsign="ZBLA_TWR" FullName="Hailar Tower" Frequency="118.500">
+    <Volumes>ZBLA TWR</Volumes>
+  </Sector>
+  <Sector Name="MZT" Callsign="ZBMZ_TWR" FullName="Manzhouli Tower" Frequency="118.100">
+    <Volumes>ZBMZ TWR</Volumes>
+  </Sector>
+  <Sector Name="CCAP" Callsign="ZYCC_APP" FullName="Changchun Approach" Frequency="119.450">
+    <Volumes>ZYCC APP</Volumes>
+  </Sector>
+  <Sector Name="CCT" Callsign="ZYCC_TWR" FullName="Longjia Tower" Frequency="118.850">
+    <Volumes>ZYCC TWR</Volumes>
+  </Sector>
+  <Sector Name="HAP" Callsign="ZYHB_APP" FullName="Harbin Approach" Frequency="119.650">
+    <Volumes>ZYHB APP</Volumes>
+  </Sector>
+  <Sector Name="HB" Callsign="ZYHB_CTR" FullName="Harbin Control" Frequency="120.550">
+    <ResponsibleSectors>HBE,HBW</ResponsibleSectors>
+  </Sector>
+  <Sector Name="HBE" Callsign="ZYHB_E_CTR" FullName="Harbin Control" Frequency="133.200">
+    <Volumes>ZYHB_E_CTR,ZYHB_E1_CTR,ZYHB_E2_CTR</Volumes>
+  </Sector>
+  <Sector Name="HBT" Callsign="ZYHB_TWR" FullName="Harbin Tower" Frequency="118.700">
+    <Volumes>ZYHB TWR</Volumes>
+  </Sector>
+  <Sector Name="HBW" Callsign="ZYHB_W_CTR" FullName="Harbin Control" Frequency="123.900">
+    <Volumes>ZYHB_W_CTR</Volumes>
+  </Sector>
+  <Sector Name="JMT" Callsign="ZYJM_TWR" FullName="Jiamusi Tower" Frequency="130.000">
+    <Volumes>ZYJM TWR</Volumes>
+  </Sector>
+  <Sector Name="JST" Callsign="ZYJS_TWR" FullName="Jiansanjiang Tower" Frequency="118.025">
+    <Volumes>ZYJS TWR</Volumes>
+  </Sector>
+  <Sector Name="MDT" Callsign="ZYMD_TWR" FullName="Mudanjiang Tower" Frequency="130.000">
+    <Volumes>ZYMD TWR</Volumes>
+  </Sector>
+  <Sector Name="QQT" Callsign="ZYQQ_TWR" FullName="Qiqihaer Tower" Frequency="130.000">
+    <Volumes>ZYQQ TWR</Volumes>
+  </Sector>
+  <Sector Name="DLA" Callsign="ZYTL_APP" FullName="Dalian Approach" Frequency="123.850">
+    <Volumes>ZYTL APP</Volumes>
+  </Sector>
+  <Sector Name="DL" Callsign="ZYTL_CTR" FullName="Dalian Control" Frequency="132.950">
+    <ResponsibleSectors>DLE,DLN,DLS,DLW</ResponsibleSectors>
+  </Sector>
+  <Sector Name="DLE" Callsign="ZYTL_E_CTR" FullName="Dalian Control" Frequency="120.700">
+    <Volumes>ZYTL_E_CTR</Volumes>
+  </Sector>
+  <Sector Name="DLN" Callsign="ZYTL_N_CTR" FullName="Dalian Control" Frequency="128.125">
+    <Volumes>ZYTL_N_CTR</Volumes>
+  </Sector>
+  <Sector Name="DLS" Callsign="ZYTL_S_CTR" FullName="Dalian Control" Frequency="133.150">
+    <Volumes>ZYTL_S_CTR</Volumes>
+  </Sector>
+  <Sector Name="DLT" Callsign="ZYTL_TWR" FullName="Dalian Tower" Frequency="118.250">
+    <Volumes>ZYTL TWR</Volumes>
+  </Sector>
+  <Sector Name="DLW" Callsign="ZYTL_W_CTR" FullName="Dalian Control" Frequency="123.200">
+    <Volumes>ZYTL_W_CTR</Volumes>
+  </Sector>
+  <Sector Name="SYA" Callsign="ZYTX_APP" FullName="Shenyang Approach" Frequency="125.550">
+    <Volumes>ZYTX APP</Volumes>
+  </Sector>
+  <Sector Name="SY" Callsign="ZYTX_CTR" FullName="Shenyang Control" Frequency="118.900">
+    <ResponsibleSectors>SYN,SYS,SYW</ResponsibleSectors>
+  </Sector>
+  <Sector Name="SYN" Callsign="ZYTX_N_CTR" FullName="Shenyang Control" Frequency="133.250">
+    <Volumes>ZYTX_N_CTR,ZYTX_N1_CTR</Volumes>
+  </Sector>
+  <Sector Name="SYS" Callsign="ZYTX_S_CTR" FullName="Shenyang Control" Frequency="125.325">
+    <Volumes>ZYTX_S_CTR</Volumes>
+  </Sector>
+  <Sector Name="TXT" Callsign="ZYTX_TWR" FullName="Taoxian Tower" Frequency="118.100">
+    <Volumes>ZYTX TWR</Volumes>
+  </Sector>
+  <Sector Name="SYW" Callsign="ZYTX_W_CTR" FullName="Shenyang Control" Frequency="125.950">
+    <Volumes>ZYTX_W_CTR</Volumes>
+  </Sector>
+  <Sector Name="YJT" Callsign="ZYYJ_TWR" FullName="Yanji Tower" Frequency="118.750">
+    <Volumes>ZYYJ TWR</Volumes>
+  </Sector>
+</Sectors>

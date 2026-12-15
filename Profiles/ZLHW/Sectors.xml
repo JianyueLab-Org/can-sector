@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Sectors>
+  <Sector Name="DHT" Callsign="ZLDH_TWR" FullName="Dunhuang Tower" Frequency="118.600">
+    <Volumes>ZLDH TWR</Volumes>
+  </Sector>
+  <Sector Name="YCA" Callsign="ZLIC_APP" FullName="Yinchuan Approach" Frequency="124.050">
+    <Volumes>ZLIC APP</Volumes>
+  </Sector>
+  <Sector Name="ICT" Callsign="ZLIC_TWR" FullName="Yinchuan Tower" Frequency="118.350">
+    <Volumes>ZLIC TWR</Volumes>
+  </Sector>
+  <Sector Name="LZA" Callsign="ZLLL_APP" FullName="Lanzhou Approach" Frequency="120.250">
+    <Volumes>ZLLL APP A,ZLLL APP B</Volumes>
+  </Sector>
+  <Sector Name="LZ" Callsign="ZLLL_CTR" FullName="Lanzhou Control" Frequency="134.700">
+    <ResponsibleSectors>LZC,LZN,LZS</ResponsibleSectors>
+  </Sector>
+  <Sector Name="LZC" Callsign="ZLLL_C_CTR" FullName="Lanzhou Control" Frequency="123.750">
+    <Volumes>ZLLL_C_CTR</Volumes>
+  </Sector>
+  <Sector Name="LZN" Callsign="ZLLL_N_CTR" FullName="Lanzhou Control" Frequency="128.725">
+    <Volumes>ZLLL_N_CTR,ZLLL_N1_CTR</Volumes>
+  </Sector>
+  <Sector Name="LZS" Callsign="ZLLL_S_CTR" FullName="Lanzhou Control" Frequency="124.525">
+    <Volumes>ZLLL_S_CTR,ZLLL_S1_CTR,ZLLL_S2_CTR</Volumes>
+  </Sector>
+  <Sector Name="LLT" Callsign="ZLLL_TWR" FullName="Lanzhou Tower" Frequency="118.400">
+    <Volumes>ZLLL TWR</Volumes>
+  </Sector>
+  <Sector Name="XNA" Callsign="ZLXN_APP" FullName="Xining Approach" Frequency="119.875">
+    <Volumes>ZLXN APP</Volumes>
+  </Sector>
+  <Sector Name="XNT" Callsign="ZLXN_TWR" FullName="Xining Tower" Frequency="118.500">
+    <Volumes>ZLXN TWR</Volumes>
+  </Sector>
+  <Sector Name="XAA" Callsign="ZLXY_APP" FullName="Xi'an Approach" Frequency="125.100">
+    <Volumes>ZLXY APP</Volumes>
+  </Sector>
+  <Sector Name="XA" Callsign="ZLXY_CTR" FullName="Xi'an Control" Frequency="125.300">
+    <Volumes>ZLXY_CTR</Volumes>
+    <ResponsibleSectors>XAS</ResponsibleSectors>
+  </Sector>
+  <Sector Name="XAS" Callsign="ZLXY_S_CTR" FullName="Xi'an Control" Frequency="122.200">
+    <Volumes>ZLXY_S_CTR</Volumes>
+  </Sector>
+  <Sector Name="XYT" Callsign="ZLXY_TWR" FullName="Xianyang Tower" Frequency="130.450">
+    <Volumes>ZLXY TWR</Volumes>
+  </Sector>
+</Sectors>

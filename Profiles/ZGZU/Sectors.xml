@@ -1,0 +1,93 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Sectors>
+  <Sector Name="DYT" Callsign="ZGDY_TWR" FullName="Zhangjiajie Tower" Frequency="118.450">
+    <Volumes>ZGDY TWR</Volumes>
+  </Sector>
+  <Sector Name="GZA" Callsign="ZGGG_APP" FullName="Guangzhou Approach" Frequency="126.550">
+    <Volumes>ZGGG APP A,ZGGG APP B</Volumes>
+  </Sector>
+  <Sector Name="GZ" Callsign="ZGGG_CTR" FullName="Guangzhou Control" Frequency="118.950">
+    <ResponsibleSectors>GZC,GZE,GZN,GZS,GZW</ResponsibleSectors>
+  </Sector>
+  <Sector Name="GZC" Callsign="ZGGG_C_CTR" FullName="Guangzhou Control" Frequency="126.150">
+    <Volumes>ZGGG_C_CTR,ZGGG_C1_CTR</Volumes>
+  </Sector>
+  <Sector Name="GZE" Callsign="ZGGG_E_CTR" FullName="Guangzhou Control" Frequency="133.475">
+    <Volumes>ZGGG_E_CTR,ZGGG_E1_CTR</Volumes>
+  </Sector>
+  <Sector Name="GGTE" Callsign="ZGGG_E_TWR" FullName="Baiyun Tower" Frequency="118.100" />
+  <Sector Name="GZN" Callsign="ZGGG_N_CTR" FullName="Guangzhou Control" Frequency="118.900">
+    <Volumes>ZGGG_N_CTR,ZGGG_N1_CTR</Volumes>
+  </Sector>
+  <Sector Name="GZS" Callsign="ZGGG_S_CTR" FullName="Guangzhou Control" Frequency="124.450">
+    <Volumes>ZGGG_S_CTR A,ZGGG_S_CTR B,ZGGG_S1_CTR A,ZGGG_S1_CTR B</Volumes>
+  </Sector>
+  <Sector Name="GGT" Callsign="ZGGG_TWR" FullName="Baiyun Tower" Frequency="123.550">
+    <Volumes>ZGGG TWR</Volumes>
+  </Sector>
+  <Sector Name="GZW" Callsign="ZGGG_W_CTR" FullName="Guangzhou Control" Frequency="133.525">
+    <Volumes>ZGGG_W_CTR,ZGGG_W1_CTR</Volumes>
+  </Sector>
+  <Sector Name="GGTW" Callsign="ZGGG_W_TWR" FullName="Baiyun Tower" Frequency="118.325" />
+  <Sector Name="CSA" Callsign="ZGHA_APP" FullName="Changsha Approach" Frequency="119.650">
+    <Volumes>ZGHA APP</Volumes>
+  </Sector>
+  <Sector Name="CS" Callsign="ZGHA_CTR" FullName="Changsha Control" Frequency="132.550">
+    <Volumes>ZGHA_CTR</Volumes>
+    <ResponsibleSectors>CSW</ResponsibleSectors>
+  </Sector>
+  <Sector Name="HAT" Callsign="ZGHA_TWR" FullName="Huanghua Tower" Frequency="118.550">
+    <Volumes>ZGHA TWR</Volumes>
+  </Sector>
+  <Sector Name="CSW" Callsign="ZGHA_W_CTR" FullName="Changsha Control" Frequency="123.900">
+    <Volumes>ZGHA_W_CTR</Volumes>
+  </Sector>
+  <Sector Name="ZHA" Callsign="ZGJD_APP" FullName="Zhuhai Approach" Frequency="120.350">
+    <Volumes>ZGJD APP A,ZGJD APP B,ZGJD APP C,ZGJD APP D</Volumes>
+  </Sector>
+  <Sector Name="GLA" Callsign="ZGKL_APP" FullName="Guilin Approach" Frequency="120.850">
+    <Volumes>ZGKL APP</Volumes>
+  </Sector>
+  <Sector Name="KLT" Callsign="ZGKL_TWR" FullName="Liangjiang Tower" Frequency="118.000">
+    <Volumes>ZGKL TWR</Volumes>
+  </Sector>
+  <Sector Name="NNAP" Callsign="ZGNN_APP" FullName="Nanning Approach" Frequency="121.250">
+    <Volumes>ZGNN APP</Volumes>
+  </Sector>
+  <Sector Name="NN" Callsign="ZGNN_CTR" FullName="Nanning Control" Frequency="133.600">
+    <ResponsibleSectors>NNE,NNS,NNW</ResponsibleSectors>
+  </Sector>
+  <Sector Name="NNE" Callsign="ZGNN_E_CTR" FullName="Nanning Control" Frequency="132.700">
+    <Volumes>ZGNN_E_CTR A,ZGNN_E_CTR B,ZGNN_E_CTR C</Volumes>
+  </Sector>
+  <Sector Name="NNS" Callsign="ZGNN_S_CTR" FullName="Nanning Control" Frequency="133.950">
+    <Volumes>ZGNN_S_CTR A,ZGNN_S_CTR B,ZGNN_S_CTR C</Volumes>
+  </Sector>
+  <Sector Name="NNT" Callsign="ZGNN_TWR" FullName="Nanning Tower" Frequency="130.350">
+    <Volumes>ZGNN TWR</Volumes>
+  </Sector>
+  <Sector Name="NNW" Callsign="ZGNN_W_CTR" FullName="Nanning Control" Frequency="133.100">
+    <Volumes>ZGNN_W_CTR</Volumes>
+  </Sector>
+  <Sector Name="STA" Callsign="ZGOW_APP" FullName="Shantou Approach" Frequency="120.650">
+    <Volumes>ZGOW APP A,ZGOW APP B</Volumes>
+  </Sector>
+  <Sector Name="OWT" Callsign="ZGOW_TWR" FullName="Chaoshan Tower" Frequency="118.350">
+    <Volumes>ZGOW TWR</Volumes>
+  </Sector>
+  <Sector Name="SDT" Callsign="ZGSD_TWR" FullName="Jinwan Tower" Frequency="118.650">
+    <Volumes>ZGSD TWR</Volumes>
+  </Sector>
+  <Sector Name="SZT" Callsign="ZGSZ_TWR" FullName="Bao'an Tower" Frequency="118.450">
+    <Volumes>ZGSZ TWR</Volumes>
+  </Sector>
+  <Sector Name="YYT" Callsign="ZGYY_TWR" FullName="Yueyang Tower" Frequency="118.225">
+    <Volumes>ZGYY TWR</Volumes>
+  </Sector>
+  <Sector Name="ZJA" Callsign="ZGZJ_APP" FullName="Zhanjiang Approach" Frequency="120.875">
+    <Volumes>ZGZJ APP</Volumes>
+  </Sector>
+  <Sector Name="ZJT" Callsign="ZGZJ_TWR" FullName="Zhanjiang Tower" Frequency="118.750">
+    <Volumes>ZGZJ TWR</Volumes>
+  </Sector>
+</Sectors>

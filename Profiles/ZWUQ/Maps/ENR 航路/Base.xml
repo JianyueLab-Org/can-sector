@@ -1,0 +1,399 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Maps>
+  <Map Name="航路 · HJVW 及其他" Type="System2" Priority="7" Center="+394000.840+0830043.935" CustomColourName="AirwayLine">
+    <Line Width="0.8">
+      <Point>SANAM.J122.TAXOP</Point>
+    </Line>
+    <Line Width="0.8">
+      <Point>LUPRO.V116.ESDEX</Point>
+    </Line>
+    <Line Width="0.8">
+      <Point>NUKTI.V67.TESEN</Point>
+    </Line>
+    <Line Width="0.8">
+      <Point>PURPA.W112.TUSLI</Point>
+    </Line>
+    <Line Width="0.8">
+      <Point>LESVI.W119.KABDO</Point>
+    </Line>
+    <Line Width="0.8">
+      <Point>MAGIV.W176.KQS</Point>
+    </Line>
+    <Line Width="0.8">
+      <Point>KAMUD.W186.SADAN</Point>
+    </Line>
+    <Line Width="0.8">
+      <Point>MAGIV.W187.TUSLI</Point>
+    </Line>
+    <Line Width="0.8">
+      <Point>FKG.W188.GOVSA</Point>
+    </Line>
+    <Line Width="0.8">
+      <Point>AKLAS.W189.DAKPA</Point>
+    </Line>
+    <Line Width="0.8">
+      <Point>WUR.W190.QTV</Point>
+    </Line>
+    <Line Width="0.8">
+      <Point>ESDEX.W191.KARVI</Point>
+    </Line>
+    <Line Width="0.8">
+      <Point>FKG.W192.TUSLI</Point>
+    </Line>
+    <Line Width="0.8">
+      <Point>LIKMI.W270.BOTKI</Point>
+    </Line>
+    <Line Width="0.8">
+      <Point>BIKNO.W620.DNH</Point>
+    </Line>
+    <Line Width="0.8">
+      <Point>MOVBI.W621.DNH</Point>
+    </Line>
+    <Line Width="0.8">
+      <Point>YNN.W63.IGLOT</Point>
+    </Line>
+    <Line Width="0.8">
+      <Point>NUKTI.W66.GOVSA</Point>
+    </Line>
+    <Line Width="0.8">
+      <Point>FKG.W99.HAM</Point>
+    </Line>
+  </Map>
+  <Map Name="航路 · RNAV" Type="System2" Priority="6" Center="+394000.840+0830043.935" CustomColourName="AirwayRnav">
+    <Line Width="0.9">
+      <Point>TADOT.L141.KAMUD</Point>
+    </Line>
+    <Line Width="0.9">
+      <Point>REPKO.L147.KAMUD</Point>
+    </Line>
+    <Line Width="0.9">
+      <Point>AGVUT.L181.DSC</Point>
+    </Line>
+    <Line Width="0.9">
+      <Point>OGADO.L26.BAMAN</Point>
+    </Line>
+    <Line Width="0.9">
+      <Point>OGIGI.L43.KHG</Point>
+    </Line>
+    <Line Width="0.9">
+      <Point>ZITEN.L728.KAMUD</Point>
+    </Line>
+    <Line Width="0.9">
+      <Point>XKC.L888.TONAX</Point>
+    </Line>
+    <Line Width="0.9">
+      <Point>BERTO.M610.RULAD</Point>
+    </Line>
+    <Line Width="0.9">
+      <Point>LAGUK.N126.RULAD</Point>
+    </Line>
+    <Line Width="0.9">
+      <Point>LANBI.T137.GOPTO</Point>
+    </Line>
+    <Line Width="0.9">
+      <Point>SADAN.Y1.MAGOD</Point>
+    </Line>
+    <Line Width="0.9">
+      <Point>YP.Y3.UBGEM</Point>
+    </Line>
+  </Map>
+  <Map Name="航路 · ABGR 区域干线" Type="System2" Priority="5" Center="+394000.840+0830043.935" CustomColourName="AirwayMain">
+    <Line Width="1.1">
+      <Point>RULAD.A343.POSOT</Point>
+    </Line>
+    <Line Width="1.1">
+      <Point>SARIN.A368.FKG</Point>
+    </Line>
+    <Line Width="1.1">
+      <Point>RULAD.A460.XKC</Point>
+    </Line>
+    <Line Width="1.1">
+      <Point>KAMUD.A468.XKC</Point>
+    </Line>
+    <Line Width="1.1">
+      <Point>ADPET.B206.LANBI</Point>
+    </Line>
+    <Line Width="1.1">
+      <Point>PURPA.B215.IBANO</Point>
+    </Line>
+    <Line Width="1.1">
+      <Point>GORIS.B351.KAMUD</Point>
+    </Line>
+    <Line Width="1.1">
+      <Point>DUGIN.G206.PURPA</Point>
+    </Line>
+    <Line Width="1.1">
+      <Point>GOTKO.G325.PURPA</Point>
+    </Line>
+    <Line Width="1.1">
+      <Point>TEBUS.G401.URGEL</Point>
+    </Line>
+    <Line Width="1.1">
+      <Point>QTV.G470.IBANO</Point>
+    </Line>
+    <Line Width="1.1">
+      <Point>FKG.G588.IM</Point>
+    </Line>
+  </Map>
+  <Map Name="航路名" Type="System2" Priority="3" Center="+394000.840+0830043.935" CustomColourName="AirwayText">
+    <Label LabelOrientation="S">
+      <Point Name="B215">AKVOV</Point>
+      <Point Name="W119">GOBOK</Point>
+      <Point Name="A368">OMKEN</Point>
+      <Point Name="W112">DJQ</Point>
+      <Point Name="W192">AKLAS</Point>
+      <Point Name="W188">DAKPA</Point>
+      <Point Name="W190">MULOR</Point>
+      <Point Name="W99">DUDUR</Point>
+      <Point Name="G470">TAMOX</Point>
+      <Point Name="G588">NIRAV</Point>
+      <Point Name="W187">SADAN</Point>
+      <Point Name="L888">NOLEP</Point>
+      <Point Name="A343">NLT</Point>
+      <Point Name="B206">TAI</Point>
+      <Point Name="W186">PAMLI</Point>
+      <Point Name="Y3">KUS</Point>
+      <Point Name="A460">IDMOL</Point>
+      <Point Name="W176">KHG</Point>
+      <Point Name="W189">IDOPU</Point>
+      <Point Name="A468">LIMDO</Point>
+      <Point Name="W191">MOVBI</Point>
+      <Point Name="Y1">SUNPU</Point>
+      <Point Name="B351">KAMUD</Point>
+      <Point Name="G206">PURPA</Point>
+      <Point Name="G401">TEBUS</Point>
+      <Point Name="L181">DSC</Point>
+      <Point Name="L26">BAMAN</Point>
+      <Point Name="M610">RULAD</Point>
+      <Point Name="T137">GOPTO</Point>
+      <Point Name="V116">ESDEX</Point>
+      <Point Name="V67">NUKTI</Point>
+      <Point Name="W270">LIKMI</Point>
+      <Point Name="W63">YNN</Point>
+    </Label>
+  </Map>
+  <Map Name="导航台" Type="System2" Priority="3" Center="+394000.840+0830043.935" CustomColourName="NavaidMark">
+    <Symbol Type="Hexagon">
+      <Point>DJQ</Point>
+      <Point>DSC</Point>
+      <Point>FKG</Point>
+      <Point>HAM</Point>
+      <Point>HTN</Point>
+      <Point>KHG</Point>
+      <Point>KQS</Point>
+      <Point>KUS</Point>
+      <Point>NLT</Point>
+      <Point>OLP</Point>
+      <Point>QTV</Point>
+      <Point>SQH</Point>
+      <Point>TAI</Point>
+      <Point>TCH</Point>
+      <Point>WUR</Point>
+      <Point>XFY</Point>
+      <Point>XKC</Point>
+      <Point>YNN</Point>
+    </Symbol>
+    <Symbol Type="Circle">
+      <Point>F</Point>
+      <Point>L</Point>
+      <Point>O</Point>
+      <Point>R</Point>
+      <Point>U</Point>
+    </Symbol>
+  </Map>
+  <Map Name="航路点" Type="System2" Priority="3" Center="+394000.840+0830043.935" CustomColourName="FixMark">
+    <Symbol Type="HollowTriangle">
+      <Point>ADMUX</Point>
+      <Point>ADPET</Point>
+      <Point>AGOXA</Point>
+      <Point>AKLAS</Point>
+      <Point>AKVOV</Point>
+      <Point>AVLIM</Point>
+      <Point>BAMAN</Point>
+      <Point>BATUS</Point>
+      <Point>BEBEP</Point>
+      <Point>BEVTA</Point>
+      <Point>BIKNO</Point>
+      <Point>BIVEX</Point>
+      <Point>DAKPA</Point>
+      <Point>DUBUV</Point>
+      <Point>DUDUR</Point>
+      <Point>DUMAM</Point>
+      <Point>EPDAG</Point>
+      <Point>ESBID</Point>
+      <Point>ESDEX</Point>
+      <Point>ESGIV</Point>
+      <Point>EXURU</Point>
+      <Point>GOBOK</Point>
+      <Point>GOPTO</Point>
+      <Point>IDLAL</Point>
+      <Point>IDMOL</Point>
+      <Point>IDOPU</Point>
+      <Point>IGBIS</Point>
+      <Point>IGLOT</Point>
+      <Point>IKARA</Point>
+      <Point>IPMUN</Point>
+      <Point>IRPEP</Point>
+      <Point>ISBEB</Point>
+      <Point>KABDO</Point>
+      <Point>KAGSO</Point>
+      <Point>KAMUD</Point>
+      <Point>KANPI</Point>
+      <Point>KEXAB</Point>
+      <Point>LEDEM</Point>
+      <Point>LESVI</Point>
+      <Point>LIKMI</Point>
+      <Point>LIMDO</Point>
+      <Point>LUPRO</Point>
+      <Point>MAGIV</Point>
+      <Point>MENOD</Point>
+      <Point>MOVBI</Point>
+      <Point>MULOR</Point>
+      <Point>NIRAV</Point>
+      <Point>NIXER</Point>
+      <Point>NOLEP</Point>
+      <Point>NUKTI</Point>
+      <Point>OBDEG</Point>
+      <Point>ODURI</Point>
+      <Point>OGEDI</Point>
+      <Point>OMDAX</Point>
+      <Point>OMKEN</Point>
+      <Point>OSUPO</Point>
+      <Point>PAMLI</Point>
+      <Point>PEBGO</Point>
+      <Point>POSOT</Point>
+      <Point>POVEK</Point>
+      <Point>PUBAM</Point>
+      <Point>PUBUR</Point>
+      <Point>PURPA</Point>
+      <Point>REDUB</Point>
+      <Point>RIMDU</Point>
+      <Point>RULAD</Point>
+      <Point>RUSDI</Point>
+      <Point>SADAN</Point>
+      <Point>SAKLU</Point>
+      <Point>SALMO</Point>
+      <Point>SUNPU</Point>
+      <Point>TAMOX</Point>
+      <Point>TEBUS</Point>
+      <Point>TEPUT</Point>
+      <Point>UGPEL</Point>
+      <Point>UPKOT</Point>
+      <Point>VARMI</Point>
+      <Point>VESED</Point>
+      <Point>VIDUT</Point>
+    </Symbol>
+  </Map>
+  <Map Name="导航台识别码" Type="System2" Priority="2" Center="+394000.840+0830043.935" CustomColourName="NavaidText">
+    <Label LabelOrientation="NE">
+      <Point Name="DJQ">DJQ</Point>
+      <Point Name="DSC">DSC</Point>
+      <Point Name="FKG">FKG</Point>
+      <Point Name="HAM">HAM</Point>
+      <Point Name="HTN">HTN</Point>
+      <Point Name="KHG">KHG</Point>
+      <Point Name="KQS">KQS</Point>
+      <Point Name="KUS">KUS</Point>
+      <Point Name="NLT">NLT</Point>
+      <Point Name="OLP">OLP</Point>
+      <Point Name="QTV">QTV</Point>
+      <Point Name="SQH">SQH</Point>
+      <Point Name="TAI">TAI</Point>
+      <Point Name="TCH">TCH</Point>
+      <Point Name="WUR">WUR</Point>
+      <Point Name="XFY">XFY</Point>
+      <Point Name="XKC">XKC</Point>
+      <Point Name="YNN">YNN</Point>
+    </Label>
+    <Label LabelOrientation="NE">
+      <Point Name="F">F</Point>
+      <Point Name="L">L</Point>
+      <Point Name="O">O</Point>
+      <Point Name="R">R</Point>
+      <Point Name="U">U</Point>
+    </Label>
+  </Map>
+  <Map Name="航路点名" Type="System2" Priority="2" Center="+394000.840+0830043.935" CustomColourName="FixText">
+    <Label LabelOrientation="NE">
+      <Point Name="ADMUX">ADMUX</Point>
+      <Point Name="ADPET">ADPET</Point>
+      <Point Name="AGOXA">AGOXA</Point>
+      <Point Name="AKLAS">AKLAS</Point>
+      <Point Name="AKVOV">AKVOV</Point>
+      <Point Name="AVLIM">AVLIM</Point>
+      <Point Name="BAMAN">BAMAN</Point>
+      <Point Name="BATUS">BATUS</Point>
+      <Point Name="BEBEP">BEBEP</Point>
+      <Point Name="BEVTA">BEVTA</Point>
+      <Point Name="BIKNO">BIKNO</Point>
+      <Point Name="BIVEX">BIVEX</Point>
+      <Point Name="DAKPA">DAKPA</Point>
+      <Point Name="DUBUV">DUBUV</Point>
+      <Point Name="DUDUR">DUDUR</Point>
+      <Point Name="DUMAM">DUMAM</Point>
+      <Point Name="EPDAG">EPDAG</Point>
+      <Point Name="ESBID">ESBID</Point>
+      <Point Name="ESDEX">ESDEX</Point>
+      <Point Name="ESGIV">ESGIV</Point>
+      <Point Name="EXURU">EXURU</Point>
+      <Point Name="GOBOK">GOBOK</Point>
+      <Point Name="GOPTO">GOPTO</Point>
+      <Point Name="IDLAL">IDLAL</Point>
+      <Point Name="IDMOL">IDMOL</Point>
+      <Point Name="IDOPU">IDOPU</Point>
+      <Point Name="IGBIS">IGBIS</Point>
+      <Point Name="IGLOT">IGLOT</Point>
+      <Point Name="IKARA">IKARA</Point>
+      <Point Name="IPMUN">IPMUN</Point>
+      <Point Name="IRPEP">IRPEP</Point>
+      <Point Name="ISBEB">ISBEB</Point>
+      <Point Name="KABDO">KABDO</Point>
+      <Point Name="KAGSO">KAGSO</Point>
+      <Point Name="KAMUD">KAMUD</Point>
+      <Point Name="KANPI">KANPI</Point>
+      <Point Name="KEXAB">KEXAB</Point>
+      <Point Name="LEDEM">LEDEM</Point>
+      <Point Name="LESVI">LESVI</Point>
+      <Point Name="LIKMI">LIKMI</Point>
+      <Point Name="LIMDO">LIMDO</Point>
+      <Point Name="LUPRO">LUPRO</Point>
+      <Point Name="MAGIV">MAGIV</Point>
+      <Point Name="MENOD">MENOD</Point>
+      <Point Name="MOVBI">MOVBI</Point>
+      <Point Name="MULOR">MULOR</Point>
+      <Point Name="NIRAV">NIRAV</Point>
+      <Point Name="NIXER">NIXER</Point>
+      <Point Name="NOLEP">NOLEP</Point>
+      <Point Name="NUKTI">NUKTI</Point>
+      <Point Name="OBDEG">OBDEG</Point>
+      <Point Name="ODURI">ODURI</Point>
+      <Point Name="OGEDI">OGEDI</Point>
+      <Point Name="OMDAX">OMDAX</Point>
+      <Point Name="OMKEN">OMKEN</Point>
+      <Point Name="OSUPO">OSUPO</Point>
+      <Point Name="PAMLI">PAMLI</Point>
+      <Point Name="PEBGO">PEBGO</Point>
+      <Point Name="POSOT">POSOT</Point>
+      <Point Name="POVEK">POVEK</Point>
+      <Point Name="PUBAM">PUBAM</Point>
+      <Point Name="PUBUR">PUBUR</Point>
+      <Point Name="PURPA">PURPA</Point>
+      <Point Name="REDUB">REDUB</Point>
+      <Point Name="RIMDU">RIMDU</Point>
+      <Point Name="RULAD">RULAD</Point>
+      <Point Name="RUSDI">RUSDI</Point>
+      <Point Name="SADAN">SADAN</Point>
+      <Point Name="SAKLU">SAKLU</Point>
+      <Point Name="SALMO">SALMO</Point>
+      <Point Name="SUNPU">SUNPU</Point>
+      <Point Name="TAMOX">TAMOX</Point>
+      <Point Name="TEBUS">TEBUS</Point>
+      <Point Name="TEPUT">TEPUT</Point>
+      <Point Name="UGPEL">UGPEL</Point>
+      <Point Name="UPKOT">UPKOT</Point>
+      <Point Name="VARMI">VARMI</Point>
+      <Point Name="VESED">VESED</Point>
+      <Point Name="VIDUT">VIDUT</Point>
+    </Label>
+  </Map>
+</Maps>

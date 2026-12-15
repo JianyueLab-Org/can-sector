@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- 在线扇区窗口与 121.5 GUARD（共用设置见 ../Directory.Build.props） -->
+  <PropertyGroup>
+    <RootNamespace>OnlineSectors</RootNamespace>
+    <AssemblyName>OnlineSectors</AssemblyName>
+    <Description>在线扇区窗口与 121.5 GUARD</Description>
+  </PropertyGroup>
+
+</Project>

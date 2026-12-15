@@ -1,0 +1,162 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Maps>
+  <Map Type="System2" Name="IAP · 04 NDB DME" Priority="3" Center="+443129.000+1293409.000" CustomColourName="ApproachOther">
+    <Line Width="1.3" Pattern="Dashed">CQ04/FQ04</Line>
+    <Line Width="1.3" Pattern="Dashed">FQ04/MQ04</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="CQ04">CQ04</Point>
+      <Point Name="FQ04">FQ04</Point>
+      <Point Name="MQ04">MQ04</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 22 ILS Y" Priority="3" Center="+443129.000+1293409.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">CF22/FF22</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="CF22">CF22</Point>
+      <Point Name="FF22">FF22</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 22 ILS Z" Priority="3" Center="+443129.000+1293409.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">CF22/FF22</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="CF22">CF22</Point>
+      <Point Name="FF22">FF22</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 22 NDB" Priority="3" Center="+443129.000+1293409.000" CustomColourName="ApproachOther">
+    <Line Width="1.3" Pattern="Dashed">FN22/X</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="FN22">FN22</Point>
+      <Point Name="X">X</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 22 NDB DME" Priority="3" Center="+443129.000+1293409.000" CustomColourName="ApproachOther">
+    <Line Width="1.3" Pattern="Dashed">CQ22/FQ22</Line>
+    <Line Width="1.3" Pattern="Dashed">FQ22/58DME</Line>
+    <Line Width="1.3" Pattern="Dashed">58DME/X</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="58DME">58DME</Point>
+      <Point Name="CQ22">CQ22</Point>
+      <Point Name="FQ22">FQ22</Point>
+      <Point Name="X">X</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 22 VOR DME" Priority="3" Center="+443129.000+1293409.000" CustomColourName="ApproachOther">
+    <Line Width="0.8" Pattern="Dashed">MD22/MDJ</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="MD22">MD22</Point>
+      <Point Name="MDJ">MDJ</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · UGA01D 04" Priority="4" Center="+443129.000+1293409.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">MDJ/V</Line>
+    <Line Width="0.8" Pattern="Dashed">V/UGABI</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="MDJ">MDJ</Point>
+      <Point Name="UGABI">UGABI</Point>
+      <Point Name="V">V</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · UGA02D 04" Priority="4" Center="+443129.000+1293409.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">MDJ/V</Line>
+    <Line Width="0.8" Pattern="Dashed">V/UGABI</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="MDJ">MDJ</Point>
+      <Point Name="UGABI">UGABI</Point>
+      <Point Name="V">V</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · UGA03D 04" Priority="4" Center="+443129.000+1293409.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">X/D250Z</Line>
+    <Line Width="0.8" Pattern="Dashed">D250Z/UGABI</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D250Z">D250Z</Point>
+      <Point Name="UGABI">UGABI</Point>
+      <Point Name="X">X</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · UGA04D 04" Priority="4" Center="+443129.000+1293409.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">X/D250Z</Line>
+    <Line Width="0.8" Pattern="Dashed">D250Z/UGABI</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D250Z">D250Z</Point>
+      <Point Name="UGABI">UGABI</Point>
+      <Point Name="X">X</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · UGA09D 04" Priority="4" Center="+443129.000+1293409.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">MD551/MD402</Line>
+    <Line Width="0.8" Pattern="Dashed">MD402/UGABI</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="MD402">MD402</Point>
+      <Point Name="MD551">MD551</Point>
+      <Point Name="UGABI">UGABI</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · UGA11D 22" Priority="4" Center="+443129.000+1293409.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">V/UGABI</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="UGABI">UGABI</Point>
+      <Point Name="V">V</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · UGA12D 22" Priority="4" Center="+443129.000+1293409.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">MDJ/V</Line>
+    <Line Width="0.8" Pattern="Dashed">V/UGABI</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="MDJ">MDJ</Point>
+      <Point Name="UGABI">UGABI</Point>
+      <Point Name="V">V</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · UGA13D 22" Priority="4" Center="+443129.000+1293409.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">X/D250Z</Line>
+    <Line Width="0.8" Pattern="Dashed">D250Z/UGABI</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D250Z">D250Z</Point>
+      <Point Name="UGABI">UGABI</Point>
+      <Point Name="X">X</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · UGA19D 22" Priority="4" Center="+443129.000+1293409.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">MD653/MD402</Line>
+    <Line Width="0.8" Pattern="Dashed">MD402/UGABI</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="MD402">MD402</Point>
+      <Point Name="MD653">MD653</Point>
+      <Point Name="UGABI">UGABI</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · UGA01A 04" Priority="4" Center="+443129.000+1293409.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">UGABI/V</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="UGABI">UGABI</Point>
+      <Point Name="V">V</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · UGA02A 04" Priority="4" Center="+443129.000+1293409.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">UGABI/V</Line>
+    <Line Width="0.8">V/MDJ</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="MDJ">MDJ</Point>
+      <Point Name="UGABI">UGABI</Point>
+      <Point Name="V">V</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · UGA11A 22" Priority="4" Center="+443129.000+1293409.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">UGABI/MDJ</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="MDJ">MDJ</Point>
+      <Point Name="UGABI">UGABI</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · UGA12A 22" Priority="4" Center="+443129.000+1293409.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">UGABI/D250Z</Line>
+    <Line Width="0.8">D250Z/X</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D250Z">D250Z</Point>
+      <Point Name="UGABI">UGABI</Point>
+      <Point Name="X">X</Point>
+    </Label>
+  </Map>
+</Maps>

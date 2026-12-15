@@ -1,0 +1,640 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Maps>
+  <Map Type="System2" Name="IAP · 08 ILS X" Priority="3" Center="+181811.000+1092444.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">SY462/SY461</Line>
+    <Line Width="1.3">SY461/SY932</Line>
+    <Line Width="1.3">SY935/SY934</Line>
+    <Line Width="1.3">SY934/SY932</Line>
+    <Line Width="1.3">SY932/FF08X</Line>
+    <Line Width="0.8" Pattern="Dashed">SY468/SY463</Line>
+    <Line Width="0.8" Pattern="Dashed">SY463/SY462</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="FF08X">FF08X</Point>
+      <Point Name="SY461">SY461</Point>
+      <Point Name="SY462">SY462</Point>
+      <Point Name="SY463">SY463</Point>
+      <Point Name="SY468">SY468</Point>
+      <Point Name="SY932">SY932</Point>
+      <Point Name="SY934">SY934</Point>
+      <Point Name="SY935">SY935</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 08 ILS Y" Priority="3" Center="+181811.000+1092444.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">A/D182C</Line>
+    <Line Width="1.3">D182C/D264O</Line>
+    <Line Width="1.3">D264O/CF08</Line>
+    <Line Width="1.3">D046H/D046A</Line>
+    <Line Width="1.3">D046A/CF08</Line>
+    <Line Width="1.3">SYX/CF08</Line>
+    <Line Width="1.3">CF08/FF08</Line>
+    <Line Width="1.3">K/SYX</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="A">A</Point>
+      <Point Name="CF08">CF08</Point>
+      <Point Name="D046A">D046A</Point>
+      <Point Name="D046H">D046H</Point>
+      <Point Name="D182C">D182C</Point>
+      <Point Name="D264O">D264O</Point>
+      <Point Name="FF08">FF08</Point>
+      <Point Name="K">K</Point>
+      <Point Name="SYX">SYX</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 08 ILS Z" Priority="3" Center="+181811.000+1092444.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">SY462/SY461</Line>
+    <Line Width="1.3">SY463/SY461</Line>
+    <Line Width="1.3">SY498/SY461</Line>
+    <Line Width="1.3">SY461/FF08</Line>
+    <Line Width="0.8" Pattern="Dashed">SY468/SY463</Line>
+    <Line Width="0.8" Pattern="Dashed">SY463/SY462</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="FF08">FF08</Point>
+      <Point Name="SY461">SY461</Point>
+      <Point Name="SY462">SY462</Point>
+      <Point Name="SY463">SY463</Point>
+      <Point Name="SY468">SY468</Point>
+      <Point Name="SY498">SY498</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 08 VOR DME" Priority="3" Center="+181811.000+1092444.000" CustomColourName="ApproachOther">
+    <Line Width="1.3" Pattern="Dashed">A/D182C</Line>
+    <Line Width="1.3" Pattern="Dashed">D182C/D264O</Line>
+    <Line Width="1.3" Pattern="Dashed">D264O/CF08</Line>
+    <Line Width="1.3" Pattern="Dashed">D046H/D046A</Line>
+    <Line Width="1.3" Pattern="Dashed">D046A/CF08</Line>
+    <Line Width="1.3" Pattern="Dashed">SYX/CF08</Line>
+    <Line Width="1.3" Pattern="Dashed">CF08/FF08</Line>
+    <Line Width="1.3" Pattern="Dashed">FF08/K</Line>
+    <Line Width="0.8" Pattern="Dashed">K/SYX</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="A">A</Point>
+      <Point Name="CF08">CF08</Point>
+      <Point Name="D046A">D046A</Point>
+      <Point Name="D046H">D046H</Point>
+      <Point Name="D182C">D182C</Point>
+      <Point Name="D264O">D264O</Point>
+      <Point Name="FF08">FF08</Point>
+      <Point Name="K">K</Point>
+      <Point Name="SYX">SYX</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 26 ILS Y" Priority="3" Center="+181811.000+1092444.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">CF26/FF26</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="CF26">CF26</Point>
+      <Point Name="FF26">FF26</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 26 ILS Z" Priority="3" Center="+181811.000+1092444.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">SY501/SY504</Line>
+    <Line Width="1.3">SY507/SY506</Line>
+    <Line Width="1.3">SY506/SY504</Line>
+    <Line Width="1.3">SY504/FF26</Line>
+    <Line Width="0.8" Pattern="Dashed">SY510/SYX</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="FF26">FF26</Point>
+      <Point Name="SY501">SY501</Point>
+      <Point Name="SY504">SY504</Point>
+      <Point Name="SY506">SY506</Point>
+      <Point Name="SY507">SY507</Point>
+      <Point Name="SY510">SY510</Point>
+      <Point Name="SYX">SYX</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 26 VOR DME" Priority="3" Center="+181811.000+1092444.000" CustomColourName="ApproachOther">
+    <Line Width="1.3" Pattern="Dashed">CF26/FF26</Line>
+    <Line Width="1.3" Pattern="Dashed">FF26/39VOR</Line>
+    <Line Width="1.3" Pattern="Dashed">39VOR/HUT</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="39VOR">39VOR</Point>
+      <Point Name="CF26">CF26</Point>
+      <Point Name="FF26">FF26</Point>
+      <Point Name="HUT">HUT</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · KAGU1N 08" Priority="4" Center="+181811.000+1092444.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">VEGDO/SY604</Line>
+    <Line Width="0.8" Pattern="Dashed">SY604/AGEGI</Line>
+    <Line Width="0.8" Pattern="Dashed">AGEGI/KAGUK</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="AGEGI">AGEGI</Point>
+      <Point Name="KAGUK">KAGUK</Point>
+      <Point Name="SY604">SY604</Point>
+      <Point Name="VEGDO">VEGDO</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · KAGU2Q 08" Priority="4" Center="+181811.000+1092444.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">VEGDO/SY604</Line>
+    <Line Width="0.8" Pattern="Dashed">SY604/AGEGI</Line>
+    <Line Width="0.8" Pattern="Dashed">AGEGI/KAGUK</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="AGEGI">AGEGI</Point>
+      <Point Name="KAGUK">KAGUK</Point>
+      <Point Name="SY604">SY604</Point>
+      <Point Name="VEGDO">VEGDO</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · KAGU92 26" Priority="4" Center="+181811.000+1092444.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">AGEGI/KAGUK</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="AGEGI">AGEGI</Point>
+      <Point Name="KAGUK">KAGUK</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · KAGU9Z 26" Priority="4" Center="+181811.000+1092444.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">DER26/SY706</Line>
+    <Line Width="0.8" Pattern="Dashed">SY706/AGEGI</Line>
+    <Line Width="0.8" Pattern="Dashed">AGEGI/KAGUK</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="AGEGI">AGEGI</Point>
+      <Point Name="DER26">DER26</Point>
+      <Point Name="KAGUK">KAGUK</Point>
+      <Point Name="SY706">SY706</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · PORA16 08" Priority="4" Center="+181811.000+1092444.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">K/DOSTA</Line>
+    <Line Width="0.8" Pattern="Dashed">DOSTA/PORAP</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DOSTA">DOSTA</Point>
+      <Point Name="K">K</Point>
+      <Point Name="PORAP">PORAP</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · PORA1N 08" Priority="4" Center="+181811.000+1092444.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">DOSTA/SY802</Line>
+    <Line Width="0.8" Pattern="Dashed">SY802/PORAP</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DOSTA">DOSTA</Point>
+      <Point Name="PORAP">PORAP</Point>
+      <Point Name="SY802">SY802</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · PORA28 08" Priority="4" Center="+181811.000+1092444.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">DOSTA/PORAP</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DOSTA">DOSTA</Point>
+      <Point Name="PORAP">PORAP</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · PORA2Q 08" Priority="4" Center="+181811.000+1092444.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">K/DOSTA</Line>
+    <Line Width="0.8" Pattern="Dashed">DOSTA/SY802</Line>
+    <Line Width="0.8" Pattern="Dashed">SY802/PORAP</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DOSTA">DOSTA</Point>
+      <Point Name="K">K</Point>
+      <Point Name="PORAP">PORAP</Point>
+      <Point Name="SY802">SY802</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · PORA34 08" Priority="4" Center="+181811.000+1092444.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">K/DOSTA</Line>
+    <Line Width="0.8" Pattern="Dashed">DOSTA/PORAP</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DOSTA">DOSTA</Point>
+      <Point Name="K">K</Point>
+      <Point Name="PORAP">PORAP</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · PORA7X 26" Priority="4" Center="+181811.000+1092444.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">DER26/SY704</Line>
+    <Line Width="0.8" Pattern="Dashed">SY704/SY709</Line>
+    <Line Width="0.8" Pattern="Dashed">SY709/DOSTA</Line>
+    <Line Width="0.8" Pattern="Dashed">DOSTA/SY802</Line>
+    <Line Width="0.8" Pattern="Dashed">SY802/PORAP</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DER26">DER26</Point>
+      <Point Name="DOSTA">DOSTA</Point>
+      <Point Name="PORAP">PORAP</Point>
+      <Point Name="SY704">SY704</Point>
+      <Point Name="SY709">SY709</Point>
+      <Point Name="SY802">SY802</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · PORA86 26" Priority="4" Center="+181811.000+1092444.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">HUT/DOSTA</Line>
+    <Line Width="0.8" Pattern="Dashed">DOSTA/PORAP</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DOSTA">DOSTA</Point>
+      <Point Name="HUT">HUT</Point>
+      <Point Name="PORAP">PORAP</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · PORA8Y 26" Priority="4" Center="+181811.000+1092444.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">DER26/SY705</Line>
+    <Line Width="0.8" Pattern="Dashed">SY705/SY709</Line>
+    <Line Width="0.8" Pattern="Dashed">SY709/DOSTA</Line>
+    <Line Width="0.8" Pattern="Dashed">DOSTA/SY802</Line>
+    <Line Width="0.8" Pattern="Dashed">SY802/PORAP</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DER26">DER26</Point>
+      <Point Name="DOSTA">DOSTA</Point>
+      <Point Name="PORAP">PORAP</Point>
+      <Point Name="SY705">SY705</Point>
+      <Point Name="SY709">SY709</Point>
+      <Point Name="SY802">SY802</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · PORA92 26" Priority="4" Center="+181811.000+1092444.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">DOSTA/PORAP</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DOSTA">DOSTA</Point>
+      <Point Name="PORAP">PORAP</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · PORA9Z 26" Priority="4" Center="+181811.000+1092444.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">DER26/SY705</Line>
+    <Line Width="0.8" Pattern="Dashed">SY705/DOSTA</Line>
+    <Line Width="0.8" Pattern="Dashed">DOSTA/SY802</Line>
+    <Line Width="0.8" Pattern="Dashed">SY802/PORAP</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DER26">DER26</Point>
+      <Point Name="DOSTA">DOSTA</Point>
+      <Point Name="PORAP">PORAP</Point>
+      <Point Name="SY705">SY705</Point>
+      <Point Name="SY802">SY802</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · SAVN16 08" Priority="4" Center="+181811.000+1092444.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">VEGDO/ATALA</Line>
+    <Line Width="0.8" Pattern="Dashed">ATALA/SAVNO</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="ATALA">ATALA</Point>
+      <Point Name="SAVNO">SAVNO</Point>
+      <Point Name="VEGDO">VEGDO</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · SAVN1N 08" Priority="4" Center="+181811.000+1092444.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">VEGDO/ATALA</Line>
+    <Line Width="0.8" Pattern="Dashed">ATALA/SAVNO</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="ATALA">ATALA</Point>
+      <Point Name="SAVNO">SAVNO</Point>
+      <Point Name="VEGDO">VEGDO</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · SAVN28 08" Priority="4" Center="+181811.000+1092444.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">K/VEGDO</Line>
+    <Line Width="0.8" Pattern="Dashed">VEGDO/ATALA</Line>
+    <Line Width="0.8" Pattern="Dashed">ATALA/SAVNO</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="ATALA">ATALA</Point>
+      <Point Name="K">K</Point>
+      <Point Name="SAVNO">SAVNO</Point>
+      <Point Name="VEGDO">VEGDO</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · SAVN2Q 08" Priority="4" Center="+181811.000+1092444.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">VEGDO/ATALA</Line>
+    <Line Width="0.8" Pattern="Dashed">ATALA/SAVNO</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="ATALA">ATALA</Point>
+      <Point Name="SAVNO">SAVNO</Point>
+      <Point Name="VEGDO">VEGDO</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · SAVN34 08" Priority="4" Center="+181811.000+1092444.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">VEGDO/ATALA</Line>
+    <Line Width="0.8" Pattern="Dashed">ATALA/SAVNO</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="ATALA">ATALA</Point>
+      <Point Name="SAVNO">SAVNO</Point>
+      <Point Name="VEGDO">VEGDO</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · SAVN9Z 26" Priority="4" Center="+181811.000+1092444.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">DER26/SY705</Line>
+    <Line Width="0.8" Pattern="Dashed">SY705/SY708</Line>
+    <Line Width="0.8" Pattern="Dashed">SY708/ATALA</Line>
+    <Line Width="0.8" Pattern="Dashed">ATALA/SAVNO</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="ATALA">ATALA</Point>
+      <Point Name="DER26">DER26</Point>
+      <Point Name="SAVNO">SAVNO</Point>
+      <Point Name="SY705">SY705</Point>
+      <Point Name="SY708">SY708</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · KAGU16 08" Priority="4" Center="+181811.000+1092444.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">VEGDO/D182O</Line>
+    <Line Width="0.8" Pattern="Dashed">D182O/AGEGI</Line>
+    <Line Width="0.8" Pattern="Dashed">AGEGI/KAGUK</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="AGEGI">AGEGI</Point>
+      <Point Name="D182O">D182O</Point>
+      <Point Name="KAGUK">KAGUK</Point>
+      <Point Name="VEGDO">VEGDO</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · KAGU28 08" Priority="4" Center="+181811.000+1092444.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">K/VEGDO</Line>
+    <Line Width="0.8" Pattern="Dashed">VEGDO/D182O</Line>
+    <Line Width="0.8" Pattern="Dashed">D182O/AGEGI</Line>
+    <Line Width="0.8" Pattern="Dashed">AGEGI/KAGUK</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="AGEGI">AGEGI</Point>
+      <Point Name="D182O">D182O</Point>
+      <Point Name="K">K</Point>
+      <Point Name="KAGUK">KAGUK</Point>
+      <Point Name="VEGDO">VEGDO</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · KAGU34 08" Priority="4" Center="+181811.000+1092444.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">VEGDO/D182O</Line>
+    <Line Width="0.8" Pattern="Dashed">D182O/AGEGI</Line>
+    <Line Width="0.8" Pattern="Dashed">AGEGI/KAGUK</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="AGEGI">AGEGI</Point>
+      <Point Name="D182O">D182O</Point>
+      <Point Name="KAGUK">KAGUK</Point>
+      <Point Name="VEGDO">VEGDO</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · SAVN92 26" Priority="4" Center="+181811.000+1092444.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">D154N/ATALA</Line>
+    <Line Width="0.8" Pattern="Dashed">ATALA/SAVNO</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="ATALA">ATALA</Point>
+      <Point Name="D154N">D154N</Point>
+      <Point Name="SAVNO">SAVNO</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · DABU1A 08" Priority="4" Center="+181811.000+1092444.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">DABUB/WL</Line>
+    <Line Width="0.8">WL/SY468</Line>
+    <Line Width="0.8">SY468/SY463</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DABUB">DABUB</Point>
+      <Point Name="SY463">SY463</Point>
+      <Point Name="SY468">SY468</Point>
+      <Point Name="WL">WL</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · DABU2C 08" Priority="4" Center="+181811.000+1092444.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">DABUB/WL</Line>
+    <Line Width="0.8">WL/SY497</Line>
+    <Line Width="0.8">SY497/SY498</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DABUB">DABUB</Point>
+      <Point Name="SY497">SY497</Point>
+      <Point Name="SY498">SY498</Point>
+      <Point Name="WL">WL</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · DABU3D 08" Priority="4" Center="+181811.000+1092444.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">DABUB/WL</Line>
+    <Line Width="0.8">WL/SY935</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DABUB">DABUB</Point>
+      <Point Name="SY935">SY935</Point>
+      <Point Name="WL">WL</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · DABU7H 26" Priority="4" Center="+181811.000+1092444.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">DABUB/WL</Line>
+    <Line Width="0.8">WL/SY935</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DABUB">DABUB</Point>
+      <Point Name="SY935">SY935</Point>
+      <Point Name="WL">WL</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · DABU8J 26" Priority="4" Center="+181811.000+1092444.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">DABUB/WL</Line>
+    <Line Width="0.8">WL/SY468</Line>
+    <Line Width="0.8">SY468/SY501</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DABUB">DABUB</Point>
+      <Point Name="SY468">SY468</Point>
+      <Point Name="SY501">SY501</Point>
+      <Point Name="WL">WL</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · DABU9K 26" Priority="4" Center="+181811.000+1092444.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">DABUB/WL</Line>
+    <Line Width="0.8">WL/SY507</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DABUB">DABUB</Point>
+      <Point Name="SY507">SY507</Point>
+      <Point Name="WL">WL</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · KAGU17 08" Priority="4" Center="+181811.000+1092444.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">KAGUK/AGEGI</Line>
+    <Line Width="0.8">AGEGI/A</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="A">A</Point>
+      <Point Name="AGEGI">AGEGI</Point>
+      <Point Name="KAGUK">KAGUK</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · KAGU1A 08" Priority="4" Center="+181811.000+1092444.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">KAGUK/AGEGI</Line>
+    <Line Width="0.8">AGEGI/SY464</Line>
+    <Line Width="0.8">SY464/SY462</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="AGEGI">AGEGI</Point>
+      <Point Name="KAGUK">KAGUK</Point>
+      <Point Name="SY462">SY462</Point>
+      <Point Name="SY464">SY464</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · KAGU25 08" Priority="4" Center="+181811.000+1092444.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">KAGUK/AGEGI</Line>
+    <Line Width="0.8">AGEGI/A</Line>
+    <Line Width="0.8">A/SYX</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="A">A</Point>
+      <Point Name="AGEGI">AGEGI</Point>
+      <Point Name="KAGUK">KAGUK</Point>
+      <Point Name="SYX">SYX</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · KAGU7H 26" Priority="4" Center="+181811.000+1092444.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">KAGUK/AGEGI</Line>
+    <Line Width="0.8">AGEGI/SY508</Line>
+    <Line Width="0.8">SY508/SY468</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="AGEGI">AGEGI</Point>
+      <Point Name="KAGUK">KAGUK</Point>
+      <Point Name="SY468">SY468</Point>
+      <Point Name="SY508">SY508</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · KAGU8J 26" Priority="4" Center="+181811.000+1092444.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">KAGUK/AGEGI</Line>
+    <Line Width="0.8">AGEGI/SY508</Line>
+    <Line Width="0.8">SY508/SY468</Line>
+    <Line Width="0.8">SY468/SY501</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="AGEGI">AGEGI</Point>
+      <Point Name="KAGUK">KAGUK</Point>
+      <Point Name="SY468">SY468</Point>
+      <Point Name="SY501">SY501</Point>
+      <Point Name="SY508">SY508</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · KAGU91 26" Priority="4" Center="+181811.000+1092444.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">KAGUK/AGEGI</Line>
+    <Line Width="0.8">AGEGI/A</Line>
+    <Line Width="0.8">A/SYX</Line>
+    <Line Width="0.8">SYX/HUT</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="A">A</Point>
+      <Point Name="AGEGI">AGEGI</Point>
+      <Point Name="HUT">HUT</Point>
+      <Point Name="KAGUK">KAGUK</Point>
+      <Point Name="SYX">SYX</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · KAGU9K 26" Priority="4" Center="+181811.000+1092444.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">KAGUK/AGEGI</Line>
+    <Line Width="0.8">AGEGI/SYX</Line>
+    <Line Width="0.8">SYX/SY507</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="AGEGI">AGEGI</Point>
+      <Point Name="KAGUK">KAGUK</Point>
+      <Point Name="SY507">SY507</Point>
+      <Point Name="SYX">SYX</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · UPRS1A 08" Priority="4" Center="+181811.000+1092444.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">UPRIS/SY801</Line>
+    <Line Width="0.8">SY801/WL</Line>
+    <Line Width="0.8">WL/SY468</Line>
+    <Line Width="0.8">SY468/SY463</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="SY463">SY463</Point>
+      <Point Name="SY468">SY468</Point>
+      <Point Name="SY801">SY801</Point>
+      <Point Name="UPRIS">UPRIS</Point>
+      <Point Name="WL">WL</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · UPRS2C 08" Priority="4" Center="+181811.000+1092444.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">UPRIS/SY801</Line>
+    <Line Width="0.8">SY801/WL</Line>
+    <Line Width="0.8">WL/SY497</Line>
+    <Line Width="0.8">SY497/SY498</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="SY497">SY497</Point>
+      <Point Name="SY498">SY498</Point>
+      <Point Name="SY801">SY801</Point>
+      <Point Name="UPRIS">UPRIS</Point>
+      <Point Name="WL">WL</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · UPRS3D 08" Priority="4" Center="+181811.000+1092444.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">UPRIS/SY801</Line>
+    <Line Width="0.8">SY801/WL</Line>
+    <Line Width="0.8">WL/SY935</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="SY801">SY801</Point>
+      <Point Name="SY935">SY935</Point>
+      <Point Name="UPRIS">UPRIS</Point>
+      <Point Name="WL">WL</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · UPRS7H 26" Priority="4" Center="+181811.000+1092444.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">UPRIS/SY801</Line>
+    <Line Width="0.8">SY801/WL</Line>
+    <Line Width="0.8">WL/SY935</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="SY801">SY801</Point>
+      <Point Name="SY935">SY935</Point>
+      <Point Name="UPRIS">UPRIS</Point>
+      <Point Name="WL">WL</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · UPRS8J 26" Priority="4" Center="+181811.000+1092444.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">UPRIS/SY801</Line>
+    <Line Width="0.8">SY801/WL</Line>
+    <Line Width="0.8">WL/SY468</Line>
+    <Line Width="0.8">SY468/SY501</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="SY468">SY468</Point>
+      <Point Name="SY501">SY501</Point>
+      <Point Name="SY801">SY801</Point>
+      <Point Name="UPRIS">UPRIS</Point>
+      <Point Name="WL">WL</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · UPRS9K 26" Priority="4" Center="+181811.000+1092444.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">UPRIS/SY801</Line>
+    <Line Width="0.8">SY801/WL</Line>
+    <Line Width="0.8">WL/SY507</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="SY507">SY507</Point>
+      <Point Name="SY801">SY801</Point>
+      <Point Name="UPRIS">UPRIS</Point>
+      <Point Name="WL">WL</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR CONV · DABU17 08" Priority="4" Center="+181811.000+1092444.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">DABUB/D351X</Line>
+    <Line Width="0.8">D351X/D351M</Line>
+    <Line Width="0.8">D351M/D046H</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D046H">D046H</Point>
+      <Point Name="D351M">D351M</Point>
+      <Point Name="D351X">D351X</Point>
+      <Point Name="DABUB">DABUB</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR CONV · DABU25 08" Priority="4" Center="+181811.000+1092444.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">DABUB/D351X</Line>
+    <Line Width="0.8">D351X/D351M</Line>
+    <Line Width="0.8">D351M/HUT</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D351M">D351M</Point>
+      <Point Name="D351X">D351X</Point>
+      <Point Name="DABUB">DABUB</Point>
+      <Point Name="HUT">HUT</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR CONV · DABU91 26" Priority="4" Center="+181811.000+1092444.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">DABUB/D351X</Line>
+    <Line Width="0.8">D351X/D351M</Line>
+    <Line Width="0.8">D351M/HUT</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D351M">D351M</Point>
+      <Point Name="D351X">D351X</Point>
+      <Point Name="DABUB">DABUB</Point>
+      <Point Name="HUT">HUT</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR CONV · UPRS17 08" Priority="4" Center="+181811.000+1092444.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">UPRIS/D003P</Line>
+    <Line Width="0.8">D003P/D351M</Line>
+    <Line Width="0.8">D351M/D046H</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D003P">D003P</Point>
+      <Point Name="D046H">D046H</Point>
+      <Point Name="D351M">D351M</Point>
+      <Point Name="UPRIS">UPRIS</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR CONV · UPRS25 08" Priority="4" Center="+181811.000+1092444.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">UPRIS/D003P</Line>
+    <Line Width="0.8">D003P/D351M</Line>
+    <Line Width="0.8">D351M/HUT</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D003P">D003P</Point>
+      <Point Name="D351M">D351M</Point>
+      <Point Name="HUT">HUT</Point>
+      <Point Name="UPRIS">UPRIS</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR CONV · UPRS91 26" Priority="4" Center="+181811.000+1092444.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">UPRIS/D003P</Line>
+    <Line Width="0.8">D003P/D351M</Line>
+    <Line Width="0.8">D351M/HUT</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D003P">D003P</Point>
+      <Point Name="D351M">D351M</Point>
+      <Point Name="HUT">HUT</Point>
+      <Point Name="UPRIS">UPRIS</Point>
+    </Label>
+  </Map>
+</Maps>
