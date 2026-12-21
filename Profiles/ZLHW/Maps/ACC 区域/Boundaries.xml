@@ -64,10 +64,4 @@
   <Map Name="ZLXY_S_CTR 边界" Type="System2" Center="+33.999409+108.346829" Priority="5" CustomColourName="SectorBoundary">
     <Line Pattern="Solid" Width="1.2">+37.708056+107.588056/+36.138889+107.173333/+32.450000+105.816667/+32.289722+106.949722/+32.174167+107.765556/+32.031944+108.673889/+31.900000+109.516667/+32.994167+110.421944/+33.540556+110.848889/+34.247222+111.416111/+34.336111+110.844167/+35.120278+109.683611/+35.421389+108.596389/+37.708056+107.588056</Line>
   </Map>
-  <Map Name="交接高度 · ZLIC" Type="System2" Priority="4" CustomColourName="SectorFreq">
-    <Label LabelOrientation="SW">
-      <Point Name="OMKAK ARR BJW2&gt;XA 7800/8400M">OMKAK</Point>
-      <Point Name="UGPOR ARR BJN1&gt;HHW 7800M">UGPOR</Point>
-    </Label>
-  </Map>
 </Maps>

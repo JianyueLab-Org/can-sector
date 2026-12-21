@@ -11,13 +11,13 @@
       <Vertical LowerLevel="1" UpperLevel="29099" Height="900" HeightWithRVSM="900" />
       <Vertical LowerLevel="29100" UpperLevel="41100" Height="1800" HeightWithRVSM="900" />
       <Vertical LowerLevel="41101" UpperLevel="99999" Height="1800" HeightWithRVSM="1800" />
-      <Volumes>ZSAM_CTR,ZSAM_S_CTR,ZSCN_CTR,ZSCN_E_CTR,ZSJN_CTR,ZSJN_E_CTR,ZSOF_CTR,ZSOF_N_CTR,ZSQD_CTR,ZSQD_H_CTR,ZSSS_C1_CTR,ZSSS_C_CTR,ZSSS_E1_CTR,ZSSS_E_CTR,ZSSS_S1_CTR,ZSSS_S2_CTR,ZSSS_S_CTR,ZSSS_W1_CTR A,ZSSS_W1_CTR B,ZSSS_W2_CTR,ZSSS_W_CTR</Volumes>
+      <Volumes>ZSAM_CTR,ZSAM_S_CTR,ZSCN_CTR,ZSCN_E_CTR,ZSJN_CTR,ZSJN_E_CTR,ZSOF_CTR,ZSOF_N_CTR,ZSQD_CTR,ZSQD_H_CTR,ZSSS_C_CTR,ZSSS_E_CTR,ZSSS_S_CTR,ZSSS_W_CTR</Volumes>
     </STCA>
     <MTCA Name="Area" LateralNM="5.02" SecondsLookahead="300" AlertPriority="3">
       <Vertical LowerLevel="1" UpperLevel="29099" Height="900" HeightWithRVSM="900" />
       <Vertical LowerLevel="29100" UpperLevel="41100" Height="1800" HeightWithRVSM="900" />
       <Vertical LowerLevel="41101" UpperLevel="99999" Height="1800" HeightWithRVSM="1800" />
-      <Volumes>ZSAM_CTR,ZSAM_S_CTR,ZSCN_CTR,ZSCN_E_CTR,ZSJN_CTR,ZSJN_E_CTR,ZSOF_CTR,ZSOF_N_CTR,ZSQD_CTR,ZSQD_H_CTR,ZSSS_C1_CTR,ZSSS_C_CTR,ZSSS_E1_CTR,ZSSS_E_CTR,ZSSS_S1_CTR,ZSSS_S2_CTR,ZSSS_S_CTR,ZSSS_W1_CTR A,ZSSS_W1_CTR B,ZSSS_W2_CTR,ZSSS_W_CTR</Volumes>
+      <Volumes>ZSAM_CTR,ZSAM_S_CTR,ZSCN_CTR,ZSCN_E_CTR,ZSJN_CTR,ZSJN_E_CTR,ZSOF_CTR,ZSOF_N_CTR,ZSQD_CTR,ZSQD_H_CTR,ZSSS_C_CTR,ZSSS_E_CTR,ZSSS_S_CTR,ZSSS_W_CTR</Volumes>
     </MTCA>
   </ConflictAlerts>
   <EMG SSRCode="7700" AlertPriority="2" />

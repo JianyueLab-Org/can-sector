@@ -17,27 +17,6 @@
   <Volume Name="ZJSY_S_CTR" LowerLimit="14000" UpperLimit="41000">
     <Boundaries>ZJSY_S_CTR</Boundaries>
   </Volume>
-  <Boundary Name="ZJSY_N1_CTR B">+22.491389+110.005000/
-+20.500000+110.005000/
-+20.500000+111.500000/
-+21.108333+111.500000/
-+21.572222+111.830556/
-+22.468333+110.785000/
-+22.491389+110.005000</Boundary>
-  <Volume Name="ZJSY_N1_CTR B" LowerLimit="25600" UpperLimit="41100">
-    <Boundaries>ZJSY_N1_CTR B</Boundaries>
-  </Volume>
-  <Boundary Name="ZJSY_N1_CTR A">+22.505000+109.470000/
-+22.051111+109.210000/
-+21.630000+108.970000/
-+21.000000+108.800000/
-+20.500000+109.250000/
-+20.500000+110.005000/
-+22.491389+110.005000/
-+22.505000+109.470000</Boundary>
-  <Volume Name="ZJSY_N1_CTR A" LowerLimit="29100" UpperLimit="41100">
-    <Boundaries>ZJSY_N1_CTR A</Boundaries>
-  </Volume>
   <Boundary Name="ZJSY_N_CTR">+17.666667+108.460000/
 +18.341111+107.681389/
 +19.267778+107.189722/

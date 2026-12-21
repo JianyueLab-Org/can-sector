@@ -14,18 +14,18 @@
     <ResponsibleSectors>BJE,BJN,BJS,BJW</ResponsibleSectors>
   </Sector>
   <Sector Name="BJE" Callsign="ZBAA_E_CTR" FullName="Beijing Control" Frequency="120.350">
-    <Volumes>ZBAA_E_CTR,ZBAA_E1_CTR,ZBAA_E1_CTR B,ZBAA_E2_CTR</Volumes>
+    <Volumes>ZBAA_E_CTR</Volumes>
   </Sector>
   <Sector Name="AATE" Callsign="ZBAA_E_TWR" FullName="Beijing Tower" Frequency="118.600" />
   <Sector Name="BJN" Callsign="ZBAA_N_CTR" FullName="Beijing Control" Frequency="133.025">
-    <Volumes>ZBAA_N_CTR,ZBAA_N1_CTR</Volumes>
+    <Volumes>ZBAA_N_CTR</Volumes>
   </Sector>
   <Sector Name="BJAS" Callsign="ZBAA_S_APP" FullName="Beijing Approach" Frequency="119.850">
     <Volumes>ZBAA APP S A,ZBAA APP S B,ZBAA APP S C</Volumes>
     <ResponsibleSectors>DXA</ResponsibleSectors>
   </Sector>
   <Sector Name="BJS" Callsign="ZBAA_S_CTR" FullName="Beijing Control" Frequency="127.350">
-    <Volumes>ZBAA_S_CTR,ZBAA_S1_CTR</Volumes>
+    <Volumes>ZBAA_S_CTR</Volumes>
   </Sector>
   <Sector Name="AAT" Callsign="ZBAA_TWR" FullName="Beijing Tower" Frequency="118.500">
     <Volumes>ZBAA TWR</Volumes>
@@ -35,7 +35,7 @@
     <ResponsibleSectors>BJAS</ResponsibleSectors>
   </Sector>
   <Sector Name="BJW" Callsign="ZBAA_W_CTR" FullName="Beijing Control" Frequency="128.100">
-    <Volumes>ZBAA_W_CTR,ZBAA_W1_CTR,ZBAA_W2_CTR</Volumes>
+    <Volumes>ZBAA_W_CTR</Volumes>
   </Sector>
   <Sector Name="AATW" Callsign="ZBAA_W_TWR" FullName="Beijing Tower" Frequency="124.300" />
   <Sector Name="ADT" Callsign="ZBAD_TWR" FullName="Daxing Tower" Frequency="118.375">

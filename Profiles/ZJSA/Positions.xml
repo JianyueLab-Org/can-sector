@@ -20,8 +20,6 @@
         <Map Name="ACC 区域/ZJSY_CTR 边界" />
         <Map Name="ACC 区域/区域扇区 · 高空" />
         <Map Name="TMA 终端/全部进近扇区" />
-        <Map Name="ACC 区域/交接高度 · ZJHK" />
-        <Map Name="ACC 区域/交接高度 · ZJSY" />
       </Maps>
       <ControllerInfo Callsign="ZJSY_CTR">
         <Line>Sanya Control</Line>
@@ -45,8 +43,6 @@
         <Map Name="ENR 航路/航路点" />
         <Map Name="ACC 区域/区域扇区 · 高空" />
         <Map Name="TMA 终端/全部进近扇区" />
-        <Map Name="ACC 区域/交接高度 · ZJHK" />
-        <Map Name="ACC 区域/交接高度 · ZJSY" />
       </Maps>
       <ControllerInfo Callsign="ZJSY_N_CTR">
         <Line>Sanya Control</Line>
@@ -74,8 +70,6 @@
         <Map Name="ACC 区域/ZJSY_S_CTR 边界" />
         <Map Name="ACC 区域/区域扇区 · 高空" />
         <Map Name="TMA 终端/全部进近扇区" />
-        <Map Name="ACC 区域/交接高度 · ZJHK" />
-        <Map Name="ACC 区域/交接高度 · ZJSY" />
       </Maps>
       <ControllerInfo Callsign="ZJSY_S_CTR">
         <Line>Sanya Control</Line>

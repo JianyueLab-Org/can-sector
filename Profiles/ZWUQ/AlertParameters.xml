@@ -11,13 +11,13 @@
       <Vertical LowerLevel="1" UpperLevel="29099" Height="900" HeightWithRVSM="900" />
       <Vertical LowerLevel="29100" UpperLevel="41100" Height="1800" HeightWithRVSM="900" />
       <Vertical LowerLevel="41101" UpperLevel="99999" Height="1800" HeightWithRVSM="1800" />
-      <Volumes>ZWWW_E_CTR,ZWWW_S1_CTR,ZWWW_S_CTR,ZWWW_W1_CTR,ZWWW_W_CTR</Volumes>
+      <Volumes>ZWWW_E_CTR,ZWWW_S_CTR,ZWWW_W_CTR</Volumes>
     </STCA>
     <MTCA Name="Area" LateralNM="5.02" SecondsLookahead="300" AlertPriority="3">
       <Vertical LowerLevel="1" UpperLevel="29099" Height="900" HeightWithRVSM="900" />
       <Vertical LowerLevel="29100" UpperLevel="41100" Height="1800" HeightWithRVSM="900" />
       <Vertical LowerLevel="41101" UpperLevel="99999" Height="1800" HeightWithRVSM="1800" />
-      <Volumes>ZWWW_E_CTR,ZWWW_S1_CTR,ZWWW_S_CTR,ZWWW_W1_CTR,ZWWW_W_CTR</Volumes>
+      <Volumes>ZWWW_E_CTR,ZWWW_S_CTR,ZWWW_W_CTR</Volumes>
     </MTCA>
   </ConflictAlerts>
   <EMG SSRCode="7700" AlertPriority="2" />

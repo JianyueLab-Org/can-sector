@@ -20,7 +20,6 @@
         <Map Name="ACC 区域/ZYHB_CTR 边界" />
         <Map Name="ACC 区域/区域扇区 · 高空" />
         <Map Name="TMA 终端/全部进近扇区" />
-        <Map Name="ACC 区域/交接高度 · ZYTL" />
       </Maps>
       <ControllerInfo Callsign="ZYHB_CTR">
         <Line>Harbin Control</Line>
@@ -47,7 +46,6 @@
         <Map Name="ENR 航路/航路点" />
         <Map Name="ACC 区域/区域扇区 · 高空" />
         <Map Name="TMA 终端/全部进近扇区" />
-        <Map Name="ACC 区域/交接高度 · ZYTL" />
       </Maps>
       <ControllerInfo Callsign="ZYHB_E_CTR">
         <Line>Harbin Control</Line>
@@ -73,7 +71,6 @@
         <Map Name="ACC 区域/ZYHB_W_CTR 边界" />
         <Map Name="ACC 区域/区域扇区 · 高空" />
         <Map Name="TMA 终端/全部进近扇区" />
-        <Map Name="ACC 区域/交接高度 · ZYTL" />
       </Maps>
       <ControllerInfo Callsign="ZYHB_W_CTR">
         <Line>Harbin Control</Line>
@@ -103,7 +100,6 @@
         <Map Name="ACC 区域/ZYTL_CTR 边界" />
         <Map Name="ACC 区域/区域扇区 · 高空" />
         <Map Name="TMA 终端/全部进近扇区" />
-        <Map Name="ACC 区域/交接高度 · ZYTL" />
       </Maps>
       <ControllerInfo Callsign="ZYTL_CTR">
         <Line>Dalian Control</Line>
@@ -130,7 +126,6 @@
         <Map Name="ACC 区域/ZYTL_E_CTR 边界" />
         <Map Name="ACC 区域/区域扇区 · 高空" />
         <Map Name="TMA 终端/全部进近扇区" />
-        <Map Name="ACC 区域/交接高度 · ZYTL" />
       </Maps>
       <ControllerInfo Callsign="ZYTL_E_CTR">
         <Line>Dalian Control</Line>
@@ -157,7 +152,6 @@
         <Map Name="ACC 区域/ZYTL_N_CTR 边界" />
         <Map Name="ACC 区域/区域扇区 · 高空" />
         <Map Name="TMA 终端/全部进近扇区" />
-        <Map Name="ACC 区域/交接高度 · ZYTL" />
       </Maps>
       <ControllerInfo Callsign="ZYTL_N_CTR">
         <Line>Dalian Control</Line>
@@ -182,7 +176,6 @@
         <Map Name="ACC 区域/ZYTL_S_CTR 边界" />
         <Map Name="ACC 区域/区域扇区 · 高空" />
         <Map Name="TMA 终端/全部进近扇区" />
-        <Map Name="ACC 区域/交接高度 · ZYTL" />
       </Maps>
       <ControllerInfo Callsign="ZYTL_S_CTR">
         <Line>Dalian Control</Line>
@@ -209,7 +202,6 @@
         <Map Name="ACC 区域/ZYTL_W_CTR 边界" />
         <Map Name="ACC 区域/区域扇区 · 高空" />
         <Map Name="TMA 终端/全部进近扇区" />
-        <Map Name="ACC 区域/交接高度 · ZYTL" />
       </Maps>
       <ControllerInfo Callsign="ZYTL_W_CTR">
         <Line>Dalian Control</Line>
@@ -240,7 +232,6 @@
         <Map Name="ACC 区域/ZYTX_CTR 边界" />
         <Map Name="ACC 区域/区域扇区 · 高空" />
         <Map Name="TMA 终端/全部进近扇区" />
-        <Map Name="ACC 区域/交接高度 · ZYTL" />
       </Maps>
       <ControllerInfo Callsign="ZYTX_CTR">
         <Line>Shenyang Control</Line>
@@ -266,7 +257,6 @@
         <Map Name="ENR 航路/航路点" />
         <Map Name="ACC 区域/区域扇区 · 高空" />
         <Map Name="TMA 终端/全部进近扇区" />
-        <Map Name="ACC 区域/交接高度 · ZYTL" />
       </Maps>
       <ControllerInfo Callsign="ZYTX_N_CTR">
         <Line>Shenyang Control</Line>
@@ -294,7 +284,6 @@
         <Map Name="ACC 区域/ZYTX_S_CTR 边界" />
         <Map Name="ACC 区域/区域扇区 · 高空" />
         <Map Name="TMA 终端/全部进近扇区" />
-        <Map Name="ACC 区域/交接高度 · ZYTL" />
       </Maps>
       <ControllerInfo Callsign="ZYTX_S_CTR">
         <Line>Shenyang Control</Line>
@@ -320,7 +309,6 @@
         <Map Name="ACC 区域/ZYTX_W_CTR 边界" />
         <Map Name="ACC 区域/区域扇区 · 高空" />
         <Map Name="TMA 终端/全部进近扇区" />
-        <Map Name="ACC 区域/交接高度 · ZYTL" />
       </Maps>
       <ControllerInfo Callsign="ZYTX_W_CTR">
         <Line>Shenyang Control</Line>

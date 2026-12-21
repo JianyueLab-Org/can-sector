@@ -23,9 +23,6 @@
         <Map Name="ACC 区域/ZGGG_CTR 边界" />
         <Map Name="ACC 区域/区域扇区 · 高空" />
         <Map Name="TMA 终端/全部进近扇区" />
-        <Map Name="ACC 区域/交接高度 · ZGBH" />
-        <Map Name="ACC 区域/交接高度 · ZGNN" />
-        <Map Name="ACC 区域/交接高度 · ZGZJ" />
       </Maps>
       <ControllerInfo Callsign="ZGGG_CTR">
         <Line>Guangzhou Control</Line>
@@ -49,9 +46,6 @@
         <Map Name="ENR 航路/航路点" />
         <Map Name="ACC 区域/区域扇区 · 高空" />
         <Map Name="TMA 终端/全部进近扇区" />
-        <Map Name="ACC 区域/交接高度 · ZGBH" />
-        <Map Name="ACC 区域/交接高度 · ZGNN" />
-        <Map Name="ACC 区域/交接高度 · ZGZJ" />
       </Maps>
       <ControllerInfo Callsign="ZGGG_C_CTR">
         <Line>Guangzhou Control</Line>
@@ -77,9 +71,6 @@
         <Map Name="ENR 航路/航路点" />
         <Map Name="ACC 区域/区域扇区 · 高空" />
         <Map Name="TMA 终端/全部进近扇区" />
-        <Map Name="ACC 区域/交接高度 · ZGBH" />
-        <Map Name="ACC 区域/交接高度 · ZGNN" />
-        <Map Name="ACC 区域/交接高度 · ZGZJ" />
       </Maps>
       <ControllerInfo Callsign="ZGGG_E_CTR">
         <Line>Guangzhou Control</Line>
@@ -104,9 +95,6 @@
         <Map Name="ENR 航路/航路点" />
         <Map Name="ACC 区域/区域扇区 · 高空" />
         <Map Name="TMA 终端/全部进近扇区" />
-        <Map Name="ACC 区域/交接高度 · ZGBH" />
-        <Map Name="ACC 区域/交接高度 · ZGNN" />
-        <Map Name="ACC 区域/交接高度 · ZGZJ" />
       </Maps>
       <ControllerInfo Callsign="ZGGG_N_CTR">
         <Line>Guangzhou Control</Line>
@@ -132,9 +120,6 @@
         <Map Name="ENR 航路/航路点" />
         <Map Name="ACC 区域/区域扇区 · 高空" />
         <Map Name="TMA 终端/全部进近扇区" />
-        <Map Name="ACC 区域/交接高度 · ZGBH" />
-        <Map Name="ACC 区域/交接高度 · ZGNN" />
-        <Map Name="ACC 区域/交接高度 · ZGZJ" />
       </Maps>
       <ControllerInfo Callsign="ZGGG_S_CTR">
         <Line>Guangzhou Control</Line>
@@ -160,9 +145,6 @@
         <Map Name="ENR 航路/航路点" />
         <Map Name="ACC 区域/区域扇区 · 高空" />
         <Map Name="TMA 终端/全部进近扇区" />
-        <Map Name="ACC 区域/交接高度 · ZGBH" />
-        <Map Name="ACC 区域/交接高度 · ZGNN" />
-        <Map Name="ACC 区域/交接高度 · ZGZJ" />
       </Maps>
       <ControllerInfo Callsign="ZGGG_W_CTR">
         <Line>Guangzhou Control</Line>
@@ -188,9 +170,6 @@
         <Map Name="ACC 区域/ZGHA_CTR 边界" />
         <Map Name="ACC 区域/区域扇区 · 高空" />
         <Map Name="TMA 终端/全部进近扇区" />
-        <Map Name="ACC 区域/交接高度 · ZGBH" />
-        <Map Name="ACC 区域/交接高度 · ZGNN" />
-        <Map Name="ACC 区域/交接高度 · ZGZJ" />
       </Maps>
       <ControllerInfo Callsign="ZGHA_CTR">
         <Line>Changsha Control</Line>
@@ -218,9 +197,6 @@
         <Map Name="ACC 区域/ZGHA_W_CTR 边界" />
         <Map Name="ACC 区域/区域扇区 · 高空" />
         <Map Name="TMA 终端/全部进近扇区" />
-        <Map Name="ACC 区域/交接高度 · ZGBH" />
-        <Map Name="ACC 区域/交接高度 · ZGNN" />
-        <Map Name="ACC 区域/交接高度 · ZGZJ" />
       </Maps>
       <ControllerInfo Callsign="ZGHA_W_CTR">
         <Line>Changsha Control</Line>
@@ -249,9 +225,6 @@
         <Map Name="ACC 区域/ZGNN_CTR 边界" />
         <Map Name="ACC 区域/区域扇区 · 高空" />
         <Map Name="TMA 终端/全部进近扇区" />
-        <Map Name="ACC 区域/交接高度 · ZGBH" />
-        <Map Name="ACC 区域/交接高度 · ZGNN" />
-        <Map Name="ACC 区域/交接高度 · ZGZJ" />
       </Maps>
       <ControllerInfo Callsign="ZGNN_CTR">
         <Line>Nanning Control</Line>
@@ -279,9 +252,6 @@
         <Map Name="ACC 区域/ZGNN_E_CTR 边界" />
         <Map Name="ACC 区域/区域扇区 · 高空" />
         <Map Name="TMA 终端/全部进近扇区" />
-        <Map Name="ACC 区域/交接高度 · ZGBH" />
-        <Map Name="ACC 区域/交接高度 · ZGNN" />
-        <Map Name="ACC 区域/交接高度 · ZGZJ" />
       </Maps>
       <ControllerInfo Callsign="ZGNN_E_CTR">
         <Line>Nanning Control</Line>
@@ -308,9 +278,6 @@
         <Map Name="ACC 区域/ZGNN_S_CTR 边界" />
         <Map Name="ACC 区域/区域扇区 · 高空" />
         <Map Name="TMA 终端/全部进近扇区" />
-        <Map Name="ACC 区域/交接高度 · ZGBH" />
-        <Map Name="ACC 区域/交接高度 · ZGNN" />
-        <Map Name="ACC 区域/交接高度 · ZGZJ" />
       </Maps>
       <ControllerInfo Callsign="ZGNN_S_CTR">
         <Line>Nanning Control</Line>
@@ -336,9 +303,6 @@
         <Map Name="ACC 区域/ZGNN_W_CTR 边界" />
         <Map Name="ACC 区域/区域扇区 · 高空" />
         <Map Name="TMA 终端/全部进近扇区" />
-        <Map Name="ACC 区域/交接高度 · ZGBH" />
-        <Map Name="ACC 区域/交接高度 · ZGNN" />
-        <Map Name="ACC 区域/交接高度 · ZGZJ" />
       </Maps>
       <ControllerInfo Callsign="ZGNN_W_CTR">
         <Line>Nanning Control</Line>

@@ -11,13 +11,13 @@
       <Vertical LowerLevel="1" UpperLevel="29099" Height="900" HeightWithRVSM="900" />
       <Vertical LowerLevel="29100" UpperLevel="41100" Height="1800" HeightWithRVSM="900" />
       <Vertical LowerLevel="41101" UpperLevel="99999" Height="1800" HeightWithRVSM="1800" />
-      <Volumes>ZPPP_E1_CTR,ZPPP_E2_CTR,ZPPP_E_CTR,ZPPP_W1_CTR,ZPPP_W_CTR,ZUGY_CTR,ZUGY_E_CTR,ZULS_CTR,ZULS_E_CTR,ZUUU_C_CTR,ZUUU_E_CTR,ZUUU_N1_CTR,ZUUU_N_CTR,ZUUU_S_CTR,ZUUU_W_CTR</Volumes>
+      <Volumes>ZPPP_E_CTR,ZPPP_W_CTR,ZUGY_CTR,ZUGY_E_CTR,ZULS_CTR,ZULS_E_CTR,ZUUU_C_CTR,ZUUU_E_CTR,ZUUU_N_CTR,ZUUU_S_CTR,ZUUU_W_CTR</Volumes>
     </STCA>
     <MTCA Name="Area" LateralNM="5.02" SecondsLookahead="300" AlertPriority="3">
       <Vertical LowerLevel="1" UpperLevel="29099" Height="900" HeightWithRVSM="900" />
       <Vertical LowerLevel="29100" UpperLevel="41100" Height="1800" HeightWithRVSM="900" />
       <Vertical LowerLevel="41101" UpperLevel="99999" Height="1800" HeightWithRVSM="1800" />
-      <Volumes>ZPPP_E1_CTR,ZPPP_E2_CTR,ZPPP_E_CTR,ZPPP_W1_CTR,ZPPP_W_CTR,ZUGY_CTR,ZUGY_E_CTR,ZULS_CTR,ZULS_E_CTR,ZUUU_C_CTR,ZUUU_E_CTR,ZUUU_N1_CTR,ZUUU_N_CTR,ZUUU_S_CTR,ZUUU_W_CTR</Volumes>
+      <Volumes>ZPPP_E_CTR,ZPPP_W_CTR,ZUGY_CTR,ZUGY_E_CTR,ZULS_CTR,ZULS_E_CTR,ZUUU_C_CTR,ZUUU_E_CTR,ZUUU_N_CTR,ZUUU_S_CTR,ZUUU_W_CTR</Volumes>
     </MTCA>
   </ConflictAlerts>
   <EMG SSRCode="7700" AlertPriority="2" />

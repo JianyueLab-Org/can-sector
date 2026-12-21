@@ -78,12 +78,4 @@
   <Map Name="ZYTX_W_CTR 边界" Type="System2" Center="+41.074588+120.933075" Priority="5" CustomColourName="SectorBoundary">
     <Line Pattern="Solid" Width="1.2">+39.250000+119.900000/+39.500000+119.866667/+39.900000+119.350000/+40.693056+118.976667/+41.966944+120.322500/+42.326389+121.632500/+42.292778+123.148611/+41.216667+122.908056/+41.191667+121.986111/+40.808056+121.958056/+40.533056+121.566667/+39.250000+119.900000</Line>
   </Map>
-  <Map Name="交接高度 · ZYTL" Type="System2" Priority="4" CustomColourName="SectorFreq">
-    <Label LabelOrientation="SW">
-      <Point Name="ANRAT ARR BJE2&gt;DL 6300M">ANRAT</Point>
-      <Point Name="BELAX ARR BJW&gt;BJE 7500/8100M">BELAX</Point>
-      <Point Name="DUGEB ARR BJW&gt;BJE 7500/8100M">DUGEB</Point>
-      <Point Name="MUGLO ARR BJE&gt;BJE2 6900/7500M">MUGLO</Point>
-    </Label>
-  </Map>
 </Maps>

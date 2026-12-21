@@ -154,24 +154,4 @@
   <Map Name="ZGNN_W_CTR 边界" Type="System2" Center="+24.197800+107.193270" Priority="5" CustomColourName="SectorBoundary">
     <Line Pattern="Solid" Width="1.2">+22.887778+106.700278/+23.069167+107.915278/+23.430556+108.121389/+25.038611+109.055556/+25.700000+107.650000/+24.650000+105.800000/+23.195833+105.541667/+23.166667+105.566667/+23.066667+105.583333/+23.083333+105.650000/+23.066667+105.733333/+23.050000+105.750000/+23.000000+105.816667/+22.916667+105.883333/+22.933333+105.916667/+22.916667+106.000000/+23.000000+106.000000/+23.000000+106.083333/+22.983333+106.200000/+22.916667+106.266667/+22.866667+106.266667/+22.850000+106.350000/+22.900000+106.500000/+22.950000+106.533333/+22.916667+106.566667/+22.933333+106.600000/+22.850000+106.633333/+22.850000+106.683333/+22.866667+106.683333/+22.887778+106.700278</Line>
   </Map>
-  <Map Name="交接高度 · ZGBH" Type="System2" Priority="4" CustomColourName="SectorFreq">
-    <Label LabelOrientation="SW">
-      <Point Name="SIKOU ARR 7200/7800M">SIKOU</Point>
-    </Label>
-  </Map>
-  <Map Name="交接高度 · ZGNN" Type="System2" Priority="4" CustomColourName="SectorFreq">
-    <Label LabelOrientation="SW">
-      <Point Name="SIKOU ARR 7200/7800M">SIKOU</Point>
-    </Label>
-  </Map>
-  <Map Name="交接高度 · ZGZJ" Type="System2" Priority="4" CustomColourName="SectorFreq">
-    <Label LabelOrientation="NW">
-      <Point Name="SIKOU ARR 6000M">SIKOU</Point>
-    </Label>
-  </Map>
-  <Map Name="交接高度离场 · ZGZJ" Type="System2" Priority="4" CustomColourName="SectorFreq">
-    <Label LabelOrientation="SE">
-      <Point Name="SIKOU DEP 5700M">SIKOU</Point>
-    </Label>
-  </Map>
 </Maps>

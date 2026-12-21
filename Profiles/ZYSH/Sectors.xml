@@ -22,7 +22,7 @@
     <ResponsibleSectors>HBE,HBW</ResponsibleSectors>
   </Sector>
   <Sector Name="HBE" Callsign="ZYHB_E_CTR" FullName="Harbin Control" Frequency="133.200">
-    <Volumes>ZYHB_E_CTR,ZYHB_E1_CTR,ZYHB_E2_CTR</Volumes>
+    <Volumes>ZYHB_E_CTR</Volumes>
   </Sector>
   <Sector Name="HBT" Callsign="ZYHB_TWR" FullName="Harbin Tower" Frequency="118.700">
     <Volumes>ZYHB TWR</Volumes>
@@ -70,7 +70,7 @@
     <ResponsibleSectors>SYN,SYS,SYW</ResponsibleSectors>
   </Sector>
   <Sector Name="SYN" Callsign="ZYTX_N_CTR" FullName="Shenyang Control" Frequency="133.250">
-    <Volumes>ZYTX_N_CTR,ZYTX_N1_CTR</Volumes>
+    <Volumes>ZYTX_N_CTR</Volumes>
   </Sector>
   <Sector Name="SYS" Callsign="ZYTX_S_CTR" FullName="Shenyang Control" Frequency="125.325">
     <Volumes>ZYTX_S_CTR</Volumes>

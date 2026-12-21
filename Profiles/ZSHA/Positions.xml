@@ -19,18 +19,6 @@
         <Map Name="ACC 区域/ZSAM_CTR 边界" />
         <Map Name="ACC 区域/区域扇区 · 高空" />
         <Map Name="TMA 终端/全部进近扇区" />
-        <Map Name="ACC 区域/交接高度 · ZSHC" />
-        <Map Name="ACC 区域/交接高度 · ZSJN" />
-        <Map Name="ACC 区域/交接高度 · ZSNB" />
-        <Map Name="ACC 区域/交接高度 · ZSNJ" />
-        <Map Name="ACC 区域/交接高度 · ZSNT" />
-        <Map Name="ACC 区域/交接高度 · ZSOF" />
-        <Map Name="ACC 区域/交接高度 · ZSPD" />
-        <Map Name="ACC 区域/交接高度 · ZSQD" />
-        <Map Name="ACC 区域/交接高度 · ZSSS" />
-        <Map Name="ACC 区域/交接高度 · ZSWX" />
-        <Map Name="ACC 区域/交接高度 · ZSWZ" />
-        <Map Name="ACC 区域/交接高度 · ZSZS" />
       </Maps>
       <ControllerInfo Callsign="ZSAM_CTR">
         <Line>Xiamen Control</Line>
@@ -57,18 +45,6 @@
         <Map Name="ACC 区域/ZSAM_S_CTR 边界" />
         <Map Name="ACC 区域/区域扇区 · 高空" />
         <Map Name="TMA 终端/全部进近扇区" />
-        <Map Name="ACC 区域/交接高度 · ZSHC" />
-        <Map Name="ACC 区域/交接高度 · ZSJN" />
-        <Map Name="ACC 区域/交接高度 · ZSNB" />
-        <Map Name="ACC 区域/交接高度 · ZSNJ" />
-        <Map Name="ACC 区域/交接高度 · ZSNT" />
-        <Map Name="ACC 区域/交接高度 · ZSOF" />
-        <Map Name="ACC 区域/交接高度 · ZSPD" />
-        <Map Name="ACC 区域/交接高度 · ZSQD" />
-        <Map Name="ACC 区域/交接高度 · ZSSS" />
-        <Map Name="ACC 区域/交接高度 · ZSWX" />
-        <Map Name="ACC 区域/交接高度 · ZSWZ" />
-        <Map Name="ACC 区域/交接高度 · ZSZS" />
       </Maps>
       <ControllerInfo Callsign="ZSAM_S_CTR">
         <Line>Xiamen Control</Line>
@@ -97,18 +73,6 @@
         <Map Name="ACC 区域/ZSCN_CTR 边界" />
         <Map Name="ACC 区域/区域扇区 · 高空" />
         <Map Name="TMA 终端/全部进近扇区" />
-        <Map Name="ACC 区域/交接高度 · ZSHC" />
-        <Map Name="ACC 区域/交接高度 · ZSJN" />
-        <Map Name="ACC 区域/交接高度 · ZSNB" />
-        <Map Name="ACC 区域/交接高度 · ZSNJ" />
-        <Map Name="ACC 区域/交接高度 · ZSNT" />
-        <Map Name="ACC 区域/交接高度 · ZSOF" />
-        <Map Name="ACC 区域/交接高度 · ZSPD" />
-        <Map Name="ACC 区域/交接高度 · ZSQD" />
-        <Map Name="ACC 区域/交接高度 · ZSSS" />
-        <Map Name="ACC 区域/交接高度 · ZSWX" />
-        <Map Name="ACC 区域/交接高度 · ZSWZ" />
-        <Map Name="ACC 区域/交接高度 · ZSZS" />
       </Maps>
       <ControllerInfo Callsign="ZSCN_CTR">
         <Line>Nanchang Control</Line>
@@ -135,18 +99,6 @@
         <Map Name="ACC 区域/ZSCN_E_CTR 边界" />
         <Map Name="ACC 区域/区域扇区 · 高空" />
         <Map Name="TMA 终端/全部进近扇区" />
-        <Map Name="ACC 区域/交接高度 · ZSHC" />
-        <Map Name="ACC 区域/交接高度 · ZSJN" />
-        <Map Name="ACC 区域/交接高度 · ZSNB" />
-        <Map Name="ACC 区域/交接高度 · ZSNJ" />
-        <Map Name="ACC 区域/交接高度 · ZSNT" />
-        <Map Name="ACC 区域/交接高度 · ZSOF" />
-        <Map Name="ACC 区域/交接高度 · ZSPD" />
-        <Map Name="ACC 区域/交接高度 · ZSQD" />
-        <Map Name="ACC 区域/交接高度 · ZSSS" />
-        <Map Name="ACC 区域/交接高度 · ZSWX" />
-        <Map Name="ACC 区域/交接高度 · ZSWZ" />
-        <Map Name="ACC 区域/交接高度 · ZSZS" />
       </Maps>
       <ControllerInfo Callsign="ZSCN_E_CTR">
         <Line>Nanchang Control</Line>
@@ -175,18 +127,6 @@
         <Map Name="ACC 区域/ZSJN_CTR 边界" />
         <Map Name="ACC 区域/区域扇区 · 高空" />
         <Map Name="TMA 终端/全部进近扇区" />
-        <Map Name="ACC 区域/交接高度 · ZSHC" />
-        <Map Name="ACC 区域/交接高度 · ZSJN" />
-        <Map Name="ACC 区域/交接高度 · ZSNB" />
-        <Map Name="ACC 区域/交接高度 · ZSNJ" />
-        <Map Name="ACC 区域/交接高度 · ZSNT" />
-        <Map Name="ACC 区域/交接高度 · ZSOF" />
-        <Map Name="ACC 区域/交接高度 · ZSPD" />
-        <Map Name="ACC 区域/交接高度 · ZSQD" />
-        <Map Name="ACC 区域/交接高度 · ZSSS" />
-        <Map Name="ACC 区域/交接高度 · ZSWX" />
-        <Map Name="ACC 区域/交接高度 · ZSWZ" />
-        <Map Name="ACC 区域/交接高度 · ZSZS" />
       </Maps>
       <ControllerInfo Callsign="ZSJN_CTR">
         <Line>Jinan Control</Line>
@@ -212,18 +152,6 @@
         <Map Name="ACC 区域/ZSJN_E_CTR 边界" />
         <Map Name="ACC 区域/区域扇区 · 高空" />
         <Map Name="TMA 终端/全部进近扇区" />
-        <Map Name="ACC 区域/交接高度 · ZSHC" />
-        <Map Name="ACC 区域/交接高度 · ZSJN" />
-        <Map Name="ACC 区域/交接高度 · ZSNB" />
-        <Map Name="ACC 区域/交接高度 · ZSNJ" />
-        <Map Name="ACC 区域/交接高度 · ZSNT" />
-        <Map Name="ACC 区域/交接高度 · ZSOF" />
-        <Map Name="ACC 区域/交接高度 · ZSPD" />
-        <Map Name="ACC 区域/交接高度 · ZSQD" />
-        <Map Name="ACC 区域/交接高度 · ZSSS" />
-        <Map Name="ACC 区域/交接高度 · ZSWX" />
-        <Map Name="ACC 区域/交接高度 · ZSWZ" />
-        <Map Name="ACC 区域/交接高度 · ZSZS" />
       </Maps>
       <ControllerInfo Callsign="ZSJN_E_CTR">
         <Line>Jinan Control</Line>
@@ -252,18 +180,6 @@
         <Map Name="ACC 区域/ZSOF_CTR 边界" />
         <Map Name="ACC 区域/区域扇区 · 高空" />
         <Map Name="TMA 终端/全部进近扇区" />
-        <Map Name="ACC 区域/交接高度 · ZSHC" />
-        <Map Name="ACC 区域/交接高度 · ZSJN" />
-        <Map Name="ACC 区域/交接高度 · ZSNB" />
-        <Map Name="ACC 区域/交接高度 · ZSNJ" />
-        <Map Name="ACC 区域/交接高度 · ZSNT" />
-        <Map Name="ACC 区域/交接高度 · ZSOF" />
-        <Map Name="ACC 区域/交接高度 · ZSPD" />
-        <Map Name="ACC 区域/交接高度 · ZSQD" />
-        <Map Name="ACC 区域/交接高度 · ZSSS" />
-        <Map Name="ACC 区域/交接高度 · ZSWX" />
-        <Map Name="ACC 区域/交接高度 · ZSWZ" />
-        <Map Name="ACC 区域/交接高度 · ZSZS" />
       </Maps>
       <ControllerInfo Callsign="ZSOF_CTR">
         <Line>Hefei Control</Line>
@@ -289,18 +205,6 @@
         <Map Name="ACC 区域/ZSOF_N_CTR 边界" />
         <Map Name="ACC 区域/区域扇区 · 高空" />
         <Map Name="TMA 终端/全部进近扇区" />
-        <Map Name="ACC 区域/交接高度 · ZSHC" />
-        <Map Name="ACC 区域/交接高度 · ZSJN" />
-        <Map Name="ACC 区域/交接高度 · ZSNB" />
-        <Map Name="ACC 区域/交接高度 · ZSNJ" />
-        <Map Name="ACC 区域/交接高度 · ZSNT" />
-        <Map Name="ACC 区域/交接高度 · ZSOF" />
-        <Map Name="ACC 区域/交接高度 · ZSPD" />
-        <Map Name="ACC 区域/交接高度 · ZSQD" />
-        <Map Name="ACC 区域/交接高度 · ZSSS" />
-        <Map Name="ACC 区域/交接高度 · ZSWX" />
-        <Map Name="ACC 区域/交接高度 · ZSWZ" />
-        <Map Name="ACC 区域/交接高度 · ZSZS" />
       </Maps>
       <ControllerInfo Callsign="ZSOF_N_CTR">
         <Line>Hefei Control</Line>
@@ -329,18 +233,6 @@
         <Map Name="ACC 区域/ZSQD_CTR 边界" />
         <Map Name="ACC 区域/区域扇区 · 高空" />
         <Map Name="TMA 终端/全部进近扇区" />
-        <Map Name="ACC 区域/交接高度 · ZSHC" />
-        <Map Name="ACC 区域/交接高度 · ZSJN" />
-        <Map Name="ACC 区域/交接高度 · ZSNB" />
-        <Map Name="ACC 区域/交接高度 · ZSNJ" />
-        <Map Name="ACC 区域/交接高度 · ZSNT" />
-        <Map Name="ACC 区域/交接高度 · ZSOF" />
-        <Map Name="ACC 区域/交接高度 · ZSPD" />
-        <Map Name="ACC 区域/交接高度 · ZSQD" />
-        <Map Name="ACC 区域/交接高度 · ZSSS" />
-        <Map Name="ACC 区域/交接高度 · ZSWX" />
-        <Map Name="ACC 区域/交接高度 · ZSWZ" />
-        <Map Name="ACC 区域/交接高度 · ZSZS" />
       </Maps>
       <ControllerInfo Callsign="ZSQD_CTR">
         <Line>Qingdao Control</Line>
@@ -368,18 +260,6 @@
         <Map Name="ACC 区域/ZSQD_H_CTR 边界" />
         <Map Name="ACC 区域/区域扇区 · 高空" />
         <Map Name="TMA 终端/全部进近扇区" />
-        <Map Name="ACC 区域/交接高度 · ZSHC" />
-        <Map Name="ACC 区域/交接高度 · ZSJN" />
-        <Map Name="ACC 区域/交接高度 · ZSNB" />
-        <Map Name="ACC 区域/交接高度 · ZSNJ" />
-        <Map Name="ACC 区域/交接高度 · ZSNT" />
-        <Map Name="ACC 区域/交接高度 · ZSOF" />
-        <Map Name="ACC 区域/交接高度 · ZSPD" />
-        <Map Name="ACC 区域/交接高度 · ZSQD" />
-        <Map Name="ACC 区域/交接高度 · ZSSS" />
-        <Map Name="ACC 区域/交接高度 · ZSWX" />
-        <Map Name="ACC 区域/交接高度 · ZSWZ" />
-        <Map Name="ACC 区域/交接高度 · ZSZS" />
       </Maps>
       <ControllerInfo Callsign="ZSQD_H_CTR">
         <Line>Qingdao Control</Line>
@@ -409,18 +289,6 @@
         <Map Name="ACC 区域/ZSSS_CTR 边界" />
         <Map Name="ACC 区域/区域扇区 · 高空" />
         <Map Name="TMA 终端/全部进近扇区" />
-        <Map Name="ACC 区域/交接高度 · ZSHC" />
-        <Map Name="ACC 区域/交接高度 · ZSJN" />
-        <Map Name="ACC 区域/交接高度 · ZSNB" />
-        <Map Name="ACC 区域/交接高度 · ZSNJ" />
-        <Map Name="ACC 区域/交接高度 · ZSNT" />
-        <Map Name="ACC 区域/交接高度 · ZSOF" />
-        <Map Name="ACC 区域/交接高度 · ZSPD" />
-        <Map Name="ACC 区域/交接高度 · ZSQD" />
-        <Map Name="ACC 区域/交接高度 · ZSSS" />
-        <Map Name="ACC 区域/交接高度 · ZSWX" />
-        <Map Name="ACC 区域/交接高度 · ZSWZ" />
-        <Map Name="ACC 区域/交接高度 · ZSZS" />
       </Maps>
       <ControllerInfo Callsign="ZSSS_CTR">
         <Line>Shanghai Control</Line>
@@ -444,18 +312,6 @@
         <Map Name="ENR 航路/航路点" />
         <Map Name="ACC 区域/区域扇区 · 高空" />
         <Map Name="TMA 终端/全部进近扇区" />
-        <Map Name="ACC 区域/交接高度 · ZSHC" />
-        <Map Name="ACC 区域/交接高度 · ZSJN" />
-        <Map Name="ACC 区域/交接高度 · ZSNB" />
-        <Map Name="ACC 区域/交接高度 · ZSNJ" />
-        <Map Name="ACC 区域/交接高度 · ZSNT" />
-        <Map Name="ACC 区域/交接高度 · ZSOF" />
-        <Map Name="ACC 区域/交接高度 · ZSPD" />
-        <Map Name="ACC 区域/交接高度 · ZSQD" />
-        <Map Name="ACC 区域/交接高度 · ZSSS" />
-        <Map Name="ACC 区域/交接高度 · ZSWX" />
-        <Map Name="ACC 区域/交接高度 · ZSWZ" />
-        <Map Name="ACC 区域/交接高度 · ZSZS" />
       </Maps>
       <ControllerInfo Callsign="ZSSS_C_CTR">
         <Line>Shanghai Control</Line>
@@ -480,18 +336,6 @@
         <Map Name="ENR 航路/航路点" />
         <Map Name="ACC 区域/区域扇区 · 高空" />
         <Map Name="TMA 终端/全部进近扇区" />
-        <Map Name="ACC 区域/交接高度 · ZSHC" />
-        <Map Name="ACC 区域/交接高度 · ZSJN" />
-        <Map Name="ACC 区域/交接高度 · ZSNB" />
-        <Map Name="ACC 区域/交接高度 · ZSNJ" />
-        <Map Name="ACC 区域/交接高度 · ZSNT" />
-        <Map Name="ACC 区域/交接高度 · ZSOF" />
-        <Map Name="ACC 区域/交接高度 · ZSPD" />
-        <Map Name="ACC 区域/交接高度 · ZSQD" />
-        <Map Name="ACC 区域/交接高度 · ZSSS" />
-        <Map Name="ACC 区域/交接高度 · ZSWX" />
-        <Map Name="ACC 区域/交接高度 · ZSWZ" />
-        <Map Name="ACC 区域/交接高度 · ZSZS" />
       </Maps>
       <ControllerInfo Callsign="ZSSS_E_CTR">
         <Line>Shanghai Control</Line>
@@ -517,18 +361,6 @@
         <Map Name="ENR 航路/航路点" />
         <Map Name="ACC 区域/区域扇区 · 高空" />
         <Map Name="TMA 终端/全部进近扇区" />
-        <Map Name="ACC 区域/交接高度 · ZSHC" />
-        <Map Name="ACC 区域/交接高度 · ZSJN" />
-        <Map Name="ACC 区域/交接高度 · ZSNB" />
-        <Map Name="ACC 区域/交接高度 · ZSNJ" />
-        <Map Name="ACC 区域/交接高度 · ZSNT" />
-        <Map Name="ACC 区域/交接高度 · ZSOF" />
-        <Map Name="ACC 区域/交接高度 · ZSPD" />
-        <Map Name="ACC 区域/交接高度 · ZSQD" />
-        <Map Name="ACC 区域/交接高度 · ZSSS" />
-        <Map Name="ACC 区域/交接高度 · ZSWX" />
-        <Map Name="ACC 区域/交接高度 · ZSWZ" />
-        <Map Name="ACC 区域/交接高度 · ZSZS" />
       </Maps>
       <ControllerInfo Callsign="ZSSS_S_CTR">
         <Line>Shanghai Control</Line>
@@ -553,18 +385,6 @@
         <Map Name="ENR 航路/航路点" />
         <Map Name="ACC 区域/区域扇区 · 高空" />
         <Map Name="TMA 终端/全部进近扇区" />
-        <Map Name="ACC 区域/交接高度 · ZSHC" />
-        <Map Name="ACC 区域/交接高度 · ZSJN" />
-        <Map Name="ACC 区域/交接高度 · ZSNB" />
-        <Map Name="ACC 区域/交接高度 · ZSNJ" />
-        <Map Name="ACC 区域/交接高度 · ZSNT" />
-        <Map Name="ACC 区域/交接高度 · ZSOF" />
-        <Map Name="ACC 区域/交接高度 · ZSPD" />
-        <Map Name="ACC 区域/交接高度 · ZSQD" />
-        <Map Name="ACC 区域/交接高度 · ZSSS" />
-        <Map Name="ACC 区域/交接高度 · ZSWX" />
-        <Map Name="ACC 区域/交接高度 · ZSWZ" />
-        <Map Name="ACC 区域/交接高度 · ZSZS" />
       </Maps>
       <ControllerInfo Callsign="ZSSS_W_CTR">
         <Line>Shanghai Control</Line>

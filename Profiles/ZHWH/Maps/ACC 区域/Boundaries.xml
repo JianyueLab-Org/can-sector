@@ -74,20 +74,4 @@
   <Map Name="ZHHH_W_CTR 边界" Type="System2" Center="+31.047940+111.008775" Priority="5" CustomColourName="SectorBoundary">
     <Line Pattern="Solid" Width="1.2">+29.676389+109.144167/+31.900000+109.516667/+32.994167+110.421944/+33.540556+110.848889/+33.324722+111.344722/+32.384167+111.391667/+31.811667+112.228056/+31.095556+112.398889/+30.639167+113.141944/+30.216389+113.185556/+29.492222+112.703611/+29.533889+112.535000/+29.549444+112.162222/+29.676389+109.144167</Line>
   </Map>
-  <Map Name="交接高度 · ZHCC" Type="System2" Priority="4" CustomColourName="SectorFreq">
-    <Label LabelOrientation="SW">
-      <Point Name="NOMAX ARR BJW1&gt;BJW2 8900M">NOMAX</Point>
-      <Point Name="PADNO ARR BJW2&gt;ZZ 5700/6300M">PADNO</Point>
-    </Label>
-  </Map>
-  <Map Name="交接高度 · ZHEC" Type="System2" Priority="4" CustomColourName="SectorFreq">
-    <Label LabelOrientation="SW">
-      <Point Name="ML ARR BJS1&gt;WH 7800M">ML</Point>
-    </Label>
-  </Map>
-  <Map Name="交接高度 · ZHHH" Type="System2" Priority="4" CustomColourName="SectorFreq">
-    <Label LabelOrientation="SW">
-      <Point Name="ML ARR BJS1&gt;WH 7800M">ML</Point>
-    </Label>
-  </Map>
 </Maps>

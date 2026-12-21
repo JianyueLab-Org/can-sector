@@ -11,13 +11,13 @@
       <Vertical LowerLevel="1" UpperLevel="29099" Height="900" HeightWithRVSM="900" />
       <Vertical LowerLevel="29100" UpperLevel="41100" Height="1800" HeightWithRVSM="900" />
       <Vertical LowerLevel="41101" UpperLevel="99999" Height="1800" HeightWithRVSM="1800" />
-      <Volumes>ZGGG_C1_CTR,ZGGG_C_CTR,ZGGG_E1_CTR,ZGGG_E_CTR,ZGGG_N1_CTR,ZGGG_N_CTR,ZGGG_S1_CTR A,ZGGG_S1_CTR B,ZGGG_S_CTR A,ZGGG_S_CTR B,ZGGG_W1_CTR,ZGGG_W_CTR,ZGHA_CTR,ZGHA_W_CTR,ZGNN_E_CTR A,ZGNN_E_CTR B,ZGNN_E_CTR C,ZGNN_S_CTR A,ZGNN_S_CTR B,ZGNN_S_CTR C,ZGNN_W_CTR</Volumes>
+      <Volumes>ZGGG_C_CTR,ZGGG_E_CTR,ZGGG_N_CTR,ZGGG_S_CTR A,ZGGG_S_CTR B,ZGGG_W_CTR,ZGHA_CTR,ZGHA_W_CTR,ZGNN_E_CTR A,ZGNN_E_CTR B,ZGNN_E_CTR C,ZGNN_S_CTR A,ZGNN_S_CTR B,ZGNN_S_CTR C,ZGNN_W_CTR</Volumes>
     </STCA>
     <MTCA Name="Area" LateralNM="5.02" SecondsLookahead="300" AlertPriority="3">
       <Vertical LowerLevel="1" UpperLevel="29099" Height="900" HeightWithRVSM="900" />
       <Vertical LowerLevel="29100" UpperLevel="41100" Height="1800" HeightWithRVSM="900" />
       <Vertical LowerLevel="41101" UpperLevel="99999" Height="1800" HeightWithRVSM="1800" />
-      <Volumes>ZGGG_C1_CTR,ZGGG_C_CTR,ZGGG_E1_CTR,ZGGG_E_CTR,ZGGG_N1_CTR,ZGGG_N_CTR,ZGGG_S1_CTR A,ZGGG_S1_CTR B,ZGGG_S_CTR A,ZGGG_S_CTR B,ZGGG_W1_CTR,ZGGG_W_CTR,ZGHA_CTR,ZGHA_W_CTR,ZGNN_E_CTR A,ZGNN_E_CTR B,ZGNN_E_CTR C,ZGNN_S_CTR A,ZGNN_S_CTR B,ZGNN_S_CTR C,ZGNN_W_CTR</Volumes>
+      <Volumes>ZGGG_C_CTR,ZGGG_E_CTR,ZGGG_N_CTR,ZGGG_S_CTR A,ZGGG_S_CTR B,ZGGG_W_CTR,ZGHA_CTR,ZGHA_W_CTR,ZGNN_E_CTR A,ZGNN_E_CTR B,ZGNN_E_CTR C,ZGNN_S_CTR A,ZGNN_S_CTR B,ZGNN_S_CTR C,ZGNN_W_CTR</Volumes>
     </MTCA>
   </ConflictAlerts>
   <EMG SSRCode="7700" AlertPriority="2" />

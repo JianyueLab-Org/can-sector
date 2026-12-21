@@ -21,9 +21,6 @@
         <Map Name="ACC 区域/ZHCC_CTR 边界" />
         <Map Name="ACC 区域/区域扇区 · 高空" />
         <Map Name="TMA 终端/全部进近扇区" />
-        <Map Name="ACC 区域/交接高度 · ZHCC" />
-        <Map Name="ACC 区域/交接高度 · ZHEC" />
-        <Map Name="ACC 区域/交接高度 · ZHHH" />
       </Maps>
       <ControllerInfo Callsign="ZHCC_CTR">
         <Line>Zhengzhou Control</Line>
@@ -50,9 +47,6 @@
         <Map Name="ACC 区域/ZHCC_W_CTR 边界" />
         <Map Name="ACC 区域/区域扇区 · 高空" />
         <Map Name="TMA 终端/全部进近扇区" />
-        <Map Name="ACC 区域/交接高度 · ZHCC" />
-        <Map Name="ACC 区域/交接高度 · ZHEC" />
-        <Map Name="ACC 区域/交接高度 · ZHHH" />
       </Maps>
       <ControllerInfo Callsign="ZHCC_W_CTR">
         <Line>Zhengzhou Control</Line>
@@ -79,9 +73,6 @@
         <Map Name="ACC 区域/ZHHH_CTR 边界" />
         <Map Name="ACC 区域/区域扇区 · 高空" />
         <Map Name="TMA 终端/全部进近扇区" />
-        <Map Name="ACC 区域/交接高度 · ZHCC" />
-        <Map Name="ACC 区域/交接高度 · ZHEC" />
-        <Map Name="ACC 区域/交接高度 · ZHHH" />
       </Maps>
       <ControllerInfo Callsign="ZHHH_CTR">
         <Line>Wuhan Control</Line>
@@ -108,9 +99,6 @@
         <Map Name="ACC 区域/ZHHH_W_CTR 边界" />
         <Map Name="ACC 区域/区域扇区 · 高空" />
         <Map Name="TMA 终端/全部进近扇区" />
-        <Map Name="ACC 区域/交接高度 · ZHCC" />
-        <Map Name="ACC 区域/交接高度 · ZHEC" />
-        <Map Name="ACC 区域/交接高度 · ZHHH" />
       </Maps>
       <ControllerInfo Callsign="ZHHH_W_CTR">
         <Line>Wuhan Control</Line>

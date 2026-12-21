@@ -16,13 +16,13 @@
     <Volumes>ZWWW_E_CTR</Volumes>
   </Sector>
   <Sector Name="WUS" Callsign="ZWWW_S_CTR" FullName="Urumqi Control" Frequency="118.975">
-    <Volumes>ZWWW_S_CTR,ZWWW_S1_CTR</Volumes>
+    <Volumes>ZWWW_S_CTR</Volumes>
   </Sector>
   <Sector Name="WWT" Callsign="ZWWW_TWR" FullName="Tianshan Tower" Frequency="118.100">
     <Volumes>ZWWW TWR</Volumes>
   </Sector>
   <Sector Name="WUW" Callsign="ZWWW_W_CTR" FullName="Urumqi Control" Frequency="128.150">
-    <Volumes>ZWWW_W_CTR,ZWWW_W1_CTR</Volumes>
+    <Volumes>ZWWW_W_CTR</Volumes>
   </Sector>
   <Sector Name="YNT" Callsign="ZWYN_TWR" FullName="Yining Tower" Frequency="118.700">
     <Volumes>ZWYN TWR</Volumes>

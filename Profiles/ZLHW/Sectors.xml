@@ -19,10 +19,10 @@
     <Volumes>ZLLL_C_CTR</Volumes>
   </Sector>
   <Sector Name="LZN" Callsign="ZLLL_N_CTR" FullName="Lanzhou Control" Frequency="128.725">
-    <Volumes>ZLLL_N_CTR,ZLLL_N1_CTR</Volumes>
+    <Volumes>ZLLL_N_CTR</Volumes>
   </Sector>
   <Sector Name="LZS" Callsign="ZLLL_S_CTR" FullName="Lanzhou Control" Frequency="124.525">
-    <Volumes>ZLLL_S_CTR,ZLLL_S1_CTR,ZLLL_S2_CTR</Volumes>
+    <Volumes>ZLLL_S_CTR</Volumes>
   </Sector>
   <Sector Name="LLT" Callsign="ZLLL_TWR" FullName="Lanzhou Tower" Frequency="118.400">
     <Volumes>ZLLL TWR</Volumes>

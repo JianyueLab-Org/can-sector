@@ -21,7 +21,6 @@
         <Map Name="ACC 区域/ZLLL_CTR 边界" />
         <Map Name="ACC 区域/区域扇区 · 高空" />
         <Map Name="TMA 终端/全部进近扇区" />
-        <Map Name="ACC 区域/交接高度 · ZLIC" />
       </Maps>
       <ControllerInfo Callsign="ZLLL_CTR">
         <Line>Lanzhou Control</Line>
@@ -46,7 +45,6 @@
         <Map Name="ACC 区域/ZLLL_C_CTR 边界" />
         <Map Name="ACC 区域/区域扇区 · 高空" />
         <Map Name="TMA 终端/全部进近扇区" />
-        <Map Name="ACC 区域/交接高度 · ZLIC" />
       </Maps>
       <ControllerInfo Callsign="ZLLL_C_CTR">
         <Line>Lanzhou Control</Line>
@@ -72,7 +70,6 @@
         <Map Name="ENR 航路/航路点" />
         <Map Name="ACC 区域/区域扇区 · 高空" />
         <Map Name="TMA 终端/全部进近扇区" />
-        <Map Name="ACC 区域/交接高度 · ZLIC" />
       </Maps>
       <ControllerInfo Callsign="ZLLL_N_CTR">
         <Line>Lanzhou Control</Line>
@@ -97,7 +94,6 @@
         <Map Name="ENR 航路/航路点" />
         <Map Name="ACC 区域/区域扇区 · 高空" />
         <Map Name="TMA 终端/全部进近扇区" />
-        <Map Name="ACC 区域/交接高度 · ZLIC" />
       </Maps>
       <ControllerInfo Callsign="ZLLL_S_CTR">
         <Line>Lanzhou Control</Line>
@@ -124,7 +120,6 @@
         <Map Name="ACC 区域/ZLXY_CTR 边界" />
         <Map Name="ACC 区域/区域扇区 · 高空" />
         <Map Name="TMA 终端/全部进近扇区" />
-        <Map Name="ACC 区域/交接高度 · ZLIC" />
       </Maps>
       <ControllerInfo Callsign="ZLXY_CTR">
         <Line>Xi'an Control</Line>
@@ -150,7 +145,6 @@
         <Map Name="ACC 区域/ZLXY_S_CTR 边界" />
         <Map Name="ACC 区域/区域扇区 · 高空" />
         <Map Name="TMA 终端/全部进近扇区" />
-        <Map Name="ACC 区域/交接高度 · ZLIC" />
       </Maps>
       <ControllerInfo Callsign="ZLXY_S_CTR">
         <Line>Xi'an Control</Line>

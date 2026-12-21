@@ -22,13 +22,13 @@
     <ResponsibleSectors>KME,KMW</ResponsibleSectors>
   </Sector>
   <Sector Name="KME" Callsign="ZPPP_E_CTR" FullName="Kunming Control" Frequency="120.975">
-    <Volumes>ZPPP_E_CTR,ZPPP_E1_CTR,ZPPP_E2_CTR</Volumes>
+    <Volumes>ZPPP_E_CTR</Volumes>
   </Sector>
   <Sector Name="PPT" Callsign="ZPPP_TWR" FullName="Kunming Tower" Frequency="118.100">
     <Volumes>ZPPP TWR</Volumes>
   </Sector>
   <Sector Name="KMW" Callsign="ZPPP_W_CTR" FullName="Kunming Control" Frequency="132.425">
-    <Volumes>ZPPP_W_CTR,ZPPP_W1_CTR</Volumes>
+    <Volumes>ZPPP_W_CTR</Volumes>
   </Sector>
   <Sector Name="CQA" Callsign="ZUCK_APP" FullName="Chongqing Approach" Frequency="125.200">
     <Volumes>ZUCK APP</Volumes>
@@ -78,7 +78,7 @@
     <Volumes>ZUUU_E_CTR</Volumes>
   </Sector>
   <Sector Name="CDN" Callsign="ZUUU_N_CTR" FullName="Chengdu Control" Frequency="132.300">
-    <Volumes>ZUUU_N_CTR,ZUUU_N1_CTR</Volumes>
+    <Volumes>ZUUU_N_CTR</Volumes>
   </Sector>
   <Sector Name="CDS" Callsign="ZUUU_S_CTR" FullName="Chengdu Control" Frequency="124.950">
     <Volumes>ZUUU_S_CTR</Volumes>

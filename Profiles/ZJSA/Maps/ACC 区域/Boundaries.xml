@@ -79,30 +79,4 @@
   <Map Name="ZJSY_S_CTR 边界" Type="System2" Center="+16.798906+111.732575" Priority="5" CustomColourName="SectorBoundary">
     <Line Pattern="Solid" Width="1.2">+16.666667+114.000000/+18.281111+112.575278/+18.448889+112.427222/+19.500000+111.500000/+17.666667+109.666667/+17.666667+108.460000/+17.419444+108.743611/+16.315556+110.000000/+16.000000+110.345278/+15.679444+110.698056/+14.500000+112.000000/+14.503333+113.051111/+15.734167+113.996944/+16.666667+114.000000</Line>
   </Map>
-  <Map Name="交接高度 · ZJHK" Type="System2" Priority="4" CustomColourName="SectorFreq">
-    <Label LabelOrientation="SW">
-      <Point Name="BIGRO -10NM ARR 7200/7800M">BIGRO</Point>
-      <Point Name="DOMGO -10NM ARR 4200/4800M">DOMGO</Point>
-      <Point Name="LIDLU -10NM ARR 5700/6300M">LIDLU</Point>
-      <Point Name="SIKOU ARR 6600/7200M">SIKOU</Point>
-    </Label>
-  </Map>
-  <Map Name="交接高度 · ZJSY" Type="System2" Priority="4" CustomColourName="SectorFreq">
-    <Label LabelOrientation="SW">
-      <Point Name="ANPIM ARR 7200M">ANPIM</Point>
-    </Label>
-    <Label LabelOrientation="NW">
-      <Point Name="SIKOU ARR 8400M">SIKOU</Point>
-    </Label>
-  </Map>
-  <Map Name="交接高度离场 · ZJHK" Type="System2" Priority="4" CustomColourName="SectorFreq">
-    <Label LabelOrientation="SE">
-      <Point Name="SIKOU DEP 6300M">SIKOU</Point>
-    </Label>
-  </Map>
-  <Map Name="交接高度离场 · ZJSY" Type="System2" Priority="4" CustomColourName="SectorFreq">
-    <Label LabelOrientation="NE">
-      <Point Name="SIKOU DEP 8100/8900M">SIKOU</Point>
-    </Label>
-  </Map>
 </Maps>
