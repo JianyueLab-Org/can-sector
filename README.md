@@ -51,7 +51,9 @@ RCAA 覆盖台北情报区：20 个机场，有区域、进近、塔台席位，
 ```powershell
 pwsh tools/build-plugins.ps1                     # 编译插件，放进 Profiles\<FIR>\CanPlugins\
 pwsh tools/build-plugins.ps1 -ClientDir <目录>   # 指定客户端输出目录
-pwsh tools/build-plugins.ps1 -Package            # 另外打包 dist\can-sector-<日期>.zip
+pwsh tools/build-plugins.ps1 -Package 2612.1     # 另外打包 dist\can-sector-2612.1.zip
 ```
 
 `Profiles\<FIR>\CanPlugins\` 是编译产物，不进仓库。
+
+发布版本为 `<AIRAC 周期>.<序号>`（如 `2612.1`）：标签 `v2612.1`，附件 `can-sector-2612.1.zip`。
