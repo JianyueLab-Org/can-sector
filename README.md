@@ -25,6 +25,10 @@ CAN 雷达管制客户端（can-controller-client）的扇区配置包，十个�
 
 RJJJ 覆盖整个福冈情报区：125 个机场，有区域、进近、塔台席位和进离场、进近程序；没有地面图、最低监视引导高度和限制区。
 
+## ATIS
+
+`ATIS/` 下每个情报区一个通波配置（`ATIS - <情报区>.json`），在 ATIS for CAN 客户端里导入，说明见 [ATIS/README.md](ATIS/README.md)。
+
 ## 插件
 
 插件随配置包发布，在各情报区的 `CanPlugins\<插件>\` 下，客户端载入配置包后加载。标牌和进程单里的 `LEVELTOOLS_*`、`STRIPCALLSIGN_TELEPHONY` 等项由它们提供。源码在 `plugins/`：
