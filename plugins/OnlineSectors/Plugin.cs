@@ -9,22 +9,31 @@ namespace OnlineSectors;
 /// <summary>
 /// 在线扇区：
 /// - 窗口 → 在线扇区：各席实际覆盖的空域、呼号、频率和机场天气（<see cref="CoverageWindow"/>）；
+/// - 窗口 → 扩展扇区：手动加管其他扇区（<see cref="Extend"/>，配置包写了 extend=on 才有）；
 /// - 连线后在 VSCS 里加入只收不发的 121.500 GUARD（<see cref="Guard"/>）。
 /// </summary>
 public sealed class Plugin : ICanPlugin
 {
-    private MenuItem? windows, settings, windowItem, guardItem;
+    private MenuItem? windows, settings, windowItem, extendItem, guardItem;
 
     public void Initialize(MainWindow mainWindow, string pluginDirectory)
     {
         Guard.Load();
+        Extend.Load(pluginDirectory);
         windows = mainWindow.FindControl<MenuItem>("WindowsMenu");
         if (windows != null)
         {
             windowItem = new MenuItem { Header = "在线扇区" };
             windowItem.Click += (_, _) => CoverageWindow.ShowWindow(mainWindow);
             int at = windows.Items.OfType<object>().ToList().FindIndex(i => i is MenuItem { Header: "其他" });
-            windows.Items.Insert(at < 0 ? windows.Items.Count : at, windowItem);
+            if (at < 0) at = windows.Items.Count;
+            windows.Items.Insert(at, windowItem);
+            if (Extend.Available)
+            {
+                extendItem = new MenuItem { Header = "扩展扇区" };
+                extendItem.Click += (_, _) => ExtendWindow.ShowWindow(mainWindow);
+                windows.Items.Insert(at + 1, extendItem);
+            }
         }
         settings = mainWindow.FindControl<MenuItem>("SettingsMenu");
         if (settings != null)
@@ -40,6 +49,8 @@ public sealed class Plugin : ICanPlugin
         Network.OnlineATCChanged += OnAtcChanged;
         Network.PrimaryFrequencyChanged += OnChanged;
         Audio.VSCSFrequenciesChanged += OnFrequenciesChanged;
+        MMI.PrimePositonChanged += OnPositionChanged;
+        MMI.SectorsControlledChanged += OnSectorsChanged;
     }
 
     public void Dispose()
@@ -49,7 +60,10 @@ public sealed class Plugin : ICanPlugin
         Network.OnlineATCChanged -= OnAtcChanged;
         Network.PrimaryFrequencyChanged -= OnChanged;
         Audio.VSCSFrequenciesChanged -= OnFrequenciesChanged;
+        MMI.PrimePositonChanged -= OnPositionChanged;
+        MMI.SectorsControlledChanged -= OnSectorsChanged;
         windows?.Items.Remove(windowItem);
+        if (extendItem != null) windows?.Items.Remove(extendItem);
         settings?.Items.Remove(guardItem);
     }
 
@@ -57,22 +71,34 @@ public sealed class Plugin : ICanPlugin
     {
         Guard.Reset();
         Guard.Update();
-        CoverageWindow.Changed();
+        Refresh();
     });
 
     private void OnDisconnected(object? sender, EventArgs e) => Dispatcher.UIThread.Post(() =>
     {
         Guard.Reset();
-        CoverageWindow.Changed();
+        Refresh();
     });
 
     private void OnAtcChanged(object? sender, Network.ATCUpdateEventArgs e) => OnChanged(sender, e);
 
-    private void OnChanged(object? sender, EventArgs e) => Dispatcher.UIThread.Post(CoverageWindow.Changed);
+    private void OnChanged(object? sender, EventArgs e) => Dispatcher.UIThread.Post(Refresh);
+
+    /// <summary>在线管制员或频率变了：扩展扇区重新算谁持有，再刷新两个窗口。</summary>
+    private static void Refresh()
+    {
+        Extend.Update();
+        CoverageWindow.Changed();
+        ExtendWindow.Changed();
+    }
+
+    private void OnPositionChanged(object? sender, EventArgs e) => Dispatcher.UIThread.Post(Extend.PositionChanged);
+
+    private void OnSectorsChanged(object? sender, EventArgs e) => Dispatcher.UIThread.Post(ExtendWindow.Changed);
 
     private void OnFrequenciesChanged(object? sender, EventArgs e) => Dispatcher.UIThread.Post(() =>
     {
         Guard.Update();   // 记下手动关掉的 GUARD
-        CoverageWindow.Changed();
+        Refresh();
     });
 }
