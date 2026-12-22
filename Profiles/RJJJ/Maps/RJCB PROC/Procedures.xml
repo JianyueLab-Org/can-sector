@@ -24,6 +24,30 @@
       <Point Name="SAIRO">+42.809067+143.171364</Point>
     </Label>
   </Map>
+  <Map Type="System2" Name="IAP · 17 VOR DME Y" Priority="3" Center="+424400.000+1431302.000" CustomColourName="ApproachOther">
+    <Line Width="1.3" Pattern="Dashed">+42.821489+143.154714/+42.799611+143.171167</Line>
+    <Line Width="1.3" Pattern="Dashed">+42.799611+143.171167/+42.777731+143.187608</Line>
+    <Line Width="1.3" Pattern="Dashed">+42.777731+143.187608/+42.744128+143.212031</Line>
+    <Line Width="1.3" Pattern="Dashed">+42.733964+143.220453/+42.821489+143.154714</Line>
+    <Line Width="0.8" Pattern="Dashed">+42.744128+143.212031/+42.733964+143.220453</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="OBE">+42.733964+143.220453</Point>
+      <Point Name="CD17">+42.821489+143.154714</Point>
+      <Point Name="45VOR">+42.799611+143.171167</Point>
+      <Point Name="ENSIS">+42.777731+143.187608</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 35 ILS X" Priority="3" Center="+424400.000+1431302.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+42.630208+143.270331/+42.677364+143.246228</Line>
+    <Line Width="1.3">+42.677364+143.246228/+42.723075+143.222822</Line>
+    <Line Width="1.3">+42.733964+143.220453/+42.630208+143.270331</Line>
+    <Line Width="0.8" Pattern="Dashed">+42.723075+143.222822/+42.733964+143.220453</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="OBE">+42.733964+143.220453</Point>
+      <Point Name="CI35">+42.630208+143.270331</Point>
+      <Point Name="ATAKU">+42.677364+143.246228</Point>
+    </Label>
+  </Map>
   <Map Type="System2" Name="IAP · 35 ILS Y" Priority="3" Center="+424400.000+1431302.000" CustomColourName="ApproachPath">
     <Line Width="1.3">+42.561564+143.305347/+42.643878+143.263347</Line>
     <Line Width="1.3">+42.643878+143.263347/+42.723075+143.222822</Line>

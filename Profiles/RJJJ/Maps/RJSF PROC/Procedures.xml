@@ -1,5 +1,16 @@
 <?xml version='1.0' encoding='utf-8'?>
 <Maps>
+  <Map Type="System2" Name="IAP · 01 ILS X" Priority="3" Center="+371339.000+1402541.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+37.118736+140.422761/+37.151686+140.424342</Line>
+    <Line Width="1.3">+37.151686+140.424342/+37.216175+140.427433</Line>
+    <Line Width="1.3">+37.224306+140.437086/+37.118736+140.422761</Line>
+    <Line Width="0.8" Pattern="Dashed">+37.216175+140.427433/+37.224306+140.437086</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="FKE">+37.224306+140.437086</Point>
+      <Point Name="CF01X">+37.118736+140.422761</Point>
+      <Point Name="YASSI">+37.151686+140.424342</Point>
+    </Label>
+  </Map>
   <Map Type="System2" Name="IAP · 01 ILS Y" Priority="3" Center="+371339.000+1402541.000" CustomColourName="ApproachPath">
     <Line Width="1.3">+37.012539+140.417675/+37.095947+140.421667</Line>
     <Line Width="1.3">+37.095947+140.421667/+37.216175+140.427433</Line>
@@ -19,6 +30,18 @@
       <Point Name="FKE">+37.224306+140.437086</Point>
       <Point Name="CF01">+37.041194+140.419047</Point>
       <Point Name="ABKMA">+37.095947+140.421667</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 01 VOR DME" Priority="3" Center="+371339.000+1402541.000" CustomColourName="ApproachOther">
+    <Line Width="1.3" Pattern="Dashed">+37.129206+140.397933/+37.176742+140.417492</Line>
+    <Line Width="1.3" Pattern="Dashed">+37.176742+140.417492/+37.214794+140.433164</Line>
+    <Line Width="1.3" Pattern="Dashed">+37.224306+140.437086/+37.129206+140.397933</Line>
+    <Line Width="0.8" Pattern="Dashed">+37.214794+140.433164/+37.224306+140.437086</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="FKE">+37.224306+140.437086</Point>
+      <Point Name="CS01">+37.129206+140.397933</Point>
+      <Point Name="HATTO">+37.176742+140.417492</Point>
+      <Point Name="MA01">+37.214794+140.433164</Point>
     </Label>
   </Map>
   <Map Type="System2" Name="IAP · 19 RNP" Priority="3" Center="+371339.000+1402541.000" CustomColourName="ApproachPath">
@@ -48,6 +71,18 @@
       <Point Name="D355J">+37.387025+140.390767</Point>
       <Point Name="MAHOK">+37.338253+140.404672</Point>
       <Point Name="MD19">+37.251969+140.429225</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 19 VOR DME Y" Priority="3" Center="+371339.000+1402541.000" CustomColourName="ApproachOther">
+    <Line Width="1.3" Pattern="Dashed">+37.321939+140.409317/+37.273142+140.423206</Line>
+    <Line Width="1.3" Pattern="Dashed">+37.273142+140.423206/+37.238950+140.432925</Line>
+    <Line Width="1.3" Pattern="Dashed">+37.224306+140.437086/+37.321939+140.409317</Line>
+    <Line Width="0.8" Pattern="Dashed">+37.238950+140.432925/+37.224306+140.437086</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="FKE">+37.224306+140.437086</Point>
+      <Point Name="CF19">+37.321939+140.409317</Point>
+      <Point Name="ASINA">+37.273142+140.423206</Point>
+      <Point Name="MA19">+37.238950+140.432925</Point>
     </Label>
   </Map>
   <Map Type="System2" Name="SID CONV · FKE2R 01" Priority="4" Center="+371339.000+1402541.000" CustomColourName="DeparturePath">

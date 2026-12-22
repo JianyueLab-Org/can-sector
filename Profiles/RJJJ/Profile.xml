@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <Profile Name="RJJJ" FullName="RJJJ · Fukuoka FIR (Japan)">
-  <Version AIRAC="2611" Revision="j1" PublishDate="20261209" />
+  <Version AIRAC="2612" Revision="j2" PublishDate="20261222" />
   <Servers>
     <VATSIMStatus url="https://status.vatsim.net/" />
     <GRIB url="https://sawbe.com/GRIB/" />

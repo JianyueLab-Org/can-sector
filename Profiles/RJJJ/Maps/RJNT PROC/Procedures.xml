@@ -15,6 +15,17 @@
       <Point Name="NT252">+36.762097+137.221550</Point>
     </Label>
   </Map>
+  <Map Type="System2" Name="IAP · 20 LOC X" Priority="3" Center="+363854.000+1371115.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+36.830758+137.244672/+36.739325+137.215344</Line>
+    <Line Width="1.3">+36.739325+137.215344/+36.690856+137.199828</Line>
+    <Line Width="1.3">+36.690856+137.199828/+36.657183+137.190039</Line>
+    <Line Width="0.8" Pattern="Dashed">+36.657183+137.190039/+36.830758+137.244672</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="VEKSU">+36.830758+137.244672</Point>
+      <Point Name="EBUSI">+36.739325+137.215344</Point>
+      <Point Name="30LOC">+36.690856+137.199828</Point>
+    </Label>
+  </Map>
   <Map Type="System2" Name="IAP · 20 LOC Y" Priority="3" Center="+363854.000+1371115.000" CustomColourName="ApproachPath">
     <Line Width="1.3">+36.771661+137.225706/+36.739325+137.215344</Line>
     <Line Width="1.3">+36.739325+137.215344/+36.690856+137.199828</Line>
@@ -76,6 +87,13 @@
       <Point Name="IKUJI">+37.038194+137.492369</Point>
     </Label>
   </Map>
+  <Map Type="System2" Name="SID CONV · RAICH1 02" Priority="4" Center="+363854.000+1371115.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+36.811925+137.275453/+36.819208+137.131533</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D031J">+36.811925+137.275453</Point>
+      <Point Name="URUSI">+36.819208+137.131533</Point>
+    </Label>
+  </Map>
   <Map Type="System2" Name="SID CONV · URUS4R 02" Priority="4" Center="+363854.000+1371115.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">+37.052808+137.047989/+36.858583+137.200078</Line>
     <Line Width="0.8" Pattern="Dashed">+36.858583+137.200078/+36.819208+137.131533</Line>
@@ -126,6 +144,20 @@
       <Point Name="URUSI">+36.819208+137.131533</Point>
       <Point Name="TOE29">+37.117292+137.024539</Point>
       <Point Name="MEDIC">+36.836250+137.246431</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR CONV · VEKSU 02" Priority="5" Center="+363854.000+1371115.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">+36.739553+136.990431/+36.830758+137.244672</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="IMIZU">+36.739553+136.990431</Point>
+      <Point Name="VEKSU">+36.830758+137.244672</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR CONV · VEKSU 20" Priority="5" Center="+363854.000+1371115.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">+36.739553+136.990431/+36.830758+137.244672</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="IMIZU">+36.739553+136.990431</Point>
+      <Point Name="VEKSU">+36.830758+137.244672</Point>
     </Label>
   </Map>
   <Map Type="System2" Name="STAR RNAV · GENGE 02" Priority="5" Center="+363854.000+1371115.000" CustomColourName="ArrivalPath">

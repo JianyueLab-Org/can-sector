@@ -42,6 +42,29 @@
       <Point Name="30VOR">+39.618489+140.122253</Point>
     </Label>
   </Map>
+  <Map Type="System2" Name="IAP · 10 VOR DME Y" Priority="3" Center="+393656.000+1401307.000" CustomColourName="ApproachOther">
+    <Line Width="1.3" Pattern="Dashed">+39.619819+140.057572/+39.618042+140.143803</Line>
+    <Line Width="1.3" Pattern="Dashed">+39.618042+140.143803/+39.617128+140.186936</Line>
+    <Line Width="1.3" Pattern="Dashed">+39.617128+140.186936/+39.619819+140.057572</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="UWE">+39.617128+140.186936</Point>
+      <Point Name="CD10">+39.619819+140.057572</Point>
+      <Point Name="BONGA">+39.618042+140.143803</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 28 ILS X" Priority="3" Center="+393656.000+1401307.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+39.602942+140.359564/+39.607561+140.308581</Line>
+    <Line Width="1.3">+39.607561+140.308581/+39.614350+140.233125</Line>
+    <Line Width="1.3">+39.617128+140.186936/+39.602069+140.369203</Line>
+    <Line Width="1.3">+39.602069+140.369203/+39.602942+140.359564</Line>
+    <Line Width="0.8" Pattern="Dashed">+39.614350+140.233125/+39.617128+140.186936</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="UWE">+39.617128+140.186936</Point>
+      <Point Name="D106I">+39.602069+140.369203</Point>
+      <Point Name="CF28">+39.602942+140.359564</Point>
+      <Point Name="KYOWA">+39.607561+140.308581</Point>
+    </Label>
+  </Map>
   <Map Type="System2" Name="IAP · 28 ILS Y" Priority="3" Center="+393656.000+1401307.000" CustomColourName="ApproachPath">
     <Line Width="1.3">+39.597192+140.422739/+39.603403+140.354508</Line>
     <Line Width="1.3">+39.603403+140.354508/+39.614350+140.233125</Line>

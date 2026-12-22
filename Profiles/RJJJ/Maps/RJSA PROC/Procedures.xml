@@ -70,6 +70,28 @@
       <Point Name="NEBTA">+40.674239+140.577139</Point>
     </Label>
   </Map>
+  <Map Type="System2" Name="IAP · 06 VOR DME X" Priority="3" Center="+404400.000+1404119.000" CustomColourName="ApproachOther">
+    <Line Width="1.3" Pattern="Dashed">+40.689089+140.604014/+40.712586+140.651872</Line>
+    <Line Width="1.3" Pattern="Dashed">+40.712586+140.651872/+40.724936+140.674614</Line>
+    <Line Width="1.3" Pattern="Dashed">+40.738944+140.704936/+40.689089+140.604014</Line>
+    <Line Width="0.8" Pattern="Dashed">+40.724936+140.674614/+40.738944+140.704936</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="MRE">+40.738944+140.704936</Point>
+      <Point Name="CF06">+40.689089+140.604014</Point>
+      <Point Name="OSULO">+40.712586+140.651872</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 24 ILS X" Priority="3" Center="+404400.000+1404119.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+40.806228+140.811164/+40.779397+140.766047</Line>
+    <Line Width="1.3">+40.779397+140.766047/+40.741608+140.702575</Line>
+    <Line Width="1.3">+40.738944+140.704936/+40.806228+140.811164</Line>
+    <Line Width="0.8" Pattern="Dashed">+40.741608+140.702575/+40.738944+140.704936</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="MRE">+40.738944+140.704936</Point>
+      <Point Name="CF24X">+40.806228+140.811164</Point>
+      <Point Name="PONJA">+40.779397+140.766047</Point>
+    </Label>
+  </Map>
   <Map Type="System2" Name="IAP · 24 ILS Y" Priority="3" Center="+404400.000+1404119.000" CustomColourName="ApproachPath">
     <Line Width="1.3">+40.864733+140.909811/+40.829419+140.850228</Line>
     <Line Width="1.3">+40.829419+140.850228/+40.741608+140.702575</Line>
@@ -211,6 +233,20 @@
     <Label LabelOrientation="NE">
       <Point Name="D331H">+40.843875+140.597169</Point>
       <Point Name="D331J">+40.870131+140.570075</Point>
+      <Point Name="MRE">+40.738944+140.704936</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · TSUG3R 06" Priority="4" Center="+404400.000+1404119.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+40.741608+140.702575/+40.738944+140.704936</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DER06">+40.741608+140.702575</Point>
+      <Point Name="MRE">+40.738944+140.704936</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · TSUG3R 24" Priority="4" Center="+404400.000+1404119.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+40.724936+140.674614/+40.738944+140.704936</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DER24">+40.724936+140.674614</Point>
       <Point Name="MRE">+40.738944+140.704936</Point>
     </Label>
   </Map>

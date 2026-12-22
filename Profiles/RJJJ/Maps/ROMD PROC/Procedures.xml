@@ -8,7 +8,7 @@
     <Line Width="0.8" Pattern="Dashed">+25.839983+131.261461/+25.905561+131.281792</Line>
     <Line Width="0.8" Pattern="Dashed">+25.905561+131.281792/+25.854483+131.263789</Line>
     <Label LabelOrientation="NE">
-      <Point Name="WHALE">+25.867569+131.079625</Point>
+      <Point Name="POKOL">+25.867569+131.079625</Point>
       <Point Name="SHIGE">+25.735839+131.152583</Point>
       <Point Name="KOHJO">+25.717833+131.223664</Point>
       <Point Name="JYUGO">+25.790256+131.246064</Point>
@@ -23,7 +23,7 @@
     <Line Width="1.3">+25.817392+131.254464/+25.839983+131.261461</Line>
     <Line Width="0.8" Pattern="Dashed">+25.839983+131.261461/+25.867569+131.079625</Line>
     <Label LabelOrientation="NE">
-      <Point Name="WHALE">+25.867569+131.079625</Point>
+      <Point Name="POKOL">+25.867569+131.079625</Point>
       <Point Name="MD252">+25.813761+131.190142</Point>
       <Point Name="MD253">+25.801964+131.214336</Point>
       <Point Name="MD254">+25.817392+131.254464</Point>
@@ -48,8 +48,8 @@
     <Line Width="0.8" Pattern="Dashed">+25.853019+131.265500/+25.787439+131.245192</Line>
     <Line Width="0.8" Pattern="Dashed">+25.787439+131.245192/+25.854483+131.263789</Line>
     <Label LabelOrientation="NE">
-      <Point Name="WHALE">+25.867569+131.079625</Point>
-      <Point Name="KISHA">+25.994133+131.232461</Point>
+      <Point Name="POKOL">+25.867569+131.079625</Point>
+      <Point Name="MD055">+25.994133+131.232461</Point>
       <Point Name="GATAN">+25.976081+131.303678</Point>
       <Point Name="GOTON">+25.903672+131.281203</Point>
       <Point Name="MD051">+25.787439+131.245192</Point>
@@ -63,7 +63,7 @@
     <Line Width="1.3">+25.875611+131.272503/+25.853019+131.265500</Line>
     <Line Width="0.8" Pattern="Dashed">+25.853019+131.265500/+25.867569+131.079625</Line>
     <Label LabelOrientation="NE">
-      <Point Name="WHALE">+25.867569+131.079625</Point>
+      <Point Name="POKOL">+25.867569+131.079625</Point>
       <Point Name="MD052">+25.900747+131.213692</Point>
       <Point Name="MD053">+25.906808+131.238256</Point>
       <Point Name="MD054">+25.875611+131.272503</Point>

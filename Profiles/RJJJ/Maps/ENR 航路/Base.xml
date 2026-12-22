@@ -448,6 +448,7 @@
       <Point>+42.314547+144.258972</Point>
       <Point>+40.535614+143.217092</Point>
       <Point>+34.160033+144.311172</Point>
+      <Point>+25.867569+131.079625</Point>
       <Point>+34.475136+144.490719</Point>
       <Point>+41.084589+148.942392</Point>
       <Point>+44.857711+154.416678</Point>
@@ -470,7 +471,6 @@
       <Point>+30.000858+140.346178</Point>
       <Point>+30.004031+146.851428</Point>
       <Point>+25.004394+142.036931</Point>
-      <Point>+25.867569+131.079625</Point>
       <Point>+31.716894+135.076314</Point>
     </Symbol>
   </Map>
@@ -550,6 +550,7 @@
       <Point Name="PADMO">+42.314547+144.258972</Point>
       <Point Name="PALVA">+40.535614+143.217092</Point>
       <Point Name="PIPIK">+34.160033+144.311172</Point>
+      <Point Name="POKOL">+25.867569+131.079625</Point>
       <Point Name="POVAL">+34.475136+144.490719</Point>
       <Point Name="POXED">+41.084589+148.942392</Point>
       <Point Name="PUGAL">+44.857711+154.416678</Point>
@@ -572,7 +573,6 @@
       <Point Name="UKATA">+30.000858+140.346178</Point>
       <Point Name="UPDOB">+30.004031+146.851428</Point>
       <Point Name="VASKO">+25.004394+142.036931</Point>
-      <Point Name="WHALE">+25.867569+131.079625</Point>
       <Point Name="YULIA">+31.716894+135.076314</Point>
     </Label>
   </Map>
@@ -622,6 +622,7 @@
       <Point>+34.425739+135.207731</Point>
       <Point>+34.004167+134.625556</Point>
       <Point>+36.396469+136.404253</Point>
+      <Point>+33.664444+135.357778</Point>
       <Point>+34.212497+134.022592</Point>
       <Point>+32.834803+130.841514</Point>
       <Point>+26.371869+126.722064</Point>
@@ -759,6 +760,7 @@
       <Point Name="KIE">+34.425739+135.207731</Point>
       <Point Name="KJT">+34.004167+134.625556</Point>
       <Point Name="KMC">+36.396469+136.404253</Point>
+      <Point Name="KME">+33.664444+135.357778</Point>
       <Point Name="KTE">+34.212497+134.022592</Point>
       <Point Name="KUE">+32.834803+130.841514</Point>
       <Point Name="KXC">+26.371869+126.722064</Point>
