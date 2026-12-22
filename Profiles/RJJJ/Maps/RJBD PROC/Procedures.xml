@@ -1,15 +1,27 @@
 <?xml version='1.0' encoding='utf-8'?>
 <Maps>
   <Map Type="System2" Name="IAP · 15 LOC" Priority="3" Center="+333944.000+1352152.000" CustomColourName="ApproachPath">
-    <Line Width="1.3">+33.765714+135.259775/+33.720369+135.306178</Line>
+    <Line Width="1.3">+33.768331+135.257094/+33.720369+135.306178</Line>
     <Line Width="1.3">+33.720369+135.306178/+33.681847+135.345542</Line>
-    <Line Width="1.3">+33.661264+135.359414/+33.765714+135.259775</Line>
-    <Line Width="0.8" Pattern="Dashed">+33.681847+135.345542/+33.661264+135.359414</Line>
+    <Line Width="1.3">+33.664444+135.357778/+33.768331+135.257094</Line>
+    <Line Width="0.8" Pattern="Dashed">+33.681847+135.345542/+33.664444+135.357778</Line>
     <Label LabelOrientation="NE">
-      <Point Name="NKE">+33.661264+135.359414</Point>
-      <Point Name="CF15">+33.765714+135.259775</Point>
+      <Point Name="KME">+33.664444+135.357778</Point>
+      <Point Name="CF15">+33.768331+135.257094</Point>
       <Point Name="ENGEZ">+33.720369+135.306178</Point>
       <Point Name="ML15">+33.681847+135.345542</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 15 LOC Y" Priority="3" Center="+333944.000+1352152.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+33.728861+135.297492/+33.702992+135.323942</Line>
+    <Line Width="1.3">+33.702992+135.323942/+33.678075+135.349392</Line>
+    <Line Width="1.3">+33.661264+135.359414/+33.728861+135.297492</Line>
+    <Line Width="0.8" Pattern="Dashed">+33.678075+135.349392/+33.661264+135.359414</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="NKE">+33.661264+135.359414</Point>
+      <Point Name="CL15Y">+33.728861+135.297492</Point>
+      <Point Name="TEPAK">+33.702992+135.323942</Point>
+      <Point Name="ML15Y">+33.678075+135.349392</Point>
     </Label>
   </Map>
   <Map Type="System2" Name="IAP · 15 RNP Y" Priority="3" Center="+333944.000+1352152.000" CustomColourName="ApproachPath">
@@ -101,6 +113,20 @@
       <Point Name="BD359">+33.670183+135.356894</Point>
       <Point Name="BD360">+33.590533+135.229017</Point>
       <Point Name="KISEI">+33.467822+135.328892</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 33 VOR DME" Priority="3" Center="+333944.000+1352152.000" CustomColourName="ApproachOther">
+    <Line Width="1.3" Pattern="Dashed">+33.598339+135.455158/+33.619244+135.423378</Line>
+    <Line Width="1.3" Pattern="Dashed">+33.619244+135.423378/+33.629294+135.408086</Line>
+    <Line Width="1.3" Pattern="Dashed">+33.629294+135.408086/+33.649922+135.376689</Line>
+    <Line Width="1.3" Pattern="Dashed">+33.661264+135.359414/+33.598339+135.455158</Line>
+    <Line Width="0.8" Pattern="Dashed">+33.649922+135.376689/+33.661264+135.359414</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="NKE">+33.661264+135.359414</Point>
+      <Point Name="CF33">+33.598339+135.455158</Point>
+      <Point Name="VENEK">+33.619244+135.423378</Point>
+      <Point Name="31VOR">+33.629294+135.408086</Point>
+      <Point Name="MA33">+33.649922+135.376689</Point>
     </Label>
   </Map>
   <Map Type="System2" Name="SID RNAV · KEC2 33" Priority="4" Center="+333944.000+1352152.000" CustomColourName="DeparturePath">

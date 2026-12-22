@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Maps>
+  <Map Type="System2" Name="SID RNAV · COGPA1 02" Priority="4" Center="+353049.700+1392337.100" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+35.599000+139.409333/+35.426172+139.377597</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="TIMUE">+35.599000+139.409333</Point>
+      <Point Name="COGPA">+35.426172+139.377597</Point>
+    </Label>
+  </Map>
+</Maps>

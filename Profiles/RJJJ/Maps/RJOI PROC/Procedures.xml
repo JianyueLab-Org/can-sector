@@ -121,6 +121,20 @@
       <Point Name="STADK">+33.924981+132.230828</Point>
     </Label>
   </Map>
+  <Map Type="System2" Name="SID RNAV · BAALL1 02" Priority="4" Center="+340841.710+1321449.120" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+34.027478+132.478250/+33.973936+133.214314</Line>
+    <Line Width="0.8" Pattern="Dashed">+34.027478+132.478250/+33.550908+133.659111</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="BAALL">+34.027478+132.478250</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · BAALL1 20" Priority="4" Center="+340841.710+1321449.120" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+34.027478+132.478250/+33.973936+133.214314</Line>
+    <Line Width="0.8" Pattern="Dashed">+34.027478+132.478250/+33.550908+133.659111</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="BAALL">+34.027478+132.478250</Point>
+    </Label>
+  </Map>
   <Map Type="System2" Name="SID RNAV · MYESE4 02" Priority="4" Center="+340841.710+1321449.120" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">+33.830103+132.692222/+33.973936+133.214314</Line>
     <Line Width="0.8" Pattern="Dashed">+33.830103+132.692222/+33.550908+133.659111</Line>

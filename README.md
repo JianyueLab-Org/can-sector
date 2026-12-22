@@ -1,6 +1,6 @@
 # CAN 扇区
 
-CAN 雷达管制客户端（can-controller-client）的扇区配置包，十一个情报区：中国九个（ZBPE 北京、ZGZU 广州、ZHWH 武汉、ZJSA 三亚、ZLHW 兰州、ZPKM 昆明、ZSHA 上海、ZWUQ 乌鲁木齐、ZYSH 沈阳，AIRAC 2612）、日本 RJJJ 福冈和 RCAA 台北（AIRAC 2611）。
+CAN 雷达管制客户端（can-controller-client）的扇区配置包，十一个情报区：中国九个（ZBPE 北京、ZGZU 广州、ZHWH 武汉、ZJSA 三亚、ZLHW 兰州、ZPKM 昆明、ZSHA 上海、ZWUQ 乌鲁木齐、ZYSH 沈阳）、日本 RJJJ 福冈和 RCAA 台北，均为 AIRAC 2612。
 
 ## 安装
 

@@ -46,6 +46,17 @@
       <Point Name="FM952">+31.873456+131.397381</Point>
     </Label>
   </Map>
+  <Map Type="System2" Name="IAP · 27 ILS X" Priority="3" Center="+315238.000+1312655.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+31.885808+131.570289/+31.882942+131.529850</Line>
+    <Line Width="1.3">+31.882942+131.529850/+31.878072+131.461611</Line>
+    <Line Width="1.3">+31.878728+131.437467/+31.885808+131.570289</Line>
+    <Line Width="0.8" Pattern="Dashed">+31.878072+131.461611/+31.878728+131.437467</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="MZE">+31.878728+131.437467</Point>
+      <Point Name="CF27X">+31.885808+131.570289</Point>
+      <Point Name="AKDAN">+31.882942+131.529850</Point>
+    </Label>
+  </Map>
   <Map Type="System2" Name="IAP · 27 ILS Y" Priority="3" Center="+315238.000+1312655.000" CustomColourName="ApproachPath">
     <Line Width="1.3">+31.891581+131.652264/+31.886322+131.577556</Line>
     <Line Width="1.3">+31.886322+131.577556/+31.878072+131.461611</Line>

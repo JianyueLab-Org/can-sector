@@ -1,13 +1,18 @@
 <?xml version='1.0' encoding='utf-8'?>
 <Maps>
   <Map Type="System2" Name="IAP · 10 ILS Y" Priority="3" Center="+353148.000+1340954.000" CustomColourName="ApproachPath">
-    <Line Width="1.3">+35.536083+134.052656/+35.534453+134.083233</Line>
+    <Line Width="1.3">+35.538111+134.014394/+35.536083+134.052656</Line>
+    <Line Width="1.3">+35.536083+134.052656/+35.534786+134.076958</Line>
+    <Line Width="1.3">+35.534786+134.076958/+35.534453+134.083233</Line>
     <Line Width="1.3">+35.534453+134.083233/+35.530644+134.154047</Line>
     <Line Width="1.3">+35.503131+134.689431/+35.559797+134.406006</Line>
     <Line Width="1.3">+35.559797+134.406006/+35.616119+134.120514</Line>
     <Line Width="1.3">+35.616119+134.120514/+35.619392+134.059297</Line>
     <Line Width="1.3">+35.619392+134.059297/+35.536083+134.052656</Line>
-    <Line Width="0.8" Pattern="Dashed">+35.530644+134.154047/+35.670475+134.238514</Line>
+    <Line Width="1.3">+35.536083+134.052656/+35.538111+134.014394</Line>
+    <Line Width="1.3">+35.527300+134.164886/+35.538111+134.014394</Line>
+    <Line Width="0.8" Pattern="Dashed">+35.530644+134.154047/+35.527300+134.164886</Line>
+    <Line Width="0.8" Pattern="Dashed">+35.527300+134.164886/+35.670475+134.238514</Line>
     <Line Width="0.8" Pattern="Dashed">+35.670475+134.238514/+35.527300+134.164886</Line>
     <Label LabelOrientation="NE">
       <Point Name="KANNA">+35.503131+134.689431</Point>
@@ -15,9 +20,11 @@
       <Point Name="OR055">+35.616119+134.120514</Point>
       <Point Name="OR056">+35.619392+134.059297</Point>
       <Point Name="OR057">+35.536083+134.052656</Point>
+      <Point Name="TRE">+35.527300+134.164886</Point>
+      <Point Name="CI10">+35.538111+134.014394</Point>
+      <Point Name="IKEBA">+35.534786+134.076958</Point>
       <Point Name="UKDEP">+35.534453+134.083233</Point>
       <Point Name="OR054">+35.670475+134.238514</Point>
-      <Point Name="TRE">+35.527300+134.164886</Point>
     </Label>
   </Map>
   <Map Type="System2" Name="IAP · 10 ILS Z" Priority="3" Center="+353148.000+1340954.000" CustomColourName="ApproachPath">
@@ -162,6 +169,24 @@
     <Label LabelOrientation="NE">
       <Point Name="D030M">+35.728453+134.264575</Point>
       <Point Name="YME">+35.480692+135.137022</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · KURA1R 10" Priority="4" Center="+353148.000+1340954.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+35.529453+134.176053/+35.649550+134.225406</Line>
+    <Line Width="0.8" Pattern="Dashed">+35.649550+134.225406/+35.527300+134.164886</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DER10">+35.529453+134.176053</Point>
+      <Point Name="D030H">+35.649550+134.225406</Point>
+      <Point Name="TRE">+35.527300+134.164886</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · KURA1R 28" Priority="4" Center="+353148.000+1340954.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+35.530644+134.154047/+35.649550+134.225406</Line>
+    <Line Width="0.8" Pattern="Dashed">+35.649550+134.225406/+35.527300+134.164886</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DER28">+35.530644+134.154047</Point>
+      <Point Name="D030H">+35.649550+134.225406</Point>
+      <Point Name="TRE">+35.527300+134.164886</Point>
     </Label>
   </Map>
   <Map Type="System2" Name="SID CONV · TRE3R 10" Priority="4" Center="+353148.000+1340954.000" CustomColourName="DeparturePath">

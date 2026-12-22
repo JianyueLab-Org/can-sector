@@ -12,17 +12,33 @@
     </Label>
   </Map>
   <Map Type="System2" Name="IAP · 11 ILS Z" Priority="3" Center="+401131.000+1402218.000" CustomColourName="ApproachPath">
-    <Line Width="1.3">+40.230647+140.082086/+40.213747+140.208906</Line>
-    <Line Width="1.3">+40.213747+140.208906/+40.193436+140.359864</Line>
-    <Line Width="1.3">+39.987064+140.297925/+40.194211+140.079150</Line>
-    <Line Width="1.3">+40.194211+140.079150/+40.230647+140.082086</Line>
+    <Line Width="1.3">+40.215442+140.196233/+40.211136+140.228389</Line>
+    <Line Width="1.3">+40.211136+140.228389/+40.193436+140.359864</Line>
+    <Line Width="1.3">+39.987064+140.297925/+40.082397+140.207244</Line>
+    <Line Width="1.3">+40.082397+140.207244/+40.149697+140.143033</Line>
+    <Line Width="1.3">+40.149697+140.143033/+40.215442+140.196233</Line>
     <Line Width="0.8" Pattern="Dashed">+40.193436+140.359864/+40.198342+140.361856</Line>
     <Label LabelOrientation="NE">
       <Point Name="BONJI">+39.987064+140.297925</Point>
-      <Point Name="D278M">+40.194211+140.079150</Point>
-      <Point Name="ATKES">+40.230647+140.082086</Point>
-      <Point Name="SAGOM">+40.213747+140.208906</Point>
+      <Point Name="VAMDO">+40.082397+140.207244</Point>
+      <Point Name="SR173">+40.149697+140.143033</Point>
+      <Point Name="SR174">+40.215442+140.196233</Point>
+      <Point Name="ESLET">+40.211136+140.228389</Point>
       <Point Name="ODE">+40.198342+140.361856</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 11 LOC" Priority="3" Center="+401131.000+1402218.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+40.224925+140.125150/+40.213747+140.208906</Line>
+    <Line Width="1.3">+40.213747+140.208906/+40.204825+140.275392</Line>
+    <Line Width="1.3">+40.204825+140.275392/+40.194689+140.350586</Line>
+    <Line Width="1.3">+40.198342+140.361856/+40.224925+140.125150</Line>
+    <Line Width="0.8" Pattern="Dashed">+40.194689+140.350586/+40.198342+140.361856</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="ODE">+40.198342+140.361856</Point>
+      <Point Name="CF11">+40.224925+140.125150</Point>
+      <Point Name="SAGOM">+40.213747+140.208906</Point>
+      <Point Name="41LOC">+40.204825+140.275392</Point>
+      <Point Name="MA11">+40.194689+140.350586</Point>
     </Label>
   </Map>
   <Map Type="System2" Name="IAP · 11 RNP" Priority="3" Center="+401131.000+1402218.000" CustomColourName="ApproachPath">
@@ -72,20 +88,6 @@
       <Point Name="NOSSY">+40.222728+140.148511</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID CONV · LAGON3 11" Priority="4" Center="+401131.000+1402218.000" CustomColourName="DeparturePath">
-    <Line Width="0.8" Pattern="Dashed">+40.222728+140.148511/+39.617128+140.186936</Line>
-    <Label LabelOrientation="NE">
-      <Point Name="NOSSY">+40.222728+140.148511</Point>
-      <Point Name="UWE">+39.617128+140.186936</Point>
-    </Label>
-  </Map>
-  <Map Type="System2" Name="SID CONV · LAGON3 29" Priority="4" Center="+401131.000+1402218.000" CustomColourName="DeparturePath">
-    <Line Width="0.8" Pattern="Dashed">+40.222728+140.148511/+39.617128+140.186936</Line>
-    <Label LabelOrientation="NE">
-      <Point Name="NOSSY">+40.222728+140.148511</Point>
-      <Point Name="UWE">+39.617128+140.186936</Point>
-    </Label>
-  </Map>
   <Map Type="System2" Name="SID RNAV · YUWA1 11" Priority="4" Center="+401131.000+1402218.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">+40.121564+140.203867/+39.968519+140.119083</Line>
     <Line Width="0.8" Pattern="Dashed">+39.968519+140.119083/+39.617128+140.186936</Line>
@@ -104,7 +106,7 @@
       <Point Name="UWE">+39.617128+140.186936</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · NOSSY 29" Priority="5" Center="+401131.000+1402218.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR RNAV · BONJI1 29" Priority="5" Center="+401131.000+1402218.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">+39.987064+140.297925/+40.124911+140.176275</Line>
     <Line Width="0.8">+40.124911+140.176275/+40.222728+140.148511</Line>
     <Line Width="0.8">+40.222728+140.148511/+39.987064+140.297925</Line>

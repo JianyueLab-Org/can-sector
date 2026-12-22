@@ -1,15 +1,28 @@
 <?xml version='1.0' encoding='utf-8'?>
 <Maps>
-  <Map Type="System2" Name="IAP · 03 RNP" Priority="3" Center="+255641.000+1311937.000" CustomColourName="ApproachPath">
+  <Map Type="System2" Name="IAP · 03 RNP Y" Priority="3" Center="+255641.000+1311937.000" CustomColourName="ApproachPath">
     <Line Width="1.3">+25.830425+131.266553/+25.892286+131.299128</Line>
     <Line Width="1.3">+25.892286+131.299128/+25.938572+131.323525</Line>
     <Line Width="1.3">+25.867569+131.079625/+25.830425+131.266553</Line>
     <Line Width="0.8" Pattern="Dashed">+25.938572+131.323525/+25.854483+131.263789</Line>
     <Label LabelOrientation="NE">
-      <Point Name="WHALE">+25.867569+131.079625</Point>
+      <Point Name="POKOL">+25.867569+131.079625</Point>
       <Point Name="EZAKI">+25.830425+131.266553</Point>
       <Point Name="AKIBA">+25.892286+131.299128</Point>
       <Point Name="MDE">+25.854483+131.263789</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 03 RNP Z" Priority="3" Center="+255641.000+1311937.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+25.867569+131.079625/+25.899156+131.264886</Line>
+    <Line Width="1.3">+25.899156+131.264886/+25.903928+131.293003</Line>
+    <Line Width="1.3">+25.903928+131.293003/+25.917394+131.312358</Line>
+    <Line Width="1.3">+25.917394+131.312358/+25.938572+131.323525</Line>
+    <Line Width="0.8" Pattern="Dashed">+25.938572+131.323525/+25.867569+131.079625</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="POKOL">+25.867569+131.079625</Point>
+      <Point Name="RK350">+25.899156+131.264886</Point>
+      <Point Name="RK351">+25.903928+131.293003</Point>
+      <Point Name="RK352">+25.917394+131.312358</Point>
     </Label>
   </Map>
   <Map Type="System2" Name="IAP · 03 VOR DME Y" Priority="3" Center="+255641.000+1311937.000" CustomColourName="ApproachOther">
@@ -36,6 +49,19 @@
       <Point Name="MDE">+25.854483+131.263789</Point>
       <Point Name="20VOR">+25.882519+131.283917</Point>
       <Point Name="MA03">+25.927378+131.316144</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 21 RNP" Priority="3" Center="+255641.000+1311937.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+25.867569+131.079625/+25.989967+131.277833</Line>
+    <Line Width="1.3">+25.989967+131.277833/+26.003725+131.300167</Line>
+    <Line Width="1.3">+26.003725+131.300167/+25.971969+131.341142</Line>
+    <Line Width="1.3">+25.971969+131.341142/+25.950792+131.329969</Line>
+    <Line Width="0.8" Pattern="Dashed">+25.950792+131.329969/+25.867569+131.079625</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="POKOL">+25.867569+131.079625</Point>
+      <Point Name="RK150">+25.989967+131.277833</Point>
+      <Point Name="RK151">+26.003725+131.300167</Point>
+      <Point Name="RK152">+25.971969+131.341142</Point>
     </Label>
   </Map>
 </Maps>

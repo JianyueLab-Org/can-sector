@@ -38,6 +38,28 @@
       <Point Name="AWE">+43.667264+142.456847</Point>
     </Label>
   </Map>
+  <Map Type="System2" Name="IAP · 16 VOR DME" Priority="3" Center="+434015.000+1422651.000" CustomColourName="ApproachOther">
+    <Line Width="1.3" Pattern="Dashed">+43.735722+142.387375/+43.708383+142.415144</Line>
+    <Line Width="1.3" Pattern="Dashed">+43.708383+142.415144/+43.680844+142.440822</Line>
+    <Line Width="1.3" Pattern="Dashed">+43.667264+142.456847/+43.735722+142.387375</Line>
+    <Line Width="0.8" Pattern="Dashed">+43.680844+142.440822/+43.667264+142.456847</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="AWE">+43.667264+142.456847</Point>
+      <Point Name="CD16">+43.735722+142.387375</Point>
+      <Point Name="OMLEP">+43.708383+142.415144</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 34 ILS X" Priority="3" Center="+434015.000+1422651.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+43.558789+142.522064/+43.589644+142.501564</Line>
+    <Line Width="1.3">+43.589644+142.501564/+43.660589+142.454331</Line>
+    <Line Width="1.3">+43.667264+142.456847/+43.558789+142.522064</Line>
+    <Line Width="0.8" Pattern="Dashed">+43.660589+142.454331/+43.667264+142.456847</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="AWE">+43.667264+142.456847</Point>
+      <Point Name="CI34">+43.558789+142.522064</Point>
+      <Point Name="BOUZU">+43.589644+142.501564</Point>
+    </Label>
+  </Map>
   <Map Type="System2" Name="IAP · 34 ILS Y" Priority="3" Center="+434015.000+1422651.000" CustomColourName="ApproachPath">
     <Line Width="1.3">+43.566144+142.517181/+43.589644+142.501564</Line>
     <Line Width="1.3">+43.589644+142.501564/+43.660589+142.454331</Line>
@@ -86,6 +108,22 @@
     <Label LabelOrientation="NE">
       <Point Name="AWE02">+43.699772+142.428844</Point>
       <Point Name="D005I">+43.808600+142.443197</Point>
+      <Point Name="AWE">+43.667264+142.456847</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · HIGU1R 16" Priority="4" Center="+434015.000+1422651.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+43.660589+142.454331/+43.667264+142.456847</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DER16">+43.660589+142.454331</Point>
+      <Point Name="AWE">+43.667264+142.456847</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · HIGU1R 34" Priority="4" Center="+434015.000+1422651.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+43.680844+142.440822/+43.800286+142.444003</Line>
+    <Line Width="0.8" Pattern="Dashed">+43.800286+142.444003/+43.667264+142.456847</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DER34">+43.680844+142.440822</Point>
+      <Point Name="D005H">+43.800286+142.444003</Point>
       <Point Name="AWE">+43.667264+142.456847</Point>
     </Label>
   </Map>
