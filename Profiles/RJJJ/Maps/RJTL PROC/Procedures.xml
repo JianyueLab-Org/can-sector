@@ -1,0 +1,85 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Maps>
+  <Map Type="System2" Name="IAP · 19 ILS Y" Priority="3" Center="+354756.000+1400044.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+35.988808+140.007006/+35.904564+140.009717</Line>
+    <Line Width="1.3">+35.904564+140.009717/+35.809111+140.012306</Line>
+    <Line Width="1.3">+36.085208+140.020611/+35.988808+140.007006</Line>
+    <Line Width="1.3">+36.065789+139.881633/+36.085678+140.006069</Line>
+    <Line Width="1.3">+36.085678+140.006069/+35.988808+140.007006</Line>
+    <Line Width="0.8" Pattern="Dashed">+35.809111+140.012306/+35.603814+140.166467</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="ASEKI">+36.085208+140.020611</Point>
+      <Point Name="BANDO">+35.988808+140.007006</Point>
+      <Point Name="TOHNE">+36.065789+139.881633</Point>
+      <Point Name="D006Q">+36.085678+140.006069</Point>
+      <Point Name="JOBAN">+35.904564+140.009717</Point>
+      <Point Name="TSUGA">+35.603814+140.166467</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 19 ILS Z" Priority="3" Center="+354756.000+1400044.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+35.988808+140.007006/+35.904564+140.009717</Line>
+    <Line Width="1.3">+35.904564+140.009717/+35.809111+140.012306</Line>
+    <Line Width="1.3">+36.085208+140.020611/+35.988808+140.007006</Line>
+    <Line Width="1.3">+36.065789+139.881633/+36.085678+140.006069</Line>
+    <Line Width="1.3">+36.085678+140.006069/+35.988808+140.007006</Line>
+    <Line Width="0.8" Pattern="Dashed">+35.809111+140.012306/+36.065789+139.881633</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="ASEKI">+36.085208+140.020611</Point>
+      <Point Name="BANDO">+35.988808+140.007006</Point>
+      <Point Name="TOHNE">+36.065789+139.881633</Point>
+      <Point Name="D006Q">+36.085678+140.006069</Point>
+      <Point Name="JOBAN">+35.904564+140.009717</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 19 T" Priority="3" Center="+354756.000+1400044.000" CustomColourName="ApproachOther">
+    <Line Width="1.3" Pattern="Dashed">+35.918767+140.014222/+35.843650+140.011325</Line>
+    <Line Width="1.3" Pattern="Dashed">+35.843650+140.011325/+35.809111+140.012306</Line>
+    <Line Width="1.3" Pattern="Dashed">+36.085208+140.020611/+35.918767+140.014222</Line>
+    <Line Width="1.3" Pattern="Dashed">+36.065789+139.881633/+36.085208+140.020611</Line>
+    <Line Width="1.3" Pattern="Dashed">+36.085208+140.020611/+35.918767+140.014222</Line>
+    <Line Width="0.8" Pattern="Dashed">+35.809111+140.012306/+35.801944+140.009722</Line>
+    <Line Width="0.8" Pattern="Dashed">+35.801944+140.009722/+36.065789+139.881633</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="ASEKI">+36.085208+140.020611</Point>
+      <Point Name="USIKU">+35.918767+140.014222</Point>
+      <Point Name="TOHNE">+36.065789+139.881633</Point>
+      <Point Name="25TAC">+35.843650+140.011325</Point>
+      <Point Name="SHT">+35.801944+140.009722</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · JDT1 01" Priority="4" Center="+354756.000+1400044.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+36.188717+140.083050/+36.516839+139.875531</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="GAMAR">+36.188717+140.083050</Point>
+      <Point Name="JDT">+36.516839+139.875531</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · JDT1 19" Priority="4" Center="+354756.000+1400044.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+36.188717+140.083050/+36.516839+139.875531</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="GAMAR">+36.188717+140.083050</Point>
+      <Point Name="JDT">+36.516839+139.875531</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · KOGAR2 01" Priority="4" Center="+354756.000+1400044.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+36.189331+140.085414/+36.120128+139.691208</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D016X">+36.189331+140.085414</Point>
+      <Point Name="KOGAR">+36.120128+139.691208</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · KOGAR2 19" Priority="4" Center="+354756.000+1400044.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+36.189331+140.085414/+36.120128+139.691208</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D016X">+36.189331+140.085414</Point>
+      <Point Name="KOGAR">+36.120128+139.691208</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · WEST5 19" Priority="4" Center="+354756.000+1400044.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+35.801944+140.009722/+35.918322+139.596817</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="SHT">+35.801944+140.009722</Point>
+      <Point Name="OMIYA">+35.918322+139.596817</Point>
+    </Label>
+  </Map>
+</Maps>

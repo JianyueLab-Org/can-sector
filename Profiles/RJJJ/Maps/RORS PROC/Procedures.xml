@@ -1,0 +1,102 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Maps>
+  <Map Type="System2" Name="IAP · 17 ILS Y" Priority="3" Center="+244936.000+1250841.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+25.000903+125.097303/+24.917000+125.120294</Line>
+    <Line Width="1.3">+24.917000+125.120294/+24.840044+125.141353</Line>
+    <Line Width="1.3">+24.821933+125.143806/+25.000903+125.097303</Line>
+    <Line Width="0.8" Pattern="Dashed">+24.840044+125.141353/+24.821933+125.143806</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="SJE">+24.821933+125.143806</Point>
+      <Point Name="CF17">+25.000903+125.097303</Point>
+      <Point Name="AYAGU">+24.917000+125.120294</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 17 ILS Z" Priority="3" Center="+244936.000+1250841.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+24.998089+125.098081/+24.917000+125.120294</Line>
+    <Line Width="1.3">+24.917000+125.120294/+24.840044+125.141353</Line>
+    <Line Width="0.8" Pattern="Dashed">+24.840044+125.141353/+24.821933+125.143806</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DIANA">+24.998089+125.098081</Point>
+      <Point Name="AYAGU">+24.917000+125.120294</Point>
+      <Point Name="SJE">+24.821933+125.143806</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 17 RNP" Priority="3" Center="+244936.000+1250841.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+24.998089+125.098081/+24.917000+125.120294</Line>
+    <Line Width="1.3">+24.917000+125.120294/+24.840044+125.141353</Line>
+    <Line Width="0.8" Pattern="Dashed">+24.840044+125.141353/+24.783278+125.156872</Line>
+    <Line Width="0.8" Pattern="Dashed">+24.783278+125.156872/+24.821933+125.143806</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DIANA">+24.998089+125.098081</Point>
+      <Point Name="AYAGU">+24.917000+125.120294</Point>
+      <Point Name="RS750">+24.783278+125.156872</Point>
+      <Point Name="SJE">+24.821933+125.143806</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 17 VOR DME" Priority="3" Center="+244936.000+1250841.000" CustomColourName="ApproachOther">
+    <Line Width="1.3" Pattern="Dashed">+25.003106+125.109128/+24.904286+125.128056</Line>
+    <Line Width="1.3" Pattern="Dashed">+24.904286+125.128056/+24.840044+125.141353</Line>
+    <Line Width="1.3" Pattern="Dashed">+24.821933+125.143806/+25.003106+125.109128</Line>
+    <Line Width="0.8" Pattern="Dashed">+24.840044+125.141353/+24.821933+125.143806</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="SJE">+24.821933+125.143806</Point>
+      <Point Name="CD17">+25.003106+125.109128</Point>
+      <Point Name="YOJIL">+24.904286+125.128056</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 35 RNP" Priority="3" Center="+244936.000+1250841.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+24.657664+125.191167/+24.738761+125.169033</Line>
+    <Line Width="1.3">+24.738761+125.169033/+24.801503+125.151892</Line>
+    <Line Width="1.3">+24.998089+125.098081/+24.815722+125.034731</Line>
+    <Line Width="1.3">+24.815722+125.034731/+24.633367+125.084694</Line>
+    <Line Width="1.3">+24.633367+125.084694/+24.657664+125.191167</Line>
+    <Line Width="0.8" Pattern="Dashed">+24.801503+125.151892/+24.870531+125.133014</Line>
+    <Line Width="0.8" Pattern="Dashed">+24.870531+125.133014/+24.821933+125.143806</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DIANA">+24.998089+125.098081</Point>
+      <Point Name="TAIKO">+24.815722+125.034731</Point>
+      <Point Name="NUUSI">+24.633367+125.084694</Point>
+      <Point Name="CHIMI">+24.657664+125.191167</Point>
+      <Point Name="PINZA">+24.738761+125.169033</Point>
+      <Point Name="RS550">+24.801503+125.151892</Point>
+      <Point Name="RS551">+24.870531+125.133014</Point>
+      <Point Name="SJE">+24.821933+125.143806</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 35 VOR DME" Priority="3" Center="+244936.000+1250841.000" CustomColourName="ApproachOther">
+    <Line Width="1.3" Pattern="Dashed">+24.647103+125.206322/+24.742469+125.172244</Line>
+    <Line Width="1.3" Pattern="Dashed">+24.742469+125.172244/+24.813764+125.148539</Line>
+    <Line Width="1.3" Pattern="Dashed">+24.821933+125.143806/+24.647103+125.206322</Line>
+    <Line Width="0.8" Pattern="Dashed">+24.813764+125.148539/+24.821933+125.143806</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="SJE">+24.821933+125.143806</Point>
+      <Point Name="CD35">+24.647103+125.206322</Point>
+      <Point Name="MIJIL">+24.742469+125.172244</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · FREED2 17" Priority="4" Center="+244936.000+1250841.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+24.883472+125.272500/+25.477808+126.542428</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="RS700">+24.883472+125.272500</Point>
+      <Point Name="FREED">+25.477808+126.542428</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · ANNIE 17" Priority="5" Center="+244936.000+1250841.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">+25.310478+125.016711/+24.998089+125.098081</Line>
+    <Line Width="0.8">+24.998089+125.098081/+25.310478+125.016711</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="ANNIE">+25.310478+125.016711</Point>
+      <Point Name="DIANA">+24.998089+125.098081</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · BETTY 35" Priority="5" Center="+244936.000+1250841.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">+24.205594+125.301067/+24.275131+125.292511</Line>
+    <Line Width="0.8">+24.275131+125.292511/+24.657664+125.191167</Line>
+    <Line Width="0.8">+24.657664+125.191167/+24.205594+125.301067</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="BETTY">+24.205594+125.301067</Point>
+      <Point Name="SJE34">+24.275131+125.292511</Point>
+      <Point Name="CHIMI">+24.657664+125.191167</Point>
+    </Label>
+  </Map>
+</Maps>

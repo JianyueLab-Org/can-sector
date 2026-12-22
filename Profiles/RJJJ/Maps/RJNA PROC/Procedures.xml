@@ -1,0 +1,253 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Maps>
+  <Map Type="System2" Name="IAP · 16 RNP" Priority="3" Center="+351518.000+1365528.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+35.489389+136.775292/+35.354647+136.861164</Line>
+    <Line Width="1.3">+35.354647+136.861164/+35.266433+136.917414</Line>
+    <Line Width="1.3">+35.538625+136.743833/+35.489389+136.775292</Line>
+    <Line Width="1.3">+35.564631+136.904756/+35.489389+136.775292</Line>
+    <Line Width="1.3">+35.442975+136.666794/+35.489389+136.775292</Line>
+    <Line Width="0.8" Pattern="Dashed">+35.266433+136.917414/+35.192042+136.831644</Line>
+    <Line Width="0.8" Pattern="Dashed">+35.192042+136.831644/+35.265267+136.914925</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DIMAC">+35.538625+136.743833</Point>
+      <Point Name="MONET">+35.489389+136.775292</Point>
+      <Point Name="ORIBE">+35.564631+136.904756</Point>
+      <Point Name="SHINO">+35.442975+136.666794</Point>
+      <Point Name="AQTOH">+35.354647+136.861164</Point>
+      <Point Name="NA651">+35.192042+136.831644</Point>
+      <Point Name="KCC">+35.265267+136.914925</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 34 ILS Y" Priority="3" Center="+351518.000+1365528.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+35.132842+137.002333/+35.162400+136.983575</Line>
+    <Line Width="1.3">+35.162400+136.983575/+35.244544+136.931350</Line>
+    <Line Width="1.3">+35.265267+136.914925/+35.132842+137.002333</Line>
+    <Line Width="0.8" Pattern="Dashed">+35.244544+136.931350/+35.265267+136.914925</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="KCC">+35.265267+136.914925</Point>
+      <Point Name="CF34">+35.132842+137.002333</Point>
+      <Point Name="DOALA">+35.162400+136.983575</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 34 ILS Z" Priority="3" Center="+351518.000+1365528.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+35.105183+137.019889/+35.162400+136.983575</Line>
+    <Line Width="1.3">+35.162400+136.983575/+35.244544+136.931350</Line>
+    <Line Width="0.8" Pattern="Dashed">+35.244544+136.931350/+35.265267+136.914925</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="EXPOH">+35.105183+137.019889</Point>
+      <Point Name="DOALA">+35.162400+136.983575</Point>
+      <Point Name="KCC">+35.265267+136.914925</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 34 VOR DME" Priority="3" Center="+351518.000+1365528.000" CustomColourName="ApproachOther">
+    <Line Width="1.3" Pattern="Dashed">+35.172428+136.983367/+35.208139+136.957061</Line>
+    <Line Width="1.3" Pattern="Dashed">+35.208139+136.957061/+35.244544+136.931350</Line>
+    <Line Width="1.3" Pattern="Dashed">+35.265267+136.914925/+35.108131+137.030656</Line>
+    <Line Width="1.3" Pattern="Dashed">+35.108131+137.030656/+35.172428+136.983367</Line>
+    <Line Width="0.8" Pattern="Dashed">+35.244544+136.931350/+35.265267+136.914925</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="KCC">+35.265267+136.914925</Point>
+      <Point Name="D157K">+35.108131+137.030656</Point>
+      <Point Name="EMITT">+35.172428+136.983367</Point>
+      <Point Name="40VOR">+35.208139+136.957061</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · HOUBA4 16" Priority="4" Center="+351518.000+1365528.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+35.789092+137.230322/+36.116725+137.428897</Line>
+    <Line Width="0.8" Pattern="Dashed">+36.116725+137.428897/+36.553639+137.697769</Line>
+    <Line Width="0.8" Pattern="Dashed">+36.553639+137.697769/+37.958294+139.114886</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="HOUBA">+35.789092+137.230322</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · HOUBA4 34" Priority="4" Center="+351518.000+1365528.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+35.295694+136.898172/+35.789092+137.230322</Line>
+    <Line Width="0.8" Pattern="Dashed">+35.789092+137.230322/+36.116725+137.428897</Line>
+    <Line Width="0.8" Pattern="Dashed">+36.116725+137.428897/+36.553639+137.697769</Line>
+    <Line Width="0.8" Pattern="Dashed">+36.553639+137.697769/+37.958294+139.114886</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D344B">+35.295694+136.898172</Point>
+      <Point Name="HOUBA">+35.789092+137.230322</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · IBUKI4 16" Priority="4" Center="+351518.000+1365528.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+35.586503+136.459306/+35.134803+136.336411</Line>
+    <Line Width="0.8" Pattern="Dashed">+35.134803+136.336411/+35.062425+136.021397</Line>
+    <Line Width="0.8" Pattern="Dashed">+35.586503+136.459306/+35.784503+136.682494</Line>
+    <Line Width="0.8" Pattern="Dashed">+35.784503+136.682494/+36.396489+136.405136</Line>
+    <Line Width="0.8" Pattern="Dashed">+35.586503+136.459306/+35.017047+135.826003</Line>
+    <Line Width="0.8" Pattern="Dashed">+35.586503+136.459306/+35.682447+136.595100</Line>
+    <Line Width="0.8" Pattern="Dashed">+35.682447+136.595100/+35.727711+136.708031</Line>
+    <Line Width="0.8" Pattern="Dashed">+35.727711+136.708031/+35.891192+136.634278</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="IBUKI">+35.586503+136.459306</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · IBUKI4 34" Priority="4" Center="+351518.000+1365528.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+35.295694+136.898172/+35.586503+136.459306</Line>
+    <Line Width="0.8" Pattern="Dashed">+35.586503+136.459306/+35.134803+136.336411</Line>
+    <Line Width="0.8" Pattern="Dashed">+35.134803+136.336411/+35.062425+136.021397</Line>
+    <Line Width="0.8" Pattern="Dashed">+35.586503+136.459306/+35.784503+136.682494</Line>
+    <Line Width="0.8" Pattern="Dashed">+35.784503+136.682494/+36.396489+136.405136</Line>
+    <Line Width="0.8" Pattern="Dashed">+35.586503+136.459306/+35.017047+135.826003</Line>
+    <Line Width="0.8" Pattern="Dashed">+35.586503+136.459306/+35.682447+136.595100</Line>
+    <Line Width="0.8" Pattern="Dashed">+35.682447+136.595100/+35.727711+136.708031</Line>
+    <Line Width="0.8" Pattern="Dashed">+35.727711+136.708031/+35.891192+136.634278</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D344B">+35.295694+136.898172</Point>
+      <Point Name="IBUKI">+35.586503+136.459306</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · MORIZ5 16" Priority="4" Center="+351518.000+1365528.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+35.056753+137.223192/+35.294631+137.730786</Line>
+    <Line Width="0.8" Pattern="Dashed">+35.294631+137.730786/+35.406306+137.963447</Line>
+    <Line Width="0.8" Pattern="Dashed">+35.406306+137.963447/+35.449167+138.296944</Line>
+    <Line Width="0.8" Pattern="Dashed">+35.294631+137.730786/+35.442569+138.041475</Line>
+    <Line Width="0.8" Pattern="Dashed">+35.056753+137.223192/+34.747353+137.710058</Line>
+    <Line Width="0.8" Pattern="Dashed">+35.056753+137.223192/+34.466297+136.711244</Line>
+    <Line Width="0.8" Pattern="Dashed">+34.466297+136.711244/+34.304389+136.588678</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="MORIZ">+35.056753+137.223192</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · MORIZ5 34" Priority="4" Center="+351518.000+1365528.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+35.295694+136.898172/+35.056753+137.223192</Line>
+    <Line Width="0.8" Pattern="Dashed">+35.056753+137.223192/+35.294631+137.730786</Line>
+    <Line Width="0.8" Pattern="Dashed">+35.294631+137.730786/+35.406306+137.963447</Line>
+    <Line Width="0.8" Pattern="Dashed">+35.406306+137.963447/+35.449167+138.296944</Line>
+    <Line Width="0.8" Pattern="Dashed">+35.294631+137.730786/+35.442569+138.041475</Line>
+    <Line Width="0.8" Pattern="Dashed">+35.056753+137.223192/+34.747353+137.710058</Line>
+    <Line Width="0.8" Pattern="Dashed">+35.056753+137.223192/+34.466297+136.711244</Line>
+    <Line Width="0.8" Pattern="Dashed">+34.466297+136.711244/+34.304389+136.588678</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D344B">+35.295694+136.898172</Point>
+      <Point Name="MORIZ">+35.056753+137.223192</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · TALMI4 16" Priority="4" Center="+351518.000+1365528.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+35.471000+136.623814/+35.346375+135.762119</Line>
+    <Line Width="0.8" Pattern="Dashed">+35.346375+135.762119/+34.991006+134.688533</Line>
+    <Line Width="0.8" Pattern="Dashed">+35.346375+135.762119/+35.032736+134.925553</Line>
+    <Line Width="0.8" Pattern="Dashed">+35.032736+134.925553/+34.671378+134.015131</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="TALMI">+35.471000+136.623814</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · TALMI4 34" Priority="4" Center="+351518.000+1365528.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+35.295694+136.898172/+35.471000+136.623814</Line>
+    <Line Width="0.8" Pattern="Dashed">+35.471000+136.623814/+35.346375+135.762119</Line>
+    <Line Width="0.8" Pattern="Dashed">+35.346375+135.762119/+34.991006+134.688533</Line>
+    <Line Width="0.8" Pattern="Dashed">+35.346375+135.762119/+35.032736+134.925553</Line>
+    <Line Width="0.8" Pattern="Dashed">+35.032736+134.925553/+34.671378+134.015131</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D344B">+35.295694+136.898172</Point>
+      <Point Name="TALMI">+35.471000+136.623814</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR CONV · EXPOHN 16" Priority="5" Center="+351518.000+1365528.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">+35.389428+137.258186/+35.019750+137.139631</Line>
+    <Line Width="0.8">+35.019750+137.139631/+35.105183+137.019889</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="SWING">+35.389428+137.258186</Point>
+      <Point Name="D151R">+35.019750+137.139631</Point>
+      <Point Name="EXPOH">+35.105183+137.019889</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR CONV · EXPOHN 34" Priority="5" Center="+351518.000+1365528.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">+35.389428+137.258186/+35.019750+137.139631</Line>
+    <Line Width="0.8">+35.019750+137.139631/+35.105183+137.019889</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="SWING">+35.389428+137.258186</Point>
+      <Point Name="D151R">+35.019750+137.139631</Point>
+      <Point Name="EXPOH">+35.105183+137.019889</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR CONV · EXPOHS 16" Priority="5" Center="+351518.000+1365528.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">+34.304389+136.588678/+34.476483+136.655031</Line>
+    <Line Width="0.8">+34.476483+136.655031/+34.739967+137.267325</Line>
+    <Line Width="0.8">+34.739967+137.267325/+34.929242+137.140947</Line>
+    <Line Width="0.8">+34.929242+137.140947/+35.105183+137.019889</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="SHIMA">+34.304389+136.588678</Point>
+      <Point Name="D205X">+34.476483+136.655031</Point>
+      <Point Name="KCC36">+34.739967+137.267325</Point>
+      <Point Name="D159W">+34.929242+137.140947</Point>
+      <Point Name="EXPOH">+35.105183+137.019889</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR CONV · EXPOHS 34" Priority="5" Center="+351518.000+1365528.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">+34.304389+136.588678/+34.476483+136.655031</Line>
+    <Line Width="0.8">+34.476483+136.655031/+34.739967+137.267325</Line>
+    <Line Width="0.8">+34.739967+137.267325/+34.929242+137.140947</Line>
+    <Line Width="0.8">+34.929242+137.140947/+35.105183+137.019889</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="SHIMA">+34.304389+136.588678</Point>
+      <Point Name="D205X">+34.476483+136.655031</Point>
+      <Point Name="KCC36">+34.739967+137.267325</Point>
+      <Point Name="D159W">+34.929242+137.140947</Point>
+      <Point Name="EXPOH">+35.105183+137.019889</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · ORIBEE 16" Priority="5" Center="+351518.000+1365528.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">+35.563133+137.406978/+35.563744+137.271494</Line>
+    <Line Width="0.8">+35.563744+137.271494/+35.564631+136.904756</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="MAMLA">+35.563133+137.406978</Point>
+      <Point Name="SIMON">+35.563744+137.271494</Point>
+      <Point Name="ORIBE">+35.564631+136.904756</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · ORIBEE 34" Priority="5" Center="+351518.000+1365528.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">+35.563133+137.406978/+35.563744+137.271494</Line>
+    <Line Width="0.8">+35.563744+137.271494/+35.564631+136.904756</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="MAMLA">+35.563133+137.406978</Point>
+      <Point Name="SIMON">+35.563744+137.271494</Point>
+      <Point Name="ORIBE">+35.564631+136.904756</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · ORIBES 16" Priority="5" Center="+351518.000+1365528.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">+34.304389+136.588678/+34.704636+136.957947</Line>
+    <Line Width="0.8">+34.704636+136.957947/+35.040333+137.031317</Line>
+    <Line Width="0.8">+35.040333+137.031317/+35.375947+137.105356</Line>
+    <Line Width="0.8">+35.375947+137.105356/+35.564631+136.904756</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="SHIMA">+34.304389+136.588678</Point>
+      <Point Name="KOHWA">+34.704636+136.957947</Point>
+      <Point Name="RYUDO">+35.040333+137.031317</Point>
+      <Point Name="GRIPP">+35.375947+137.105356</Point>
+      <Point Name="ORIBE">+35.564631+136.904756</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · ORIBES 34" Priority="5" Center="+351518.000+1365528.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">+34.304389+136.588678/+34.704636+136.957947</Line>
+    <Line Width="0.8">+34.704636+136.957947/+35.040333+137.031317</Line>
+    <Line Width="0.8">+35.040333+137.031317/+35.375947+137.105356</Line>
+    <Line Width="0.8">+35.375947+137.105356/+35.564631+136.904756</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="SHIMA">+34.304389+136.588678</Point>
+      <Point Name="KOHWA">+34.704636+136.957947</Point>
+      <Point Name="RYUDO">+35.040333+137.031317</Point>
+      <Point Name="GRIPP">+35.375947+137.105356</Point>
+      <Point Name="ORIBE">+35.564631+136.904756</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · SHINO 16" Priority="5" Center="+351518.000+1365528.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">+35.062425+136.021397/+35.301253+136.425025</Line>
+    <Line Width="0.8">+35.301253+136.425025/+35.442975+136.666794</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="ADGUN">+35.062425+136.021397</Point>
+      <Point Name="DOZAN">+35.301253+136.425025</Point>
+      <Point Name="SHINO">+35.442975+136.666794</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · SHINO 34" Priority="5" Center="+351518.000+1365528.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">+35.062425+136.021397/+35.301253+136.425025</Line>
+    <Line Width="0.8">+35.301253+136.425025/+35.442975+136.666794</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="ADGUN">+35.062425+136.021397</Point>
+      <Point Name="DOZAN">+35.301253+136.425025</Point>
+      <Point Name="SHINO">+35.442975+136.666794</Point>
+    </Label>
+  </Map>
+</Maps>

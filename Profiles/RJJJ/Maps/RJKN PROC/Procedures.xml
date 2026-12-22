@@ -1,0 +1,202 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Maps>
+  <Map Type="System2" Name="IAP · 01 RNP Y" Priority="3" Center="+275011.000+1285253.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+27.951372+128.860331/+27.806167+128.783378</Line>
+    <Line Width="1.3">+27.806167+128.783378/+27.744853+128.834656</Line>
+    <Line Width="1.3">+27.744853+128.834656/+27.783814+128.875992</Line>
+    <Line Width="1.3">+27.783814+128.875992/+27.827419+128.880428</Line>
+    <Line Width="1.3">+28.091022+128.934558/+27.951372+128.860331</Line>
+    <Line Width="0.8" Pattern="Dashed">+27.827419+128.880428/+27.908175+128.888653</Line>
+    <Line Width="0.8" Pattern="Dashed">+27.908175+128.888653/+27.824778+128.882217</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="TOROS">+28.091022+128.934558</Point>
+      <Point Name="CHOJU">+27.951372+128.860331</Point>
+      <Point Name="KN152">+27.806167+128.783378</Point>
+      <Point Name="KN153">+27.744853+128.834656</Point>
+      <Point Name="KN154">+27.783814+128.875992</Point>
+      <Point Name="KN155">+27.908175+128.888653</Point>
+      <Point Name="TKE">+27.824778+128.882217</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 01 RNP Z" Priority="3" Center="+275011.000+1285253.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+27.637869+128.861161/+27.721092+128.869617</Line>
+    <Line Width="1.3">+27.721092+128.869617/+27.746069+128.872153</Line>
+    <Line Width="1.3">+27.746069+128.872153/+27.807439+128.878392</Line>
+    <Line Width="1.3">+27.630308+128.954606/+27.637869+128.861161</Line>
+    <Line Width="1.3">+27.646858+128.749014/+27.637869+128.861161</Line>
+    <Line Width="0.8" Pattern="Dashed">+27.807439+128.878392/+27.646858+128.749014</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="ISENN">+27.630308+128.954606</Point>
+      <Point Name="HORAI">+27.637869+128.861161</Point>
+      <Point Name="SHODA">+27.646858+128.749014</Point>
+      <Point Name="ITABU">+27.721092+128.869617</Point>
+      <Point Name="KN150">+27.746069+128.872153</Point>
+      <Point Name="KN151">+27.807439+128.878392</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 01 VOR DME" Priority="3" Center="+275011.000+1285253.000" CustomColourName="ApproachOther">
+    <Line Width="1.3" Pattern="Dashed">+27.728078+128.852381/+27.808661+128.877239</Line>
+    <Line Width="1.3" Pattern="Dashed">+27.824778+128.882217/+27.728078+128.852381</Line>
+    <Line Width="0.8" Pattern="Dashed">+27.808661+128.877239/+27.824778+128.882217</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="TKE">+27.824778+128.882217</Point>
+      <Point Name="KIBIZ">+27.728078+128.852381</Point>
+      <Point Name="MA01">+27.808661+128.877239</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 19 LOC Y" Priority="3" Center="+275011.000+1285253.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+28.017433+128.890439/+27.915431+128.886092</Line>
+    <Line Width="1.3">+27.915431+128.886092/+27.845278+128.882444</Line>
+    <Line Width="1.3">+27.824778+128.882217/+28.017433+128.890439</Line>
+    <Line Width="0.8" Pattern="Dashed">+27.845278+128.882444/+27.824778+128.882217</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="TKE">+27.824778+128.882217</Point>
+      <Point Name="CF19">+28.017433+128.890439</Point>
+      <Point Name="MSIRO">+27.915431+128.886092</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 19 LOC Z" Priority="3" Center="+275011.000+1285253.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+27.998972+128.889639/+27.915431+128.886092</Line>
+    <Line Width="1.3">+27.915431+128.886092/+27.845278+128.882444</Line>
+    <Line Width="1.3">+27.995139+129.002583/+27.998972+128.889639</Line>
+    <Line Width="1.3">+28.002711+128.776711/+27.998972+128.889639</Line>
+    <Line Width="1.3">+28.091022+128.934558/+27.998972+128.889639</Line>
+    <Line Width="0.8" Pattern="Dashed">+27.845278+128.882444/+27.824778+128.882217</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="KBIRI">+27.995139+129.002583</Point>
+      <Point Name="KN950">+27.998972+128.889639</Point>
+      <Point Name="SOTEZ">+28.002711+128.776711</Point>
+      <Point Name="TOROS">+28.091022+128.934558</Point>
+      <Point Name="MSIRO">+27.915431+128.886092</Point>
+      <Point Name="TKE">+27.824778+128.882217</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · TKE5 01" Priority="4" Center="+275011.000+1285253.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+27.824778+128.882217/+27.821933+129.090683</Line>
+    <Line Width="0.8" Pattern="Dashed">+27.821933+129.090683/+28.434717+129.711408</Line>
+    <Line Width="0.8" Pattern="Dashed">+27.824778+128.882217/+27.571397+128.763569</Line>
+    <Line Width="0.8" Pattern="Dashed">+27.571397+128.763569/+27.433375+128.698914</Line>
+    <Line Width="0.8" Pattern="Dashed">+27.824778+128.882217/+28.060308+128.978867</Line>
+    <Line Width="0.8" Pattern="Dashed">+28.060308+128.978867/+28.448533+129.140667</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="TKE">+27.824778+128.882217</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · TKE5 19" Priority="4" Center="+275011.000+1285253.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+27.827419+128.880428/+27.824778+128.882217</Line>
+    <Line Width="0.8" Pattern="Dashed">+27.824778+128.882217/+27.821933+129.090683</Line>
+    <Line Width="0.8" Pattern="Dashed">+27.821933+129.090683/+28.434717+129.711408</Line>
+    <Line Width="0.8" Pattern="Dashed">+27.824778+128.882217/+27.571397+128.763569</Line>
+    <Line Width="0.8" Pattern="Dashed">+27.571397+128.763569/+27.433375+128.698914</Line>
+    <Line Width="0.8" Pattern="Dashed">+27.824778+128.882217/+28.060308+128.978867</Line>
+    <Line Width="0.8" Pattern="Dashed">+28.060308+128.978867/+28.448533+129.140667</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DER19">+27.827419+128.880428</Point>
+      <Point Name="TKE">+27.824778+128.882217</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · ANOXA2 01" Priority="4" Center="+275011.000+1285253.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+28.024386+128.821417/+28.689536+128.956258</Line>
+    <Line Width="0.8" Pattern="Dashed">+28.689536+128.956258/+28.988758+129.377025</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="KOKTO">+28.024386+128.821417</Point>
+      <Point Name="SATOH">+28.689536+128.956258</Point>
+      <Point Name="ANOXA">+28.988758+129.377025</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · ANOXA2 19" Priority="4" Center="+275011.000+1285253.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+27.905611+128.797500/+28.024386+128.821417</Line>
+    <Line Width="0.8" Pattern="Dashed">+28.024386+128.821417/+28.689536+128.956258</Line>
+    <Line Width="0.8" Pattern="Dashed">+28.689536+128.956258/+28.988758+129.377025</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="KN901">+27.905611+128.797500</Point>
+      <Point Name="KOKTO">+28.024386+128.821417</Point>
+      <Point Name="SATOH">+28.689536+128.956258</Point>
+      <Point Name="ANOXA">+28.988758+129.377025</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · YUWAN2 01" Priority="4" Center="+275011.000+1285253.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+27.920306+128.889889/+28.055900+129.109003</Line>
+    <Line Width="0.8" Pattern="Dashed">+28.055900+129.109003/+28.186067+129.459256</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="KN101">+27.920306+128.889889</Point>
+      <Point Name="KINEN">+28.055900+129.109003</Point>
+      <Point Name="YUWAN">+28.186067+129.459256</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · YUWAN2 19" Priority="4" Center="+275011.000+1285253.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+27.905611+128.797500/+27.958417+128.848806</Line>
+    <Line Width="0.8" Pattern="Dashed">+27.958417+128.848806/+28.055900+129.109003</Line>
+    <Line Width="0.8" Pattern="Dashed">+28.055900+129.109003/+28.186067+129.459256</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="KN901">+27.905611+128.797500</Point>
+      <Point Name="KN902">+27.958417+128.848806</Point>
+      <Point Name="KINEN">+28.055900+129.109003</Point>
+      <Point Name="YUWAN">+28.186067+129.459256</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · ISENN 01" Priority="5" Center="+275011.000+1285253.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">+28.186067+129.459256/+27.630308+128.954606</Line>
+    <Line Width="0.8">+27.630308+128.954606/+28.186067+129.459256</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="YUWAN">+28.186067+129.459256</Point>
+      <Point Name="ISENN">+27.630308+128.954606</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · SHODA 01" Priority="5" Center="+275011.000+1285253.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">+28.988758+129.377025/+27.730081+128.757475</Line>
+    <Line Width="0.8">+27.730081+128.757475/+27.646858+128.749014</Line>
+    <Line Width="0.8">+27.646858+128.749014/+28.988758+129.377025</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="ANOXA">+28.988758+129.377025</Point>
+      <Point Name="TOGYU">+27.730081+128.757475</Point>
+      <Point Name="SHODA">+27.646858+128.749014</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · SOTEZ 19" Priority="5" Center="+275011.000+1285253.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">+27.637869+128.861161/+27.849208+128.770336</Line>
+    <Line Width="0.8">+27.849208+128.770336/+28.002711+128.776711</Line>
+    <Line Width="0.8">+28.002711+128.776711/+27.637869+128.861161</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="HORAI">+27.637869+128.861161</Point>
+      <Point Name="MOHRO">+27.849208+128.770336</Point>
+      <Point Name="SOTEZ">+28.002711+128.776711</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · TOROSE 01" Priority="5" Center="+275011.000+1285253.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">+28.186067+129.459256/+28.134472+129.172944</Line>
+    <Line Width="0.8">+28.134472+129.172944/+28.091022+128.934558</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="YUWAN">+28.186067+129.459256</Point>
+      <Point Name="KN951">+28.134472+129.172944</Point>
+      <Point Name="TOROS">+28.091022+128.934558</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · TOROSE 19" Priority="5" Center="+275011.000+1285253.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">+28.186067+129.459256/+28.134472+129.172944</Line>
+    <Line Width="0.8">+28.134472+129.172944/+28.091022+128.934558</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="YUWAN">+28.186067+129.459256</Point>
+      <Point Name="KN951">+28.134472+129.172944</Point>
+      <Point Name="TOROS">+28.091022+128.934558</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · TOROSN 01" Priority="5" Center="+275011.000+1285253.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">+28.988758+129.377025/+28.300964+129.037292</Line>
+    <Line Width="0.8">+28.300964+129.037292/+28.091022+128.934558</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="ANOXA">+28.988758+129.377025</Point>
+      <Point Name="NAGOM">+28.300964+129.037292</Point>
+      <Point Name="TOROS">+28.091022+128.934558</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · TOROSN 19" Priority="5" Center="+275011.000+1285253.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">+28.988758+129.377025/+28.300964+129.037292</Line>
+    <Line Width="0.8">+28.300964+129.037292/+28.091022+128.934558</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="ANOXA">+28.988758+129.377025</Point>
+      <Point Name="NAGOM">+28.300964+129.037292</Point>
+      <Point Name="TOROS">+28.091022+128.934558</Point>
+    </Label>
+  </Map>
+</Maps>

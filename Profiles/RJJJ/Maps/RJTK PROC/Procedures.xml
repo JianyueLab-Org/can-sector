@@ -1,0 +1,62 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Maps>
+  <Map Type="System2" Name="IAP · 02 T" Priority="3" Center="+352353.810+1395435.340" CustomColourName="ApproachOther">
+    <Line Width="1.3" Pattern="Dashed">+35.213469+139.900519/+35.263533+139.901619</Line>
+    <Line Width="1.3" Pattern="Dashed">+35.263533+139.901619/+35.296919+139.902339</Line>
+    <Line Width="1.3" Pattern="Dashed">+35.296919+139.902339/+35.355328+139.903597</Line>
+    <Line Width="1.3" Pattern="Dashed">+35.355328+139.903597/+35.380364+139.904136</Line>
+    <Line Width="0.8" Pattern="Dashed">+35.380364+139.904136/+35.331689+140.091961</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="AMAHA">+35.213469+139.900519</Point>
+      <Point Name="80TAC">+35.263533+139.901619</Point>
+      <Point Name="EGAWA">+35.296919+139.902339</Point>
+      <Point Name="25TAC">+35.355328+139.903597</Point>
+      <Point Name="MA02">+35.380364+139.904136</Point>
+      <Point Name="KRURI">+35.331689+140.091961</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · KOSKA1 02" Priority="4" Center="+352353.810+1395435.340" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+35.413375+139.914944/+35.511992+139.979256</Line>
+    <Line Width="0.8" Pattern="Dashed">+35.511992+139.979256/+35.397056+139.904497</Line>
+    <Line Width="0.8" Pattern="Dashed">+35.397056+139.904497/+35.255825+139.587522</Line>
+    <Line Width="0.8" Pattern="Dashed">+35.255825+139.587522/+35.413375+139.914944</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="KZT01">+35.413375+139.914944</Point>
+      <Point Name="D035H">+35.511992+139.979256</Point>
+      <Point Name="KZT">+35.397056+139.904497</Point>
+      <Point Name="KOSKA">+35.255825+139.587522</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · TSUGA2 02" Priority="4" Center="+352353.810+1395435.340" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+35.413375+139.914944/+35.511992+139.979256</Line>
+    <Line Width="0.8" Pattern="Dashed">+35.511992+139.979256/+35.603814+140.166467</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="KZT01">+35.413375+139.914944</Point>
+      <Point Name="D035H">+35.511992+139.979256</Point>
+      <Point Name="TSUGA">+35.603814+140.166467</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · TSUGA2 20" Priority="4" Center="+352353.810+1395435.340" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+35.273544+139.901867/+35.397056+139.904497</Line>
+    <Line Width="0.8" Pattern="Dashed">+35.397056+139.904497/+35.603814+140.166467</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D188G">+35.273544+139.901867</Point>
+      <Point Name="KZT">+35.397056+139.904497</Point>
+      <Point Name="TSUGA">+35.603814+140.166467</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · TET 02" Priority="5" Center="+352353.810+1395435.340" CustomColourName="ArrivalPath">
+    <Line Width="0.8">+34.970833+139.838056/+35.213469+139.900519</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="TET">+34.970833+139.838056</Point>
+      <Point Name="AMAHA">+35.213469+139.900519</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · TET 20" Priority="5" Center="+352353.810+1395435.340" CustomColourName="ArrivalPath">
+    <Line Width="0.8">+34.970833+139.838056/+35.213469+139.900519</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="TET">+34.970833+139.838056</Point>
+      <Point Name="AMAHA">+35.213469+139.900519</Point>
+    </Label>
+  </Map>
+</Maps>

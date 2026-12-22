@@ -1,0 +1,136 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Maps>
+  <Map Type="System2" Name="IAP · 08 ILS" Priority="3" Center="+452416.000+1414808.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+45.345461+141.586083/+45.365178+141.658092</Line>
+    <Line Width="1.3">+45.365178+141.658092/+45.400872+141.789008</Line>
+    <Line Width="1.3">+45.407453+141.805333/+45.345461+141.586083</Line>
+    <Line Width="0.8" Pattern="Dashed">+45.400872+141.789008/+45.407453+141.805333</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="WKE">+45.407453+141.805333</Point>
+      <Point Name="CI08">+45.345461+141.586083</Point>
+      <Point Name="HIGMA">+45.365178+141.658092</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 08 RNP" Priority="3" Center="+452416.000+1414808.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+45.284422+141.799425/+45.330139+141.745869</Line>
+    <Line Width="1.3">+45.330139+141.745869/+45.338978+141.735500</Line>
+    <Line Width="1.3">+45.338978+141.735500/+45.391625+141.755006</Line>
+    <Line Width="1.3">+45.391625+141.755006/+45.400872+141.789008</Line>
+    <Line Width="0.8" Pattern="Dashed">+45.400872+141.789008/+45.284422+141.799425</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DASSY">+45.284422+141.799425</Point>
+      <Point Name="CW850">+45.330139+141.745869</Point>
+      <Point Name="CW851">+45.338978+141.735500</Point>
+      <Point Name="CW852">+45.391625+141.755006</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 08 VOR DME" Priority="3" Center="+452416.000+1414808.000" CustomColourName="ApproachOther">
+    <Line Width="1.3" Pattern="Dashed">+45.336353+141.591758/+45.366197+141.681444</Line>
+    <Line Width="1.3" Pattern="Dashed">+45.366197+141.681444/+45.386097+141.741425</Line>
+    <Line Width="1.3" Pattern="Dashed">+45.386097+141.741425/+45.400872+141.789008</Line>
+    <Line Width="1.3" Pattern="Dashed">+45.407453+141.805333/+45.336353+141.591758</Line>
+    <Line Width="0.8" Pattern="Dashed">+45.400872+141.789008/+45.407453+141.805333</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="WKE">+45.407453+141.805333</Point>
+      <Point Name="CS08">+45.336353+141.591758</Point>
+      <Point Name="TALBA">+45.366197+141.681444</Point>
+      <Point Name="30VOR">+45.386097+141.741425</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 26 RNP" Priority="3" Center="+452416.000+1414808.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+45.284422+141.799425/+45.358808+141.913186</Line>
+    <Line Width="1.3">+45.358808+141.913186/+45.367339+141.926261</Line>
+    <Line Width="1.3">+45.367339+141.926261/+45.424422+141.875817</Line>
+    <Line Width="1.3">+45.424422+141.875817/+45.407992+141.815217</Line>
+    <Line Width="0.8" Pattern="Dashed">+45.407992+141.815217/+45.284422+141.799425</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DASSY">+45.284422+141.799425</Point>
+      <Point Name="CW650">+45.358808+141.913186</Point>
+      <Point Name="CW651">+45.367339+141.926261</Point>
+      <Point Name="CW652">+45.424422+141.875817</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 26 VOR DME" Priority="3" Center="+452416.000+1414808.000" CustomColourName="ApproachOther">
+    <Line Width="1.3" Pattern="Dashed">+45.452022+142.033731/+45.429747+141.919644</Line>
+    <Line Width="1.3" Pattern="Dashed">+45.429747+141.919644/+45.423036+141.885408</Line>
+    <Line Width="1.3" Pattern="Dashed">+45.423036+141.885408/+45.418561+141.862614</Line>
+    <Line Width="1.3" Pattern="Dashed">+45.418561+141.862614/+45.407992+141.815217</Line>
+    <Line Width="1.3" Pattern="Dashed">+45.407453+141.805333/+45.573892+141.813928</Line>
+    <Line Width="1.3" Pattern="Dashed">+45.573892+141.813928/+45.452022+142.033731</Line>
+    <Line Width="0.8" Pattern="Dashed">+45.407992+141.815217/+45.407453+141.805333</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="WKE">+45.407453+141.805333</Point>
+      <Point Name="D012J">+45.573892+141.813928</Point>
+      <Point Name="IKURA">+45.452022+142.033731</Point>
+      <Point Name="UNIEY">+45.429747+141.919644</Point>
+      <Point Name="35VOR">+45.423036+141.885408</Point>
+      <Point Name="25VOR">+45.418561+141.862614</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · PANKE2 08" Priority="4" Center="+452416.000+1414808.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+45.149833+141.903494/+44.924311+141.988433</Line>
+    <Line Width="0.8" Pattern="Dashed">+44.924311+141.988433/+44.441889+142.171931</Line>
+    <Line Width="0.8" Pattern="Dashed">+44.441889+142.171931/+44.296956+142.225831</Line>
+    <Line Width="0.8" Pattern="Dashed">+44.296956+142.225831/+43.699336+141.729031</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="WKE16">+45.149833+141.903494</Point>
+      <Point Name="PANKE">+44.924311+141.988433</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · PANKE2 26" Priority="4" Center="+452416.000+1414808.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+45.149833+141.903494/+44.924311+141.988433</Line>
+    <Line Width="0.8" Pattern="Dashed">+44.924311+141.988433/+44.441889+142.171931</Line>
+    <Line Width="0.8" Pattern="Dashed">+44.441889+142.171931/+44.296956+142.225831</Line>
+    <Line Width="0.8" Pattern="Dashed">+44.296956+142.225831/+43.699336+141.729031</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="WKE16">+45.149833+141.903494</Point>
+      <Point Name="PANKE">+44.924311+141.988433</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · YOROI1 08" Priority="4" Center="+452416.000+1414808.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+45.114850+141.790897/+45.008639+141.785578</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="WAPPY">+45.114850+141.790897</Point>
+      <Point Name="YOROI">+45.008639+141.785578</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · YOROI1 26" Priority="4" Center="+452416.000+1414808.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+45.114850+141.790897/+45.008639+141.785578</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="WAPPY">+45.114850+141.790897</Point>
+      <Point Name="YOROI">+45.008639+141.785578</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR CONV · IKURA 08" Priority="5" Center="+452416.000+1414808.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">+45.207425+141.796433/+45.350147+142.027725</Line>
+    <Line Width="0.8">+45.350147+142.027725/+45.452022+142.033731</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="KABTO">+45.207425+141.796433</Point>
+      <Point Name="D120J">+45.350147+142.027725</Point>
+      <Point Name="IKURA">+45.452022+142.033731</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR CONV · IKURA 26" Priority="5" Center="+452416.000+1414808.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">+45.207425+141.796433/+45.350147+142.027725</Line>
+    <Line Width="0.8">+45.350147+142.027725/+45.452022+142.033731</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="KABTO">+45.207425+141.796433</Point>
+      <Point Name="D120J">+45.350147+142.027725</Point>
+      <Point Name="IKURA">+45.452022+142.033731</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · DASSY 08" Priority="5" Center="+452416.000+1414808.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">+45.008639+141.785578/+45.284422+141.799425</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="YOROI">+45.008639+141.785578</Point>
+      <Point Name="DASSY">+45.284422+141.799425</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · DASSY 26" Priority="5" Center="+452416.000+1414808.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">+45.008639+141.785578/+45.284422+141.799425</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="YOROI">+45.008639+141.785578</Point>
+      <Point Name="DASSY">+45.284422+141.799425</Point>
+    </Label>
+  </Map>
+</Maps>

@@ -1,6 +1,6 @@
 # CAN 扇区
 
-CAN 雷达管制客户端（can-controller-client）的扇区配置包，九个情报区：ZBPE 北京、ZGZU 广州、ZHWH 武汉、ZJSA 三亚、ZLHW 兰州、ZPKM 昆明、ZSHA 上海、ZWUQ 乌鲁木齐、ZYSH 沈阳。AIRAC 2612。
+CAN 雷达管制客户端（can-controller-client）的扇区配置包，十个情报区：中国九个（ZBPE 北京、ZGZU 广州、ZHWH 武汉、ZJSA 三亚、ZLHW 兰州、ZPKM 昆明、ZSHA 上海、ZWUQ 乌鲁木齐、ZYSH 沈阳，AIRAC 2612）和日本 RJJJ 福冈（AIRAC 2611）。
 
 ## 安装
 
@@ -20,7 +20,10 @@ CAN 雷达管制客户端（can-controller-client）的扇区配置包，九个�
 | `Positions.xml` | 席位、默认视图、默认图层 |
 | `Colours.xml` | 配色（经典灰） |
 | `Labels.xml`、`Strips.xml`、`Tracks.xml` | 标牌、进程单、航迹符号 |
+| `Units.txt` | 默认单位（只有 RJJJ：英尺、节；没有这个文件时为米、公里每小时） |
 | 其余 | ATIS、告警参数、限制区、雷达、应答机编码分配等 |
+
+RJJJ 覆盖整个福冈情报区：125 个机场，有区域、进近、塔台席位和进离场、进近程序；没有地面图、最低监视引导高度和限制区。
 
 ## 插件
 

@@ -1,0 +1,196 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Maps>
+  <Map Type="System2" Name="IAP · 01 ILS Y" Priority="3" Center="+371339.000+1402541.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+37.012539+140.417675/+37.095947+140.421667</Line>
+    <Line Width="1.3">+37.095947+140.421667/+37.216175+140.427433</Line>
+    <Line Width="0.8" Pattern="Dashed">+37.216175+140.427433/+37.224306+140.437086</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="SOUMA">+37.012539+140.417675</Point>
+      <Point Name="ABKMA">+37.095947+140.421667</Point>
+      <Point Name="FKE">+37.224306+140.437086</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 01 ILS Z" Priority="3" Center="+371339.000+1402541.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+37.041194+140.419047/+37.095947+140.421667</Line>
+    <Line Width="1.3">+37.095947+140.421667/+37.216175+140.427433</Line>
+    <Line Width="1.3">+37.224306+140.437086/+37.041194+140.419047</Line>
+    <Line Width="0.8" Pattern="Dashed">+37.216175+140.427433/+37.224306+140.437086</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="FKE">+37.224306+140.437086</Point>
+      <Point Name="CF01">+37.041194+140.419047</Point>
+      <Point Name="ABKMA">+37.095947+140.421667</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 19 RNP" Priority="3" Center="+371339.000+1402541.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+37.371619+140.434908/+37.293219+140.431136</Line>
+    <Line Width="1.3">+37.293219+140.431136/+37.242019+140.428675</Line>
+    <Line Width="1.3">+37.366747+140.590447/+37.368736+140.527750</Line>
+    <Line Width="1.3">+37.368736+140.527750/+37.371619+140.434908</Line>
+    <Line Width="0.8" Pattern="Dashed">+37.242019+140.428675/+37.158275+140.424656</Line>
+    <Line Width="0.8" Pattern="Dashed">+37.158275+140.424656/+37.224306+140.437086</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="WAKAH">+37.366747+140.590447</Point>
+      <Point Name="SF950">+37.368736+140.527750</Point>
+      <Point Name="MATUN">+37.371619+140.434908</Point>
+      <Point Name="KAZMI">+37.293219+140.431136</Point>
+      <Point Name="SF951">+37.242019+140.428675</Point>
+      <Point Name="SF952">+37.158275+140.424656</Point>
+      <Point Name="FKE">+37.224306+140.437086</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 19 VOR DME" Priority="3" Center="+371339.000+1402541.000" CustomColourName="ApproachOther">
+    <Line Width="1.3" Pattern="Dashed">+37.338253+140.404672/+37.251969+140.429225</Line>
+    <Line Width="1.3" Pattern="Dashed">+37.224306+140.437086/+37.387025+140.390767</Line>
+    <Line Width="1.3" Pattern="Dashed">+37.387025+140.390767/+37.338253+140.404672</Line>
+    <Line Width="0.8" Pattern="Dashed">+37.251969+140.429225/+37.224306+140.437086</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="FKE">+37.224306+140.437086</Point>
+      <Point Name="D355J">+37.387025+140.390767</Point>
+      <Point Name="MAHOK">+37.338253+140.404672</Point>
+      <Point Name="MD19">+37.251969+140.429225</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · FKE2R 01" Priority="4" Center="+371339.000+1402541.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+37.224306+140.437086/+37.310994+140.283631</Line>
+    <Line Width="0.8" Pattern="Dashed">+37.310994+140.283631/+37.383222+140.155242</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="FKE">+37.224306+140.437086</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · FKE2R 19" Priority="4" Center="+371339.000+1402541.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+37.224306+140.437086/+37.310994+140.283631</Line>
+    <Line Width="0.8" Pattern="Dashed">+37.310994+140.283631/+37.383222+140.155242</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="FKE">+37.224306+140.437086</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · NASNO3 01" Priority="4" Center="+371339.000+1402541.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+36.966239+140.234578/+36.885033+140.171192</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="FURAH">+36.966239+140.234578</Point>
+      <Point Name="NASNO">+36.885033+140.171192</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · NASNO3 19" Priority="4" Center="+371339.000+1402541.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+36.966239+140.234578/+36.885033+140.171192</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="FURAH">+36.966239+140.234578</Point>
+      <Point Name="NASNO">+36.885033+140.171192</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · SOUTH1 01" Priority="4" Center="+371339.000+1402541.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+37.167778+140.300389/+36.885033+140.171192</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="SF100">+37.167778+140.300389</Point>
+      <Point Name="NASNO">+36.885033+140.171192</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · WEST1 01" Priority="4" Center="+371339.000+1402541.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+37.430528+140.437750/+37.424917+140.615528</Line>
+    <Line Width="0.8" Pattern="Dashed">+37.424917+140.615528/+37.224778+140.605417</Line>
+    <Line Width="0.8" Pattern="Dashed">+37.224778+140.605417/+37.233500+140.323806</Line>
+    <Line Width="0.8" Pattern="Dashed">+37.233500+140.323806/+37.383222+140.155242</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="SF120">+37.430528+140.437750</Point>
+      <Point Name="SF121">+37.424917+140.615528</Point>
+      <Point Name="SF122">+37.224778+140.605417</Point>
+      <Point Name="SF123">+37.233500+140.323806</Point>
+      <Point Name="HATRI">+37.383222+140.155242</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · WEST1 19" Priority="4" Center="+371339.000+1402541.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+37.129444+140.423278/+37.125389+140.552444</Line>
+    <Line Width="0.8" Pattern="Dashed">+37.125389+140.552444/+37.217139+140.557000</Line>
+    <Line Width="0.8" Pattern="Dashed">+37.217139+140.557000/+37.330639+140.283028</Line>
+    <Line Width="0.8" Pattern="Dashed">+37.330639+140.283028/+37.383222+140.155242</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="SF920">+37.129444+140.423278</Point>
+      <Point Name="SF921">+37.125389+140.552444</Point>
+      <Point Name="SF922">+37.217139+140.557000</Point>
+      <Point Name="SF923">+37.330639+140.283028</Point>
+      <Point Name="HATRI">+37.383222+140.155242</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · OKUJI 01" Priority="5" Center="+371339.000+1402541.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">+36.771083+140.350044/+36.801711+140.400339</Line>
+    <Line Width="0.8">+36.801711+140.400339/+37.012539+140.417675</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="OKUJI">+36.771083+140.350044</Point>
+      <Point Name="FKE26">+36.801711+140.400339</Point>
+      <Point Name="SOUMA">+37.012539+140.417675</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · OKUJI 19" Priority="5" Center="+371339.000+1402541.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">+36.771083+140.350044/+36.801711+140.400339</Line>
+    <Line Width="0.8">+36.801711+140.400339/+37.012539+140.417675</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="OKUJI">+36.771083+140.350044</Point>
+      <Point Name="FKE26">+36.801711+140.400339</Point>
+      <Point Name="SOUMA">+37.012539+140.417675</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · SOUMAN 01" Priority="5" Center="+371339.000+1402541.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">+37.532194+140.598775/+37.007678+140.572469</Line>
+    <Line Width="0.8">+37.007678+140.572469/+37.012539+140.417675</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="HERON">+37.532194+140.598775</Point>
+      <Point Name="ADTRA">+37.007678+140.572469</Point>
+      <Point Name="SOUMA">+37.012539+140.417675</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · SOUMAN 19" Priority="5" Center="+371339.000+1402541.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">+37.532194+140.598775/+37.007678+140.572469</Line>
+    <Line Width="0.8">+37.007678+140.572469/+37.012539+140.417675</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="HERON">+37.532194+140.598775</Point>
+      <Point Name="ADTRA">+37.007678+140.572469</Point>
+      <Point Name="SOUMA">+37.012539+140.417675</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · SOUMAS 01" Priority="5" Center="+371339.000+1402541.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">+36.744367+140.349850/+37.012539+140.417675</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DAIGO">+36.744367+140.349850</Point>
+      <Point Name="SOUMA">+37.012539+140.417675</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · SOUMAS 19" Priority="5" Center="+371339.000+1402541.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">+36.744367+140.349850/+37.012539+140.417675</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DAIGO">+36.744367+140.349850</Point>
+      <Point Name="SOUMA">+37.012539+140.417675</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · WAKAHN 01" Priority="5" Center="+371339.000+1402541.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">+37.532194+140.598775/+37.366747+140.590447</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="HERON">+37.532194+140.598775</Point>
+      <Point Name="WAKAH">+37.366747+140.590447</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · WAKAHN 19" Priority="5" Center="+371339.000+1402541.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">+37.532194+140.598775/+37.366747+140.590447</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="HERON">+37.532194+140.598775</Point>
+      <Point Name="WAKAH">+37.366747+140.590447</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · WAKAHS 01" Priority="5" Center="+371339.000+1402541.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">+36.744367+140.349850/+37.139231+140.579050</Line>
+    <Line Width="0.8">+37.139231+140.579050/+37.366747+140.590447</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DAIGO">+36.744367+140.349850</Point>
+      <Point Name="WISHU">+37.139231+140.579050</Point>
+      <Point Name="WAKAH">+37.366747+140.590447</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · WAKAHS 19" Priority="5" Center="+371339.000+1402541.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">+36.744367+140.349850/+37.139231+140.579050</Line>
+    <Line Width="0.8">+37.139231+140.579050/+37.366747+140.590447</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DAIGO">+36.744367+140.349850</Point>
+      <Point Name="WISHU">+37.139231+140.579050</Point>
+      <Point Name="WAKAH">+37.366747+140.590447</Point>
+    </Label>
+  </Map>
+</Maps>

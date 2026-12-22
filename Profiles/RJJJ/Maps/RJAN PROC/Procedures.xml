@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Maps>
+  <Map Type="System2" Name="IAP · 11 RNP" Priority="3" Center="+342210.000+1391607.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+34.431089+139.164208/+34.374933+139.238722</Line>
+    <Line Width="1.3">+34.570008+139.358094/+34.568711+139.178353</Line>
+    <Line Width="1.3">+34.568711+139.178353/+34.487233+139.089631</Line>
+    <Line Width="1.3">+34.487233+139.089631/+34.431089+139.164208</Line>
+    <Line Width="0.8" Pattern="Dashed">+34.374933+139.238722/+34.289464+139.351822</Line>
+    <Line Width="0.8" Pattern="Dashed">+34.289464+139.351822/+34.570008+139.358094</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="WAVES">+34.570008+139.358094</Point>
+      <Point Name="VESEL">+34.568711+139.178353</Point>
+      <Point Name="AN150">+34.487233+139.089631</Point>
+      <Point Name="HAMAU">+34.431089+139.164208</Point>
+      <Point Name="AN151">+34.374933+139.238722</Point>
+      <Point Name="AN152">+34.289464+139.351822</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 29 RNP" Priority="3" Center="+342210.000+1391607.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+34.385286+139.395756/+34.364142+139.298361</Line>
+    <Line Width="1.3">+34.570008+139.358094/+34.532094+139.445019</Line>
+    <Line Width="1.3">+34.532094+139.445019/+34.406431+139.493175</Line>
+    <Line Width="1.3">+34.406431+139.493175/+34.385286+139.395756</Line>
+    <Line Width="0.8" Pattern="Dashed">+34.364142+139.298361/+34.323650+139.112964</Line>
+    <Line Width="0.8" Pattern="Dashed">+34.323650+139.112964/+34.404383+139.087367</Line>
+    <Line Width="0.8" Pattern="Dashed">+34.404383+139.087367/+34.570008+139.358094</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="WAVES">+34.570008+139.358094</Point>
+      <Point Name="PADLE">+34.532094+139.445019</Point>
+      <Point Name="AN950">+34.406431+139.493175</Point>
+      <Point Name="HABSI">+34.385286+139.395756</Point>
+      <Point Name="AN951">+34.364142+139.298361</Point>
+      <Point Name="AN952">+34.323650+139.112964</Point>
+      <Point Name="AN953">+34.404383+139.087367</Point>
+    </Label>
+  </Map>
+</Maps>

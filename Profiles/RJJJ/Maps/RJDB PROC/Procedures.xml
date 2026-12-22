@@ -1,0 +1,80 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Maps>
+  <Map Type="System2" Name="IAP · 02 RNP" Priority="3" Center="+334457.000+1294709.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+33.612147+129.758703/+33.669803+129.770061</Line>
+    <Line Width="1.3">+33.669803+129.770061/+33.727764+129.781494</Line>
+    <Line Width="1.3">+33.747511+129.776853/+33.679317+129.701069</Line>
+    <Line Width="1.3">+33.679317+129.701069/+33.621628+129.689753</Line>
+    <Line Width="1.3">+33.621628+129.689753/+33.612147+129.758703</Line>
+    <Line Width="0.8" Pattern="Dashed">+33.727764+129.781494/+33.861789+129.807994</Line>
+    <Line Width="0.8" Pattern="Dashed">+33.861789+129.807994/+33.747511+129.776853</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="IKE">+33.747511+129.776853</Point>
+      <Point Name="ARUTU">+33.679317+129.701069</Point>
+      <Point Name="OMGAX">+33.621628+129.689753</Point>
+      <Point Name="MAPNI">+33.612147+129.758703</Point>
+      <Point Name="OLGAM">+33.669803+129.770061</Point>
+      <Point Name="DB250">+33.727764+129.781494</Point>
+      <Point Name="DB251">+33.861789+129.807994</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 02 VOR DME" Priority="3" Center="+334457.000+1294709.000" CustomColourName="ApproachOther">
+    <Line Width="1.3" Pattern="Dashed">+33.616375+129.807272/+33.665525+129.795883</Line>
+    <Line Width="1.3" Pattern="Dashed">+33.665525+129.795883/+33.727839+129.781419</Line>
+    <Line Width="1.3" Pattern="Dashed">+33.747511+129.776853/+33.616375+129.807272</Line>
+    <Line Width="0.8" Pattern="Dashed">+33.727839+129.781419/+33.747511+129.776853</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="IKE">+33.747511+129.776853</Point>
+      <Point Name="CF02">+33.616375+129.807272</Point>
+      <Point Name="SAORY">+33.665525+129.795883</Point>
+      <Point Name="MA02">+33.727839+129.781419</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 20 RNP" Priority="3" Center="+334457.000+1294709.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+33.884414+129.812475/+33.826761+129.801058</Line>
+    <Line Width="1.3">+33.826761+129.801058/+33.774147+129.790656</Line>
+    <Line Width="1.3">+33.747511+129.776853/+33.844483+129.733561</Line>
+    <Line Width="1.3">+33.844483+129.733561/+33.893928+129.743314</Line>
+    <Line Width="1.3">+33.893928+129.743314/+33.884414+129.812475</Line>
+    <Line Width="0.8" Pattern="Dashed">+33.774147+129.790656/+33.649883+129.766133</Line>
+    <Line Width="0.8" Pattern="Dashed">+33.649883+129.766133/+33.747511+129.776853</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="IKE">+33.747511+129.776853</Point>
+      <Point Name="EMREK">+33.844483+129.733561</Point>
+      <Point Name="ISMOK">+33.893928+129.743314</Point>
+      <Point Name="ASESU">+33.884414+129.812475</Point>
+      <Point Name="OSTUK">+33.826761+129.801058</Point>
+      <Point Name="DB050">+33.774147+129.790656</Point>
+      <Point Name="DB051">+33.649883+129.766133</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 20 VOR DME" Priority="3" Center="+334457.000+1294709.000" CustomColourName="ApproachOther">
+    <Line Width="1.3" Pattern="Dashed">+33.850586+129.842847/+33.799886+129.810364</Line>
+    <Line Width="1.3" Pattern="Dashed">+33.799886+129.810364/+33.756347+129.782503</Line>
+    <Line Width="1.3" Pattern="Dashed">+33.747511+129.776853/+33.850586+129.842847</Line>
+    <Line Width="0.8" Pattern="Dashed">+33.756347+129.782503/+33.747511+129.776853</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="IKE">+33.747511+129.776853</Point>
+      <Point Name="CF20">+33.850586+129.842847</Point>
+      <Point Name="YUTAN">+33.799886+129.810364</Point>
+      <Point Name="MA20">+33.756347+129.782503</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · AKNAG1 02" Priority="4" Center="+334457.000+1294709.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+33.703222+129.851222/+33.338047+129.845783</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DB200">+33.703222+129.851222</Point>
+      <Point Name="AKNAG">+33.338047+129.845783</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · AKNAG 02" Priority="5" Center="+334457.000+1294709.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">+33.338047+129.845783/+33.417964+129.820450</Line>
+    <Line Width="0.8">+33.417964+129.820450/+33.612147+129.758703</Line>
+    <Line Width="0.8">+33.612147+129.758703/+33.338047+129.845783</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="AKNAG">+33.338047+129.845783</Point>
+      <Point Name="GAMJA">+33.417964+129.820450</Point>
+      <Point Name="MAPNI">+33.612147+129.758703</Point>
+    </Label>
+  </Map>
+</Maps>

@@ -1,0 +1,117 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Maps>
+  <Map Type="System2" Name="IAP · 14 RNP" Priority="3" Center="+341706.000+1291950.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+34.385992+129.212839/+34.330503+129.277494</Line>
+    <Line Width="1.3">+34.330503+129.277494/+34.310764+129.300467</Line>
+    <Line Width="1.3">+34.310764+129.300467/+34.291053+129.323386</Line>
+    <Line Width="1.3">+34.173178+129.463283/+34.268106+129.196225</Line>
+    <Line Width="1.3">+34.268106+129.196225/+34.322111+129.133244</Line>
+    <Line Width="1.3">+34.322111+129.133244/+34.385992+129.212839</Line>
+    <Line Width="0.8" Pattern="Dashed">+34.291053+129.323386/+34.249267+129.371925</Line>
+    <Line Width="0.8" Pattern="Dashed">+34.249267+129.371925/+34.173178+129.463283</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="AGATA">+34.173178+129.463283</Point>
+      <Point Name="DT452">+34.268106+129.196225</Point>
+      <Point Name="DT451">+34.322111+129.133244</Point>
+      <Point Name="SARUI">+34.385992+129.212839</Point>
+      <Point Name="ITTOK">+34.330503+129.277494</Point>
+      <Point Name="DT450">+34.310764+129.300467</Point>
+      <Point Name="DT453">+34.249267+129.371925</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 14 VOR DME" Priority="3" Center="+341706.000+1291950.000" CustomColourName="ApproachOther">
+    <Line Width="1.3" Pattern="Dashed">+34.377042+129.224497/+34.341253+129.266694</Line>
+    <Line Width="1.3" Pattern="Dashed">+34.341253+129.266694/+34.316150+129.296253</Line>
+    <Line Width="1.3" Pattern="Dashed">+34.316150+129.296253/+34.291053+129.323386</Line>
+    <Line Width="1.3" Pattern="Dashed">+34.281508+129.337011/+34.377042+129.224497</Line>
+    <Line Width="0.8" Pattern="Dashed">+34.291053+129.323386/+34.281508+129.337011</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="VCE">+34.281508+129.337011</Point>
+      <Point Name="CF14">+34.377042+129.224497</Point>
+      <Point Name="KOUJI">+34.341253+129.266694</Point>
+      <Point Name="29VOR">+34.316150+129.296253</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 32 LOC Y" Priority="3" Center="+341706.000+1291950.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+34.149606+129.490975/+34.235117+129.389417</Line>
+    <Line Width="1.3">+34.235117+129.389417/+34.270789+129.346956</Line>
+    <Line Width="1.3">+34.281508+129.337011/+34.149606+129.490975</Line>
+    <Line Width="0.8" Pattern="Dashed">+34.270789+129.346956/+34.281508+129.337011</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="VCE">+34.281508+129.337011</Point>
+      <Point Name="CL32">+34.149606+129.490975</Point>
+      <Point Name="HAZEL">+34.235117+129.389417</Point>
+      <Point Name="ML32">+34.270789+129.346956</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 32 LOC Z" Priority="3" Center="+341706.000+1291950.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+34.173178+129.463283/+34.235117+129.389417</Line>
+    <Line Width="1.3">+34.235117+129.389417/+34.270789+129.346956</Line>
+    <Line Width="0.8" Pattern="Dashed">+34.270789+129.346956/+34.281508+129.337011</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="AGATA">+34.173178+129.463283</Point>
+      <Point Name="HAZEL">+34.235117+129.389417</Point>
+      <Point Name="ML32">+34.270789+129.346956</Point>
+      <Point Name="VCE">+34.281508+129.337011</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 32 RNP" Priority="3" Center="+341706.000+1291950.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+34.206061+129.422044/+34.242158+129.380175</Line>
+    <Line Width="1.3">+34.242158+129.380175/+34.278725+129.337714</Line>
+    <Line Width="1.3">+34.173178+129.463283/+34.206061+129.422044</Line>
+    <Line Width="0.8" Pattern="Dashed">+34.278725+129.337714/+34.314808+129.295761</Line>
+    <Line Width="0.8" Pattern="Dashed">+34.314808+129.295761/+34.173178+129.463283</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="AGATA">+34.173178+129.463283</Point>
+      <Point Name="DT250">+34.206061+129.422044</Point>
+      <Point Name="OMLAK">+34.242158+129.380175</Point>
+      <Point Name="DT251">+34.314808+129.295761</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 32 VOR DME" Priority="3" Center="+341706.000+1291950.000" CustomColourName="ApproachOther">
+    <Line Width="1.3" Pattern="Dashed">+34.177617+129.438075/+34.216561+129.400231</Line>
+    <Line Width="1.3" Pattern="Dashed">+34.216561+129.400231/+34.278725+129.337714</Line>
+    <Line Width="1.3" Pattern="Dashed">+34.281508+129.337011/+34.177617+129.438075</Line>
+    <Line Width="0.8" Pattern="Dashed">+34.278725+129.337714/+34.281508+129.337011</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="VCE">+34.281508+129.337011</Point>
+      <Point Name="CF32">+34.177617+129.438075</Point>
+      <Point Name="MOROM">+34.216561+129.400231</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · IKE7 14" Priority="4" Center="+341706.000+1291950.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+34.006331+129.564519/+33.747511+129.776853</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D154T">+34.006331+129.564519</Point>
+      <Point Name="IKE">+33.747511+129.776853</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · IKE7 32" Priority="4" Center="+341706.000+1291950.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+34.006331+129.564519/+33.747511+129.776853</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D154T">+34.006331+129.564519</Point>
+      <Point Name="IKE">+33.747511+129.776853</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · FRAIZ1 32" Priority="4" Center="+341706.000+1291950.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+34.354083+129.422528/+33.963569+129.618639</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DT200">+34.354083+129.422528</Point>
+      <Point Name="FRAIZ">+33.963569+129.618639</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · OMDUK 14" Priority="5" Center="+341706.000+1291950.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">+34.102061+129.515931/+34.173178+129.463283</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="OMDUK">+34.102061+129.515931</Point>
+      <Point Name="AGATA">+34.173178+129.463283</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · OMDUK 32" Priority="5" Center="+341706.000+1291950.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">+34.102061+129.515931/+34.173178+129.463283</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="OMDUK">+34.102061+129.515931</Point>
+      <Point Name="AGATA">+34.173178+129.463283</Point>
+    </Label>
+  </Map>
+</Maps>

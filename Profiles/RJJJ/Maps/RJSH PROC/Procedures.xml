@@ -1,0 +1,66 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Maps>
+  <Map Type="System2" Name="IAP · 25 ILS Y" Priority="3" Center="+403307.000+1412802.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+40.635358+141.687772/+40.593600+141.577028</Line>
+    <Line Width="1.3">+40.593600+141.577028/+40.556531+141.479067</Line>
+    <Line Width="1.3">+40.517958+141.706031/+40.603208+141.703131</Line>
+    <Line Width="1.3">+40.603208+141.703131/+40.635358+141.687772</Line>
+    <Line Width="0.8" Pattern="Dashed">+40.556531+141.479067/+40.471619+141.255911</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="ENBRY">+40.517958+141.706031</Point>
+      <Point Name="D084K">+40.603208+141.703131</Point>
+      <Point Name="OLSOX">+40.635358+141.687772</Point>
+      <Point Name="ASUDA">+40.593600+141.577028</Point>
+      <Point Name="GOGON">+40.471619+141.255911</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 25 ILS Z" Priority="3" Center="+403307.000+1412802.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+40.635358+141.687772/+40.593600+141.577028</Line>
+    <Line Width="1.3">+40.593600+141.577028/+40.556531+141.479067</Line>
+    <Line Width="0.8" Pattern="Dashed">+40.556531+141.479067/+40.471619+141.255911</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="OLSOX">+40.635358+141.687772</Point>
+      <Point Name="ASUDA">+40.593600+141.577028</Point>
+      <Point Name="GOGON">+40.471619+141.255911</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 25 LOC Y" Priority="3" Center="+403307.000+1412802.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+40.635358+141.687772/+40.593600+141.577028</Line>
+    <Line Width="1.3">+40.593600+141.577028/+40.560211+141.488906</Line>
+    <Line Width="1.3">+40.517958+141.706031/+40.603208+141.703131</Line>
+    <Line Width="1.3">+40.603208+141.703131/+40.635358+141.687772</Line>
+    <Line Width="0.8" Pattern="Dashed">+40.560211+141.488906/+40.471619+141.255911</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="ENBRY">+40.517958+141.706031</Point>
+      <Point Name="D084K">+40.603208+141.703131</Point>
+      <Point Name="OLSOX">+40.635358+141.687772</Point>
+      <Point Name="ASUDA">+40.593600+141.577028</Point>
+      <Point Name="MA25">+40.560211+141.488906</Point>
+      <Point Name="GOGON">+40.471619+141.255911</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 25 LOC Z" Priority="3" Center="+403307.000+1412802.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+40.635358+141.687772/+40.593600+141.577028</Line>
+    <Line Width="1.3">+40.593600+141.577028/+40.560211+141.488906</Line>
+    <Line Width="0.8" Pattern="Dashed">+40.560211+141.488906/+40.471619+141.255911</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="OLSOX">+40.635358+141.687772</Point>
+      <Point Name="ASUDA">+40.593600+141.577028</Point>
+      <Point Name="MA25">+40.560211+141.488906</Point>
+      <Point Name="GOGON">+40.471619+141.255911</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 25 T" Priority="3" Center="+403307.000+1412802.000" CustomColourName="ApproachOther">
+    <Line Width="1.3" Pattern="Dashed">+40.588722+141.579903/+40.562542+141.492386</Line>
+    <Line Width="1.3" Pattern="Dashed">+40.517958+141.706031/+40.622917+141.694839</Line>
+    <Line Width="1.3" Pattern="Dashed">+40.622917+141.694839/+40.588722+141.579903</Line>
+    <Line Width="0.8" Pattern="Dashed">+40.562542+141.492386/+40.471619+141.255911</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="ENBRY">+40.517958+141.706031</Point>
+      <Point Name="LAPUL">+40.622917+141.694839</Point>
+      <Point Name="VABLU">+40.588722+141.579903</Point>
+      <Point Name="MT25">+40.562542+141.492386</Point>
+      <Point Name="GOGON">+40.471619+141.255911</Point>
+    </Label>
+  </Map>
+</Maps>

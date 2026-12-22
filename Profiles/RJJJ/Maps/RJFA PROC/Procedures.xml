@@ -1,0 +1,103 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Maps>
+  <Map Type="System2" Name="IAP · 12 T" Priority="3" Center="+335253.000+1303906.000" CustomColourName="ApproachOther">
+    <Line Width="1.3" Pattern="Dashed">+33.958158+130.433453/+33.920783+130.544969</Line>
+    <Line Width="1.3" Pattern="Dashed">+33.920783+130.544969/+33.889558+130.637825</Line>
+    <Line Width="1.3" Pattern="Dashed">+34.034417+130.814275/+34.081708+130.622875</Line>
+    <Line Width="1.3" Pattern="Dashed">+34.081708+130.622875/+33.958158+130.433453</Line>
+    <Line Width="0.8" Pattern="Dashed">+33.889558+130.637825/+34.034417+130.814275</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="HEIWA">+34.034417+130.814275</Point>
+      <Point Name="D360L">+34.081708+130.622875</Point>
+      <Point Name="CF12">+33.958158+130.433453</Point>
+      <Point Name="FF12">+33.920783+130.544969</Point>
+      <Point Name="MA12">+33.889558+130.637825</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · AHT5E 12" Priority="4" Center="+335253.000+1303906.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+34.243358+130.823083/+34.237258+131.038631</Line>
+    <Line Width="0.8" Pattern="Dashed">+34.237258+131.038631/+34.196092+131.335997</Line>
+    <Line Width="0.8" Pattern="Dashed">+34.196092+131.335997/+34.079900+132.147308</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="AHT23">+34.243358+130.823083</Point>
+      <Point Name="IWT56">+34.237258+131.038631</Point>
+      <Point Name="IWT41">+34.196092+131.335997</Point>
+      <Point Name="IWT">+34.079900+132.147308</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · AHT5E 30" Priority="4" Center="+335253.000+1303906.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+34.243358+130.823083/+34.237258+131.038631</Line>
+    <Line Width="0.8" Pattern="Dashed">+34.237258+131.038631/+34.196092+131.335997</Line>
+    <Line Width="0.8" Pattern="Dashed">+34.196092+131.335997/+34.079900+132.147308</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="AHT23">+34.243358+130.823083</Point>
+      <Point Name="IWT56">+34.237258+131.038631</Point>
+      <Point Name="IWT41">+34.196092+131.335997</Point>
+      <Point Name="IWT">+34.079900+132.147308</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · MIT3 12" Priority="4" Center="+335253.000+1303906.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+34.428956+130.914036/+34.771667+131.138056</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="AHT35">+34.428956+130.914036</Point>
+      <Point Name="MIT">+34.771667+131.138056</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · MIT3 30" Priority="4" Center="+335253.000+1303906.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+34.428956+130.914036/+34.771667+131.138056</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="AHT35">+34.428956+130.914036</Point>
+      <Point Name="MIT">+34.771667+131.138056</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR CONV · AKLIP 12" Priority="5" Center="+335253.000+1303906.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">+33.949944+131.015678/+33.927786+130.885242</Line>
+    <Line Width="0.8">+33.927786+130.885242/+34.034417+130.814275</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="AKLIP">+33.949944+131.015678</Point>
+      <Point Name="D086L">+33.927786+130.885242</Point>
+      <Point Name="HEIWA">+34.034417+130.814275</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR CONV · AKLIP 30" Priority="5" Center="+335253.000+1303906.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">+33.949944+131.015678/+33.927786+130.885242</Line>
+    <Line Width="0.8">+33.927786+130.885242/+34.034417+130.814275</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="AKLIP">+33.949944+131.015678</Point>
+      <Point Name="D086L">+33.927786+130.885242</Point>
+      <Point Name="HEIWA">+34.034417+130.814275</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR CONV · KANMO 12" Priority="5" Center="+335253.000+1303906.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">+33.825222+130.986228/+33.844161+130.884383</Line>
+    <Line Width="0.8">+33.844161+130.884383/+34.034417+130.814275</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="KANMO">+33.825222+130.986228</Point>
+      <Point Name="D110L">+33.844161+130.884383</Point>
+      <Point Name="HEIWA">+34.034417+130.814275</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR CONV · KANMO 30" Priority="5" Center="+335253.000+1303906.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">+33.825222+130.986228/+33.844161+130.884383</Line>
+    <Line Width="0.8">+33.844161+130.884383/+34.034417+130.814275</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="KANMO">+33.825222+130.986228</Point>
+      <Point Name="D110L">+33.844161+130.884383</Point>
+      <Point Name="HEIWA">+34.034417+130.814275</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · ASHIYA 12" Priority="5" Center="+335253.000+1303906.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">+33.887428+130.649867/+34.034417+130.814275</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="AHT">+33.887428+130.649867</Point>
+      <Point Name="HEIWA">+34.034417+130.814275</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · ASHIYA 30" Priority="5" Center="+335253.000+1303906.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">+33.887428+130.649867/+34.034417+130.814275</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="AHT">+33.887428+130.649867</Point>
+      <Point Name="HEIWA">+34.034417+130.814275</Point>
+    </Label>
+  </Map>
+</Maps>

@@ -1,0 +1,91 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Maps>
+  <Map Type="System2" Name="IAP · 07 RNP" Priority="3" Center="+281917.000+1295541.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+28.268047+129.793558/+28.295036+129.861203</Line>
+    <Line Width="1.3">+28.295036+129.861203/+28.319367+129.922283</Line>
+    <Line Width="1.3">+28.261464+129.737406/+28.268047+129.793558</Line>
+    <Line Width="1.3">+28.210139+129.823042/+28.268047+129.793558</Line>
+    <Line Width="1.3">+28.325947+129.764042/+28.268047+129.793558</Line>
+    <Line Width="0.8" Pattern="Dashed">+28.319367+129.922283/+28.354619+130.010958</Line>
+    <Line Width="0.8" Pattern="Dashed">+28.354619+130.010958/+28.210139+129.823042</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="IKEJI">+28.261464+129.737406</Point>
+      <Point Name="KI770">+28.268047+129.793558</Point>
+      <Point Name="KADON">+28.210139+129.823042</Point>
+      <Point Name="RYUZE">+28.325947+129.764042</Point>
+      <Point Name="MELUL">+28.295036+129.861203</Point>
+      <Point Name="KI773">+28.354619+130.010958</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 25 RNP Y" Priority="3" Center="+281917.000+1295541.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+28.377692+130.069103/+28.350322+130.000136</Line>
+    <Line Width="1.3">+28.350322+130.000136/+28.323806+129.933442</Line>
+    <Line Width="1.3">+28.469075+130.006158/+28.423447+130.045900</Line>
+    <Line Width="1.3">+28.423447+130.045900/+28.377692+130.069103</Line>
+    <Line Width="1.3">+28.504100+130.144192/+28.377692+130.069103</Line>
+    <Line Width="1.3">+28.328881+130.093833/+28.377692+130.069103</Line>
+    <Line Width="0.8" Pattern="Dashed">+28.323806+129.933442/+28.303233+129.881767</Line>
+    <Line Width="0.8" Pattern="Dashed">+28.303233+129.881767/+28.328881+130.093833</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="MUCHA">+28.469075+130.006158</Point>
+      <Point Name="KI555">+28.423447+130.045900</Point>
+      <Point Name="KI556">+28.377692+130.069103</Point>
+      <Point Name="POMAS">+28.504100+130.144192</Point>
+      <Point Name="TENES">+28.328881+130.093833</Point>
+      <Point Name="LAVIP">+28.350322+130.000136</Point>
+      <Point Name="KI557">+28.303233+129.881767</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 25 RNP Z" Priority="3" Center="+281917.000+1295541.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+28.410761+130.059911/+28.368533+130.001289</Line>
+    <Line Width="1.3">+28.368533+130.001289/+28.344836+129.968431</Line>
+    <Line Width="1.3">+28.344836+129.968431/+28.328989+129.946469</Line>
+    <Line Width="1.3">+28.352414+130.113589/+28.410761+130.059911</Line>
+    <Line Width="1.3">+28.469075+130.006158/+28.410761+130.059911</Line>
+    <Line Width="1.3">+28.504100+130.144192/+28.410761+130.059911</Line>
+    <Line Width="0.8" Pattern="Dashed">+28.328989+129.946469/+28.297281+129.902567</Line>
+    <Line Width="0.8" Pattern="Dashed">+28.297281+129.902567/+28.352414+130.113589</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="BANTA">+28.352414+130.113589</Point>
+      <Point Name="KI550">+28.410761+130.059911</Point>
+      <Point Name="MUCHA">+28.469075+130.006158</Point>
+      <Point Name="POMAS">+28.504100+130.144192</Point>
+      <Point Name="UNUTU">+28.368533+130.001289</Point>
+      <Point Name="KI551">+28.344836+129.968431</Point>
+      <Point Name="KI552">+28.328989+129.946469</Point>
+      <Point Name="KI554">+28.297281+129.902567</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · BOROS1 07" Priority="4" Center="+281917.000+1295541.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+28.354619+130.010958/+28.549614+129.898083</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="KI773">+28.354619+130.010958</Point>
+      <Point Name="BOROS">+28.549614+129.898083</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · IKYUN1 07" Priority="4" Center="+281917.000+1295541.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+28.354619+130.010958/+28.253961+129.720825</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="KI773">+28.354619+130.010958</Point>
+      <Point Name="IKYUN">+28.253961+129.720825</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · POMAS2 07" Priority="4" Center="+281917.000+1295541.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+28.366306+130.040361/+28.444528+130.099250</Line>
+    <Line Width="0.8" Pattern="Dashed">+28.444528+130.099250/+28.504100+130.144192</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="KI700">+28.366306+130.040361</Point>
+      <Point Name="KI701">+28.444528+130.099250</Point>
+      <Point Name="POMAS">+28.504100+130.144192</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · POMAS2 25" Priority="4" Center="+281917.000+1295541.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+28.276917+129.973194/+28.444528+130.099250</Line>
+    <Line Width="0.8" Pattern="Dashed">+28.444528+130.099250/+28.504100+130.144192</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="KI500">+28.276917+129.973194</Point>
+      <Point Name="KI701">+28.444528+130.099250</Point>
+      <Point Name="POMAS">+28.504100+130.144192</Point>
+    </Label>
+  </Map>
+</Maps>

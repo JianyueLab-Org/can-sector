@@ -1,0 +1,218 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Maps>
+  <Map Type="System2" Name="IAP · 10 ILS Y" Priority="3" Center="+404211.570+1412206.110" CustomColourName="ApproachPath">
+    <Line Width="1.3">+40.715658+141.182303/+40.710575+141.258831</Line>
+    <Line Width="1.3">+40.710575+141.258831/+40.704436+141.350406</Line>
+    <Line Width="1.3">+40.721267+141.086142/+40.715658+141.182303</Line>
+    <Line Width="0.8" Pattern="Dashed">+40.704436+141.350406/+40.670889+141.684797</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="WEASL">+40.721267+141.086142</Point>
+      <Point Name="NADDY">+40.715658+141.182303</Point>
+      <Point Name="HOSHI">+40.710575+141.258831</Point>
+      <Point Name="STICK">+40.670889+141.684797</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 10 ILS Z" Priority="3" Center="+404211.570+1412206.110" CustomColourName="ApproachPath">
+    <Line Width="1.3">+40.718394+141.140811/+40.709658+141.272542</Line>
+    <Line Width="1.3">+40.709658+141.272542/+40.704436+141.350406</Line>
+    <Line Width="1.3">+40.377478+141.290447/+40.459064+141.313036</Line>
+    <Line Width="1.3">+40.459064+141.313036/+40.724103+141.053450</Line>
+    <Line Width="1.3">+40.724103+141.053450/+40.721275+141.097136</Line>
+    <Line Width="1.3">+40.721275+141.097136/+40.718394+141.140811</Line>
+    <Line Width="0.8" Pattern="Dashed">+40.704436+141.350406/+40.670889+141.684797</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="SHOJU">+40.377478+141.290447</Point>
+      <Point Name="CHELL">+40.459064+141.313036</Point>
+      <Point Name="UBESE">+40.724103+141.053450</Point>
+      <Point Name="LIFTY">+40.721275+141.097136</Point>
+      <Point Name="KASHH">+40.718394+141.140811</Point>
+      <Point Name="KLYBR">+40.709658+141.272542</Point>
+      <Point Name="STICK">+40.670889+141.684797</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 10 RNP" Priority="3" Center="+404211.570+1412206.110" CustomColourName="ApproachPath">
+    <Line Width="1.3">+40.718856+141.134683/+40.710147+141.265692</Line>
+    <Line Width="1.3">+40.710147+141.265692/+40.704436+141.350406</Line>
+    <Line Width="1.3">+40.885003+141.153639/+40.718856+141.134683</Line>
+    <Line Width="1.3">+40.552697+141.115817/+40.718856+141.134683</Line>
+    <Line Width="0.8" Pattern="Dashed">+40.704436+141.350406/+40.670889+141.684797</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="BAXIL">+40.885003+141.153639</Point>
+      <Point Name="DUKER">+40.718856+141.134683</Point>
+      <Point Name="ELKID">+40.552697+141.115817</Point>
+      <Point Name="MESAL">+40.710147+141.265692</Point>
+      <Point Name="STICK">+40.670889+141.684797</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 10 T Y" Priority="3" Center="+404211.570+1412206.110" CustomColourName="ApproachOther">
+    <Line Width="1.3" Pattern="Dashed">+40.716408+141.052803/+40.711469+141.184150</Line>
+    <Line Width="1.3" Pattern="Dashed">+40.711469+141.184150/+40.709792+141.227925</Line>
+    <Line Width="1.3" Pattern="Dashed">+40.709792+141.227925/+40.705433+141.339550</Line>
+    <Line Width="1.3" Pattern="Dashed">+40.377478+141.290447/+40.459064+141.313036</Line>
+    <Line Width="1.3" Pattern="Dashed">+40.459064+141.313036/+40.716408+141.052803</Line>
+    <Line Width="0.8" Pattern="Dashed">+40.705433+141.339550/+40.670889+141.684797</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="SHOJU">+40.377478+141.290447</Point>
+      <Point Name="CHELL">+40.459064+141.313036</Point>
+      <Point Name="KENII">+40.716408+141.052803</Point>
+      <Point Name="HAMAV">+40.711469+141.184150</Point>
+      <Point Name="HABIX">+40.709792+141.227925</Point>
+      <Point Name="FOSEM">+40.705433+141.339550</Point>
+      <Point Name="STICK">+40.670889+141.684797</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 10 T Z" Priority="3" Center="+404211.570+1412206.110" CustomColourName="ApproachOther">
+    <Line Width="1.3" Pattern="Dashed">+40.716408+141.052803/+40.711469+141.184150</Line>
+    <Line Width="1.3" Pattern="Dashed">+40.711469+141.184150/+40.709792+141.227925</Line>
+    <Line Width="1.3" Pattern="Dashed">+40.709792+141.227925/+40.705433+141.339550</Line>
+    <Line Width="1.3" Pattern="Dashed">+40.900731+141.178153/+40.716408+141.052803</Line>
+    <Line Width="0.8" Pattern="Dashed">+40.705433+141.339550/+40.670889+141.684797</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="JEDDY">+40.900731+141.178153</Point>
+      <Point Name="KENII">+40.716408+141.052803</Point>
+      <Point Name="HAMAV">+40.711469+141.184150</Point>
+      <Point Name="HABIX">+40.709792+141.227925</Point>
+      <Point Name="FOSEM">+40.705433+141.339550</Point>
+      <Point Name="STICK">+40.670889+141.684797</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 10 VOR Y" Priority="3" Center="+404211.570+1412206.110" CustomColourName="ApproachOther">
+    <Line Width="1.3" Pattern="Dashed">+40.716408+141.052803/+40.711469+141.184150</Line>
+    <Line Width="1.3" Pattern="Dashed">+40.711469+141.184150/+40.709792+141.227925</Line>
+    <Line Width="1.3" Pattern="Dashed">+40.709792+141.227925/+40.705433+141.339550</Line>
+    <Line Width="1.3" Pattern="Dashed">+40.377478+141.290447/+40.459064+141.313036</Line>
+    <Line Width="1.3" Pattern="Dashed">+40.459064+141.313036/+40.716408+141.052803</Line>
+    <Line Width="0.8" Pattern="Dashed">+40.705433+141.339550/+40.670889+141.684797</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="SHOJU">+40.377478+141.290447</Point>
+      <Point Name="CHELL">+40.459064+141.313036</Point>
+      <Point Name="KENII">+40.716408+141.052803</Point>
+      <Point Name="HAMAV">+40.711469+141.184150</Point>
+      <Point Name="HABIX">+40.709792+141.227925</Point>
+      <Point Name="FOSEM">+40.705433+141.339550</Point>
+      <Point Name="STICK">+40.670889+141.684797</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 28 ILS Y" Priority="3" Center="+404211.570+1412206.110" CustomColourName="ApproachPath">
+    <Line Width="1.3">+40.679508+141.708236/+40.691464+141.538625</Line>
+    <Line Width="1.3">+40.691464+141.538625/+40.701994+141.386325</Line>
+    <Line Width="1.3">+40.377478+141.290447/+40.459064+141.313036</Line>
+    <Line Width="1.3">+40.459064+141.313036/+40.552933+141.643064</Line>
+    <Line Width="1.3">+40.552933+141.643064/+40.642822+141.699794</Line>
+    <Line Width="1.3">+40.642822+141.699794/+40.679508+141.708236</Line>
+    <Line Width="0.8" Pattern="Dashed">+40.701994+141.386325/+40.708306+141.205911</Line>
+    <Line Width="0.8" Pattern="Dashed">+40.708306+141.205911/+40.377478+141.290447</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="SHOJU">+40.377478+141.290447</Point>
+      <Point Name="CHELL">+40.459064+141.313036</Point>
+      <Point Name="BITPY">+40.552933+141.643064</Point>
+      <Point Name="D112O">+40.642822+141.699794</Point>
+      <Point Name="DEVLS">+40.679508+141.708236</Point>
+      <Point Name="GABII">+40.691464+141.538625</Point>
+      <Point Name="KISSA">+40.708306+141.205911</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 28 ILS Z" Priority="3" Center="+404211.570+1412206.110" CustomColourName="ApproachPath">
+    <Line Width="1.3">+40.679508+141.708236/+40.691464+141.538625</Line>
+    <Line Width="1.3">+40.691464+141.538625/+40.701994+141.386325</Line>
+    <Line Width="1.3">+40.691464+141.538625/+40.679508+141.708236</Line>
+    <Line Width="0.8" Pattern="Dashed">+40.701994+141.386325/+40.708306+141.205911</Line>
+    <Line Width="0.8" Pattern="Dashed">+40.708306+141.205911/+40.377478+141.290447</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="GABII">+40.691464+141.538625</Point>
+      <Point Name="DEVLS">+40.679508+141.708236</Point>
+      <Point Name="KISSA">+40.708306+141.205911</Point>
+      <Point Name="SHOJU">+40.377478+141.290447</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 28 RNP" Priority="3" Center="+404211.570+1412206.110" CustomColourName="ApproachPath">
+    <Line Width="1.3">+40.679508+141.708236/+40.691464+141.538625</Line>
+    <Line Width="1.3">+40.691464+141.538625/+40.701994+141.386325</Line>
+    <Line Width="0.8" Pattern="Dashed">+40.701994+141.386325/+40.377478+141.290447</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DEVLS">+40.679508+141.708236</Point>
+      <Point Name="GABII">+40.691464+141.538625</Point>
+      <Point Name="SHOJU">+40.377478+141.290447</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 28 T Y" Priority="3" Center="+404211.570+1412206.110" CustomColourName="ApproachOther">
+    <Line Width="1.3" Pattern="Dashed">+40.651325+141.702411/+40.682908+141.509703</Line>
+    <Line Width="1.3" Pattern="Dashed">+40.682908+141.509703/+40.700661+141.400422</Line>
+    <Line Width="1.3" Pattern="Dashed">+40.377478+141.290447/+40.459064+141.313036</Line>
+    <Line Width="1.3" Pattern="Dashed">+40.459064+141.313036/+40.552933+141.643064</Line>
+    <Line Width="1.3" Pattern="Dashed">+40.552933+141.643064/+40.651325+141.702411</Line>
+    <Line Width="0.8" Pattern="Dashed">+40.700661+141.400422/+40.708306+141.205911</Line>
+    <Line Width="0.8" Pattern="Dashed">+40.708306+141.205911/+40.377478+141.290447</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="SHOJU">+40.377478+141.290447</Point>
+      <Point Name="CHELL">+40.459064+141.313036</Point>
+      <Point Name="BITPY">+40.552933+141.643064</Point>
+      <Point Name="KUJII">+40.651325+141.702411</Point>
+      <Point Name="TAZWA">+40.682908+141.509703</Point>
+      <Point Name="VASUC">+40.700661+141.400422</Point>
+      <Point Name="KISSA">+40.708306+141.205911</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 28 T Z" Priority="3" Center="+404211.570+1412206.110" CustomColourName="ApproachOther">
+    <Line Width="1.3" Pattern="Dashed">+40.651325+141.702411/+40.682908+141.509703</Line>
+    <Line Width="1.3" Pattern="Dashed">+40.682908+141.509703/+40.700661+141.400422</Line>
+    <Line Width="0.8" Pattern="Dashed">+40.700661+141.400422/+40.708306+141.205911</Line>
+    <Line Width="0.8" Pattern="Dashed">+40.708306+141.205911/+40.377478+141.290447</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="KUJII">+40.651325+141.702411</Point>
+      <Point Name="TAZWA">+40.682908+141.509703</Point>
+      <Point Name="VASUC">+40.700661+141.400422</Point>
+      <Point Name="KISSA">+40.708306+141.205911</Point>
+      <Point Name="SHOJU">+40.377478+141.290447</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 28 VOR Y" Priority="3" Center="+404211.570+1412206.110" CustomColourName="ApproachOther">
+    <Line Width="1.3" Pattern="Dashed">+40.651325+141.702411/+40.682908+141.509703</Line>
+    <Line Width="1.3" Pattern="Dashed">+40.682908+141.509703/+40.700661+141.400422</Line>
+    <Line Width="1.3" Pattern="Dashed">+40.377478+141.290447/+40.459064+141.313036</Line>
+    <Line Width="1.3" Pattern="Dashed">+40.459064+141.313036/+40.552933+141.643064</Line>
+    <Line Width="1.3" Pattern="Dashed">+40.552933+141.643064/+40.651325+141.702411</Line>
+    <Line Width="0.8" Pattern="Dashed">+40.700661+141.400422/+40.708306+141.205911</Line>
+    <Line Width="0.8" Pattern="Dashed">+40.708306+141.205911/+40.377478+141.290447</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="SHOJU">+40.377478+141.290447</Point>
+      <Point Name="CHELL">+40.459064+141.313036</Point>
+      <Point Name="BITPY">+40.552933+141.643064</Point>
+      <Point Name="KUJII">+40.651325+141.702411</Point>
+      <Point Name="TAZWA">+40.682908+141.509703</Point>
+      <Point Name="VASUC">+40.700661+141.400422</Point>
+      <Point Name="KISSA">+40.708306+141.205911</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 28 VOR Z" Priority="3" Center="+404211.570+1412206.110" CustomColourName="ApproachOther">
+    <Line Width="1.3" Pattern="Dashed">+40.651325+141.702411/+40.682908+141.509703</Line>
+    <Line Width="1.3" Pattern="Dashed">+40.682908+141.509703/+40.700661+141.400422</Line>
+    <Line Width="0.8" Pattern="Dashed">+40.700661+141.400422/+40.708306+141.205911</Line>
+    <Line Width="0.8" Pattern="Dashed">+40.708306+141.205911/+40.377478+141.290447</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="KUJII">+40.651325+141.702411</Point>
+      <Point Name="TAZWA">+40.682908+141.509703</Point>
+      <Point Name="VASUC">+40.700661+141.400422</Point>
+      <Point Name="KISSA">+40.708306+141.205911</Point>
+      <Point Name="SHOJU">+40.377478+141.290447</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · REIWA2 10" Priority="4" Center="+404211.570+1412206.110" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+40.682908+141.509703/+40.482800+141.480031</Line>
+    <Line Width="0.8" Pattern="Dashed">+40.482800+141.480031/+40.184803+141.612311</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="HESEI">+40.682908+141.509703</Point>
+      <Point Name="TASHO">+40.482800+141.480031</Point>
+      <Point Name="REIWA">+40.184803+141.612311</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · REIWA2 28" Priority="4" Center="+404211.570+1412206.110" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+40.711156+141.228028/+40.419647+141.508169</Line>
+    <Line Width="0.8" Pattern="Dashed">+40.419647+141.508169/+40.184803+141.612311</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="SHOWA">+40.711156+141.228028</Point>
+      <Point Name="TAIKA">+40.419647+141.508169</Point>
+      <Point Name="REIWA">+40.184803+141.612311</Point>
+    </Label>
+  </Map>
+</Maps>

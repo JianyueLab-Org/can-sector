@@ -1,0 +1,163 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Maps>
+  <Map Type="System2" Name="IAP · 07 RNP" Priority="3" Center="+244703.000+1411922.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+24.723553+141.159831/+24.748828+141.227658</Line>
+    <Line Width="1.3">+24.748828+141.227658/+24.775239+141.298644</Line>
+    <Line Width="1.3">+24.850806+141.502675/+24.854958+141.318794</Line>
+    <Line Width="1.3">+24.854958+141.318794/+24.785489+141.132128</Line>
+    <Line Width="1.3">+24.785489+141.132128/+24.723553+141.159831</Line>
+    <Line Width="0.8" Pattern="Dashed">+24.775239+141.298644/+24.850806+141.502675</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="ADMIK">+24.850806+141.502675</Point>
+      <Point Name="AW752">+24.854958+141.318794</Point>
+      <Point Name="RURUG">+24.785489+141.132128</Point>
+      <Point Name="IKOPO">+24.723553+141.159831</Point>
+      <Point Name="ENDON">+24.748828+141.227658</Point>
+      <Point Name="AW753">+24.775239+141.298644</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 07 T" Priority="3" Center="+244703.000+1411922.000" CustomColourName="ApproachOther">
+    <Line Width="1.3" Pattern="Dashed">+24.700500+141.136631/+24.738733+141.218061</Line>
+    <Line Width="1.3" Pattern="Dashed">+24.738733+141.218061/+24.776922+141.299544</Line>
+    <Line Width="0.8" Pattern="Dashed">+24.776922+141.299544/+24.843219+141.506897</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="TOPON">+24.700500+141.136631</Point>
+      <Point Name="SASGA">+24.738733+141.218061</Point>
+      <Point Name="MA07">+24.776922+141.299544</Point>
+      <Point Name="IGORI">+24.843219+141.506897</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 25 RNP" Priority="3" Center="+244703.000+1411922.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+24.850806+141.502675/+24.818947+141.416394</Line>
+    <Line Width="1.3">+24.818947+141.416394/+24.792439+141.344942</Line>
+    <Line Width="0.8" Pattern="Dashed">+24.792439+141.344942/+24.773525+141.294033</Line>
+    <Line Width="0.8" Pattern="Dashed">+24.773525+141.294033/+24.850806+141.502675</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="ADMIK">+24.850806+141.502675</Point>
+      <Point Name="ODODA">+24.818947+141.416394</Point>
+      <Point Name="AW552">+24.792439+141.344942</Point>
+      <Point Name="AW553">+24.773525+141.294033</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 25 T" Priority="3" Center="+244703.000+1411922.000" CustomColourName="ApproachOther">
+    <Line Width="1.3" Pattern="Dashed">+24.843219+141.506897/+24.816583+141.420031</Line>
+    <Line Width="1.3" Pattern="Dashed">+24.816583+141.420031/+24.794697+141.348817</Line>
+    <Line Width="0.8" Pattern="Dashed">+24.794697+141.348817/+24.700500+141.136631</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="IGORI">+24.843219+141.506897</Point>
+      <Point Name="IKELU">+24.816583+141.420031</Point>
+      <Point Name="MA25">+24.794697+141.348817</Point>
+      <Point Name="TOPON">+24.700500+141.136631</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · NIKOP1 07" Priority="4" Center="+244703.000+1411922.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+25.525594+140.894847/+25.975664+140.634789</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="NIKOP">+25.525594+140.894847</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · NIKOP1 25" Priority="4" Center="+244703.000+1411922.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+25.525594+140.894847/+25.975664+140.634789</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="NIKOP">+25.525594+140.894847</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR CONV · IGORIE 07" Priority="5" Center="+244703.000+1411922.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">+24.781306+142.091428/+24.783792+141.608869</Line>
+    <Line Width="0.8">+24.783792+141.608869/+24.871381+141.593100</Line>
+    <Line Width="0.8">+24.871381+141.593100/+24.843219+141.506897</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="KAGUN">+24.781306+142.091428</Point>
+      <Point Name="D094P">+24.783792+141.608869</Point>
+      <Point Name="D075P">+24.871381+141.593100</Point>
+      <Point Name="IGORI">+24.843219+141.506897</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR CONV · IGORIE 25" Priority="5" Center="+244703.000+1411922.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">+24.781306+142.091428/+24.783792+141.608869</Line>
+    <Line Width="0.8">+24.783792+141.608869/+24.871381+141.593100</Line>
+    <Line Width="0.8">+24.871381+141.593100/+24.843219+141.506897</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="KAGUN">+24.781306+142.091428</Point>
+      <Point Name="D094P">+24.783792+141.608869</Point>
+      <Point Name="D075P">+24.871381+141.593100</Point>
+      <Point Name="IGORI">+24.843219+141.506897</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR CONV · IGORIN 07" Priority="5" Center="+244703.000+1411922.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">+25.975664+140.634789/+25.525594+140.894847</Line>
+    <Line Width="0.8">+25.525594+140.894847/+24.948011+141.223475</Line>
+    <Line Width="0.8">+24.948011+141.223475/+24.843219+141.506897</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="VASHU">+25.975664+140.634789</Point>
+      <Point Name="NIKOP">+25.525594+140.894847</Point>
+      <Point Name="D337K">+24.948011+141.223475</Point>
+      <Point Name="IGORI">+24.843219+141.506897</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR CONV · IGORIN 25" Priority="5" Center="+244703.000+1411922.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">+25.975664+140.634789/+25.525594+140.894847</Line>
+    <Line Width="0.8">+25.525594+140.894847/+24.948011+141.223475</Line>
+    <Line Width="0.8">+24.948011+141.223475/+24.843219+141.506897</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="VASHU">+25.975664+140.634789</Point>
+      <Point Name="NIKOP">+25.525594+140.894847</Point>
+      <Point Name="D337K">+24.948011+141.223475</Point>
+      <Point Name="IGORI">+24.843219+141.506897</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR CONV · TOPONN 07" Priority="5" Center="+244703.000+1411922.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">+25.975664+140.634789/+25.525594+140.894847</Line>
+    <Line Width="0.8">+25.525594+140.894847/+24.948011+141.223475</Line>
+    <Line Width="0.8">+24.948011+141.223475/+24.700500+141.136631</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="VASHU">+25.975664+140.634789</Point>
+      <Point Name="NIKOP">+25.525594+140.894847</Point>
+      <Point Name="D337K">+24.948011+141.223475</Point>
+      <Point Name="TOPON">+24.700500+141.136631</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR CONV · TOPONN 25" Priority="5" Center="+244703.000+1411922.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">+25.975664+140.634789/+25.525594+140.894847</Line>
+    <Line Width="0.8">+25.525594+140.894847/+24.948011+141.223475</Line>
+    <Line Width="0.8">+24.948011+141.223475/+24.700500+141.136631</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="VASHU">+25.975664+140.634789</Point>
+      <Point Name="NIKOP">+25.525594+140.894847</Point>
+      <Point Name="D337K">+24.948011+141.223475</Point>
+      <Point Name="TOPON">+24.700500+141.136631</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · TOPONE 07" Priority="5" Center="+244703.000+1411922.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">+24.781306+142.091428/+24.784553+141.315842</Line>
+    <Line Width="0.8">+24.784553+141.315842/+24.700500+141.136631</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="KAGUN">+24.781306+142.091428</Point>
+      <Point Name="IJT">+24.784553+141.315842</Point>
+      <Point Name="TOPON">+24.700500+141.136631</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · TOPONE 25" Priority="5" Center="+244703.000+1411922.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">+24.781306+142.091428/+24.784553+141.315842</Line>
+    <Line Width="0.8">+24.784553+141.315842/+24.700500+141.136631</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="KAGUN">+24.781306+142.091428</Point>
+      <Point Name="IJT">+24.784553+141.315842</Point>
+      <Point Name="TOPON">+24.700500+141.136631</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · VASKO 07" Priority="5" Center="+244703.000+1411922.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">+25.004394+142.036931/+24.850806+141.502675</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="VASKO">+25.004394+142.036931</Point>
+      <Point Name="ADMIK">+24.850806+141.502675</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · VASKO 25" Priority="5" Center="+244703.000+1411922.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">+25.004394+142.036931/+24.850806+141.502675</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="VASKO">+25.004394+142.036931</Point>
+      <Point Name="ADMIK">+24.850806+141.502675</Point>
+    </Label>
+  </Map>
+</Maps>

@@ -1,0 +1,102 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Maps>
+  <Map Type="System2" Name="IAP · 18 T" Priority="3" Center="+325541.000+1295603.000" CustomColourName="ApproachOther">
+    <Line Width="1.3" Pattern="Dashed">+33.152014+129.916528/+33.089206+129.920892</Line>
+    <Line Width="1.3" Pattern="Dashed">+33.089206+129.920892/+33.057531+129.923092</Line>
+    <Line Width="1.3" Pattern="Dashed">+33.057531+129.923092/+33.018886+129.925808</Line>
+    <Line Width="1.3" Pattern="Dashed">+33.018886+129.925808/+32.967511+129.929350</Line>
+    <Line Width="1.3" Pattern="Dashed">+32.967511+129.929350/+32.933464+129.933703</Line>
+    <Line Width="1.3" Pattern="Dashed">+32.979367+129.671194/+33.152014+129.916528</Line>
+    <Line Width="0.8" Pattern="Dashed">+32.933464+129.933703/+32.925833+129.932222</Line>
+    <Line Width="0.8" Pattern="Dashed">+32.925833+129.932222/+32.979367+129.671194</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="IVSAT">+32.979367+129.671194</Point>
+      <Point Name="RUVKA">+33.152014+129.916528</Point>
+      <Point Name="98TAC">+33.089206+129.920892</Point>
+      <Point Name="79TAC">+33.057531+129.923092</Point>
+      <Point Name="BURKO">+33.018886+129.925808</Point>
+      <Point Name="25TAC">+32.967511+129.929350</Point>
+      <Point Name="JBT">+32.925833+129.932222</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · OMUR2W 18" Priority="4" Center="+325541.000+1295603.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+32.776967+129.661917/+32.668606+128.826736</Line>
+    <Line Width="0.8" Pattern="Dashed">+32.776967+129.661917/+32.912558+129.660761</Line>
+    <Line Width="0.8" Pattern="Dashed">+32.912558+129.660761/+32.905247+129.917981</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="SUMOU">+32.776967+129.661917</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · OMUR2W 36" Priority="4" Center="+325541.000+1295603.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+32.776967+129.661917/+32.668606+128.826736</Line>
+    <Line Width="0.8" Pattern="Dashed">+32.776967+129.661917/+32.912558+129.660761</Line>
+    <Line Width="0.8" Pattern="Dashed">+32.912558+129.660761/+32.905247+129.917981</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="SUMOU">+32.776967+129.661917</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · OMUR3N 18" Priority="4" Center="+325541.000+1295603.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+33.249144+129.618856/+33.675978+130.389161</Line>
+    <Line Width="0.8" Pattern="Dashed">+33.249144+129.618856/+33.747511+129.776853</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="PEARL">+33.249144+129.618856</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · OMUR3N 36" Priority="4" Center="+325541.000+1295603.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+33.249144+129.618856/+33.675978+130.389161</Line>
+    <Line Width="0.8" Pattern="Dashed">+33.249144+129.618856/+33.747511+129.776853</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="PEARL">+33.249144+129.618856</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · OMUR3R 18" Priority="4" Center="+325541.000+1295603.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+32.831939+129.998919/+32.905247+129.917981</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D144F">+32.831939+129.998919</Point>
+      <Point Name="OLE">+32.905247+129.917981</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · OMUR3R 36" Priority="4" Center="+325541.000+1295603.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+33.013292+129.824778/+32.905247+129.917981</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D331H">+33.013292+129.824778</Point>
+      <Point Name="OLE">+32.905247+129.917981</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · OMUR3S 18" Priority="4" Center="+325541.000+1295603.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+32.844161+129.985439/+32.795267+130.039339</Line>
+    <Line Width="0.8" Pattern="Dashed">+32.795267+130.039339/+32.586161+130.236325</Line>
+    <Line Width="0.8" Pattern="Dashed">+32.586161+130.236325/+31.697222+130.582942</Line>
+    <Line Width="0.8" Pattern="Dashed">+32.586161+130.236325/+32.299806+130.521036</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D144E">+32.844161+129.985439</Point>
+      <Point Name="D144I">+32.795267+130.039339</Point>
+      <Point Name="KAZSA">+32.586161+130.236325</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · OMUR3S 36" Priority="4" Center="+325541.000+1295603.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+32.905247+129.917981/+32.795267+130.039339</Line>
+    <Line Width="0.8" Pattern="Dashed">+32.795267+130.039339/+32.586161+130.236325</Line>
+    <Line Width="0.8" Pattern="Dashed">+32.586161+130.236325/+31.697222+130.582942</Line>
+    <Line Width="0.8" Pattern="Dashed">+32.586161+130.236325/+32.299806+130.521036</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="OLE">+32.905247+129.917981</Point>
+      <Point Name="D144I">+32.795267+130.039339</Point>
+      <Point Name="KAZSA">+32.586161+130.236325</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · IVSAT 18" Priority="5" Center="+325541.000+1295603.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">+32.925833+129.932222/+32.979367+129.671194</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="JBT">+32.925833+129.932222</Point>
+      <Point Name="IVSAT">+32.979367+129.671194</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · IVSAT 36" Priority="5" Center="+325541.000+1295603.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">+32.925833+129.932222/+32.979367+129.671194</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="JBT">+32.925833+129.932222</Point>
+      <Point Name="IVSAT">+32.979367+129.671194</Point>
+    </Label>
+  </Map>
+</Maps>

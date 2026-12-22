@@ -26,7 +26,7 @@ public sealed class Plugin : ICanPlugin, ILabelPlugin, IStripPlugin
 
     public void Initialize(MainWindow mainWindow, string pluginDirectory)
     {
-        Units.Load();
+        Units.Load(pluginDirectory);
         Plugins.RegisterHost(this);
         AsdView.LabelTypeFilter = CompactLabel;
         DuplicateSquawk.Start();

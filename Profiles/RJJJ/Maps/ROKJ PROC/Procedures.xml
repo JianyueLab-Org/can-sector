@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Maps>
+  <Map Type="System2" Name="IAP · 03 LOC" Priority="3" Center="+262149.000+1264250.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+26.095858+126.598964/+26.260681+126.669625</Line>
+    <Line Width="1.3">+26.260681+126.669625/+26.349117+126.707617</Line>
+    <Line Width="1.3">+26.075142+126.698142/+26.082817+126.636303</Line>
+    <Line Width="1.3">+26.082817+126.636303/+26.095858+126.598964</Line>
+    <Line Width="1.3">+26.140686+126.513436/+26.107589+126.566469</Line>
+    <Line Width="1.3">+26.107589+126.566469/+26.095858+126.598964</Line>
+    <Line Width="0.8" Pattern="Dashed">+26.349117+126.707617/+26.075142+126.698142</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DORIS">+26.075142+126.698142</Point>
+      <Point Name="D201R">+26.082817+126.636303</Point>
+      <Point Name="DUFFY">+26.140686+126.513436</Point>
+      <Point Name="D214R">+26.107589+126.566469</Point>
+      <Point Name="KOEBI">+26.095858+126.598964</Point>
+      <Point Name="MEEFU">+26.260681+126.669625</Point>
+      <Point Name="MA03">+26.349117+126.707617</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 03 RNP" Priority="3" Center="+262149.000+1264250.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+26.241933+126.661583/+26.294922+126.684331</Line>
+    <Line Width="1.3">+26.294922+126.684331/+26.343881+126.705367</Line>
+    <Line Width="1.3">+26.120325+126.798325/+26.241933+126.661583</Line>
+    <Line Width="1.3">+26.075142+126.698142/+26.241933+126.661583</Line>
+    <Line Width="1.3">+26.140686+126.513436/+26.241933+126.661583</Line>
+    <Line Width="0.8" Pattern="Dashed">+26.343881+126.705367/+26.390631+126.725472</Line>
+    <Line Width="0.8" Pattern="Dashed">+26.390631+126.725472/+26.342403+126.617878</Line>
+    <Line Width="0.8" Pattern="Dashed">+26.342403+126.617878/+26.075142+126.698142</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DECKS">+26.120325+126.798325</Point>
+      <Point Name="KJ350">+26.241933+126.661583</Point>
+      <Point Name="DORIS">+26.075142+126.698142</Point>
+      <Point Name="DUFFY">+26.140686+126.513436</Point>
+      <Point Name="KJ351">+26.294922+126.684331</Point>
+      <Point Name="KJ352">+26.343881+126.705367</Point>
+      <Point Name="KJ353">+26.390631+126.725472</Point>
+      <Point Name="KJ354">+26.342403+126.617878</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 21 RNP" Priority="3" Center="+262149.000+1264250.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+26.313783+126.707958/+26.379992+126.676953</Line>
+    <Line Width="1.3">+26.379992+126.676953/+26.392881+126.670911</Line>
+    <Line Width="1.3">+26.392881+126.670911/+26.393631+126.726764</Line>
+    <Line Width="1.3">+26.393631+126.726764/+26.371922+126.717425</Line>
+    <Line Width="1.3">+26.120325+126.798325/+26.313783+126.707958</Line>
+    <Line Width="1.3">+26.075142+126.698142/+26.313783+126.707958</Line>
+    <Line Width="1.3">+26.140686+126.513436/+26.313783+126.707958</Line>
+    <Line Width="0.8" Pattern="Dashed">+26.371922+126.717425/+26.075142+126.698142</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DECKS">+26.120325+126.798325</Point>
+      <Point Name="SIKSA">+26.313783+126.707958</Point>
+      <Point Name="DORIS">+26.075142+126.698142</Point>
+      <Point Name="DUFFY">+26.140686+126.513436</Point>
+      <Point Name="KJ150">+26.379992+126.676953</Point>
+      <Point Name="KJ151">+26.392881+126.670911</Point>
+      <Point Name="KJ152">+26.393631+126.726764</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · DORIS1 03" Priority="4" Center="+262149.000+1264250.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+26.389333+126.611889/+26.075142+126.698142</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="KJ300">+26.389333+126.611889</Point>
+      <Point Name="DORIS">+26.075142+126.698142</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · DUFFY1 03" Priority="4" Center="+262149.000+1264250.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+26.389333+126.611889/+26.140686+126.513436</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="KJ300">+26.389333+126.611889</Point>
+      <Point Name="DUFFY">+26.140686+126.513436</Point>
+    </Label>
+  </Map>
+</Maps>

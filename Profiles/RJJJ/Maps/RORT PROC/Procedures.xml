@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Maps>
+  <Map Type="System2" Name="IAP · 18 RNP" Priority="3" Center="+243914.000+1244031.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+24.771522+124.659147/+24.713467+124.667200</Line>
+    <Line Width="1.3">+24.713467+124.667200/+24.660525+124.674539</Line>
+    <Line Width="1.3">+24.622694+124.854169/+24.779911+124.731822</Line>
+    <Line Width="1.3">+24.779911+124.731822/+24.771522+124.659147</Line>
+    <Line Width="0.8" Pattern="Dashed">+24.660525+124.674539/+24.610761+124.681433</Line>
+    <Line Width="0.8" Pattern="Dashed">+24.610761+124.681433/+24.622694+124.854169</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="UMAKI">+24.622694+124.854169</Point>
+      <Point Name="KROWA">+24.779911+124.731822</Point>
+      <Point Name="MINNA">+24.771522+124.659147</Point>
+      <Point Name="RT851">+24.713467+124.667200</Point>
+      <Point Name="RT852">+24.610761+124.681433</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 36 RNP" Priority="3" Center="+243914.000+1244031.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+24.536194+124.691750/+24.594253+124.683717</Line>
+    <Line Width="1.3">+24.594253+124.683717/+24.647092+124.676400</Line>
+    <Line Width="1.3">+24.622694+124.854169/+24.544572+124.764289</Line>
+    <Line Width="1.3">+24.544572+124.764289/+24.536194+124.691750</Line>
+    <Line Width="0.8" Pattern="Dashed">+24.647092+124.676400/+24.696856+124.669506</Line>
+    <Line Width="0.8" Pattern="Dashed">+24.696856+124.669506/+24.622694+124.854169</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="UMAKI">+24.622694+124.854169</Point>
+      <Point Name="PANAP">+24.544572+124.764289</Point>
+      <Point Name="YUGAP">+24.536194+124.691750</Point>
+      <Point Name="RT650">+24.594253+124.683717</Point>
+      <Point Name="RT651">+24.696856+124.669506</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · GAHRA3 18" Priority="4" Center="+243914.000+1244031.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+24.711981+125.097319/+24.777011+125.293147</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="GAHRA">+24.711981+125.097319</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · GAHRA3 36" Priority="4" Center="+243914.000+1244031.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+24.711981+125.097319/+24.777011+125.293147</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="GAHRA">+24.711981+125.097319</Point>
+    </Label>
+  </Map>
+</Maps>

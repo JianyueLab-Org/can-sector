@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Maps>
+  <Map Type="System2" Name="IAP · 03 RNP" Priority="3" Center="+255641.000+1311937.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+25.830425+131.266553/+25.892286+131.299128</Line>
+    <Line Width="1.3">+25.892286+131.299128/+25.938572+131.323525</Line>
+    <Line Width="1.3">+25.867569+131.079625/+25.830425+131.266553</Line>
+    <Line Width="0.8" Pattern="Dashed">+25.938572+131.323525/+25.854483+131.263789</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="WHALE">+25.867569+131.079625</Point>
+      <Point Name="EZAKI">+25.830425+131.266553</Point>
+      <Point Name="AKIBA">+25.892286+131.299128</Point>
+      <Point Name="MDE">+25.854483+131.263789</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 03 VOR DME Y" Priority="3" Center="+255641.000+1311937.000" CustomColourName="ApproachOther">
+    <Line Width="1.3" Pattern="Dashed">+25.854483+131.263789/+25.882519+131.283917</Line>
+    <Line Width="1.3" Pattern="Dashed">+25.882519+131.283917/+25.927378+131.316144</Line>
+    <Line Width="1.3" Pattern="Dashed">+25.874025+130.987522/+25.863669+131.134853</Line>
+    <Line Width="1.3" Pattern="Dashed">+25.863669+131.134853/+25.757189+131.192011</Line>
+    <Line Width="1.3" Pattern="Dashed">+25.757189+131.192011/+25.854483+131.263789</Line>
+    <Line Width="0.8" Pattern="Dashed">+25.927378+131.316144/+25.854483+131.263789</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="CORCO">+25.874025+130.987522</Point>
+      <Point Name="D279G">+25.863669+131.134853</Point>
+      <Point Name="TUBAS">+25.757189+131.192011</Point>
+      <Point Name="MDE">+25.854483+131.263789</Point>
+      <Point Name="20VOR">+25.882519+131.283917</Point>
+      <Point Name="MA03">+25.927378+131.316144</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 03 VOR DME Z" Priority="3" Center="+255641.000+1311937.000" CustomColourName="ApproachOther">
+    <Line Width="1.3" Pattern="Dashed">+25.854483+131.263789/+25.882519+131.283917</Line>
+    <Line Width="1.3" Pattern="Dashed">+25.882519+131.283917/+25.927378+131.316144</Line>
+    <Line Width="0.8" Pattern="Dashed">+25.927378+131.316144/+25.854483+131.263789</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="MDE">+25.854483+131.263789</Point>
+      <Point Name="20VOR">+25.882519+131.283917</Point>
+      <Point Name="MA03">+25.927378+131.316144</Point>
+    </Label>
+  </Map>
+</Maps>

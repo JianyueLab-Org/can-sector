@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Maps>
+  <Map Type="System2" Name="SID CONV · ASUKA7 09" Priority="4" Center="+343548.000+1353602.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+34.604578+135.450544/+34.767422+136.031869</Line>
+    <Line Width="0.8" Pattern="Dashed">+34.767422+136.031869/+35.265486+136.914508</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="YOE07">+34.604578+135.450544</Point>
+      <Point Name="ASUKA">+34.767422+136.031869</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · ASUKA7 13" Priority="4" Center="+343548.000+1353602.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+34.604578+135.450544/+34.767422+136.031869</Line>
+    <Line Width="0.8" Pattern="Dashed">+34.767422+136.031869/+35.265486+136.914508</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="YOE07">+34.604578+135.450544</Point>
+      <Point Name="ASUKA">+34.767422+136.031869</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · ASUKA7 27" Priority="4" Center="+343548.000+1353602.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+34.604578+135.450544/+34.767422+136.031869</Line>
+    <Line Width="0.8" Pattern="Dashed">+34.767422+136.031869/+35.265486+136.914508</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="YOE07">+34.604578+135.450544</Point>
+      <Point Name="ASUKA">+34.767422+136.031869</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · ASUKA7 31" Priority="4" Center="+343548.000+1353602.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+34.604578+135.450544/+34.767422+136.031869</Line>
+    <Line Width="0.8" Pattern="Dashed">+34.767422+136.031869/+35.265486+136.914508</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="YOE07">+34.604578+135.450544</Point>
+      <Point Name="ASUKA">+34.767422+136.031869</Point>
+    </Label>
+  </Map>
+</Maps>

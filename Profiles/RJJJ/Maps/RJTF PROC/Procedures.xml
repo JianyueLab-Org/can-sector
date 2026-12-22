@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Maps>
+  <Map Type="System2" Name="IAP · 35 RNP" Priority="3" Center="+354018.000+1393141.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+35.507122+139.616314/+35.604450+139.585664</Line>
+    <Line Width="1.3">+35.604450+139.585664/+35.656011+139.533678</Line>
+    <Line Width="1.3">+35.255825+139.587522/+35.507122+139.616314</Line>
+    <Line Width="0.8" Pattern="Dashed">+35.656011+139.533678/+35.507122+139.616314</Line>
+    <Line Width="0.8" Pattern="Dashed">+35.507122+139.616314/+35.255825+139.587522</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="KOSKA">+35.255825+139.587522</Point>
+      <Point Name="ARENA">+35.507122+139.616314</Point>
+      <Point Name="DROMP">+35.604450+139.585664</Point>
+      <Point Name="TF550">+35.656011+139.533678</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · KOSKA2 17" Priority="4" Center="+354018.000+1393141.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+35.507306+139.603639/+35.255825+139.587522</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="TF511">+35.507306+139.603639</Point>
+      <Point Name="KOSKA">+35.255825+139.587522</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · KOSKA2 35" Priority="4" Center="+354018.000+1393141.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+35.658417+139.601139/+35.507306+139.603639</Line>
+    <Line Width="0.8" Pattern="Dashed">+35.507306+139.603639/+35.255825+139.587522</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="TF510">+35.658417+139.601139</Point>
+      <Point Name="TF511">+35.507306+139.603639</Point>
+      <Point Name="KOSKA">+35.255825+139.587522</Point>
+    </Label>
+  </Map>
+</Maps>

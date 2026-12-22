@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<SSRAssignment>
+  <Bin>
+    <Rule Excluded="true" />
+    <Codes>0000,1000,1200,2000,7500,7600,7700</Codes>
+  </Bin>
+</SSRAssignment>

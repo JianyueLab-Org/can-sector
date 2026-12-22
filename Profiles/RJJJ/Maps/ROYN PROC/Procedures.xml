@@ -1,0 +1,134 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Maps>
+  <Map Type="System2" Name="IAP · 08 RNP" Priority="3" Center="+242803.000+1225847.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+24.439172+123.252322/+24.403986+122.944506</Line>
+    <Line Width="1.3">+24.403986+122.944506/+24.402572+122.932256</Line>
+    <Line Width="1.3">+24.402572+122.932256/+24.453367+122.921506</Line>
+    <Line Width="1.3">+24.453367+122.921506/+24.465103+122.970239</Line>
+    <Line Width="0.8" Pattern="Dashed">+24.465103+122.970239/+24.486022+123.057297</Line>
+    <Line Width="0.8" Pattern="Dashed">+24.486022+123.057297/+24.439172+123.252322</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="ABASA">+24.439172+123.252322</Point>
+      <Point Name="YN850">+24.403986+122.944506</Point>
+      <Point Name="YN851">+24.402572+122.932256</Point>
+      <Point Name="YN852">+24.453367+122.921506</Point>
+      <Point Name="YN853">+24.486022+123.057297</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 26 LOC" Priority="3" Center="+242803.000+1225847.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+24.517606+123.190383/+24.495083+123.095656</Line>
+    <Line Width="1.3">+24.495083+123.095656/+24.473869+123.006878</Line>
+    <Line Width="1.3">+24.439172+123.252322/+24.444758+123.197453</Line>
+    <Line Width="1.3">+24.444758+123.197453/+24.487203+123.197219</Line>
+    <Line Width="1.3">+24.487203+123.197219/+24.517606+123.190383</Line>
+    <Line Width="1.3">+24.640253+123.056175/+24.551164+123.175281</Line>
+    <Line Width="1.3">+24.551164+123.175281/+24.517606+123.190383</Line>
+    <Line Width="0.8" Pattern="Dashed">+24.473869+123.006878/+24.591061+123.117703</Line>
+    <Line Width="0.8" Pattern="Dashed">+24.591061+123.117703/+24.446603+123.179300</Line>
+    <Line Width="0.8" Pattern="Dashed">+24.446603+123.179300/+24.439172+123.252322</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="ABASA">+24.439172+123.252322</Point>
+      <Point Name="D101K">+24.444758+123.197453</Point>
+      <Point Name="D088K">+24.487203+123.197219</Point>
+      <Point Name="ISEKI">+24.640253+123.056175</Point>
+      <Point Name="D067K">+24.551164+123.175281</Point>
+      <Point Name="AGARI">+24.517606+123.190383</Point>
+      <Point Name="YEELY">+24.495083+123.095656</Point>
+      <Point Name="MA26">+24.473869+123.006878</Point>
+      <Point Name="D046J">+24.591061+123.117703</Point>
+      <Point Name="D101J">+24.446603+123.179300</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 26 RNP Y" Priority="3" Center="+242803.000+1225847.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+24.519222+123.195961/+24.495128+123.095269</Line>
+    <Line Width="1.3">+24.495128+123.095269/+24.473267+123.004192</Line>
+    <Line Width="1.3">+24.439172+123.252322/+24.519222+123.195961</Line>
+    <Line Width="0.8" Pattern="Dashed">+24.473267+123.004192/+24.460514+122.951167</Line>
+    <Line Width="0.8" Pattern="Dashed">+24.460514+122.951167/+24.439172+123.252322</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="ABASA">+24.439172+123.252322</Point>
+      <Point Name="ANGAI">+24.519222+123.195961</Point>
+      <Point Name="YUUNA">+24.495128+123.095269</Point>
+      <Point Name="YN650">+24.473267+123.004192</Point>
+      <Point Name="YN651">+24.460514+122.951167</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 26 RNP Z" Priority="3" Center="+242803.000+1225847.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+24.439172+123.252322/+24.471700+123.068358</Line>
+    <Line Width="1.3">+24.471700+123.068358/+24.477806+123.033667</Line>
+    <Line Width="1.3">+24.477806+123.033667/+24.477436+123.021536</Line>
+    <Line Width="1.3">+24.477436+123.021536/+24.469692+122.989317</Line>
+    <Line Width="0.8" Pattern="Dashed">+24.469692+122.989317/+24.439172+123.252322</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="ABASA">+24.439172+123.252322</Point>
+      <Point Name="YN652">+24.471700+123.068358</Point>
+      <Point Name="YN653">+24.477806+123.033667</Point>
+      <Point Name="YN654">+24.477436+123.021536</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 26 VOR DME" Priority="3" Center="+242803.000+1225847.000" CustomColourName="ApproachOther">
+    <Line Width="1.3" Pattern="Dashed">+24.555322+123.172014/+24.506192+123.077219</Line>
+    <Line Width="1.3" Pattern="Dashed">+24.506192+123.077219/+24.481428+123.029514</Line>
+    <Line Width="1.3" Pattern="Dashed">+24.439172+123.252322/+24.444758+123.197453</Line>
+    <Line Width="1.3" Pattern="Dashed">+24.444758+123.197453/+24.555322+123.172014</Line>
+    <Line Width="1.3" Pattern="Dashed">+24.640253+123.056175/+24.555322+123.172014</Line>
+    <Line Width="0.8" Pattern="Dashed">+24.481428+123.029514/+24.439172+123.252322</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="ABASA">+24.439172+123.252322</Point>
+      <Point Name="D101K">+24.444758+123.197453</Point>
+      <Point Name="GOTOH">+24.555322+123.172014</Point>
+      <Point Name="ISEKI">+24.640253+123.056175</Point>
+      <Point Name="WADAH">+24.506192+123.077219</Point>
+      <Point Name="MD26">+24.481428+123.029514</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · ABASA2 08" Priority="4" Center="+242803.000+1225847.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+24.482847+123.043008/+24.439172+123.252322</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D072C">+24.482847+123.043008</Point>
+      <Point Name="ABASA">+24.439172+123.252322</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · ABASA2 26" Priority="4" Center="+242803.000+1225847.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+24.465103+122.970239/+24.439172+123.252322</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DER26">+24.465103+122.970239</Point>
+      <Point Name="ABASA">+24.439172+123.252322</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · TAKZO2 08" Priority="4" Center="+242803.000+1225847.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+24.482847+123.043008/+24.704003+123.077467</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D072C">+24.482847+123.043008</Point>
+      <Point Name="TAKZO">+24.704003+123.077467</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · TAKZO2 26" Priority="4" Center="+242803.000+1225847.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+24.465103+122.970239/+24.704003+123.077467</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DER26">+24.465103+122.970239</Point>
+      <Point Name="TAKZO">+24.704003+123.077467</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · AYAKA1 26" Priority="4" Center="+242803.000+1225847.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+24.573472+122.953389/+24.404136+123.592050</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="YN600">+24.573472+122.953389</Point>
+      <Point Name="AYAKA">+24.404136+123.592050</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · ABASA 08" Priority="5" Center="+242803.000+1225847.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">+24.404136+123.592050/+24.439172+123.252322</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="AYAKA">+24.404136+123.592050</Point>
+      <Point Name="ABASA">+24.439172+123.252322</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · ABASA 26" Priority="5" Center="+242803.000+1225847.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">+24.404136+123.592050/+24.439172+123.252322</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="AYAKA">+24.404136+123.592050</Point>
+      <Point Name="ABASA">+24.439172+123.252322</Point>
+    </Label>
+  </Map>
+</Maps>

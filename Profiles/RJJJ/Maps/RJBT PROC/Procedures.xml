@@ -1,0 +1,104 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Maps>
+  <Map Type="System2" Name="IAP · 01 LOC" Priority="3" Center="+353046.000+1344713.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+35.269111+134.767528/+35.327489+134.772394</Line>
+    <Line Width="1.3">+35.327489+134.772394/+35.352475+134.774389</Line>
+    <Line Width="1.3">+35.352475+134.774389/+35.414089+134.779317</Line>
+    <Line Width="1.3">+35.414089+134.779317/+35.435758+134.781050</Line>
+    <Line Width="1.3">+35.435758+134.781050/+35.457414+134.782783</Line>
+    <Line Width="1.3">+35.457414+134.782783/+35.494058+134.785719</Line>
+    <Line Width="1.3">+35.043678+134.750658/+35.142475+134.759119</Line>
+    <Line Width="1.3">+35.142475+134.759119/+35.219083+134.764194</Line>
+    <Line Width="1.3">+35.219083+134.764194/+35.269111+134.767528</Line>
+    <Line Width="1.3">+35.517961+134.791464/+35.361722+134.877222</Line>
+    <Line Width="1.3">+35.361722+134.877222/+35.263528+134.869111</Line>
+    <Line Width="1.3">+35.263528+134.869111/+35.269111+134.767528</Line>
+    <Line Width="0.8" Pattern="Dashed">+35.494058+134.785719/+35.517961+134.791464</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="ASAGI">+35.043678+134.750658</Point>
+      <Point Name="FOSTA">+35.142475+134.759119</Point>
+      <Point Name="BT159">+35.219083+134.764194</Point>
+      <Point Name="TAKDA">+35.269111+134.767528</Point>
+      <Point Name="OLSOP">+35.517961+134.791464</Point>
+      <Point Name="BT160">+35.361722+134.877222</Point>
+      <Point Name="BT158">+35.263528+134.869111</Point>
+      <Point Name="LOC12">+35.327489+134.772394</Point>
+      <Point Name="LOC10">+35.352475+134.774389</Point>
+      <Point Name="SHRAK">+35.414089+134.779317</Point>
+      <Point Name="50LOC">+35.435758+134.781050</Point>
+      <Point Name="37LOC">+35.457414+134.782783</Point>
+      <Point Name="MA01">+35.494058+134.785719</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 01 RNP" Priority="3" Center="+353046.000+1344713.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+35.279158+134.772072/+35.362542+134.777386</Line>
+    <Line Width="1.3">+35.362542+134.777386/+35.434078+134.781956</Line>
+    <Line Width="1.3">+35.434078+134.781956/+35.459092+134.783556</Line>
+    <Line Width="1.3">+35.459092+134.783556/+35.494111+134.785797</Line>
+    <Line Width="1.3">+35.043678+134.750658/+35.142475+134.759119</Line>
+    <Line Width="1.3">+35.142475+134.759119/+35.212561+134.765756</Line>
+    <Line Width="1.3">+35.212561+134.765756/+35.279158+134.772072</Line>
+    <Line Width="1.3">+35.517961+134.791464/+35.358139+134.879172</Line>
+    <Line Width="1.3">+35.358139+134.879172/+35.274761+134.873750</Line>
+    <Line Width="1.3">+35.274761+134.873750/+35.279158+134.772072</Line>
+    <Line Width="0.8" Pattern="Dashed">+35.494111+134.785797/+35.568053+134.790533</Line>
+    <Line Width="0.8" Pattern="Dashed">+35.568053+134.790533/+35.517961+134.791464</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="ASAGI">+35.043678+134.750658</Point>
+      <Point Name="FOSTA">+35.142475+134.759119</Point>
+      <Point Name="BT150">+35.212561+134.765756</Point>
+      <Point Name="BT151">+35.279158+134.772072</Point>
+      <Point Name="OLSOP">+35.517961+134.791464</Point>
+      <Point Name="BT156">+35.358139+134.879172</Point>
+      <Point Name="BT157">+35.274761+134.873750</Point>
+      <Point Name="YABOO">+35.362542+134.777386</Point>
+      <Point Name="BT152">+35.434078+134.781956</Point>
+      <Point Name="BT153">+35.459092+134.783556</Point>
+      <Point Name="BT154">+35.494111+134.785797</Point>
+      <Point Name="BT155">+35.568053+134.790533</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 19 RNP" Priority="3" Center="+353046.000+1344713.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+35.637544+134.794994/+35.606633+134.793008</Line>
+    <Line Width="1.3">+35.606633+134.793008/+35.559942+134.790014</Line>
+    <Line Width="1.3">+35.559942+134.790014/+35.534928+134.788411</Line>
+    <Line Width="1.3">+35.043678+134.750658/+35.142475+134.759119</Line>
+    <Line Width="1.3">+35.142475+134.759119/+35.634817+134.858317</Line>
+    <Line Width="1.3">+35.634817+134.858317/+35.693178+134.862114</Line>
+    <Line Width="1.3">+35.693178+134.862114/+35.695908+134.798744</Line>
+    <Line Width="1.3">+35.695908+134.798744/+35.637544+134.794994</Line>
+    <Line Width="1.3">+35.517961+134.791464/+35.634817+134.858317</Line>
+    <Line Width="1.3">+35.634817+134.858317/+35.693178+134.862114</Line>
+    <Line Width="1.3">+35.693178+134.862114/+35.695908+134.798744</Line>
+    <Line Width="1.3">+35.695908+134.798744/+35.637544+134.794994</Line>
+    <Line Width="0.8" Pattern="Dashed">+35.534928+134.788411/+35.456550+134.783392</Line>
+    <Line Width="0.8" Pattern="Dashed">+35.456550+134.783392/+35.517961+134.791464</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="ASAGI">+35.043678+134.750658</Point>
+      <Point Name="FOSTA">+35.142475+134.759119</Point>
+      <Point Name="BT950">+35.634817+134.858317</Point>
+      <Point Name="BT951">+35.693178+134.862114</Point>
+      <Point Name="BT952">+35.695908+134.798744</Point>
+      <Point Name="AMARB">+35.637544+134.794994</Point>
+      <Point Name="OLSOP">+35.517961+134.791464</Point>
+      <Point Name="BT953">+35.606633+134.793008</Point>
+      <Point Name="BT954">+35.559942+134.790014</Point>
+      <Point Name="BT955">+35.534928+134.788411</Point>
+      <Point Name="BT956">+35.456550+134.783392</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · ROKKO1 01" Priority="4" Center="+353046.000+1344713.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+35.273581+135.230125/+35.116822+135.300256</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="GUNZE">+35.273581+135.230125</Point>
+      <Point Name="ROKKO">+35.116822+135.300256</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · ROKKO1 19" Priority="4" Center="+353046.000+1344713.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+35.273581+135.230125/+35.116822+135.300256</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="GUNZE">+35.273581+135.230125</Point>
+      <Point Name="ROKKO">+35.116822+135.300256</Point>
+    </Label>
+  </Map>
+</Maps>

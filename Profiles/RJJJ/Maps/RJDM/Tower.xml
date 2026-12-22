@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Maps>
+  <Map Type="System" Name="塔台 · 跑道道面" Priority="7" Center="+33.325278+130.413611" CustomColourName="TowerRunway">
+    <Infill>+33.323029+130.411129/+33.327618+130.415591/+33.327360+130.415965/+33.322771+130.411504/+33.323029+130.411129</Infill>
+  </Map>
+  <Map Type="System" Name="塔台 · 跑道编号" Priority="1" Center="+33.325278+130.413611" CustomColourName="RunwayMark">
+    <Label HasLeader="False" Alignment="Center" VerticalAlignment="Middle">
+      <Point Name="04">+33.319668+130.408175</Point>
+      <Point Name="22">+33.330721+130.418920</Point>
+    </Label>
+  </Map>
+</Maps>

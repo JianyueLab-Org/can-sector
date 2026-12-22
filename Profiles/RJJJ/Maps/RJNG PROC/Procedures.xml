@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Maps>
+  <Map Type="System2" Name="IAP · 28 T" Priority="3" Center="+352340.000+1365210.000" CustomColourName="ApproachOther">
+    <Line Width="1.3" Pattern="Dashed">+35.400111+137.062786/+35.397589+137.000850</Line>
+    <Line Width="1.3" Pattern="Dashed">+35.397589+137.000850/+35.395914+136.960128</Line>
+    <Line Width="1.3" Pattern="Dashed">+35.395914+136.960128/+35.393969+136.913300</Line>
+    <Line Width="1.3" Pattern="Dashed">+35.393969+136.913300/+35.393119+136.892942</Line>
+    <Line Width="1.3" Pattern="Dashed">+35.603322+136.803281/+35.597383+136.940181</Line>
+    <Line Width="1.3" Pattern="Dashed">+35.597383+136.940181/+35.521675+137.069664</Line>
+    <Line Width="1.3" Pattern="Dashed">+35.521675+137.069664/+35.454653+137.111178</Line>
+    <Line Width="1.3" Pattern="Dashed">+35.454653+137.111178/+35.402500+137.122211</Line>
+    <Line Width="1.3" Pattern="Dashed">+35.402500+137.122211/+35.400111+137.062786</Line>
+    <Line Width="0.8" Pattern="Dashed">+35.393119+136.892942/+35.590758+136.961814</Line>
+    <Line Width="0.8" Pattern="Dashed">+35.590758+136.961814/+35.603322+136.803281</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="MEIHO">+35.603322+136.803281</Point>
+      <Point Name="D026M">+35.597383+136.940181</Point>
+      <Point Name="D061M">+35.521675+137.069664</Point>
+      <Point Name="D081M">+35.454653+137.111178</Point>
+      <Point Name="D095M">+35.402500+137.122211</Point>
+      <Point Name="KANII">+35.400111+137.062786</Point>
+      <Point Name="FF28">+35.397589+137.000850</Point>
+      <Point Name="50TAC">+35.395914+136.960128</Point>
+      <Point Name="27TAC">+35.393969+136.913300</Point>
+      <Point Name="MA28">+35.393119+136.892942</Point>
+      <Point Name="D031M">+35.590758+136.961814</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · HOUBA1 10" Priority="4" Center="+352340.000+1365210.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+35.789092+137.230322/+36.116725+137.428897</Line>
+    <Line Width="0.8" Pattern="Dashed">+36.116725+137.428897/+36.553639+137.697769</Line>
+    <Line Width="0.8" Pattern="Dashed">+36.553639+137.697769/+37.958294+139.114886</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="HOUBA">+35.789092+137.230322</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · HOUBA1 28" Priority="4" Center="+352340.000+1365210.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+35.789092+137.230322/+36.116725+137.428897</Line>
+    <Line Width="0.8" Pattern="Dashed">+36.116725+137.428897/+36.553639+137.697769</Line>
+    <Line Width="0.8" Pattern="Dashed">+36.553639+137.697769/+37.958294+139.114886</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="HOUBA">+35.789092+137.230322</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · IBUKI1 10" Priority="4" Center="+352340.000+1365210.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+35.586503+136.459306/+35.134803+136.336411</Line>
+    <Line Width="0.8" Pattern="Dashed">+35.134803+136.336411/+35.062425+136.021397</Line>
+    <Line Width="0.8" Pattern="Dashed">+35.586503+136.459306/+35.682447+136.595100</Line>
+    <Line Width="0.8" Pattern="Dashed">+35.682447+136.595100/+35.727711+136.708031</Line>
+    <Line Width="0.8" Pattern="Dashed">+35.727711+136.708031/+35.891192+136.634278</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="IBUKI">+35.586503+136.459306</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · IBUKI1 28" Priority="4" Center="+352340.000+1365210.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+35.586503+136.459306/+35.134803+136.336411</Line>
+    <Line Width="0.8" Pattern="Dashed">+35.134803+136.336411/+35.062425+136.021397</Line>
+    <Line Width="0.8" Pattern="Dashed">+35.586503+136.459306/+35.682447+136.595100</Line>
+    <Line Width="0.8" Pattern="Dashed">+35.682447+136.595100/+35.727711+136.708031</Line>
+    <Line Width="0.8" Pattern="Dashed">+35.727711+136.708031/+35.891192+136.634278</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="IBUKI">+35.586503+136.459306</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · KCC2 10" Priority="4" Center="+352340.000+1365210.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+35.265486+136.914508/+35.449167+138.296944</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="KCC">+35.265486+136.914508</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · KCC2 28" Priority="4" Center="+352340.000+1365210.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+35.265486+136.914508/+35.449167+138.296944</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="KCC">+35.265486+136.914508</Point>
+    </Label>
+  </Map>
+</Maps>
