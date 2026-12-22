@@ -16,21 +16,21 @@
     <Frequency Airport="RJFY" Frequency="246.800" />
     <Frequency Airport="RJGG" Frequency="127.075" />
     <Frequency Airport="RJOA" Frequency="127.250" />
-    <Frequency Airport="RJOI" Frequency="283.000" />
+    <Frequency Airport="RJOI" Frequency="128.400" />
     <Frequency Airport="RJOK" Frequency="126.450" />
     <Frequency Airport="RJOM" Frequency="126.650" />
     <Frequency Airport="RJOO" Frequency="128.600" />
     <Frequency Airport="RJOT" Frequency="127.450" />
     <Frequency Airport="RJOZ" Frequency="245.800" />
     <Frequency Airport="RJSH" Frequency="245.800" />
-    <Frequency Airport="RJSM" Frequency="315.400" />
+    <Frequency Airport="RJSM" Frequency="128.400" />
     <Frequency Airport="RJSN" Frequency="128.450" />
     <Frequency Airport="RJSS" Frequency="126.450" />
     <Frequency Airport="RJTA" Frequency="246.800" />
     <Frequency Airport="RJTT" Frequency="128.800" />
-    <Frequency Airport="RJTY" Frequency="281.000" />
-    <Frequency Airport="ROAH" Frequency="293.000" />
-    <Frequency Airport="RODN" Frequency="280.500" />
+    <Frequency Airport="RJTY" Frequency="128.400" />
+    <Frequency Airport="ROAH" Frequency="127.800" />
+    <Frequency Airport="RODN" Frequency="124.200" />
     <Frequency Airport="ROIG" Frequency="128.675" />
     <Frequency Airport="ROTM" Frequency="230.300" />
   </Frequencies>
