@@ -6,7 +6,7 @@ namespace OnlineSectors;
 /// 手动扩展的扇区（窗口 → 扩展扇区）：在窗口里勾选，或在“自己写”里输入。
 /// 勾选的扇区连同下属扇区加进管辖扇区（其他在线管制员持有的除外），连线时管制员信息多一行 “EXTEND T33 T34”。
 /// 自己写的词是扇区名时等同勾选，不是的只写进这一行。只在本次运行有效，断线重连仍保留。
-/// 配置包目录的 OnlineSectors.txt 写 extend=on 才提供（目前只有 RJJJ）。
+/// 配置包目录的 OnlineSectors.txt 写 extend=on 才提供（目前是 RJJJ、RCAA）。
 /// </summary>
 internal static class Extend
 {

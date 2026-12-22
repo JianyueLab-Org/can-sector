@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Maps>
+  <Map Type="System2" Name="STAR RNAV · MA1F 02" Priority="5" Center="+232209.000+1193013.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">+23.595444+119.637278/+23.461847+119.562125</Line>
+    <Line Width="0.8">+23.461847+119.562125/+23.417306+119.537108</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="MKG">+23.595444+119.637278</Point>
+      <Point Name="GUMMY">+23.461847+119.562125</Point>
+      <Point Name="FIVER">+23.417306+119.537108</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · MA1F 20" Priority="5" Center="+232209.000+1193013.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">+23.595444+119.637278/+23.461847+119.562125</Line>
+    <Line Width="0.8">+23.461847+119.562125/+23.417306+119.537108</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="MKG">+23.595444+119.637278</Point>
+      <Point Name="GUMMY">+23.461847+119.562125</Point>
+      <Point Name="FIVER">+23.417306+119.537108</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · SA1T 02" Priority="5" Center="+232209.000+1193013.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">+23.135306+120.206194/+23.301361+119.693983</Line>
+    <Line Width="0.8">+23.301361+119.693983/+23.345358+119.557181</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="TNN">+23.135306+120.206194</Point>
+      <Point Name="RIPEN">+23.301361+119.693983</Point>
+      <Point Name="TABOR">+23.345358+119.557181</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · SA1T 20" Priority="5" Center="+232209.000+1193013.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">+23.135306+120.206194/+23.301361+119.693983</Line>
+    <Line Width="0.8">+23.301361+119.693983/+23.345358+119.557181</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="TNN">+23.135306+120.206194</Point>
+      <Point Name="RIPEN">+23.301361+119.693983</Point>
+      <Point Name="TABOR">+23.345358+119.557181</Point>
+    </Label>
+  </Map>
+</Maps>

@@ -1,0 +1,81 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Maps>
+  <Map Type="System2" Name="IAP · 09 ILS" Priority="3" Center="+224020.000+1202740.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+22.661019+120.204853/+22.664914+120.291247</Line>
+    <Line Width="1.3">+22.664914+120.291247/+22.672178+120.450106</Line>
+    <Line Width="1.3">+22.834283+120.206194/+22.700061+120.206194</Line>
+    <Line Width="1.3">+22.700061+120.206194/+22.661019+120.204853</Line>
+    <Line Width="0.8" Pattern="Dashed">+22.672178+120.450106/+22.504553+120.439806</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="YUNAN">+22.834283+120.206194</Point>
+      <Point Name="D281L">+22.700061+120.206194</Point>
+      <Point Name="CI09">+22.661019+120.204853</Point>
+      <Point Name="FI09">+22.664914+120.291247</Point>
+      <Point Name="D360J">+22.504553+120.439806</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 09 LOC" Priority="3" Center="+224020.000+1202740.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+22.664064+120.204631/+22.666989+120.291072</Line>
+    <Line Width="1.3">+22.666989+120.291072/+22.669153+120.355908</Line>
+    <Line Width="1.3">+22.669153+120.355908/+22.670817+120.406342</Line>
+    <Line Width="1.3">+22.670817+120.406342/+22.671389+120.427250</Line>
+    <Line Width="1.3">+22.834283+120.206194/+22.700061+120.206194</Line>
+    <Line Width="1.3">+22.700061+120.206194/+22.664064+120.204631</Line>
+    <Line Width="0.8" Pattern="Dashed">+22.671389+120.427250/+22.504553+120.439806</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="YUNAN">+22.834283+120.206194</Point>
+      <Point Name="D281L">+22.700061+120.206194</Point>
+      <Point Name="CL09">+22.664064+120.204631</Point>
+      <Point Name="LOC10">+22.666989+120.291072</Point>
+      <Point Name="FL09">+22.669153+120.355908</Point>
+      <Point Name="40LOC">+22.670817+120.406342</Point>
+      <Point Name="DC">+22.671389+120.427250</Point>
+      <Point Name="D360J">+22.504553+120.439806</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 09 NDB DME" Priority="3" Center="+224020.000+1202740.000" CustomColourName="ApproachOther">
+    <Line Width="1.3" Pattern="Dashed">+22.656808+120.205006/+22.662269+120.287692</Line>
+    <Line Width="1.3" Pattern="Dashed">+22.662269+120.287692/+22.667219+120.363197</Line>
+    <Line Width="1.3" Pattern="Dashed">+22.667219+120.363197/+22.670381+120.411758</Line>
+    <Line Width="1.3" Pattern="Dashed">+22.670381+120.411758/+22.671389+120.427250</Line>
+    <Line Width="1.3" Pattern="Dashed">+22.834283+120.206194/+22.656808+120.205006</Line>
+    <Line Width="0.8" Pattern="Dashed">+22.671389+120.427250/+22.504553+120.439806</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="YUNAN">+22.834283+120.206194</Point>
+      <Point Name="CQ09">+22.656808+120.205006</Point>
+      <Point Name="92DME">+22.662269+120.287692</Point>
+      <Point Name="FQ09">+22.667219+120.363197</Point>
+      <Point Name="23DME">+22.670381+120.411758</Point>
+      <Point Name="DC">+22.671389+120.427250</Point>
+      <Point Name="D360J">+22.504553+120.439806</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · KT2B 27" Priority="4" Center="+224020.000+1202740.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+22.671389+120.427250/+22.133736+120.415133</Line>
+    <Line Width="0.8" Pattern="Dashed">+22.133736+120.415133/+21.927778+120.843583</Line>
+    <Line Width="0.8" Pattern="Dashed">+21.927778+120.843583/+22.671389+120.427250</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DC">+22.671389+120.427250</Point>
+      <Point Name="TIMER">+22.133736+120.415133</Point>
+      <Point Name="HCN">+21.927778+120.843583</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · PT2B 27" Priority="4" Center="+224020.000+1202740.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+22.671389+120.427250/+22.660928+120.215114</Line>
+    <Line Width="0.8" Pattern="Dashed">+22.660928+120.215114/+23.135306+120.206194</Line>
+    <Line Width="0.8" Pattern="Dashed">+23.135306+120.206194/+22.671389+120.427250</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DC">+22.671389+120.427250</Point>
+      <Point Name="TNN28">+22.660928+120.215114</Point>
+      <Point Name="TNN">+23.135306+120.206194</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · TNN 09" Priority="5" Center="+224020.000+1202740.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">+23.135306+120.206194/+22.834283+120.206194</Line>
+    <Line Width="0.8">+22.834283+120.206194/+23.135306+120.206194</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="TNN">+23.135306+120.206194</Point>
+      <Point Name="YUNAN">+22.834283+120.206194</Point>
+    </Label>
+  </Map>
+</Maps>

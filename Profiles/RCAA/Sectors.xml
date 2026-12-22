@@ -1,0 +1,128 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Sectors>
+  <Sector Name="AC" Callsign="TPE_C_CTR" FullName="Taipei Control" Frequency="130.300">
+    <Volumes>TPE_C_CTR 1</Volumes>
+  </Sector>
+  <Sector Name="AE" Callsign="TPE_E_CTR" FullName="Taipei Control" Frequency="127.900">
+    <Volumes>TPE_E_CTR 1</Volumes>
+    <ResponsibleSectors>AS,AO</ResponsibleSectors>
+  </Sector>
+  <Sector Name="AL" Callsign="TPE_L_CTR" FullName="Taipei Control" Frequency="125.500">
+    <Volumes>TPE_L_CTR 1</Volumes>
+    <ResponsibleSectors>AN</ResponsibleSectors>
+  </Sector>
+  <Sector Name="AM" Callsign="TPE_M_CTR" FullName="Taipei Control" Frequency="126.900">
+    <Volumes>TPE_M_CTR 1</Volumes>
+  </Sector>
+  <Sector Name="AN" Callsign="TPE_N_CTR" FullName="Taipei Control" Frequency="123.600">
+    <Volumes>TPE_N_CTR 1,TPE_N_CTR 2</Volumes>
+    <ResponsibleSectors>AM</ResponsibleSectors>
+  </Sector>
+  <Sector Name="AO" Callsign="TPE_O_CTR" FullName="Taipei Control" Frequency="130.600">
+    <Volumes>TPE_O_CTR 1</Volumes>
+  </Sector>
+  <Sector Name="AS" Callsign="TPE_S_CTR" FullName="Taipei Control" Frequency="129.100">
+    <Volumes>TPE_S_CTR 1</Volumes>
+  </Sector>
+  <Sector Name="AW" Callsign="TPE_W_CTR" FullName="Taipei Control" Frequency="126.700">
+    <Volumes>TPE_W_CTR 1</Volumes>
+    <ResponsibleSectors>AL,AC,AE</ResponsibleSectors>
+  </Sector>
+  <Sector Name="BST" Callsign="RCBS_TWR" FullName="Kinmen Tower" Frequency="118.000">
+    <Volumes>RCBS TWR 1</Volumes>
+  </Sector>
+  <Sector Name="CMT" Callsign="RCCM_TWR" FullName="Qimei Tower" Frequency="118.100">
+    <Volumes>RCCM TWR 1</Volumes>
+  </Sector>
+  <Sector Name="FGT" Callsign="RCFG_TWR" FullName="Nangan Tower" Frequency="118.550">
+    <Volumes>RCFG TWR 1</Volumes>
+  </Sector>
+  <Sector Name="FNT" Callsign="RCFN_TWR" FullName="Fongnian Tower" Frequency="118.100">
+    <Volumes>RCFN TWR 1</Volumes>
+  </Sector>
+  <Sector Name="GIT" Callsign="RCGI_TWR" FullName="Ludao Tower" Frequency="118.800">
+    <Volumes>RCGI TWR 1</Volumes>
+  </Sector>
+  <Sector Name="BS" Callsign="RCKH_B_APP" FullName="Kaohsiung Approach" Frequency="124.600">
+    <Volumes>RCKH_B_APP 1</Volumes>
+  </Sector>
+  <Sector Name="FN" Callsign="RCKH_F_APP" FullName="Kaohsiung Approach" Frequency="119.400">
+    <Volumes>RCKH_F_APP 1</Volumes>
+  </Sector>
+  <Sector Name="KH" Callsign="RCKH_K_APP" FullName="Kaohsiung Approach" Frequency="124.700">
+    <Volumes>RCKH_K_APP 1</Volumes>
+    <ResponsibleSectors>KU,FN</ResponsibleSectors>
+  </Sector>
+  <Sector Name="NN" Callsign="RCKH_N_APP" FullName="Kaohsiung Approach" Frequency="121.100">
+    <Volumes>RCKH_N_APP 1</Volumes>
+  </Sector>
+  <Sector Name="QC" Callsign="RCKH_Q_APP" FullName="Kaohsiung Approach" Frequency="128.100">
+    <Volumes>RCKH_Q_APP 1</Volumes>
+    <ResponsibleSectors>BS</ResponsibleSectors>
+  </Sector>
+  <Sector Name="KHT" Callsign="RCKH_TWR" FullName="Kaohsiung Tower" Frequency="118.700">
+    <Volumes>RCKH TWR 1</Volumes>
+  </Sector>
+  <Sector Name="KU" Callsign="RCKH_U_APP" FullName="Kaohsiung Approach" Frequency="120.600">
+    <Volumes>RCKH_U_APP 1</Volumes>
+    <ResponsibleSectors>QC,NN</ResponsibleSectors>
+  </Sector>
+  <Sector Name="KUT" Callsign="RCKU_TWR" FullName="Chiayi Tower" Frequency="118.600">
+    <Volumes>RCKU TWR 1</Volumes>
+  </Sector>
+  <Sector Name="KWT" Callsign="RCKW_TWR" FullName="Hengchun Tower" Frequency="118.250">
+    <Volumes>RCKW TWR 1</Volumes>
+  </Sector>
+  <Sector Name="LYT" Callsign="RCLY_TWR" FullName="Lanyu Tower" Frequency="118.500">
+    <Volumes>RCLY TWR 1</Volumes>
+  </Sector>
+  <Sector Name="MQT" Callsign="RCMQ_TWR" FullName="CCK Tower" Frequency="118.750">
+    <Volumes>RCMQ TWR 1</Volumes>
+  </Sector>
+  <Sector Name="MTT" Callsign="RCMT_TWR" FullName="Beigan Tower" Frequency="118.650">
+    <Volumes>RCMT TWR 1</Volumes>
+  </Sector>
+  <Sector Name="NNT" Callsign="RCNN_TWR" FullName="Tainan Tower" Frequency="118.400">
+    <Volumes>RCNN TWR 1</Volumes>
+  </Sector>
+  <Sector Name="QCT" Callsign="RCQC_TWR" FullName="Magong Tower" Frequency="118.300">
+    <Volumes>RCQC TWR 1</Volumes>
+  </Sector>
+  <Sector Name="SST" Callsign="RCSS_TWR" FullName="Songshan Tower" Frequency="118.100">
+    <Volumes>RCSS TWR 1</Volumes>
+  </Sector>
+  <Sector Name="GM" Callsign="RCTP_A_APP" FullName="Taipei Approach" Frequency="125.600">
+    <Volumes>RCTP_A_APP 1</Volumes>
+  </Sector>
+  <Sector Name="SE" Callsign="RCTP_E_APP" FullName="Taipei Approach" Frequency="119.600">
+    <Volumes>RCTP_E_APP 1</Volumes>
+    <ResponsibleSectors>YU</ResponsibleSectors>
+  </Sector>
+  <Sector Name="MT" Callsign="RCTP_F_APP" FullName="Taipei Approach" Frequency="121.000">
+    <Volumes>RCTP_F_APP 1</Volumes>
+  </Sector>
+  <Sector Name="MQ" Callsign="RCTP_M_APP" FullName="Taipei Approach" Frequency="130.100">
+    <Volumes>RCTP_M_APP 1,RCTP_M_APP 2</Volumes>
+  </Sector>
+  <Sector Name="TN" Callsign="RCTP_N_APP" FullName="Taipei Approach" Frequency="128.500">
+    <Volumes>RCTP_N_APP 1</Volumes>
+    <ResponsibleSectors>MT</ResponsibleSectors>
+  </Sector>
+  <Sector Name="TS" Callsign="RCTP_S_APP" FullName="Taipei Approach" Frequency="125.100">
+    <Volumes>RCTP_S_APP 1,RCTP_S_APP 2</Volumes>
+    <ResponsibleSectors>TN,SW,MQ,GM</ResponsibleSectors>
+  </Sector>
+  <Sector Name="TPT" Callsign="RCTP_TWR" FullName="Taipei Tower" Frequency="118.700">
+    <Volumes>RCTP TWR 1</Volumes>
+  </Sector>
+  <Sector Name="SW" Callsign="RCTP_W_APP" FullName="Taipei Approach" Frequency="119.700">
+    <Volumes>RCTP_W_APP 1,RCTP_W_APP 2</Volumes>
+    <ResponsibleSectors>SE</ResponsibleSectors>
+  </Sector>
+  <Sector Name="YU" Callsign="RCTP_Y_APP" FullName="Taipei Approach" Frequency="124.000">
+    <Volumes>RCTP_Y_APP 1</Volumes>
+  </Sector>
+  <Sector Name="YUT" Callsign="RCYU_TWR" FullName="Hualien Tower" Frequency="118.100">
+    <Volumes>RCYU TWR 1</Volumes>
+  </Sector>
+</Sectors>
