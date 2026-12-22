@@ -1,0 +1,4703 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Positions>
+  <Group Name="区域 ACC">
+    <Position Name="RJBG_43_CTR" Type="ASD" DefaultCenter="+36.800794+137.134274" DefaultRange="150" VisibilityRange="200" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="N43" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+36.968194+137.324305</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ACC 区域/RJBG_43_CTR 边界" />
+        <Map Name="ACC 区域/扇区频率" />
+        <Map Name="ACC 区域/区域扇区 · 低空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJBG_43_CTR">
+        <Line>Kobe Control</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Kobe Control</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJBG_44_CTR" Type="ASD" DefaultCenter="+35.112284+136.571140" DefaultRange="150" VisibilityRange="200" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="N44" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+35.096389+136.400417</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ACC 区域/RJBG_44_CTR 边界" />
+        <Map Name="ACC 区域/扇区频率" />
+        <Map Name="ACC 区域/区域扇区 · 低空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJBG_44_CTR">
+        <Line>Kobe Control</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Kobe Control</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJBG_47_CTR" Type="ASD" DefaultCenter="+35.193698+135.348128" DefaultRange="150" VisibilityRange="200" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="N47" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+35.177223+135.209028</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ACC 区域/RJBG_47_CTR 边界" />
+        <Map Name="ACC 区域/扇区频率" />
+        <Map Name="ACC 区域/区域扇区 · 低空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJBG_47_CTR">
+        <Line>Kobe Control</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Kobe Control</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJBG_48_CTR" Type="ASD" DefaultCenter="+36.003764+134.462809" DefaultRange="150" VisibilityRange="200" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="N48" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+36.112500+134.569444</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ACC 区域/RJBG_48_CTR 边界" />
+        <Map Name="ACC 区域/扇区频率" />
+        <Map Name="ACC 区域/区域扇区 · 低空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJBG_48_CTR">
+        <Line>Kobe Control</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Kobe Control</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJBG_49_CTR" Type="ASD" DefaultCenter="+34.598522+134.075805" DefaultRange="150" VisibilityRange="200" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="N49" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+34.595139+134.138750</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ACC 区域/RJBG_49_CTR 边界" />
+        <Map Name="ACC 区域/扇区频率" />
+        <Map Name="ACC 区域/区域扇区 · 低空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJBG_49_CTR">
+        <Line>Kobe Control</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Kobe Control</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJBG_50_CTR" Type="ASD" DefaultCenter="+33.294766+134.048008" DefaultRange="150" VisibilityRange="200" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="N50" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+33.255417+133.699861</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ACC 区域/RJBG_50_CTR 边界" />
+        <Map Name="ACC 区域/扇区频率" />
+        <Map Name="ACC 区域/区域扇区 · 低空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJBG_50_CTR">
+        <Line>Kobe Control</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Kobe Control</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJBG_51_CTR" Type="ASD" DefaultCenter="+34.603260+131.665404" DefaultRange="150" VisibilityRange="200" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="N51" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+34.531111+131.568625</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ACC 区域/RJBG_51_CTR 边界" />
+        <Map Name="ACC 区域/扇区频率" />
+        <Map Name="ACC 区域/区域扇区 · 低空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJBG_51_CTR">
+        <Line>Kobe Control</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Kobe Control</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJBG_52_CTR" Type="ASD" DefaultCenter="+33.456052+132.197443" DefaultRange="150" VisibilityRange="200" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="N52" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+33.383056+132.257361</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ACC 区域/RJBG_52_CTR 边界" />
+        <Map Name="ACC 区域/扇区频率" />
+        <Map Name="ACC 区域/区域扇区 · 低空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJBG_52_CTR">
+        <Line>Kobe Control</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Kobe Control</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJBG_53_CTR" Type="ASD" DefaultCenter="+33.114386+129.816660" DefaultRange="150" VisibilityRange="200" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="N53" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+33.261861+129.819731</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ACC 区域/RJBG_53_CTR 边界" />
+        <Map Name="ACC 区域/扇区频率" />
+        <Map Name="ACC 区域/区域扇区 · 低空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJBG_53_CTR">
+        <Line>Kobe Control</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Kobe Control</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJBG_54_CTR" Type="ASD" DefaultCenter="+31.413130+131.427815" DefaultRange="200" VisibilityRange="200" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="N54" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+31.617222+131.497639</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ACC 区域/RJBG_54_CTR 边界" />
+        <Map Name="ACC 区域/扇区频率" />
+        <Map Name="ACC 区域/区域扇区 · 低空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJBG_54_CTR">
+        <Line>Kobe Control</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Kobe Control</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJBG_55_CTR" Type="ASD" DefaultCenter="+28.285677+129.120310" DefaultRange="200" VisibilityRange="200" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="N55" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+28.404306+128.798056</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ACC 区域/RJBG_55_CTR 边界" />
+        <Map Name="ACC 区域/扇区频率" />
+        <Map Name="ACC 区域/区域扇区 · 低空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJBG_55_CTR">
+        <Line>Kobe Control</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Kobe Control</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJBG_CTR" Type="ASD" DefaultCenter="+32.676088+132.067374" DefaultRange="450" VisibilityRange="200" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="BG" />
+        <Sector Name="BGE" />
+        <Sector Name="N43" />
+        <Sector Name="N44" />
+        <Sector Name="N47" />
+        <Sector Name="N48" />
+        <Sector Name="N49" />
+        <Sector Name="BGN" />
+        <Sector Name="N50" />
+        <Sector Name="N51" />
+        <Sector Name="N54" />
+        <Sector Name="BGS" />
+        <Sector Name="N55" />
+        <Sector Name="BGW" />
+        <Sector Name="N52" />
+        <Sector Name="N53" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+34.940277+131.534314</Point>
+        <Point>+36.000555+136.767361</Point>
+        <Point>+29.810694+127.622083</Point>
+        <Point>+29.652639+131.998055</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ACC 区域/RJBG_CTR 边界" />
+        <Map Name="ACC 区域/扇区频率" />
+        <Map Name="ACC 区域/区域扇区 · 低空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJBG_CTR">
+        <Line>Kobe Control</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Kobe Control</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJBG_E_CTR" Type="ASD" DefaultCenter="+36.044734+135.674734" DefaultRange="200" VisibilityRange="200" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="BGE" />
+        <Sector Name="N43" />
+        <Sector Name="N44" />
+        <Sector Name="N47" />
+        <Sector Name="N48" />
+        <Sector Name="N49" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+36.308333+135.676666</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ACC 区域/RJBG_E_CTR 边界" />
+        <Map Name="ACC 区域/扇区频率" />
+        <Map Name="ACC 区域/区域扇区 · 低空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJBG_E_CTR">
+        <Line>Kobe Control</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Kobe Control</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJBG_N_CTR" Type="ASD" DefaultCenter="+32.607675+131.992324" DefaultRange="250" VisibilityRange="200" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="BGN" />
+        <Sector Name="N50" />
+        <Sector Name="N51" />
+        <Sector Name="N54" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+34.636666+132.365153</Point>
+        <Point>+31.823195+130.247778</Point>
+        <Point>+31.917778+133.248055</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ACC 区域/RJBG_N_CTR 边界" />
+        <Map Name="ACC 区域/扇区频率" />
+        <Map Name="ACC 区域/区域扇区 · 低空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJBG_N_CTR">
+        <Line>Kobe Control</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Kobe Control</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJBG_S_CTR" Type="ASD" DefaultCenter="+28.285677+129.120310" DefaultRange="200" VisibilityRange="200" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="BGS" />
+        <Sector Name="N55" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+28.404306+128.798056</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ACC 区域/RJBG_S_CTR 边界" />
+        <Map Name="ACC 区域/扇区频率" />
+        <Map Name="ACC 区域/区域扇区 · 低空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJBG_S_CTR">
+        <Line>Kobe Control</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Kobe Control</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJBG_W_CTR" Type="ASD" DefaultCenter="+33.202441+130.430240" DefaultRange="200" VisibilityRange="200" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="BGW" />
+        <Sector Name="N52" />
+        <Sector Name="N53" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+33.261861+131.029870</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ACC 区域/RJBG_W_CTR 边界" />
+        <Map Name="ACC 区域/扇区频率" />
+        <Map Name="ACC 区域/区域扇区 · 低空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJBG_W_CTR">
+        <Line>Kobe Control</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Kobe Control</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJDG_01_CTR" Type="ASD" DefaultCenter="+42.557011+141.478036" DefaultRange="250" VisibilityRange="200" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="F01" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+43.758473+145.955193</Point>
+        <Point>+40.002778+141.237223</Point>
+        <Point>+43.947814+139.941724</Point>
+        <Point>+43.261389+143.999167</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ACC 区域/RJDG_01_CTR 边界" />
+        <Map Name="ACC 区域/扇区频率" />
+        <Map Name="ACC 区域/区域扇区 · 高空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJDG_01_CTR">
+        <Line>Fukuoka Control</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Fukuoka Control</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJDG_02_CTR" Type="ASD" DefaultCenter="+38.013963+141.024943" DefaultRange="250" VisibilityRange="200" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="F02" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+36.882917+140.073889</Point>
+        <Point>+39.245416+141.829722</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ACC 区域/RJDG_02_CTR 边界" />
+        <Map Name="ACC 区域/扇区频率" />
+        <Map Name="ACC 区域/区域扇区 · 高空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJDG_02_CTR">
+        <Line>Fukuoka Control</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Fukuoka Control</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJDG_03_CTR" Type="ASD" DefaultCenter="+36.138601+143.311472" DefaultRange="200" VisibilityRange="200" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="F03" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+34.681389+142.964445</Point>
+        <Point>+37.686389+142.988055</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ACC 区域/RJDG_03_CTR 边界" />
+        <Map Name="ACC 区域/扇区频率" />
+        <Map Name="ACC 区域/区域扇区 · 高空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJDG_03_CTR">
+        <Line>Fukuoka Control</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Fukuoka Control</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJDG_04_CTR" Type="ASD" DefaultCenter="+39.324293+137.439293" DefaultRange="200" VisibilityRange="200" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="F04" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+38.033334+136.907217</Point>
+        <Point>+40.573231+137.611944</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ACC 区域/RJDG_04_CTR 边界" />
+        <Map Name="ACC 区域/扇区频率" />
+        <Map Name="ACC 区域/区域扇区 · 高空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJDG_04_CTR">
+        <Line>Fukuoka Control</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Fukuoka Control</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJDG_05_CTR" Type="ASD" DefaultCenter="+35.109414+138.317814" DefaultRange="150" VisibilityRange="200" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="F05" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+35.184305+138.000694</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ACC 区域/RJDG_05_CTR 边界" />
+        <Map Name="ACC 区域/扇区频率" />
+        <Map Name="ACC 区域/区域扇区 · 高空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJDG_05_CTR">
+        <Line>Fukuoka Control</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Fukuoka Control</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJDG_06_CTR" Type="ASD" DefaultCenter="+32.702812+139.687764" DefaultRange="150" VisibilityRange="200" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="F06" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+32.719305+139.643889</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ACC 区域/RJDG_06_CTR 边界" />
+        <Map Name="ACC 区域/扇区频率" />
+        <Map Name="ACC 区域/区域扇区 · 高空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJDG_06_CTR">
+        <Line>Fukuoka Control</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Fukuoka Control</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJDG_07_CTR" Type="ASD" DefaultCenter="+37.052200+135.854347" DefaultRange="200" VisibilityRange="200" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="F07" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+36.840695+135.815277</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ACC 区域/RJDG_07_CTR 边界" />
+        <Map Name="ACC 区域/扇区频率" />
+        <Map Name="ACC 区域/区域扇区 · 高空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJDG_07_CTR">
+        <Line>Fukuoka Control</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Fukuoka Control</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJDG_08_CTR" Type="ASD" DefaultCenter="+35.888363+133.114456" DefaultRange="200" VisibilityRange="200" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="F08" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+35.932083+132.560893</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ACC 区域/RJDG_08_CTR 边界" />
+        <Map Name="ACC 区域/扇区频率" />
+        <Map Name="ACC 区域/区域扇区 · 高空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJDG_08_CTR">
+        <Line>Fukuoka Control</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Fukuoka Control</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJDG_11_CTR" Type="ASD" DefaultCenter="+31.596021+135.769795" DefaultRange="200" VisibilityRange="200" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="F11" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+31.573333+135.360139</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ACC 区域/RJDG_11_CTR 边界" />
+        <Map Name="ACC 区域/扇区频率" />
+        <Map Name="ACC 区域/区域扇区 · 高空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJDG_11_CTR">
+        <Line>Fukuoka Control</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Fukuoka Control</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJDG_12_CTR" Type="ASD" DefaultCenter="+34.240016+131.889231" DefaultRange="150" VisibilityRange="200" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="F12" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+33.950833+131.793070</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ACC 区域/RJDG_12_CTR 边界" />
+        <Map Name="ACC 区域/扇区频率" />
+        <Map Name="ACC 区域/区域扇区 · 高空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJDG_12_CTR">
+        <Line>Fukuoka Control</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Fukuoka Control</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJDG_13_CTR" Type="ASD" DefaultCenter="+32.414510+128.444358" DefaultRange="250" VisibilityRange="200" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="F13" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+31.209584+127.396112</Point>
+        <Point>+33.713667+128.990416</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ACC 区域/RJDG_13_CTR 边界" />
+        <Map Name="ACC 区域/扇区频率" />
+        <Map Name="ACC 区域/区域扇区 · 高空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJDG_13_CTR">
+        <Line>Fukuoka Control</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Fukuoka Control</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJDG_14_CTR" Type="ASD" DefaultCenter="+31.327369+130.813307" DefaultRange="150" VisibilityRange="200" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="F14" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+31.436805+131.122500</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ACC 区域/RJDG_14_CTR 边界" />
+        <Map Name="ACC 区域/扇区频率" />
+        <Map Name="ACC 区域/区域扇区 · 高空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJDG_14_CTR">
+        <Line>Fukuoka Control</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Fukuoka Control</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJDG_15_CTR" Type="ASD" DefaultCenter="+29.049200+126.224113" DefaultRange="200" VisibilityRange="200" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="F15" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+28.211389+125.349861</Point>
+        <Point>+30.018750+127.978056</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ACC 区域/RJDG_15_CTR 边界" />
+        <Map Name="ACC 区域/扇区频率" />
+        <Map Name="ACC 区域/区域扇区 · 高空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJDG_15_CTR">
+        <Line>Fukuoka Control</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Fukuoka Control</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJDG_16_CTR" Type="ASD" DefaultCenter="+28.236359+130.101599" DefaultRange="250" VisibilityRange="200" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="F16" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+28.204723+129.160556</Point>
+        <Point>+29.094445+132.752500</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ACC 区域/RJDG_16_CTR 边界" />
+        <Map Name="ACC 区域/扇区频率" />
+        <Map Name="ACC 区域/区域扇区 · 高空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJDG_16_CTR">
+        <Line>Fukuoka Control</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Fukuoka Control</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJDG_17_CTR" Type="ASD" DefaultCenter="+24.131635+126.383240" DefaultRange="350" VisibilityRange="200" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="F17" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+22.150000+124.180278</Point>
+        <Point>+25.515417+125.123194</Point>
+        <Point>+23.175555+128.819861</Point>
+        <Point>+25.790695+129.716250</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ACC 区域/RJDG_17_CTR 边界" />
+        <Map Name="ACC 区域/扇区频率" />
+        <Map Name="ACC 区域/区域扇区 · 高空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJDG_17_CTR">
+        <Line>Fukuoka Control</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Fukuoka Control</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJDG_19_CTR" Type="ASD" DefaultCenter="+33.530907+136.299021" DefaultRange="150" VisibilityRange="200" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="F19" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+33.558055+136.260417</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ACC 区域/RJDG_19_CTR 边界" />
+        <Map Name="ACC 区域/扇区频率" />
+        <Map Name="ACC 区域/区域扇区 · 高空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJDG_19_CTR">
+        <Line>Fukuoka Control</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Fukuoka Control</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJDG_20_CTR" Type="ASD" DefaultCenter="+33.056541+133.724576" DefaultRange="150" VisibilityRange="200" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="F20" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+33.032500+133.748889</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ACC 区域/RJDG_20_CTR 边界" />
+        <Map Name="ACC 区域/扇区频率" />
+        <Map Name="ACC 区域/区域扇区 · 高空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJDG_20_CTR">
+        <Line>Fukuoka Control</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Fukuoka Control</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJDG_A_CTR" Type="ASD" DefaultCenter="+34.410213+136.573466" DefaultRange="1150" VisibilityRange="200" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="DGA" />
+        <Sector Name="F01" />
+        <Sector Name="F02" />
+        <Sector Name="F03" />
+        <Sector Name="F06" />
+        <Sector Name="F07" />
+        <Sector Name="F11" />
+        <Sector Name="F14" />
+        <Sector Name="F17" />
+        <Sector Name="F19" />
+        <Sector Name="F20" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+40.790000+139.795471</Point>
+        <Point>+33.126111+139.608750</Point>
+        <Point>+25.550417+127.205000</Point>
+        <Point>+32.924722+131.966528</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ACC 区域/RJDG_A_CTR 边界" />
+        <Map Name="ACC 区域/扇区频率" />
+        <Map Name="ACC 区域/区域扇区 · 高空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJDG_A_CTR">
+        <Line>Fukuoka Control</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Fukuoka Control</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJDG_CTR" Type="ASD" DefaultCenter="+33.878521+135.002571" DefaultRange="1100" VisibilityRange="200" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="DG" />
+        <Sector Name="DGA" />
+        <Sector Name="F01" />
+        <Sector Name="F02" />
+        <Sector Name="F03" />
+        <Sector Name="F06" />
+        <Sector Name="F07" />
+        <Sector Name="F11" />
+        <Sector Name="F14" />
+        <Sector Name="F17" />
+        <Sector Name="F19" />
+        <Sector Name="F20" />
+        <Sector Name="DGC" />
+        <Sector Name="F04" />
+        <Sector Name="F13" />
+        <Sector Name="DGE" />
+        <Sector Name="F05" />
+        <Sector Name="F08" />
+        <Sector Name="DGS" />
+        <Sector Name="F15" />
+        <Sector Name="F16" />
+        <Sector Name="DGW" />
+        <Sector Name="F12" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+27.183705+126.796945</Point>
+        <Point>+30.873889+138.288056</Point>
+        <Point>+39.684166+136.548056</Point>
+        <Point>+40.173333+145.261582</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ACC 区域/RJDG_CTR 边界" />
+        <Map Name="ACC 区域/扇区频率" />
+        <Map Name="ACC 区域/区域扇区 · 高空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJDG_CTR">
+        <Line>Fukuoka Control</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Fukuoka Control</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJDG_C_CTR" Type="ASD" DefaultCenter="+36.058990+133.188626" DefaultRange="550" VisibilityRange="200" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="DGC" />
+        <Sector Name="F04" />
+        <Sector Name="F13" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+39.603787+136.907217</Point>
+        <Point>+31.683705+127.207223</Point>
+        <Point>+33.381111+129.310695</Point>
+        <Point>+34.751389+134.128472</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ACC 区域/RJDG_C_CTR 边界" />
+        <Map Name="ACC 区域/扇区频率" />
+        <Map Name="ACC 区域/区域扇区 · 高空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJDG_C_CTR">
+        <Line>Fukuoka Control</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Fukuoka Control</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJDG_E_CTR" Type="ASD" DefaultCenter="+35.536334+135.466002" DefaultRange="300" VisibilityRange="200" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="DGE" />
+        <Sector Name="F05" />
+        <Sector Name="F08" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+35.932083+132.559781</Point>
+        <Point>+35.184305+137.830278</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ACC 区域/RJDG_E_CTR 边界" />
+        <Map Name="ACC 区域/扇区频率" />
+        <Map Name="ACC 区域/区域扇区 · 高空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJDG_E_CTR">
+        <Line>Fukuoka Control</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Fukuoka Control</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJDG_S_CTR" Type="ASD" DefaultCenter="+28.560081+128.557354" DefaultRange="300" VisibilityRange="200" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="DGS" />
+        <Sector Name="F15" />
+        <Sector Name="F16" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+28.601805+131.576944</Point>
+        <Point>+28.211389+125.349861</Point>
+        <Point>+28.751111+127.978056</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ACC 区域/RJDG_S_CTR 边界" />
+        <Map Name="ACC 区域/扇区频率" />
+        <Map Name="ACC 区域/区域扇区 · 高空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJDG_S_CTR">
+        <Line>Fukuoka Control</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Fukuoka Control</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJDG_W_CTR" Type="ASD" DefaultCenter="+34.240016+131.889231" DefaultRange="150" VisibilityRange="200" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="DGW" />
+        <Sector Name="F12" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+33.950833+131.793070</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ACC 区域/RJDG_W_CTR 边界" />
+        <Map Name="ACC 区域/扇区频率" />
+        <Map Name="ACC 区域/区域扇区 · 高空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJDG_W_CTR">
+        <Line>Fukuoka Control</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Fukuoka Control</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJTG_25_CTR" Type="ASD" DefaultCenter="+34.522205+136.917226" DefaultRange="150" VisibilityRange="200" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="T25" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+34.549444+136.764861</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ACC 区域/RJTG_25_CTR 边界" />
+        <Map Name="ACC 区域/扇区频率" />
+        <Map Name="ACC 区域/区域扇区 · 低空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJTG_25_CTR">
+        <Line>Tokyo Control</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Tokyo Control</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJTG_30_CTR" Type="ASD" DefaultCenter="+43.356692+142.347291" DefaultRange="200" VisibilityRange="200" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="T30" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+43.501389+140.258611</Point>
+        <Point>+43.294167+144.094166</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ACC 区域/RJTG_30_CTR 边界" />
+        <Map Name="ACC 区域/扇区频率" />
+        <Map Name="ACC 区域/区域扇区 · 低空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJTG_30_CTR">
+        <Line>Tokyo Control</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Tokyo Control</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJTG_31_CTR" Type="ASD" DefaultCenter="+41.418699+139.986085" DefaultRange="150" VisibilityRange="200" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="T31" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+41.543055+140.099444</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ACC 区域/RJTG_31_CTR 边界" />
+        <Map Name="ACC 区域/扇区频率" />
+        <Map Name="ACC 区域/区域扇区 · 低空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJTG_31_CTR">
+        <Line>Tokyo Control</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Tokyo Control</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJTG_32_CTR" Type="ASD" DefaultCenter="+40.274520+140.887695" DefaultRange="150" VisibilityRange="200" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="T32" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+40.209722+141.237222</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ACC 区域/RJTG_32_CTR 边界" />
+        <Map Name="ACC 区域/扇区频率" />
+        <Map Name="ACC 区域/区域扇区 · 低空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJTG_32_CTR">
+        <Line>Tokyo Control</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Tokyo Control</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJTG_33_CTR" Type="ASD" DefaultCenter="+38.470914+138.728128" DefaultRange="150" VisibilityRange="200" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="T33" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+38.475000+138.804861</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ACC 区域/RJTG_33_CTR 边界" />
+        <Map Name="ACC 区域/扇区频率" />
+        <Map Name="ACC 区域/区域扇区 · 低空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJTG_33_CTR">
+        <Line>Tokyo Control</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Tokyo Control</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJTG_34_CTR" Type="ASD" DefaultCenter="+37.696435+141.220097" DefaultRange="150" VisibilityRange="200" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="T34" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+37.543056+141.551250</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ACC 区域/RJTG_34_CTR 边界" />
+        <Map Name="ACC 区域/扇区频率" />
+        <Map Name="ACC 区域/区域扇区 · 低空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJTG_34_CTR">
+        <Line>Tokyo Control</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Tokyo Control</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJTG_35_CTR" Type="ASD" DefaultCenter="+36.816327+139.553354" DefaultRange="150" VisibilityRange="200" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="T35" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+36.847361+139.409306</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ACC 区域/RJTG_35_CTR 边界" />
+        <Map Name="ACC 区域/扇区频率" />
+        <Map Name="ACC 区域/区域扇区 · 低空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJTG_35_CTR">
+        <Line>Tokyo Control</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Tokyo Control</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJTG_36_CTR" Type="ASD" DefaultCenter="+35.836293+142.354652" DefaultRange="150" VisibilityRange="200" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="T36" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+35.773889+142.140416</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ACC 区域/RJTG_36_CTR 边界" />
+        <Map Name="ACC 区域/扇区频率" />
+        <Map Name="ACC 区域/区域扇区 · 低空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJTG_36_CTR">
+        <Line>Tokyo Control</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Tokyo Control</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJTG_38_CTR" Type="ASD" DefaultCenter="+35.764986+138.891511" DefaultRange="150" VisibilityRange="200" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="T38" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+35.780972+139.112917</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ACC 区域/RJTG_38_CTR 边界" />
+        <Map Name="ACC 区域/扇区频率" />
+        <Map Name="ACC 区域/区域扇区 · 低空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJTG_38_CTR">
+        <Line>Tokyo Control</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Tokyo Control</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJTG_39_CTR" Type="ASD" DefaultCenter="+35.227375+139.230547" DefaultRange="150" VisibilityRange="200" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="T39" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+35.273472+139.249305</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ACC 区域/RJTG_39_CTR 边界" />
+        <Map Name="ACC 区域/扇区频率" />
+        <Map Name="ACC 区域/区域扇区 · 低空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJTG_39_CTR">
+        <Line>Tokyo Control</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Tokyo Control</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJTG_40_CTR" Type="ASD" DefaultCenter="+34.574688+138.741588" DefaultRange="150" VisibilityRange="200" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="T40" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+34.534723+138.925694</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ACC 区域/RJTG_40_CTR 边界" />
+        <Map Name="ACC 区域/扇区频率" />
+        <Map Name="ACC 区域/区域扇区 · 低空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJTG_40_CTR">
+        <Line>Tokyo Control</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Tokyo Control</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJTG_41_CTR" Type="ASD" DefaultCenter="+33.638140+137.659315" DefaultRange="150" VisibilityRange="200" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="T41" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+33.667223+137.867639</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ACC 区域/RJTG_41_CTR 边界" />
+        <Map Name="ACC 区域/扇区频率" />
+        <Map Name="ACC 区域/区域扇区 · 低空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJTG_41_CTR">
+        <Line>Tokyo Control</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Tokyo Control</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJTG_42_CTR" Type="ASD" DefaultCenter="+33.336631+139.876946" DefaultRange="150" VisibilityRange="200" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="T42" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+33.758889+139.643889</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ACC 区域/RJTG_42_CTR 边界" />
+        <Map Name="ACC 区域/扇区频率" />
+        <Map Name="ACC 区域/区域扇区 · 低空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJTG_42_CTR">
+        <Line>Tokyo Control</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Tokyo Control</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJTG_45_CTR" Type="ASD" DefaultCenter="+34.478253+136.617905" DefaultRange="150" VisibilityRange="200" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="T45" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+34.549444+136.371111</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ACC 区域/RJTG_45_CTR 边界" />
+        <Map Name="ACC 区域/扇区频率" />
+        <Map Name="ACC 区域/区域扇区 · 低空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJTG_45_CTR">
+        <Line>Tokyo Control</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Tokyo Control</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJTG_46_CTR" Type="ASD" DefaultCenter="+33.599534+135.789169" DefaultRange="150" VisibilityRange="200" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="T46" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+33.558056+135.916805</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ACC 区域/RJTG_46_CTR 边界" />
+        <Map Name="ACC 区域/扇区频率" />
+        <Map Name="ACC 区域/区域扇区 · 低空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJTG_46_CTR">
+        <Line>Tokyo Control</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Tokyo Control</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJTG_CTR" Type="ASD" DefaultCenter="+38.690157+140.614744" DefaultRange="450" VisibilityRange="200" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="TG" />
+        <Sector Name="TGE" />
+        <Sector Name="T33" />
+        <Sector Name="T34" />
+        <Sector Name="T35" />
+        <Sector Name="T36" />
+        <Sector Name="TGN" />
+        <Sector Name="T30" />
+        <Sector Name="T31" />
+        <Sector Name="T32" />
+        <Sector Name="TGS" />
+        <Sector Name="T25" />
+        <Sector Name="T38" />
+        <Sector Name="T40" />
+        <Sector Name="T41" />
+        <Sector Name="T45" />
+        <Sector Name="T46" />
+        <Sector Name="TGW" />
+        <Sector Name="T39" />
+        <Sector Name="T42" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+34.046389+139.094861</Point>
+        <Point>+37.578334+140.575278</Point>
+        <Point>+42.294445+139.263333</Point>
+        <Point>+42.294167+144.172222</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ACC 区域/RJTG_CTR 边界" />
+        <Map Name="ACC 区域/扇区频率" />
+        <Map Name="ACC 区域/区域扇区 · 低空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJTG_CTR">
+        <Line>Tokyo Control</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Tokyo Control</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJTG_E_CTR" Type="ASD" DefaultCenter="+37.202939+140.572303" DefaultRange="250" VisibilityRange="200" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="TGE" />
+        <Sector Name="T33" />
+        <Sector Name="T34" />
+        <Sector Name="T35" />
+        <Sector Name="T36" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+37.943055+138.157639</Point>
+        <Point>+35.500556+141.786388</Point>
+        <Point>+37.974584+141.996528</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ACC 区域/RJTG_E_CTR 边界" />
+        <Map Name="ACC 区域/扇区频率" />
+        <Map Name="ACC 区域/区域扇区 · 低空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJTG_E_CTR">
+        <Line>Tokyo Control</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Tokyo Control</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJTG_FSS" Type="ASD" DefaultCenter="+32.786695+150.549474" DefaultRange="1450" VisibilityRange="200" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="OCA" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+27.307357+134.363222</Point>
+        <Point>+44.269321+154.124378</Point>
+        <Point>+32.951971+143.077687</Point>
+        <Point>+29.727655+154.641464</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ACC 区域/RJTG_FSS 边界" />
+        <Map Name="ACC 区域/扇区频率" />
+        <Map Name="ACC 区域/区域扇区 · 高空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJTG_FSS">
+        <Line>Tokyo Radio</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Tokyo Radio</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJTG_N_CTR" Type="ASD" DefaultCenter="+42.383403+141.736661" DefaultRange="250" VisibilityRange="200" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="TGN" />
+        <Sector Name="T30" />
+        <Sector Name="T31" />
+        <Sector Name="T32" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+40.002778+141.237223</Point>
+        <Point>+43.557500+145.821945</Point>
+        <Point>+43.135417+139.143472</Point>
+        <Point>+43.294445+142.630694</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ACC 区域/RJTG_N_CTR 边界" />
+        <Map Name="ACC 区域/扇区频率" />
+        <Map Name="ACC 区域/区域扇区 · 低空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJTG_N_CTR">
+        <Line>Tokyo Control</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Tokyo Control</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJTG_S_CTR" Type="ASD" DefaultCenter="+34.350337+137.455410" DefaultRange="200" VisibilityRange="200" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="TGS" />
+        <Sector Name="T25" />
+        <Sector Name="T38" />
+        <Sector Name="T40" />
+        <Sector Name="T41" />
+        <Sector Name="T45" />
+        <Sector Name="T46" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+34.583056+137.739028</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ACC 区域/RJTG_S_CTR 边界" />
+        <Map Name="ACC 区域/扇区频率" />
+        <Map Name="ACC 区域/区域扇区 · 低空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJTG_S_CTR">
+        <Line>Tokyo Control</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Tokyo Control</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJTG_W_CTR" Type="ASD" DefaultCenter="+33.587127+139.791308" DefaultRange="200" VisibilityRange="200" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="TGW" />
+        <Sector Name="T39" />
+        <Sector Name="T42" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+33.821805+139.643889</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ACC 区域/RJTG_W_CTR 边界" />
+        <Map Name="ACC 区域/扇区频率" />
+        <Map Name="ACC 区域/区域扇区 · 低空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJTG_W_CTR">
+        <Line>Tokyo Control</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Tokyo Control</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+  </Group>
+  <Group Name="进近 APP">
+    <Position Name="RJAA_APP" Type="ASD" DefaultCenter="+35.765278+140.385556" DefaultRange="75" VisibilityRange="100" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="AAA" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+36.357639+140.430438</Point>
+        <Point>+35.069306+139.106111</Point>
+        <Point>+36.014028+139.525834</Point>
+        <Point>+35.139445+140.883055</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RJAA_APP 边界" />
+        <Map Name="ACC 区域/扇区频率" />
+        <Map Name="ACC 区域/区域扇区 · 低空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+        <Map Name="RJAA/进近 · 跑道延长线" />
+        <Map Name="RJAH/进近 · 跑道延长线" />
+        <Map Name="RJTA/进近 · 跑道延长线" />
+        <Map Name="RJTJ/进近 · 跑道延长线" />
+        <Map Name="RJTK/进近 · 跑道延长线" />
+        <Map Name="RJTL/进近 · 跑道延长线" />
+        <Map Name="RJTO/进近 · 跑道延长线" />
+        <Map Name="RJTT/进近 · 跑道延长线" />
+        <Map Name="RJTY/进近 · 跑道延长线" />
+      </Maps>
+      <ControllerInfo Callsign="RJAA_APP">
+        <Line>Tokyo Approach</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Tokyo Approach</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJAH_APP" Type="ASD" DefaultCenter="+36.181667+140.414722" DefaultRange="75" VisibilityRange="100" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="AHA" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+36.608513+141.076796</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RJAH_APP 边界" />
+        <Map Name="ACC 区域/扇区频率" />
+        <Map Name="ACC 区域/区域扇区 · 低空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+        <Map Name="RJAH/进近 · 跑道延长线" />
+      </Maps>
+      <ControllerInfo Callsign="RJAH_APP">
+        <Line>Hyakuri Approach</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Hyakuri Approach</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJAW_APP" Type="ASD" DefaultCenter="+24.784167+141.322778" DefaultRange="75" VisibilityRange="100" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="AWA" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+24.784552+141.315842</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RJAW_APP 边界" />
+        <Map Name="ACC 区域/扇区频率" />
+        <Map Name="ACC 区域/区域扇区 · 低空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+        <Map Name="RJAW/进近 · 跑道延长线" />
+      </Maps>
+      <ControllerInfo Callsign="RJAW_APP">
+        <Line>Iwo Approach</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Iwo Approach</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJBB_APP" Type="ASD" DefaultCenter="+34.434167+135.232778" DefaultRange="75" VisibilityRange="100" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="BBA" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+34.048462+133.595562</Point>
+        <Point>+35.068031+134.913710</Point>
+        <Point>+34.069837+135.135199</Point>
+        <Point>+34.431937+136.250061</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RJBB_APP 边界" />
+        <Map Name="ACC 区域/扇区频率" />
+        <Map Name="ACC 区域/区域扇区 · 低空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+        <Map Name="RJBB/进近 · 跑道延长线" />
+        <Map Name="RJBE/进近 · 跑道延长线" />
+        <Map Name="RJBK/进近 · 跑道延长线" />
+        <Map Name="RJOB/进近 · 跑道延长线" />
+        <Map Name="RJOK/进近 · 跑道延长线" />
+        <Map Name="RJOO/进近 · 跑道延长线" />
+        <Map Name="RJOS/进近 · 跑道延长线" />
+        <Map Name="RJOT/进近 · 跑道延长线" />
+        <Map Name="RJOY/进近 · 跑道延长线" />
+      </Maps>
+      <ControllerInfo Callsign="RJBB_APP">
+        <Line>Kansai Approach</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Kansai Approach</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJCC_APP" Type="ASD" DefaultCenter="+42.775278+141.692500" DefaultRange="75" VisibilityRange="100" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="CCA" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+42.745013+141.623403</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RJCC_APP 边界" />
+        <Map Name="ACC 区域/扇区频率" />
+        <Map Name="ACC 区域/区域扇区 · 低空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+        <Map Name="RJCC/进近 · 跑道延长线" />
+        <Map Name="RJCJ/进近 · 跑道延长线" />
+        <Map Name="RJCO/进近 · 跑道延长线" />
+      </Maps>
+      <ControllerInfo Callsign="RJCC_APP">
+        <Line>Chitose Approach</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Chitose Approach</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJCO_APP" Type="ASD" DefaultCenter="+43.117500+141.381389" DefaultRange="75" VisibilityRange="100" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="COA" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+43.317734+141.333843</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RJCO_APP 边界" />
+        <Map Name="ACC 区域/扇区频率" />
+        <Map Name="ACC 区域/区域扇区 · 低空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+        <Map Name="RJCO/进近 · 跑道延长线" />
+      </Maps>
+      <ControllerInfo Callsign="RJCO_APP">
+        <Line>Sapporo Approach</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Sapporo Approach</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJEC_APP" Type="ASD" DefaultCenter="+43.670833+142.447500" DefaultRange="75" VisibilityRange="100" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="ECA" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+43.667111+141.921927</Point>
+        <Point>+43.358177+142.490542</Point>
+        <Point>+43.126945+144.114116</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RJEC_APP 边界" />
+        <Map Name="ACC 区域/扇区频率" />
+        <Map Name="ACC 区域/区域扇区 · 低空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+        <Map Name="RJCB/进近 · 跑道延长线" />
+        <Map Name="RJCK/进近 · 跑道延长线" />
+        <Map Name="RJCM/进近 · 跑道延长线" />
+        <Map Name="RJCN/进近 · 跑道延长线" />
+        <Map Name="RJCT/进近 · 跑道延长线" />
+        <Map Name="RJEC/进近 · 跑道延长线" />
+      </Maps>
+      <ControllerInfo Callsign="RJEC_APP">
+        <Line>Hidaka Approach</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Hidaka Approach</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJFF_APP" Type="ASD" DefaultCenter="+33.584444+130.451667" DefaultRange="75" VisibilityRange="100" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="FFA" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+33.336863+131.515844</Point>
+        <Point>+33.030871+129.815139</Point>
+        <Point>+34.214392+130.224795</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RJFF_APP 边界" />
+        <Map Name="ACC 区域/扇区频率" />
+        <Map Name="ACC 区域/区域扇区 · 低空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+        <Map Name="RJDA/进近 · 跑道延长线" />
+        <Map Name="RJDB/进近 · 跑道延长线" />
+        <Map Name="RJDU/进近 · 跑道延长线" />
+        <Map Name="RJFA/进近 · 跑道延长线" />
+        <Map Name="RJFF/进近 · 跑道延长线" />
+        <Map Name="RJFO/进近 · 跑道延长线" />
+        <Map Name="RJFR/进近 · 跑道延长线" />
+        <Map Name="RJFS/进近 · 跑道延长线" />
+        <Map Name="RJFT/进近 · 跑道延长线" />
+        <Map Name="RJFU/进近 · 跑道延长线" />
+        <Map Name="RJOZ/进近 · 跑道延长线" />
+      </Maps>
+      <ControllerInfo Callsign="RJFF_APP">
+        <Line>Fukuoka Approach</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Fukuoka Approach</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJFK_APP" Type="ASD" DefaultCenter="+31.803333+130.719444" DefaultRange="75" VisibilityRange="100" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="FKA" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+31.855717+131.246206</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RJFK_APP 边界" />
+        <Map Name="ACC 区域/扇区频率" />
+        <Map Name="ACC 区域/区域扇区 · 低空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+        <Map Name="RJFK/进近 · 跑道延长线" />
+        <Map Name="RJFM/进近 · 跑道延长线" />
+        <Map Name="RJFN/进近 · 跑道延长线" />
+        <Map Name="RJFY/进近 · 跑道延长线" />
+      </Maps>
+      <ControllerInfo Callsign="RJFK_APP">
+        <Line>Kagoshima Approach</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Kagoshima Approach</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJFY_APP" Type="ASD" DefaultCenter="+31.368056+130.838056" DefaultRange="75" VisibilityRange="100" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="FYA" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+31.212500+130.758897</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RJFY_APP 边界" />
+        <Map Name="ACC 区域/扇区频率" />
+        <Map Name="ACC 区域/区域扇区 · 低空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+        <Map Name="RJFY/进近 · 跑道延长线" />
+      </Maps>
+      <ControllerInfo Callsign="RJFY_APP">
+        <Line>Kanoya Approach</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Kanoya Approach</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJFZ_APP" Type="ASD" DefaultCenter="+33.685000+131.040278" DefaultRange="75" VisibilityRange="100" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="FZA" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+33.660278+131.347994</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RJFZ_APP 边界" />
+        <Map Name="ACC 区域/扇区频率" />
+        <Map Name="ACC 区域/区域扇区 · 低空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+        <Map Name="RJDC/进近 · 跑道延长线" />
+        <Map Name="RJFO/进近 · 跑道延长线" />
+        <Map Name="RJFR/进近 · 跑道延长线" />
+        <Map Name="RJFZ/进近 · 跑道延长线" />
+        <Map Name="RJOF/进近 · 跑道延长线" />
+        <Map Name="RJOZ/进近 · 跑道延长线" />
+      </Maps>
+      <ControllerInfo Callsign="RJFZ_APP">
+        <Line>Tsuiki Approach</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Tsuiki Approach</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJGG_APP" Type="ASD" DefaultCenter="+34.858333+136.805278" DefaultRange="75" VisibilityRange="100" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="GGA" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+34.980635+136.761557</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RJGG_APP 边界" />
+        <Map Name="ACC 区域/扇区频率" />
+        <Map Name="ACC 区域/区域扇区 · 低空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+        <Map Name="RJGG/进近 · 跑道延长线" />
+        <Map Name="RJNA/进近 · 跑道延长线" />
+        <Map Name="RJNG/进近 · 跑道延长线" />
+      </Maps>
+      <ControllerInfo Callsign="RJGG_APP">
+        <Line>Centrair Approach</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Centrair Approach</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJNH_APP" Type="ASD" DefaultCenter="+34.750278+137.703056" DefaultRange="75" VisibilityRange="100" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="NHA" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+34.488816+137.533765</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RJNH_APP 边界" />
+        <Map Name="ACC 区域/扇区频率" />
+        <Map Name="ACC 区域/区域扇区 · 低空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+        <Map Name="RJNH/进近 · 跑道延长线" />
+      </Maps>
+      <ControllerInfo Callsign="RJNH_APP">
+        <Line>Hamamatsu Approach</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Hamamatsu Approach</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJNK_APP" Type="ASD" DefaultCenter="+36.393889+136.407500" DefaultRange="75" VisibilityRange="100" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="NKA" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+36.563502+136.197136</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RJNK_APP 边界" />
+        <Map Name="ACC 区域/扇区频率" />
+        <Map Name="ACC 区域/区域扇区 · 低空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+        <Map Name="RJNF/进近 · 跑道延长线" />
+        <Map Name="RJNK/进近 · 跑道延长线" />
+      </Maps>
+      <ControllerInfo Callsign="RJNK_APP">
+        <Line>Komatsu Approach</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Komatsu Approach</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJOA_APP" Type="ASD" DefaultCenter="+34.436111+132.919444" DefaultRange="75" VisibilityRange="100" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="OAA" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+34.483889+132.978472</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RJOA_APP 边界" />
+        <Map Name="ACC 区域/扇区频率" />
+        <Map Name="ACC 区域/区域扇区 · 低空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+        <Map Name="RJOA/进近 · 跑道延长线" />
+      </Maps>
+      <ControllerInfo Callsign="RJOA_APP">
+        <Line>Hiroshima Approach</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Hiroshima Approach</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJOE_APP" Type="ASD" DefaultCenter="+34.533889+136.671667" DefaultRange="75" VisibilityRange="100" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="OEA" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+34.464669+136.831763</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RJOE_APP 边界" />
+        <Map Name="ACC 区域/扇区频率" />
+        <Map Name="ACC 区域/区域扇区 · 低空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJOE_APP">
+        <Line>Akeno Approach</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Akeno Approach</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJOH_APP" Type="ASD" DefaultCenter="+35.493333+133.239167" DefaultRange="75" VisibilityRange="100" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="OHA" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+35.519838+133.206593</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RJOH_APP 边界" />
+        <Map Name="ACC 区域/扇区频率" />
+        <Map Name="ACC 区域/区域扇区 · 低空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+        <Map Name="RJOC/进近 · 跑道延长线" />
+        <Map Name="RJOH/进近 · 跑道延长线" />
+      </Maps>
+      <ControllerInfo Callsign="RJOH_APP">
+        <Line>Miho Approach</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Miho Approach</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJOI_APP" Type="ASD" DefaultCenter="+34.144919+132.246978" DefaultRange="75" VisibilityRange="100" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="OIA" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+34.243424+132.312558</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RJOI_APP 边界" />
+        <Map Name="ACC 区域/扇区频率" />
+        <Map Name="ACC 区域/区域扇区 · 低空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+        <Map Name="RJOI/进近 · 跑道延长线" />
+        <Map Name="RJOM/进近 · 跑道延长线" />
+        <Map Name="RJOW/进近 · 跑道延长线" />
+      </Maps>
+      <ControllerInfo Callsign="RJOI_APP">
+        <Line>Iwakuni Approach</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Iwakuni Approach</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJOS_APP" Type="ASD" DefaultCenter="+34.132222+134.609167" DefaultRange="75" VisibilityRange="100" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="OSA" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+33.888646+134.739028</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RJOS_APP 边界" />
+        <Map Name="ACC 区域/扇区频率" />
+        <Map Name="ACC 区域/区域扇区 · 低空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+        <Map Name="RJOS/进近 · 跑道延长线" />
+      </Maps>
+      <ControllerInfo Callsign="RJOS_APP">
+        <Line>Tokushima Approach</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Tokushima Approach</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJSK_APP" Type="ASD" DefaultCenter="+39.615556+140.218611" DefaultRange="75" VisibilityRange="100" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="SKA" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+39.996776+140.419167</Point>
+        <Point>+41.757354+140.668930</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RJSK_APP 边界" />
+        <Map Name="ACC 区域/扇区频率" />
+        <Map Name="ACC 区域/区域扇区 · 低空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+        <Map Name="RJCH/进近 · 跑道延长线" />
+        <Map Name="RJSA/进近 · 跑道延长线" />
+        <Map Name="RJSI/进近 · 跑道延长线" />
+        <Map Name="RJSK/进近 · 跑道延长线" />
+        <Map Name="RJSR/进近 · 跑道延长线" />
+      </Maps>
+      <ControllerInfo Callsign="RJSK_APP">
+        <Line>Shirakami Approach</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Shirakami Approach</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJSM_APP" Type="ASD" DefaultCenter="+40.703214+141.368364" DefaultRange="75" VisibilityRange="100" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="SMA" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+40.603637+141.656283</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RJSM_APP 边界" />
+        <Map Name="ACC 区域/扇区频率" />
+        <Map Name="ACC 区域/区域扇区 · 低空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+        <Map Name="RJSH/进近 · 跑道延长线" />
+        <Map Name="RJSM/进近 · 跑道延长线" />
+      </Maps>
+      <ControllerInfo Callsign="RJSM_APP">
+        <Line>Misawa Approach</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Misawa Approach</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJSN_APP" Type="ASD" DefaultCenter="+37.955833+139.111667" DefaultRange="75" VisibilityRange="100" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="SNA" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+37.911099+138.903518</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RJSN_APP 边界" />
+        <Map Name="ACC 区域/扇区频率" />
+        <Map Name="ACC 区域/区域扇区 · 低空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+        <Map Name="RJSN/进近 · 跑道延长线" />
+      </Maps>
+      <ControllerInfo Callsign="RJSN_APP">
+        <Line>Niigata Approach</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Niigata Approach</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJSS_APP" Type="ASD" DefaultCenter="+38.139722+140.916944" DefaultRange="75" VisibilityRange="100" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="SSA" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+37.814207+141.145523</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RJSS_APP 边界" />
+        <Map Name="ACC 区域/扇区频率" />
+        <Map Name="ACC 区域/区域扇区 · 低空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+        <Map Name="RJSS/进近 · 跑道延长线" />
+      </Maps>
+      <ControllerInfo Callsign="RJSS_APP">
+        <Line>Sendai Approach</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Sendai Approach</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJST_APP" Type="ASD" DefaultCenter="+38.403056+141.211944" DefaultRange="75" VisibilityRange="100" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="STA" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+38.401392+141.484157</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RJST_APP 边界" />
+        <Map Name="ACC 区域/扇区频率" />
+        <Map Name="ACC 区域/区域扇区 · 低空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+        <Map Name="RJST/进近 · 跑道延长线" />
+      </Maps>
+      <ControllerInfo Callsign="RJST_APP">
+        <Line>Matsushima Approach</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Matsushima Approach</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJTT_APP" Type="ASD" DefaultCenter="+35.553333+139.781111" DefaultRange="75" VisibilityRange="100" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="TTA" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+35.152280+139.679028</Point>
+        <Point>+36.356448+140.309069</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RJTT_APP 边界" />
+        <Map Name="ACC 区域/扇区频率" />
+        <Map Name="ACC 区域/区域扇区 · 低空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+        <Map Name="RJTA/进近 · 跑道延长线" />
+        <Map Name="RJTJ/进近 · 跑道延长线" />
+        <Map Name="RJTT/进近 · 跑道延长线" />
+        <Map Name="RJTY/进近 · 跑道延长线" />
+      </Maps>
+      <ControllerInfo Callsign="RJTT_APP">
+        <Line>Tokyo Approach</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Tokyo Approach</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJTU_APP" Type="ASD" DefaultCenter="+36.514444+139.871111" DefaultRange="75" VisibilityRange="100" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="TUA" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+36.615125+140.000280</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RJTU_APP 边界" />
+        <Map Name="ACC 区域/扇区频率" />
+        <Map Name="ACC 区域/区域扇区 · 低空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+        <Map Name="RJTU/进近 · 跑道延长线" />
+      </Maps>
+      <ControllerInfo Callsign="RJTU_APP">
+        <Line>Utsunomiya Approach</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Utsunomiya Approach</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJTY_APP" Type="ASD" DefaultCenter="+35.748492+139.348483" DefaultRange="75" VisibilityRange="100" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="TYA" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+35.445833+139.251805</Point>
+        <Point>+36.828750+138.905972</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RJTY_APP 边界" />
+        <Map Name="ACC 区域/扇区频率" />
+        <Map Name="ACC 区域/区域扇区 · 低空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+        <Map Name="RJTA/进近 · 跑道延长线" />
+        <Map Name="RJTJ/进近 · 跑道延长线" />
+        <Map Name="RJTY/进近 · 跑道延长线" />
+      </Maps>
+      <ControllerInfo Callsign="RJTY_APP">
+        <Line>Yokota Approach</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Yokota Approach</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="ROAH_APP" Type="ASD" DefaultCenter="+26.193333+127.639722" DefaultRange="75" VisibilityRange="100" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="OAHA" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+25.968990+127.460589</Point>
+        <Point>+27.622838+127.521733</Point>
+        <Point>+27.862519+129.712022</Point>
+        <Point>+29.101642+129.705238</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/ROAH_APP 边界" />
+        <Map Name="ACC 区域/扇区频率" />
+        <Map Name="ACC 区域/区域扇区 · 低空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+        <Map Name="RJKA/进近 · 跑道延长线" />
+        <Map Name="RJKB/进近 · 跑道延长线" />
+        <Map Name="RJKI/进近 · 跑道延长线" />
+        <Map Name="RJKN/进近 · 跑道延长线" />
+        <Map Name="ROAH/进近 · 跑道延长线" />
+        <Map Name="RODN/进近 · 跑道延长线" />
+        <Map Name="ROKJ/进近 · 跑道延长线" />
+        <Map Name="RORE/进近 · 跑道延长线" />
+        <Map Name="RORY/进近 · 跑道延长线" />
+        <Map Name="ROTM/进近 · 跑道延长线" />
+      </Maps>
+      <ControllerInfo Callsign="ROAH_APP">
+        <Line>Naha Approach</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Naha Approach</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="ROMY_APP" Type="ASD" DefaultCenter="+24.782778+125.295000" DefaultRange="75" VisibilityRange="100" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="OMYA" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+24.664240+124.552708</Point>
+        <Point>+24.739340+126.120668</Point>
+        <Point>+25.782751+126.069609</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/ROMY_APP 边界" />
+        <Map Name="ACC 区域/扇区频率" />
+        <Map Name="ACC 区域/区域扇区 · 低空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+        <Map Name="ROIG/进近 · 跑道延长线" />
+        <Map Name="ROMY/进近 · 跑道延长线" />
+        <Map Name="RORS/进近 · 跑道延长线" />
+        <Map Name="RORT/进近 · 跑道延长线" />
+      </Maps>
+      <ControllerInfo Callsign="ROMY_APP">
+        <Line>Sakishima Approach</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Sakishima Approach</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+  </Group>
+  <Group Name="塔台 TWR">
+    <Position Name="RJAA_TWR" Type="ASD" DefaultCenter="+35.765278+140.385556" DefaultRange="20" VisibilityRange="50" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="AAT" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+35.765278+140.385556</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RJAA_TWR 边界" />
+        <Map Name="RJAA/塔台 · 跑道道面" />
+        <Map Name="RJAA/进近 · 跑道延长线" />
+        <Map Name="RJAA/塔台 · 跑道编号" />
+        <Map Name="TMA 终端/全部塔台扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJAA_TWR">
+        <Line>Narita Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Narita Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJAH_TWR" Type="ASD" DefaultCenter="+36.181667+140.414722" DefaultRange="20" VisibilityRange="50" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="AHT" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+36.181667+140.414722</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RJAH_TWR 边界" />
+        <Map Name="RJAH/塔台 · 跑道道面" />
+        <Map Name="RJAH/进近 · 跑道延长线" />
+        <Map Name="RJAH/塔台 · 跑道编号" />
+        <Map Name="TMA 终端/全部塔台扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJAH_TWR">
+        <Line>Hyakuri Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Hyakuri Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJAW_TWR" Type="ASD" DefaultCenter="+24.784167+141.322778" DefaultRange="20" VisibilityRange="50" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="AWT" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+24.784167+141.322778</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RJAW_TWR 边界" />
+        <Map Name="RJAW/塔台 · 跑道道面" />
+        <Map Name="RJAW/进近 · 跑道延长线" />
+        <Map Name="RJAW/塔台 · 跑道编号" />
+        <Map Name="TMA 终端/全部塔台扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJAW_TWR">
+        <Line>Iwo Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Iwo Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJBB_TWR" Type="ASD" DefaultCenter="+34.434167+135.232778" DefaultRange="20" VisibilityRange="50" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="BBT" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+34.434167+135.232778</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RJBB_TWR 边界" />
+        <Map Name="RJBB/塔台 · 跑道道面" />
+        <Map Name="RJBB/进近 · 跑道延长线" />
+        <Map Name="RJBB/塔台 · 跑道编号" />
+        <Map Name="TMA 终端/全部塔台扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJBB_TWR">
+        <Line>Kansai Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Kansai Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJBE_TWR" Type="ASD" DefaultCenter="+34.632778+135.223889" DefaultRange="20" VisibilityRange="50" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="BET" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+34.632778+135.223889</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RJBE_TWR 边界" />
+        <Map Name="RJBE/塔台 · 跑道道面" />
+        <Map Name="RJBE/进近 · 跑道延长线" />
+        <Map Name="RJBE/塔台 · 跑道编号" />
+        <Map Name="TMA 终端/全部塔台扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJBE_TWR">
+        <Line>Kobe Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Kobe Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJCA_TWR" Type="ASD" DefaultCenter="+43.794444+142.365000" DefaultRange="20" VisibilityRange="50" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="CAT" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+43.794444+142.365000</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RJCA_TWR 边界" />
+        <Map Name="RJCA/塔台 · 跑道道面" />
+        <Map Name="RJCA/塔台 · 跑道编号" />
+        <Map Name="TMA 终端/全部塔台扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJCA_TWR">
+        <Line>Asahikawa Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Asahikawa Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJCB_TWR" Type="ASD" DefaultCenter="+42.733333+143.217222" DefaultRange="20" VisibilityRange="50" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="CBT" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+42.733333+143.217222</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RJCB_TWR 边界" />
+        <Map Name="RJCB/塔台 · 跑道道面" />
+        <Map Name="RJCB/进近 · 跑道延长线" />
+        <Map Name="RJCB/塔台 · 跑道编号" />
+        <Map Name="TMA 终端/全部塔台扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJCB_TWR">
+        <Line>Obihiro Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Obihiro Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJCC_TWR" Type="ASD" DefaultCenter="+42.775278+141.692500" DefaultRange="20" VisibilityRange="50" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="CCT" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+42.775278+141.692500</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RJCC_TWR 边界" />
+        <Map Name="RJCC/塔台 · 跑道道面" />
+        <Map Name="RJCC/进近 · 跑道延长线" />
+        <Map Name="RJCC/塔台 · 跑道编号" />
+        <Map Name="TMA 终端/全部塔台扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJCC_TWR">
+        <Line>Chitose Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Chitose Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJCH_TWR" Type="ASD" DefaultCenter="+41.770000+140.821944" DefaultRange="20" VisibilityRange="50" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="CHT" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+41.770000+140.821944</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RJCH_TWR 边界" />
+        <Map Name="RJCH/塔台 · 跑道道面" />
+        <Map Name="RJCH/进近 · 跑道延长线" />
+        <Map Name="RJCH/塔台 · 跑道编号" />
+        <Map Name="TMA 终端/全部塔台扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJCH_TWR">
+        <Line>Hakodate Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Hakodate Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJCJ_TWR" Type="ASD" DefaultCenter="+42.794444+141.666389" DefaultRange="20" VisibilityRange="50" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="CJT" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+42.794444+141.666389</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RJCJ_TWR 边界" />
+        <Map Name="RJCJ/塔台 · 跑道道面" />
+        <Map Name="RJCJ/进近 · 跑道延长线" />
+        <Map Name="RJCJ/塔台 · 跑道编号" />
+        <Map Name="TMA 终端/全部塔台扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJCJ_TWR">
+        <Line>Chitose Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Chitose Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJCK_TWR" Type="ASD" DefaultCenter="+43.040833+144.193056" DefaultRange="20" VisibilityRange="50" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="CKT" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+43.040833+144.193056</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RJCK_TWR 边界" />
+        <Map Name="RJCK/塔台 · 跑道道面" />
+        <Map Name="RJCK/进近 · 跑道延长线" />
+        <Map Name="RJCK/塔台 · 跑道编号" />
+        <Map Name="TMA 终端/全部塔台扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJCK_TWR">
+        <Line>Kushiro Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Kushiro Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJCM_TWR" Type="ASD" DefaultCenter="+43.880556+144.164167" DefaultRange="20" VisibilityRange="50" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="CMT" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+43.880556+144.164167</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RJCM_TWR 边界" />
+        <Map Name="RJCM/塔台 · 跑道道面" />
+        <Map Name="RJCM/进近 · 跑道延长线" />
+        <Map Name="RJCM/塔台 · 跑道编号" />
+        <Map Name="TMA 终端/全部塔台扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJCM_TWR">
+        <Line>Memanbetsu Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Memanbetsu Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJCO_TWR" Type="ASD" DefaultCenter="+43.117500+141.381389" DefaultRange="20" VisibilityRange="50" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="COT" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+43.117500+141.381389</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RJCO_TWR 边界" />
+        <Map Name="RJCO/塔台 · 跑道道面" />
+        <Map Name="RJCO/进近 · 跑道延长线" />
+        <Map Name="RJCO/塔台 · 跑道编号" />
+        <Map Name="TMA 终端/全部塔台扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJCO_TWR">
+        <Line>Sapporo Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Sapporo Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJCT_TWR" Type="ASD" DefaultCenter="+42.890278+143.158333" DefaultRange="20" VisibilityRange="50" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="CTT" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+42.890278+143.158333</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RJCT_TWR 边界" />
+        <Map Name="RJCT/塔台 · 跑道道面" />
+        <Map Name="RJCT/进近 · 跑道延长线" />
+        <Map Name="RJCT/塔台 · 跑道编号" />
+        <Map Name="TMA 终端/全部塔台扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJCT_TWR">
+        <Line>Tokachi Tower Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Tokachi Tower Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJDM_TWR" Type="ASD" DefaultCenter="+33.325278+130.413611" DefaultRange="20" VisibilityRange="50" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="DMT" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+33.325278+130.413611</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RJDM_TWR 边界" />
+        <Map Name="RJDM/塔台 · 跑道道面" />
+        <Map Name="RJDM/塔台 · 跑道编号" />
+        <Map Name="TMA 终端/全部塔台扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJDM_TWR">
+        <Line>Metabaru Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Metabaru Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJEC_TWR" Type="ASD" DefaultCenter="+43.670833+142.447500" DefaultRange="20" VisibilityRange="50" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="ECT" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+43.670833+142.447500</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RJEC_TWR 边界" />
+        <Map Name="RJEC/塔台 · 跑道道面" />
+        <Map Name="RJEC/进近 · 跑道延长线" />
+        <Map Name="RJEC/塔台 · 跑道编号" />
+        <Map Name="TMA 终端/全部塔台扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJEC_TWR">
+        <Line>Daisetsu Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Daisetsu Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJFA_TWR" Type="ASD" DefaultCenter="+33.881389+130.651667" DefaultRange="20" VisibilityRange="50" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="FAT" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+33.881389+130.651667</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RJFA_TWR 边界" />
+        <Map Name="RJFA/塔台 · 跑道道面" />
+        <Map Name="RJFA/进近 · 跑道延长线" />
+        <Map Name="RJFA/塔台 · 跑道编号" />
+        <Map Name="TMA 终端/全部塔台扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJFA_TWR">
+        <Line>Ashiya Tower Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Ashiya Tower Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJFF_TWR" Type="ASD" DefaultCenter="+33.584444+130.451667" DefaultRange="20" VisibilityRange="50" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="FFT" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+33.584444+130.451667</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RJFF_TWR 边界" />
+        <Map Name="RJFF/塔台 · 跑道道面" />
+        <Map Name="RJFF/进近 · 跑道延长线" />
+        <Map Name="RJFF/塔台 · 跑道编号" />
+        <Map Name="TMA 终端/全部塔台扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJFF_TWR">
+        <Line>Fukuoka Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Fukuoka Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJFK_TWR" Type="ASD" DefaultCenter="+31.803333+130.719444" DefaultRange="20" VisibilityRange="50" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="FKT" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+31.803333+130.719444</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RJFK_TWR 边界" />
+        <Map Name="RJFK/塔台 · 跑道道面" />
+        <Map Name="RJFK/进近 · 跑道延长线" />
+        <Map Name="RJFK/塔台 · 跑道编号" />
+        <Map Name="TMA 终端/全部塔台扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJFK_TWR">
+        <Line>Kagoshima Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Kagoshima Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJFM_TWR" Type="ASD" DefaultCenter="+31.877222+131.448611" DefaultRange="20" VisibilityRange="50" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="FMT" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+31.877222+131.448611</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RJFM_TWR 边界" />
+        <Map Name="RJFM/塔台 · 跑道道面" />
+        <Map Name="RJFM/进近 · 跑道延长线" />
+        <Map Name="RJFM/塔台 · 跑道编号" />
+        <Map Name="TMA 终端/全部塔台扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJFM_TWR">
+        <Line>Miyazaki Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Miyazaki Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJFN_TWR" Type="ASD" DefaultCenter="+32.083611+131.451389" DefaultRange="20" VisibilityRange="50" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="FNT" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+32.083611+131.451389</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RJFN_TWR 边界" />
+        <Map Name="RJFN/塔台 · 跑道道面" />
+        <Map Name="RJFN/进近 · 跑道延长线" />
+        <Map Name="RJFN/塔台 · 跑道编号" />
+        <Map Name="TMA 终端/全部塔台扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJFN_TWR">
+        <Line>Nyuta Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Nyuta Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJFO_TWR" Type="ASD" DefaultCenter="+33.479444+131.737222" DefaultRange="20" VisibilityRange="50" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="FOT" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+33.479444+131.737222</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RJFO_TWR 边界" />
+        <Map Name="RJFO/塔台 · 跑道道面" />
+        <Map Name="RJFO/进近 · 跑道延长线" />
+        <Map Name="RJFO/塔台 · 跑道编号" />
+        <Map Name="TMA 终端/全部塔台扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJFO_TWR">
+        <Line>Oita Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Oita Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJFR_TWR" Type="ASD" DefaultCenter="+33.845556+131.035000" DefaultRange="20" VisibilityRange="50" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="FRT" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+33.845556+131.035000</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RJFR_TWR 边界" />
+        <Map Name="RJFR/塔台 · 跑道道面" />
+        <Map Name="RJFR/进近 · 跑道延长线" />
+        <Map Name="RJFR/塔台 · 跑道编号" />
+        <Map Name="TMA 终端/全部塔台扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJFR_TWR">
+        <Line>Kitakyushu Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Kitakyushu Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJFS_TWR" Type="ASD" DefaultCenter="+33.149722+130.302222" DefaultRange="20" VisibilityRange="50" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="FST" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+33.149722+130.302222</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RJFS_TWR 边界" />
+        <Map Name="RJFS/塔台 · 跑道道面" />
+        <Map Name="RJFS/进近 · 跑道延长线" />
+        <Map Name="RJFS/塔台 · 跑道编号" />
+        <Map Name="TMA 终端/全部塔台扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJFS_TWR">
+        <Line>Saga Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Saga Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJFT_TWR" Type="ASD" DefaultCenter="+32.837222+130.855278" DefaultRange="20" VisibilityRange="50" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="FTT" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+32.837222+130.855278</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RJFT_TWR 边界" />
+        <Map Name="RJFT/塔台 · 跑道道面" />
+        <Map Name="RJFT/进近 · 跑道延长线" />
+        <Map Name="RJFT/塔台 · 跑道编号" />
+        <Map Name="TMA 终端/全部塔台扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJFT_TWR">
+        <Line>Kumamoto Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Kumamoto Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJFU_TWR" Type="ASD" DefaultCenter="+32.916944+129.913611" DefaultRange="20" VisibilityRange="50" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="FUT" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+32.916944+129.913611</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RJFU_TWR 边界" />
+        <Map Name="RJFU/塔台 · 跑道道面" />
+        <Map Name="RJFU/进近 · 跑道延长线" />
+        <Map Name="RJFU/塔台 · 跑道编号" />
+        <Map Name="TMA 终端/全部塔台扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJFU_TWR">
+        <Line>Nagasaki Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Nagasaki Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJFY_TWR" Type="ASD" DefaultCenter="+31.368056+130.838056" DefaultRange="20" VisibilityRange="50" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="FYT" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+31.368056+130.838056</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RJFY_TWR 边界" />
+        <Map Name="RJFY/塔台 · 跑道道面" />
+        <Map Name="RJFY/进近 · 跑道延长线" />
+        <Map Name="RJFY/塔台 · 跑道编号" />
+        <Map Name="TMA 终端/全部塔台扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJFY_TWR">
+        <Line>Kanoya Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Kanoya Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJFZ_TWR" Type="ASD" DefaultCenter="+33.685000+131.040278" DefaultRange="20" VisibilityRange="50" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="FZT" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+33.685000+131.040278</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RJFZ_TWR 边界" />
+        <Map Name="RJFZ/塔台 · 跑道道面" />
+        <Map Name="RJFZ/进近 · 跑道延长线" />
+        <Map Name="RJFZ/塔台 · 跑道编号" />
+        <Map Name="TMA 终端/全部塔台扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJFZ_TWR">
+        <Line>Tsuiki Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Tsuiki Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJGG_TWR" Type="ASD" DefaultCenter="+34.858333+136.805278" DefaultRange="20" VisibilityRange="50" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="GGT" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+34.858333+136.805278</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RJGG_TWR 边界" />
+        <Map Name="RJGG/塔台 · 跑道道面" />
+        <Map Name="RJGG/进近 · 跑道延长线" />
+        <Map Name="RJGG/塔台 · 跑道编号" />
+        <Map Name="TMA 终端/全部塔台扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJGG_TWR">
+        <Line>Centrair Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Centrair Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJNA_TWR" Type="ASD" DefaultCenter="+35.255000+136.924444" DefaultRange="20" VisibilityRange="50" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="NAT" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+35.255000+136.924444</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RJNA_TWR 边界" />
+        <Map Name="RJNA/塔台 · 跑道道面" />
+        <Map Name="RJNA/进近 · 跑道延长线" />
+        <Map Name="RJNA/塔台 · 跑道编号" />
+        <Map Name="TMA 终端/全部塔台扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJNA_TWR">
+        <Line>Nagoya Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Nagoya Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJNG_TWR" Type="ASD" DefaultCenter="+35.394444+136.869444" DefaultRange="20" VisibilityRange="50" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="NGT" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+35.394444+136.869444</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RJNG_TWR 边界" />
+        <Map Name="RJNG/塔台 · 跑道道面" />
+        <Map Name="RJNG/进近 · 跑道延长线" />
+        <Map Name="RJNG/塔台 · 跑道编号" />
+        <Map Name="TMA 终端/全部塔台扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJNG_TWR">
+        <Line>Gifu Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Gifu Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJNH_TWR" Type="ASD" DefaultCenter="+34.750278+137.703056" DefaultRange="20" VisibilityRange="50" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="NHT" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+34.750278+137.703056</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RJNH_TWR 边界" />
+        <Map Name="RJNH/塔台 · 跑道道面" />
+        <Map Name="RJNH/进近 · 跑道延长线" />
+        <Map Name="RJNH/塔台 · 跑道编号" />
+        <Map Name="TMA 终端/全部塔台扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJNH_TWR">
+        <Line>Hamamatsu Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Hamamatsu Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJNK_TWR" Type="ASD" DefaultCenter="+36.393889+136.407500" DefaultRange="20" VisibilityRange="50" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="NKT" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+36.393889+136.407500</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RJNK_TWR 边界" />
+        <Map Name="RJNK/塔台 · 跑道道面" />
+        <Map Name="RJNK/进近 · 跑道延长线" />
+        <Map Name="RJNK/塔台 · 跑道编号" />
+        <Map Name="TMA 终端/全部塔台扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJNK_TWR">
+        <Line>Komatsu Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Komatsu Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJNT_TWR" Type="ASD" DefaultCenter="+36.648333+137.187500" DefaultRange="20" VisibilityRange="50" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="NTT" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+36.648333+137.187500</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RJNT_TWR 边界" />
+        <Map Name="RJNT/塔台 · 跑道道面" />
+        <Map Name="RJNT/进近 · 跑道延长线" />
+        <Map Name="RJNT/塔台 · 跑道编号" />
+        <Map Name="TMA 终端/全部塔台扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJNT_TWR">
+        <Line>Toyama Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Toyama Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJNY_TWR" Type="ASD" DefaultCenter="+34.812778+138.298056" DefaultRange="20" VisibilityRange="50" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="NYT" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+34.812778+138.298056</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RJNY_TWR 边界" />
+        <Map Name="RJNY/塔台 · 跑道道面" />
+        <Map Name="RJNY/进近 · 跑道延长线" />
+        <Map Name="RJNY/塔台 · 跑道编号" />
+        <Map Name="TMA 终端/全部塔台扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJNY_TWR">
+        <Line>Shizuhama Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Shizuhama Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJOA_TWR" Type="ASD" DefaultCenter="+34.436111+132.919444" DefaultRange="20" VisibilityRange="50" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="OAT" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+34.436111+132.919444</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RJOA_TWR 边界" />
+        <Map Name="RJOA/塔台 · 跑道道面" />
+        <Map Name="RJOA/进近 · 跑道延长线" />
+        <Map Name="RJOA/塔台 · 跑道编号" />
+        <Map Name="TMA 终端/全部塔台扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJOA_TWR">
+        <Line>Hiroshima Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Hiroshima Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJOB_TWR" Type="ASD" DefaultCenter="+34.756944+133.855278" DefaultRange="20" VisibilityRange="50" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="OBT" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+34.756944+133.855278</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RJOB_TWR 边界" />
+        <Map Name="RJOB/塔台 · 跑道道面" />
+        <Map Name="RJOB/进近 · 跑道延长线" />
+        <Map Name="RJOB/塔台 · 跑道编号" />
+        <Map Name="TMA 终端/全部塔台扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJOB_TWR">
+        <Line>Okayama Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Okayama Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJOE_TWR" Type="ASD" DefaultCenter="+34.533889+136.671667" DefaultRange="20" VisibilityRange="50" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="OET" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+34.533889+136.671667</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RJOE_TWR 边界" />
+        <Map Name="RJOE/塔台 · 跑道道面" />
+        <Map Name="RJOE/塔台 · 跑道编号" />
+        <Map Name="TMA 终端/全部塔台扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJOE_TWR">
+        <Line>Akeno Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Akeno Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJOF_TWR" Type="ASD" DefaultCenter="+34.034444+131.546389" DefaultRange="20" VisibilityRange="50" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="OFT" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+34.034444+131.546389</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RJOF_TWR 边界" />
+        <Map Name="RJOF/塔台 · 跑道道面" />
+        <Map Name="RJOF/进近 · 跑道延长线" />
+        <Map Name="RJOF/塔台 · 跑道编号" />
+        <Map Name="TMA 终端/全部塔台扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJOF_TWR">
+        <Line>Hofu Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Hofu Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJOH_TWR" Type="ASD" DefaultCenter="+35.493333+133.239167" DefaultRange="20" VisibilityRange="50" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="OHT" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+35.493333+133.239167</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RJOH_TWR 边界" />
+        <Map Name="RJOH/塔台 · 跑道道面" />
+        <Map Name="RJOH/进近 · 跑道延长线" />
+        <Map Name="RJOH/塔台 · 跑道编号" />
+        <Map Name="TMA 终端/全部塔台扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJOH_TWR">
+        <Line>Miho Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Miho Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJOI_TWR" Type="ASD" DefaultCenter="+34.144919+132.246978" DefaultRange="20" VisibilityRange="50" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="OIT" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+34.144919+132.246978</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RJOI_TWR 边界" />
+        <Map Name="RJOI/塔台 · 跑道道面" />
+        <Map Name="RJOI/进近 · 跑道延长线" />
+        <Map Name="RJOI/塔台 · 跑道编号" />
+        <Map Name="TMA 终端/全部塔台扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJOI_TWR">
+        <Line>Iwakuni Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Iwakuni Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJOK_TWR" Type="ASD" DefaultCenter="+33.546111+133.669444" DefaultRange="20" VisibilityRange="50" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="OKT" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+33.546111+133.669444</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RJOK_TWR 边界" />
+        <Map Name="RJOK/塔台 · 跑道道面" />
+        <Map Name="RJOK/进近 · 跑道延长线" />
+        <Map Name="RJOK/塔台 · 跑道编号" />
+        <Map Name="TMA 终端/全部塔台扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJOK_TWR">
+        <Line>Kochi Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Kochi Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJOM_TWR" Type="ASD" DefaultCenter="+33.827222+132.699722" DefaultRange="20" VisibilityRange="50" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="OMT" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+33.827222+132.699722</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RJOM_TWR 边界" />
+        <Map Name="RJOM/塔台 · 跑道道面" />
+        <Map Name="RJOM/进近 · 跑道延长线" />
+        <Map Name="RJOM/塔台 · 跑道编号" />
+        <Map Name="TMA 终端/全部塔台扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJOM_TWR">
+        <Line>Matsuyama Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Matsuyama Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJOO_TWR" Type="ASD" DefaultCenter="+34.784444+135.439167" DefaultRange="20" VisibilityRange="50" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="OOT" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+34.784444+135.439167</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RJOO_TWR 边界" />
+        <Map Name="RJOO/塔台 · 跑道道面" />
+        <Map Name="RJOO/进近 · 跑道延长线" />
+        <Map Name="RJOO/塔台 · 跑道编号" />
+        <Map Name="TMA 终端/全部塔台扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJOO_TWR">
+        <Line>Osaka Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Osaka Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJOP_TWR" Type="ASD" DefaultCenter="+34.005278+134.626389" DefaultRange="20" VisibilityRange="50" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="OPT" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+34.005278+134.626389</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RJOP_TWR 边界" />
+        <Map Name="RJOP/塔台 · 跑道道面" />
+        <Map Name="RJOP/塔台 · 跑道编号" />
+        <Map Name="TMA 终端/全部塔台扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJOP_TWR">
+        <Line>Komatsushima Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Komatsushima Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJOS_TWR" Type="ASD" DefaultCenter="+34.132222+134.609167" DefaultRange="20" VisibilityRange="50" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="OST" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+34.132222+134.609167</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RJOS_TWR 边界" />
+        <Map Name="RJOS/塔台 · 跑道道面" />
+        <Map Name="RJOS/进近 · 跑道延长线" />
+        <Map Name="RJOS/塔台 · 跑道编号" />
+        <Map Name="TMA 终端/全部塔台扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJOS_TWR">
+        <Line>Tokushima Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Tokushima Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJOT_TWR" Type="ASD" DefaultCenter="+34.214167+134.015556" DefaultRange="20" VisibilityRange="50" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="OTT" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+34.214167+134.015556</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RJOT_TWR 边界" />
+        <Map Name="RJOT/塔台 · 跑道道面" />
+        <Map Name="RJOT/进近 · 跑道延长线" />
+        <Map Name="RJOT/塔台 · 跑道编号" />
+        <Map Name="TMA 终端/全部塔台扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJOT_TWR">
+        <Line>Takamatsu Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Takamatsu Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJOY_TWR" Type="ASD" DefaultCenter="+34.596667+135.600556" DefaultRange="20" VisibilityRange="50" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="OYT" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+34.596667+135.600556</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RJOY_TWR 边界" />
+        <Map Name="RJOY/塔台 · 跑道道面" />
+        <Map Name="RJOY/进近 · 跑道延长线" />
+        <Map Name="RJOY/塔台 · 跑道编号" />
+        <Map Name="TMA 终端/全部塔台扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJOY_TWR">
+        <Line>Yao Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Yao Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJOZ_TWR" Type="ASD" DefaultCenter="+34.046944+131.052500" DefaultRange="20" VisibilityRange="50" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="OZT" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+34.046944+131.052500</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RJOZ_TWR 边界" />
+        <Map Name="RJOZ/塔台 · 跑道道面" />
+        <Map Name="RJOZ/进近 · 跑道延长线" />
+        <Map Name="RJOZ/塔台 · 跑道编号" />
+        <Map Name="TMA 终端/全部塔台扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJOZ_TWR">
+        <Line>Ozuki Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Ozuki Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJSA_TWR" Type="ASD" DefaultCenter="+40.733333+140.688611" DefaultRange="20" VisibilityRange="50" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="SAT" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+40.733333+140.688611</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RJSA_TWR 边界" />
+        <Map Name="RJSA/塔台 · 跑道道面" />
+        <Map Name="RJSA/进近 · 跑道延长线" />
+        <Map Name="RJSA/塔台 · 跑道编号" />
+        <Map Name="TMA 终端/全部塔台扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJSA_TWR">
+        <Line>Aomori Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Aomori Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJSH_TWR" Type="ASD" DefaultCenter="+40.551944+141.467222" DefaultRange="20" VisibilityRange="50" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="SHT" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+40.551944+141.467222</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RJSH_TWR 边界" />
+        <Map Name="RJSH/塔台 · 跑道道面" />
+        <Map Name="RJSH/进近 · 跑道延长线" />
+        <Map Name="RJSH/塔台 · 跑道编号" />
+        <Map Name="TMA 终端/全部塔台扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJSH_TWR">
+        <Line>Hachinohe Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Hachinohe Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJSK_TWR" Type="ASD" DefaultCenter="+39.615556+140.218611" DefaultRange="20" VisibilityRange="50" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="SKT" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+39.615556+140.218611</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RJSK_TWR 边界" />
+        <Map Name="RJSK/塔台 · 跑道道面" />
+        <Map Name="RJSK/进近 · 跑道延长线" />
+        <Map Name="RJSK/塔台 · 跑道编号" />
+        <Map Name="TMA 终端/全部塔台扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJSK_TWR">
+        <Line>Akita Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Akita Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJSM_TWR" Type="ASD" DefaultCenter="+40.703214+141.368364" DefaultRange="20" VisibilityRange="50" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="SMT" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+40.703214+141.368364</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RJSM_TWR 边界" />
+        <Map Name="RJSM/塔台 · 跑道道面" />
+        <Map Name="RJSM/进近 · 跑道延长线" />
+        <Map Name="RJSM/塔台 · 跑道编号" />
+        <Map Name="TMA 终端/全部塔台扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJSM_TWR">
+        <Line>Misawa Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Misawa Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJSN_TWR" Type="ASD" DefaultCenter="+37.955833+139.111667" DefaultRange="20" VisibilityRange="50" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="SNT" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+37.955833+139.111667</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RJSN_TWR 边界" />
+        <Map Name="RJSN/塔台 · 跑道道面" />
+        <Map Name="RJSN/进近 · 跑道延长线" />
+        <Map Name="RJSN/塔台 · 跑道编号" />
+        <Map Name="TMA 终端/全部塔台扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJSN_TWR">
+        <Line>Niigata Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Niigata Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJSO_TWR" Type="ASD" DefaultCenter="+41.232778+141.132222" DefaultRange="20" VisibilityRange="50" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="SOT" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+41.232778+141.132222</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RJSO_TWR 边界" />
+        <Map Name="RJSO/塔台 · 跑道道面" />
+        <Map Name="RJSO/塔台 · 跑道编号" />
+        <Map Name="TMA 终端/全部塔台扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJSO_TWR">
+        <Line>Ominato Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Ominato Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJSS_TWR" Type="ASD" DefaultCenter="+38.139722+140.916944" DefaultRange="20" VisibilityRange="50" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="SST" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+38.139722+140.916944</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RJSS_TWR 边界" />
+        <Map Name="RJSS/塔台 · 跑道道面" />
+        <Map Name="RJSS/进近 · 跑道延长线" />
+        <Map Name="RJSS/塔台 · 跑道编号" />
+        <Map Name="TMA 终端/全部塔台扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJSS_TWR">
+        <Line>Sendai Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Sendai Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJST_TWR" Type="ASD" DefaultCenter="+38.403056+141.211944" DefaultRange="20" VisibilityRange="50" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="STT" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+38.403056+141.211944</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RJST_TWR 边界" />
+        <Map Name="RJST/塔台 · 跑道道面" />
+        <Map Name="RJST/进近 · 跑道延长线" />
+        <Map Name="RJST/塔台 · 跑道编号" />
+        <Map Name="TMA 终端/全部塔台扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJST_TWR">
+        <Line>Matsushima Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Matsushima Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJSU_TWR" Type="ASD" DefaultCenter="+38.235556+140.923056" DefaultRange="20" VisibilityRange="50" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="SUT" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+38.235556+140.923056</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RJSU_TWR 边界" />
+        <Map Name="RJSU/塔台 · 跑道道面" />
+        <Map Name="RJSU/塔台 · 跑道编号" />
+        <Map Name="TMA 终端/全部塔台扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJSU_TWR">
+        <Line>Miyagi Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Miyagi Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJTA_TWR" Type="ASD" DefaultCenter="+35.454722+139.450000" DefaultRange="20" VisibilityRange="50" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="TAT" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+35.454722+139.450000</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RJTA_TWR 边界" />
+        <Map Name="RJTA/塔台 · 跑道道面" />
+        <Map Name="RJTA/进近 · 跑道延长线" />
+        <Map Name="RJTA/塔台 · 跑道编号" />
+        <Map Name="TMA 终端/全部塔台扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJTA_TWR">
+        <Line>Atsugi Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Atsugi Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJTC_TWR" Type="ASD" DefaultCenter="+35.710833+139.403333" DefaultRange="20" VisibilityRange="50" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="TCT" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+35.710833+139.403333</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RJTC_TWR 边界" />
+        <Map Name="RJTC/塔台 · 跑道道面" />
+        <Map Name="RJTC/塔台 · 跑道编号" />
+        <Map Name="TMA 终端/全部塔台扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJTC_TWR">
+        <Line>Tachikawa Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Tachikawa Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJTE_TWR" Type="ASD" DefaultCenter="+34.987500+139.831944" DefaultRange="20" VisibilityRange="50" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="TET" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+34.987500+139.831944</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RJTE_TWR 边界" />
+        <Map Name="RJTE/塔台 · 跑道道面" />
+        <Map Name="RJTE/塔台 · 跑道编号" />
+        <Map Name="TMA 终端/全部塔台扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJTE_TWR">
+        <Line>Tateyama Tower Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Tateyama Tower Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJTJ_TWR" Type="ASD" DefaultCenter="+35.841944+139.410556" DefaultRange="20" VisibilityRange="50" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="TJT" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+35.841944+139.410556</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RJTJ_TWR 边界" />
+        <Map Name="RJTJ/塔台 · 跑道道面" />
+        <Map Name="RJTJ/进近 · 跑道延长线" />
+        <Map Name="RJTJ/塔台 · 跑道编号" />
+        <Map Name="TMA 终端/全部塔台扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJTJ_TWR">
+        <Line>Iruma Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Iruma Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJTK_TWR" Type="ASD" DefaultCenter="+35.398281+139.909817" DefaultRange="20" VisibilityRange="50" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="TKT" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+35.398281+139.909817</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RJTK_TWR 边界" />
+        <Map Name="RJTK/塔台 · 跑道道面" />
+        <Map Name="RJTK/进近 · 跑道延长线" />
+        <Map Name="RJTK/塔台 · 跑道编号" />
+        <Map Name="TMA 终端/全部塔台扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJTK_TWR">
+        <Line>Kisarazu Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Kisarazu Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJTL_TWR" Type="ASD" DefaultCenter="+35.798889+140.012222" DefaultRange="20" VisibilityRange="50" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="TLT" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+35.798889+140.012222</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RJTL_TWR 边界" />
+        <Map Name="RJTL/塔台 · 跑道道面" />
+        <Map Name="RJTL/进近 · 跑道延长线" />
+        <Map Name="RJTL/塔台 · 跑道编号" />
+        <Map Name="TMA 终端/全部塔台扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJTL_TWR">
+        <Line>Shimofusa Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Shimofusa Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJTT_TWR" Type="ASD" DefaultCenter="+35.553333+139.781111" DefaultRange="20" VisibilityRange="50" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="TTT" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+35.553333+139.781111</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RJTT_TWR 边界" />
+        <Map Name="RJTT/塔台 · 跑道道面" />
+        <Map Name="RJTT/进近 · 跑道延长线" />
+        <Map Name="RJTT/塔台 · 跑道编号" />
+        <Map Name="TMA 终端/全部塔台扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJTT_TWR">
+        <Line>Tokyo Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Tokyo Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJTU_TWR" Type="ASD" DefaultCenter="+36.514444+139.871111" DefaultRange="20" VisibilityRange="50" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="TUT" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+36.514444+139.871111</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RJTU_TWR 边界" />
+        <Map Name="RJTU/塔台 · 跑道道面" />
+        <Map Name="RJTU/进近 · 跑道延长线" />
+        <Map Name="RJTU/塔台 · 跑道编号" />
+        <Map Name="TMA 终端/全部塔台扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJTU_TWR">
+        <Line>Utsunomiya Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Utsunomiya Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RJTY_TWR" Type="ASD" DefaultCenter="+35.748492+139.348483" DefaultRange="20" VisibilityRange="50" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="TYT" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+35.748492+139.348483</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RJTY_TWR 边界" />
+        <Map Name="RJTY/塔台 · 跑道道面" />
+        <Map Name="RJTY/进近 · 跑道延长线" />
+        <Map Name="RJTY/塔台 · 跑道编号" />
+        <Map Name="TMA 终端/全部塔台扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RJTY_TWR">
+        <Line>Yokota Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Yokota Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="ROAH_TWR" Type="ASD" DefaultCenter="+26.193333+127.639722" DefaultRange="20" VisibilityRange="50" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="OAHT" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+26.193333+127.639722</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/ROAH_TWR 边界" />
+        <Map Name="ROAH/塔台 · 跑道道面" />
+        <Map Name="ROAH/进近 · 跑道延长线" />
+        <Map Name="ROAH/塔台 · 跑道编号" />
+        <Map Name="TMA 终端/全部塔台扇区" />
+      </Maps>
+      <ControllerInfo Callsign="ROAH_TWR">
+        <Line>Naha Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Naha Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RODN_TWR" Type="ASD" DefaultCenter="+26.355606+127.767639" DefaultRange="20" VisibilityRange="50" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="ODNT" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+26.355606+127.767639</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RODN_TWR 边界" />
+        <Map Name="RODN/塔台 · 跑道道面" />
+        <Map Name="RODN/进近 · 跑道延长线" />
+        <Map Name="RODN/塔台 · 跑道编号" />
+        <Map Name="TMA 终端/全部塔台扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RODN_TWR">
+        <Line>Kadena Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Kadena Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="ROIG_TWR" Type="ASD" DefaultCenter="+24.396389+124.245000" DefaultRange="20" VisibilityRange="50" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="OIGT" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+24.396389+124.245000</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/ROIG_TWR 边界" />
+        <Map Name="ROIG/塔台 · 跑道道面" />
+        <Map Name="ROIG/进近 · 跑道延长线" />
+        <Map Name="ROIG/塔台 · 跑道编号" />
+        <Map Name="TMA 终端/全部塔台扇区" />
+      </Maps>
+      <ControllerInfo Callsign="ROIG_TWR">
+        <Line>Ishigaki Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Ishigaki Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="ROMY_TWR" Type="ASD" DefaultCenter="+24.782778+125.295000" DefaultRange="20" VisibilityRange="50" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="OMYT" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+24.782778+125.295000</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/ROMY_TWR 边界" />
+        <Map Name="ROMY/塔台 · 跑道道面" />
+        <Map Name="ROMY/进近 · 跑道延长线" />
+        <Map Name="ROMY/塔台 · 跑道编号" />
+        <Map Name="TMA 终端/全部塔台扇区" />
+      </Maps>
+      <ControllerInfo Callsign="ROMY_TWR">
+        <Line>Miyako Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Miyako Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RORS_TWR" Type="ASD" DefaultCenter="+24.826667+125.144722" DefaultRange="20" VisibilityRange="50" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="ORST" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+24.826667+125.144722</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RORS_TWR 边界" />
+        <Map Name="RORS/塔台 · 跑道道面" />
+        <Map Name="RORS/进近 · 跑道延长线" />
+        <Map Name="RORS/塔台 · 跑道编号" />
+        <Map Name="TMA 终端/全部塔台扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RORS_TWR">
+        <Line>Shimoji Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Shimoji Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="ROTM_TWR" Type="ASD" DefaultCenter="+26.274269+127.756500" DefaultRange="20" VisibilityRange="50" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="OTMT" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+26.274269+127.756500</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/ROTM_TWR 边界" />
+        <Map Name="ROTM/塔台 · 跑道道面" />
+        <Map Name="ROTM/进近 · 跑道延长线" />
+        <Map Name="ROTM/塔台 · 跑道编号" />
+        <Map Name="TMA 终端/全部塔台扇区" />
+      </Maps>
+      <ControllerInfo Callsign="ROTM_TWR">
+        <Line>Futenma Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Futenma Tower</Line>
+        <Line>Charts: aisjapan.mlit.go.jp</Line>
+      </ControllerInfo>
+    </Position>
+  </Group>
+</Positions>

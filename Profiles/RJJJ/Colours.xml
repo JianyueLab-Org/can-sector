@@ -1,0 +1,520 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Colours>
+  <Colour id="ASDBackground">
+    <R>120</R>
+    <G>122</G>
+    <B>123</B>
+  </Colour>
+  <Colour id="GroundBackground">
+    <R>107</R>
+    <G>109</G>
+    <B>110</B>
+  </Colour>
+  <Colour id="HighlightedText">
+    <R>48</R>
+    <G>240</G>
+    <B>240</B>
+  </Colour>
+  <Colour id="WindowBackground">
+    <R>157</R>
+    <G>167</G>
+    <B>168</B>
+  </Colour>
+  <Colour id="WindowWarning">
+    <R>240</R>
+    <G>224</G>
+    <B>16</B>
+  </Colour>
+  <Colour id="WindowEmergency">
+    <R>200</R>
+    <G>48</G>
+    <B>48</B>
+  </Colour>
+  <Colour id="WindowButtonSelected">
+    <R>31</R>
+    <G>42</G>
+    <B>92</B>
+  </Colour>
+  <Colour id="WindowButtonDepressed">
+    <R>127</R>
+    <G>143</G>
+    <B>144</B>
+  </Colour>
+  <Colour id="InteractiveText">
+    <R>10</R>
+    <G>22</G>
+    <B>80</B>
+  </Colour>
+  <Colour id="NonInteractiveText">
+    <R>85</R>
+    <G>90</G>
+    <B>92</B>
+  </Colour>
+  <Colour id="GenericText">
+    <R>106</R>
+    <G>16</G>
+    <B>16</B>
+  </Colour>
+  <Colour id="StripBackground">
+    <R>126</R>
+    <G>143</G>
+    <B>144</B>
+  </Colour>
+  <Colour id="StripText">
+    <R>226</R>
+    <G>226</G>
+    <B>224</B>
+  </Colour>
+  <Colour id="ListSeparator">
+    <R>26</R>
+    <G>32</G>
+    <B>96</B>
+  </Colour>
+  <Colour id="ListSeparatorSelected">
+    <R>126</R>
+    <G>143</G>
+    <B>144</B>
+  </Colour>
+  <Colour id="CPDLCMessageBackground">
+    <R>224</R>
+    <G>208</G>
+    <B>192</B>
+  </Colour>
+  <Colour id="CPDLCDownlink">
+    <R>127</R>
+    <G>196</G>
+    <B>240</B>
+  </Colour>
+  <Colour id="CPDLCUplink">
+    <R>143</R>
+    <G>217</G>
+    <B>154</B>
+  </Colour>
+  <Colour id="CPDLCFreetext">
+    <R>230</R>
+    <G>199</G>
+    <B>122</B>
+  </Colour>
+  <Colour id="CPDLCSendButton">
+    <R>62</R>
+    <G>122</G>
+    <B>90</B>
+  </Colour>
+  <Colour id="PopupASDWindowBorderFocused">
+    <R>127</R>
+    <G>154</G>
+    <B>154</B>
+  </Colour>
+  <Colour id="PrimaryMap">
+    <R>87</R>
+    <G>90</G>
+    <B>92</B>
+  </Colour>
+  <Colour id="SecondaryMap">
+    <R>143</R>
+    <G>176</G>
+    <B>174</B>
+  </Colour>
+  <Colour id="PRDArea">
+    <R>230</R>
+    <G>224</G>
+    <B>16</B>
+  </Colour>
+  <Colour id="UserMap">
+    <R>230</R>
+    <G>224</G>
+    <B>16</B>
+  </Colour>
+  <Colour id="Infill">
+    <R>131</R>
+    <G>133</G>
+    <B>134</B>
+  </Colour>
+  <Colour id="GroundRunway">
+    <R>43</R>
+    <G>44</G>
+    <B>45</B>
+  </Colour>
+  <Colour id="GroundTaxiway">
+    <R>62</R>
+    <G>63</G>
+    <B>64</B>
+  </Colour>
+  <Colour id="GroundApron">
+    <R>77</R>
+    <G>78</G>
+    <B>79</B>
+  </Colour>
+  <Colour id="GroundBuilding">
+    <R>67</R>
+    <G>68</G>
+    <B>69</B>
+  </Colour>
+  <Colour id="GroundOther">
+    <R>100</R>
+    <G>102</G>
+    <B>103</B>
+  </Colour>
+  <Colour id="Preactive">
+    <R>246</R>
+    <G>246</G>
+    <B>246</B>
+  </Colour>
+  <Colour id="Jurisdiction">
+    <R>196</R>
+    <G>248</G>
+    <B>196</B>
+  </Colour>
+  <Colour id="GhostJurisdiction">
+    <R>242</R>
+    <G>248</G>
+    <B>196</B>
+  </Colour>
+  <Colour id="PostJurisdiction">
+    <R>16</R>
+    <G>16</G>
+    <B>16</B>
+  </Colour>
+  <Colour id="JurisdictionIQL">
+    <R>16</R>
+    <G>240</G>
+    <B>16</B>
+  </Colour>
+  <Colour id="Handover">
+    <R>248</R>
+    <G>200</G>
+    <B>96</B>
+  </Colour>
+  <Colour id="Announced">
+    <R>16</R>
+    <G>16</G>
+    <B>176</B>
+  </Colour>
+  <Colour id="NonJurisdictionIQL">
+    <R>244</R>
+    <G>244</G>
+    <B>244</B>
+  </Colour>
+  <Colour id="NonJurisdiction">
+    <R>12</R>
+    <G>12</G>
+    <B>12</B>
+  </Colour>
+  <Colour id="NonJurisdictionLabel">
+    <R>51</R>
+    <G>53</G>
+    <B>54</B>
+  </Colour>
+  <Colour id="CFLHighlight">
+    <R>250</R>
+    <G>250</G>
+    <B>250</B>
+  </Colour>
+  <Colour id="IdentFlash">
+    <R>48</R>
+    <G>240</G>
+    <B>240</B>
+  </Colour>
+  <Colour id="Route">
+    <R>191</R>
+    <G>168</G>
+    <B>192</B>
+  </Colour>
+  <Colour id="PostJurisdictionFlash">
+    <R>250</R>
+    <G>250</G>
+    <B>250</B>
+  </Colour>
+  <Colour id="GroundUnknown">
+    <R>248</R>
+    <G>154</G>
+    <B>58</B>
+  </Colour>
+  <Colour id="GroundArrival">
+    <R>248</R>
+    <G>248</G>
+    <B>160</B>
+  </Colour>
+  <Colour id="GroundDeparture">
+    <R>136</R>
+    <G>216</G>
+    <B>238</B>
+  </Colour>
+  <Colour id="GroundLocal">
+    <R>248</R>
+    <G>102</G>
+    <B>248</B>
+  </Colour>
+  <Colour id="Warning">
+    <R>240</R>
+    <G>224</G>
+    <B>16</B>
+  </Colour>
+  <Colour id="Emergency">
+    <R>200</R>
+    <G>48</G>
+    <B>48</B>
+  </Colour>
+  <Colour id="StaticTools">
+    <R>248</R>
+    <G>226</G>
+    <B>180</B>
+  </Colour>
+  <Colour id="DynamicTools">
+    <R>248</R>
+    <G>226</G>
+    <B>226</B>
+  </Colour>
+  <Colour id="Custom">
+    <Name>AreaPerimeter</Name>
+    <R>58</R>
+    <G>61</G>
+    <B>63</B>
+  </Colour>
+  <Colour id="Custom">
+    <Name>SectorBoundary</Name>
+    <R>30</R>
+    <G>32</G>
+    <B>34</B>
+  </Colour>
+  <Colour id="Custom">
+    <Name>TerminalBoundary</Name>
+    <R>63</R>
+    <G>95</G>
+    <B>94</B>
+  </Colour>
+  <Colour id="Custom">
+    <Name>AirwayMain</Name>
+    <R>92</R>
+    <G>95</G>
+    <B>97</B>
+  </Colour>
+  <Colour id="Custom">
+    <Name>AirwayRnav</Name>
+    <R>86</R>
+    <G>102</G>
+    <B>104</B>
+  </Colour>
+  <Colour id="Custom">
+    <Name>AirwayLine</Name>
+    <R>102</R>
+    <G>105</G>
+    <B>107</B>
+  </Colour>
+  <Colour id="Custom">
+    <Name>AirwayText</Name>
+    <R>64</R>
+    <G>67</G>
+    <B>69</B>
+  </Colour>
+  <Colour id="Custom">
+    <Name>SectorOther</Name>
+    <R>100</R>
+    <G>104</G>
+    <B>106</B>
+  </Colour>
+  <Colour id="Custom">
+    <Name>FixMark</Name>
+    <R>74</R>
+    <G>77</G>
+    <B>79</B>
+  </Colour>
+  <Colour id="Custom">
+    <Name>FixText</Name>
+    <R>60</R>
+    <G>63</G>
+    <B>65</B>
+  </Colour>
+  <Colour id="Custom">
+    <Name>NavaidMark</Name>
+    <R>46</R>
+    <G>58</G>
+    <B>90</B>
+  </Colour>
+  <Colour id="Custom">
+    <Name>NavaidText</Name>
+    <R>46</R>
+    <G>58</G>
+    <B>90</B>
+  </Colour>
+  <Colour id="Custom">
+    <Name>AirportMark</Name>
+    <R>32</R>
+    <G>34</G>
+    <B>36</B>
+  </Colour>
+  <Colour id="Custom">
+    <Name>AirportText</Name>
+    <R>42</R>
+    <G>44</G>
+    <B>46</B>
+  </Colour>
+  <Colour id="Custom">
+    <Name>RunwayMark</Name>
+    <R>20</R>
+    <G>21</G>
+    <B>22</B>
+  </Colour>
+  <Colour id="Custom">
+    <Name>TowerRunway</Name>
+    <R>58</R>
+    <G>60</G>
+    <B>62</B>
+  </Colour>
+  <Colour id="Custom">
+    <Name>Centreline</Name>
+    <R>74</R>
+    <G>77</G>
+    <B>79</B>
+  </Colour>
+  <Colour id="Custom">
+    <Name>ApproachPath</Name>
+    <R>232</R>
+    <G>220</G>
+    <B>176</B>
+  </Colour>
+  <Colour id="Custom">
+    <Name>ApproachOther</Name>
+    <R>216</R>
+    <G>200</G>
+    <B>144</B>
+  </Colour>
+  <Colour id="Custom">
+    <Name>ArrivalPath</Name>
+    <R>74</R>
+    <G>76</G>
+    <B>78</B>
+  </Colour>
+  <Colour id="Custom">
+    <Name>DeparturePath</Name>
+    <R>142</R>
+    <G>176</G>
+    <B>174</B>
+  </Colour>
+  <Colour id="Custom">
+    <Name>MvaLine</Name>
+    <R>106</R>
+    <G>80</G>
+    <B>48</B>
+  </Colour>
+  <Colour id="Custom">
+    <Name>SectorFreq</Name>
+    <R>42</R>
+    <G>53</G>
+    <B>80</B>
+  </Colour>
+  <Colour id="Custom">
+    <Name>SectorHigh</Name>
+    <R>79</R>
+    <G>95</G>
+    <B>106</B>
+  </Colour>
+  <Colour id="Custom">
+    <Name>SectorLow</Name>
+    <R>108</R>
+    <G>96</G>
+    <B>64</B>
+  </Colour>
+  <Colour id="Custom">
+    <Name>SectorTerminal</Name>
+    <R>74</R>
+    <G>100</G>
+    <B>100</B>
+  </Colour>
+  <Colour id="Custom">
+    <Name>Ground_ground</Name>
+    <R>100</R>
+    <G>102</G>
+    <B>103</B>
+  </Colour>
+  <Colour id="Custom">
+    <Name>Ground_apron</Name>
+    <R>77</R>
+    <G>78</G>
+    <B>79</B>
+  </Colour>
+  <Colour id="Custom">
+    <Name>Ground_shoulder</Name>
+    <R>86</R>
+    <G>87</G>
+    <B>88</B>
+  </Colour>
+  <Colour id="Custom">
+    <Name>Ground_terminal</Name>
+    <R>67</R>
+    <G>68</G>
+    <B>69</B>
+  </Colour>
+  <Colour id="Custom">
+    <Name>Ground_runway</Name>
+    <R>43</R>
+    <G>44</G>
+    <B>45</B>
+  </Colour>
+  <Colour id="Custom">
+    <Name>Ground_taxiway</Name>
+    <R>172</R>
+    <G>172</G>
+    <B>170</B>
+  </Colour>
+  <Colour id="Custom">
+    <Name>Ground_parking</Name>
+    <R>106</R>
+    <G>107</G>
+    <B>108</B>
+  </Colour>
+  <Colour id="Custom">
+    <Name>Ground_holding_position</Name>
+    <R>240</R>
+    <G>224</G>
+    <B>64</B>
+  </Colour>
+  <Colour id="Custom">
+    <Name>Ground_white</Name>
+    <R>218</R>
+    <G>218</G>
+    <B>218</B>
+  </Colour>
+  <Colour id="Custom">
+    <Name>Ground_blue</Name>
+    <R>58</R>
+    <G>106</G>
+    <B>160</B>
+  </Colour>
+  <Colour id="Custom">
+    <Name>Ground_hot_spot</Name>
+    <R>176</R>
+    <G>112</G>
+    <B>48</B>
+  </Colour>
+  <Colour id="Custom">
+    <Name>Ground_closed</Name>
+    <R>58</R>
+    <G>58</G>
+    <B>58</B>
+  </Colour>
+  <Colour id="Custom">
+    <Name>Ground_text_runway</Name>
+    <R>255</R>
+    <G>255</G>
+    <B>255</B>
+  </Colour>
+  <Colour id="Custom">
+    <Name>Ground_text_parking</Name>
+    <R>208</R>
+    <G>208</G>
+    <B>208</B>
+  </Colour>
+  <Colour id="Custom">
+    <Name>Ground_text_taxiway</Name>
+    <R>240</R>
+    <G>240</G>
+    <B>208</B>
+  </Colour>
+  <Colour id="Custom">
+    <Name>Ground_text_terminal</Name>
+    <R>192</R>
+    <G>192</G>
+    <B>192</B>
+  </Colour>
+</Colours>

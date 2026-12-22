@@ -1,0 +1,489 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Sectors>
+  <Sector Name="N43" Callsign="RJBG_43_CTR" FullName="Kobe Control" Frequency="132.450">
+    <Volumes>RJBG_43_CTR 1</Volumes>
+  </Sector>
+  <Sector Name="N44" Callsign="RJBG_44_CTR" FullName="Kobe Control" Frequency="123.900">
+    <Volumes>RJBG_44_CTR 1</Volumes>
+  </Sector>
+  <Sector Name="N47" Callsign="RJBG_47_CTR" FullName="Kobe Control" Frequency="135.550">
+    <Volumes>RJBG_47_CTR 1</Volumes>
+  </Sector>
+  <Sector Name="N48" Callsign="RJBG_48_CTR" FullName="Kobe Control" Frequency="133.800">
+    <Volumes>RJBG_48_CTR 1</Volumes>
+  </Sector>
+  <Sector Name="N49" Callsign="RJBG_49_CTR" FullName="Kobe Control" Frequency="132.700">
+    <Volumes>RJBG_49_CTR 1</Volumes>
+  </Sector>
+  <Sector Name="N50" Callsign="RJBG_50_CTR" FullName="Kobe Control" Frequency="127.150">
+    <Volumes>RJBG_50_CTR 1</Volumes>
+  </Sector>
+  <Sector Name="N51" Callsign="RJBG_51_CTR" FullName="Kobe Control" Frequency="132.500">
+    <Volumes>RJBG_51_CTR 1</Volumes>
+  </Sector>
+  <Sector Name="N52" Callsign="RJBG_52_CTR" FullName="Kobe Control" Frequency="135.650">
+    <Volumes>RJBG_52_CTR 1</Volumes>
+  </Sector>
+  <Sector Name="N53" Callsign="RJBG_53_CTR" FullName="Kobe Control" Frequency="118.900">
+    <Volumes>RJBG_53_CTR 1</Volumes>
+  </Sector>
+  <Sector Name="N54" Callsign="RJBG_54_CTR" FullName="Kobe Control" Frequency="133.850">
+    <Volumes>RJBG_54_CTR 1</Volumes>
+  </Sector>
+  <Sector Name="N55" Callsign="RJBG_55_CTR" FullName="Kobe Control" Frequency="132.350">
+    <Volumes>RJBG_55_CTR 1</Volumes>
+  </Sector>
+  <Sector Name="BG" Callsign="RJBG_CTR" FullName="Kobe Control" Frequency="132.450">
+    <ResponsibleSectors>BGE,BGN,BGS,BGW</ResponsibleSectors>
+  </Sector>
+  <Sector Name="BGE" Callsign="RJBG_E_CTR" FullName="Kobe Control" Frequency="132.450">
+    <ResponsibleSectors>N43,N44,N47,N48,N49</ResponsibleSectors>
+  </Sector>
+  <Sector Name="BGN" Callsign="RJBG_N_CTR" FullName="Kobe Control" Frequency="127.150">
+    <ResponsibleSectors>N50,N51,N54</ResponsibleSectors>
+  </Sector>
+  <Sector Name="BGS" Callsign="RJBG_S_CTR" FullName="Kobe Control" Frequency="132.350">
+    <ResponsibleSectors>N55</ResponsibleSectors>
+  </Sector>
+  <Sector Name="BGW" Callsign="RJBG_W_CTR" FullName="Kobe Control" Frequency="135.650">
+    <ResponsibleSectors>N52,N53</ResponsibleSectors>
+  </Sector>
+  <Sector Name="F01" Callsign="RJDG_01_CTR" FullName="Fukuoka Control" Frequency="133.300">
+    <Volumes>RJDG_01_CTR 1,RJDG_01_CTR 2,RJDG_01_CTR 3,RJDG_01_CTR 4</Volumes>
+  </Sector>
+  <Sector Name="F02" Callsign="RJDG_02_CTR" FullName="Fukuoka Control" Frequency="128.200">
+    <Volumes>RJDG_02_CTR 1,RJDG_02_CTR 2,RJDG_02_CTR 3,RJDG_02_CTR 4,RJDG_02_CTR 5</Volumes>
+  </Sector>
+  <Sector Name="F03" Callsign="RJDG_03_CTR" FullName="Fukuoka Control" Frequency="133.600">
+    <Volumes>RJDG_03_CTR 1,RJDG_03_CTR 2,RJDG_03_CTR 3,RJDG_03_CTR 4,RJDG_03_CTR 5</Volumes>
+  </Sector>
+  <Sector Name="F04" Callsign="RJDG_04_CTR" FullName="Fukuoka Control" Frequency="120.575">
+    <Volumes>RJDG_04_CTR 1,RJDG_04_CTR 2</Volumes>
+  </Sector>
+  <Sector Name="F05" Callsign="RJDG_05_CTR" FullName="Fukuoka Control" Frequency="128.125">
+    <Volumes>RJDG_05_CTR 1,RJDG_05_CTR 2,RJDG_05_CTR 3,RJDG_05_CTR 4,RJDG_05_CTR 5,RJDG_05_CTR 6,RJDG_05_CTR 7</Volumes>
+  </Sector>
+  <Sector Name="F06" Callsign="RJDG_06_CTR" FullName="Fukuoka Control" Frequency="134.150">
+    <Volumes>RJDG_06_CTR 1,RJDG_06_CTR 2,RJDG_06_CTR 3</Volumes>
+  </Sector>
+  <Sector Name="F07" Callsign="RJDG_07_CTR" FullName="Fukuoka Control" Frequency="133.025">
+    <Volumes>RJDG_07_CTR 1,RJDG_07_CTR 2,RJDG_07_CTR 3,RJDG_07_CTR 4,RJDG_07_CTR 5</Volumes>
+  </Sector>
+  <Sector Name="F08" Callsign="RJDG_08_CTR" FullName="Fukuoka Control" Frequency="124.150">
+    <Volumes>RJDG_08_CTR 1,RJDG_08_CTR 2,RJDG_08_CTR 3,RJDG_08_CTR 4,RJDG_08_CTR 5,RJDG_08_CTR 6</Volumes>
+  </Sector>
+  <Sector Name="F11" Callsign="RJDG_11_CTR" FullName="Fukuoka Control" Frequency="124.550">
+    <Volumes>RJDG_11_CTR 1</Volumes>
+  </Sector>
+  <Sector Name="F12" Callsign="RJDG_12_CTR" FullName="Fukuoka Control" Frequency="133.150">
+    <Volumes>RJDG_12_CTR 1,RJDG_12_CTR 2,RJDG_12_CTR 3,RJDG_12_CTR 4,RJDG_12_CTR 5,RJDG_12_CTR 6,RJDG_12_CTR 7</Volumes>
+  </Sector>
+  <Sector Name="F13" Callsign="RJDG_13_CTR" FullName="Fukuoka Control" Frequency="133.600">
+    <Volumes>RJDG_13_CTR 1,RJDG_13_CTR 2,RJDG_13_CTR 3</Volumes>
+  </Sector>
+  <Sector Name="F14" Callsign="RJDG_14_CTR" FullName="Fukuoka Control" Frequency="135.300">
+    <Volumes>RJDG_14_CTR 1,RJDG_14_CTR 2,RJDG_14_CTR 3</Volumes>
+  </Sector>
+  <Sector Name="F15" Callsign="RJDG_15_CTR" FullName="Fukuoka Control" Frequency="127.500">
+    <Volumes>RJDG_15_CTR 1</Volumes>
+  </Sector>
+  <Sector Name="F16" Callsign="RJDG_16_CTR" FullName="Fukuoka Control" Frequency="132.300">
+    <Volumes>RJDG_16_CTR 1,RJDG_16_CTR 2</Volumes>
+  </Sector>
+  <Sector Name="F17" Callsign="RJDG_17_CTR" FullName="Fukuoka Control" Frequency="123.900">
+    <Volumes>RJDG_17_CTR 1</Volumes>
+  </Sector>
+  <Sector Name="F19" Callsign="RJDG_19_CTR" FullName="Fukuoka Control" Frequency="119.350">
+    <Volumes>RJDG_19_CTR 1,RJDG_19_CTR 2,RJDG_19_CTR 3</Volumes>
+  </Sector>
+  <Sector Name="F20" Callsign="RJDG_20_CTR" FullName="Fukuoka Control" Frequency="134.350">
+    <Volumes>RJDG_20_CTR 1,RJDG_20_CTR 2,RJDG_20_CTR 3,RJDG_20_CTR 4,RJDG_20_CTR 5</Volumes>
+  </Sector>
+  <Sector Name="DGA" Callsign="RJDG_A_CTR" FullName="Fukuoka Control" Frequency="133.300">
+    <ResponsibleSectors>F01,F02,F03,F06,F07,F11,F14,F17,F19,F20</ResponsibleSectors>
+  </Sector>
+  <Sector Name="DG" Callsign="RJDG_CTR" FullName="Fukuoka Control" Frequency="133.300">
+    <ResponsibleSectors>DGA,DGC,DGE,DGS,DGW</ResponsibleSectors>
+  </Sector>
+  <Sector Name="DGC" Callsign="RJDG_C_CTR" FullName="Fukuoka Control" Frequency="120.575">
+    <ResponsibleSectors>F04,F13</ResponsibleSectors>
+  </Sector>
+  <Sector Name="DGE" Callsign="RJDG_E_CTR" FullName="Fukuoka Control" Frequency="128.125">
+    <ResponsibleSectors>F05,F08</ResponsibleSectors>
+  </Sector>
+  <Sector Name="DGS" Callsign="RJDG_S_CTR" FullName="Fukuoka Control" Frequency="127.500">
+    <ResponsibleSectors>F15,F16</ResponsibleSectors>
+  </Sector>
+  <Sector Name="DGW" Callsign="RJDG_W_CTR" FullName="Fukuoka Control" Frequency="133.150">
+    <ResponsibleSectors>F12</ResponsibleSectors>
+  </Sector>
+  <Sector Name="T25" Callsign="RJTG_25_CTR" FullName="Tokyo Control" Frequency="133.350">
+    <Volumes>RJTG_25_CTR 1</Volumes>
+  </Sector>
+  <Sector Name="T30" Callsign="RJTG_30_CTR" FullName="Tokyo Control" Frequency="127.500">
+    <Volumes>RJTG_30_CTR 1</Volumes>
+  </Sector>
+  <Sector Name="T31" Callsign="RJTG_31_CTR" FullName="Tokyo Control" Frequency="119.300">
+    <Volumes>RJTG_31_CTR 1</Volumes>
+  </Sector>
+  <Sector Name="T32" Callsign="RJTG_32_CTR" FullName="Tokyo Control" Frequency="124.500">
+    <Volumes>RJTG_32_CTR 1</Volumes>
+  </Sector>
+  <Sector Name="T33" Callsign="RJTG_33_CTR" FullName="Tokyo Control" Frequency="132.300">
+    <Volumes>RJTG_33_CTR 1</Volumes>
+  </Sector>
+  <Sector Name="T34" Callsign="RJTG_34_CTR" FullName="Tokyo Control" Frequency="118.900">
+    <Volumes>RJTG_34_CTR 1</Volumes>
+  </Sector>
+  <Sector Name="T35" Callsign="RJTG_35_CTR" FullName="Tokyo Control" Frequency="124.100">
+    <Volumes>RJTG_35_CTR 1</Volumes>
+  </Sector>
+  <Sector Name="T36" Callsign="RJTG_36_CTR" FullName="Tokyo Control" Frequency="134.000">
+    <Volumes>RJTG_36_CTR 1</Volumes>
+  </Sector>
+  <Sector Name="T38" Callsign="RJTG_38_CTR" FullName="Tokyo Control" Frequency="120.500">
+    <Volumes>RJTG_38_CTR 1</Volumes>
+  </Sector>
+  <Sector Name="T39" Callsign="RJTG_39_CTR" FullName="Tokyo Control" Frequency="132.100">
+    <Volumes>RJTG_39_CTR 1</Volumes>
+  </Sector>
+  <Sector Name="T40" Callsign="RJTG_40_CTR" FullName="Tokyo Control" Frequency="123.700">
+    <Volumes>RJTG_40_CTR 1</Volumes>
+  </Sector>
+  <Sector Name="T41" Callsign="RJTG_41_CTR" FullName="Tokyo Control" Frequency="133.700">
+    <Volumes>RJTG_41_CTR 1</Volumes>
+  </Sector>
+  <Sector Name="T42" Callsign="RJTG_42_CTR" FullName="Tokyo Control" Frequency="125.900">
+    <Volumes>RJTG_42_CTR 1</Volumes>
+  </Sector>
+  <Sector Name="T45" Callsign="RJTG_45_CTR" FullName="Tokyo Control" Frequency="125.700">
+    <Volumes>RJTG_45_CTR 1</Volumes>
+  </Sector>
+  <Sector Name="T46" Callsign="RJTG_46_CTR" FullName="Tokyo Control" Frequency="133.500">
+    <Volumes>RJTG_46_CTR 1</Volumes>
+  </Sector>
+  <Sector Name="TG" Callsign="RJTG_CTR" FullName="Tokyo Control" Frequency="132.300">
+    <ResponsibleSectors>TGE,TGN,TGS,TGW</ResponsibleSectors>
+  </Sector>
+  <Sector Name="TGE" Callsign="RJTG_E_CTR" FullName="Tokyo Control" Frequency="132.300">
+    <ResponsibleSectors>T33,T34,T35,T36</ResponsibleSectors>
+  </Sector>
+  <Sector Name="OCA" Callsign="RJTG_FSS" FullName="Tokyo Radio" Frequency="127.400">
+    <Volumes>RJTG_FSS 1,RJTG_FSS 2</Volumes>
+  </Sector>
+  <Sector Name="TGN" Callsign="RJTG_N_CTR" FullName="Tokyo Control" Frequency="127.500">
+    <ResponsibleSectors>T30,T31,T32</ResponsibleSectors>
+  </Sector>
+  <Sector Name="TGS" Callsign="RJTG_S_CTR" FullName="Tokyo Control" Frequency="133.350">
+    <ResponsibleSectors>T25,T38,T40,T41,T45,T46</ResponsibleSectors>
+  </Sector>
+  <Sector Name="TGW" Callsign="RJTG_W_CTR" FullName="Tokyo Control" Frequency="132.100">
+    <ResponsibleSectors>T39,T42</ResponsibleSectors>
+  </Sector>
+  <Sector Name="AAA" Callsign="RJAA_APP" FullName="Tokyo Approach" Frequency="119.450">
+    <Volumes>RJAA APP 1,RJAA APP 2,RJAA APP 3,RJAA APP 4,RJAA APP 5,RJAA APP 6,RJAA APP 7,RJAA APP 8,RJAA APP 9,RJAA APP 10,RJAA APP 11,RJAA APP 12,RJAA APP 13,RJAA APP 14</Volumes>
+  </Sector>
+  <Sector Name="AAT" Callsign="RJAA_TWR" FullName="Narita Tower" Frequency="118.200">
+    <Volumes>RJAA TWR 1,RJAA TWR 2,RJAA TWR 3</Volumes>
+  </Sector>
+  <Sector Name="AHA" Callsign="RJAH_APP" FullName="Hyakuri Approach" Frequency="120.100">
+    <Volumes>RJAH APP 1,RJAH APP 2,RJAH APP 3,RJAH APP 4,RJAH APP 5,RJAH APP 6,RJAH APP 7,RJAH APP 8,RJAH APP 9,RJAH APP 10,RJAH APP 11,RJAH APP 12,RJAH APP 13,RJAH APP 14</Volumes>
+  </Sector>
+  <Sector Name="AHT" Callsign="RJAH_TWR" FullName="Hyakuri Tower" Frequency="118.025">
+    <Volumes>RJAH TWR 1,RJAH TWR 2,RJAH TWR 3,RJAH TWR 4</Volumes>
+  </Sector>
+  <Sector Name="AWA" Callsign="RJAW_APP" FullName="Iwo Approach" Frequency="123.100">
+    <Volumes>RJAW APP 1</Volumes>
+  </Sector>
+  <Sector Name="AWT" Callsign="RJAW_TWR" FullName="Iwo Tower" Frequency="123.100">
+    <Volumes>RJAW TWR 1</Volumes>
+  </Sector>
+  <Sector Name="BBA" Callsign="RJBB_APP" FullName="Kansai Approach" Frequency="119.025">
+    <Volumes>RJBB APP 1,RJBB APP 2,RJBB APP 3,RJBB APP 4,RJBB APP 5,RJBB APP 6,RJBB APP 7,RJBB APP 8,RJBB APP 9,RJBB APP 10,RJBB APP 11,RJBB APP 12,RJBB APP 13,RJBB APP 14,RJBB APP 15,RJBB APP 16,RJBB APP 17,RJBB APP 18,RJBB APP 19,RJBB APP 20,RJBB APP 21,RJBB APP 22,RJBB APP 23,RJBB APP 24,RJBB APP 25</Volumes>
+  </Sector>
+  <Sector Name="BBT" Callsign="RJBB_TWR" FullName="Kansai Tower" Frequency="118.050">
+    <Volumes>RJBB TWR 1</Volumes>
+  </Sector>
+  <Sector Name="BET" Callsign="RJBE_TWR" FullName="Kobe Tower" Frequency="118.500">
+    <Volumes>RJBE TWR 1,RJBE TWR 2,RJBE TWR 3</Volumes>
+  </Sector>
+  <Sector Name="CAT" Callsign="RJCA_TWR" FullName="Asahikawa Tower" Frequency="123.100">
+    <Volumes>RJCA TWR 1</Volumes>
+  </Sector>
+  <Sector Name="CBT" Callsign="RJCB_TWR" FullName="Obihiro Tower" Frequency="118.700">
+    <Volumes>RJCB TWR 1</Volumes>
+  </Sector>
+  <Sector Name="CCA" Callsign="RJCC_APP" FullName="Chitose Approach" Frequency="120.100">
+    <Volumes>RJCC APP 1,RJCC APP 2,RJCC APP 3,RJCC APP 4,RJCC APP 5,RJCC APP 6,RJCC APP 7</Volumes>
+  </Sector>
+  <Sector Name="CCT" Callsign="RJCC_TWR" FullName="Chitose Tower" Frequency="118.800">
+    <Volumes>RJCC TWR 1,RJCC TWR 2,RJCC TWR 3</Volumes>
+  </Sector>
+  <Sector Name="CHT" Callsign="RJCH_TWR" FullName="Hakodate Tower" Frequency="118.350">
+    <Volumes>RJCH TWR 1</Volumes>
+  </Sector>
+  <Sector Name="CJT" Callsign="RJCJ_TWR" FullName="Chitose Tower" Frequency="118.200">
+    <Volumes>RJCJ TWR 1,RJCJ TWR 2,RJCJ TWR 3</Volumes>
+  </Sector>
+  <Sector Name="CKT" Callsign="RJCK_TWR" FullName="Kushiro Tower" Frequency="118.050">
+    <Volumes>RJCK TWR 1</Volumes>
+  </Sector>
+  <Sector Name="CMT" Callsign="RJCM_TWR" FullName="Memanbetsu Tower" Frequency="118.850">
+    <Volumes>RJCM TWR 1</Volumes>
+  </Sector>
+  <Sector Name="COA" Callsign="RJCO_APP" FullName="Sapporo Approach" Frequency="119.225">
+    <Volumes>RJCO APP 1,RJCO APP 2,RJCO APP 3,RJCO APP 4</Volumes>
+  </Sector>
+  <Sector Name="COT" Callsign="RJCO_TWR" FullName="Sapporo Tower" Frequency="118.100">
+    <Volumes>RJCO TWR 1</Volumes>
+  </Sector>
+  <Sector Name="CTT" Callsign="RJCT_TWR" FullName="Tokachi Tower Tower" Frequency="122.200">
+    <Volumes>RJCT TWR 1</Volumes>
+  </Sector>
+  <Sector Name="DMT" Callsign="RJDM_TWR" FullName="Metabaru Tower" Frequency="123.100">
+    <Volumes>RJDM TWR 1</Volumes>
+  </Sector>
+  <Sector Name="ECA" Callsign="RJEC_APP" FullName="Hidaka Approach" Frequency="128.325">
+    <Volumes>RJEC APP 1,RJEC APP 2,RJEC APP 3,RJEC APP 4,RJEC APP 5,RJEC APP 6</Volumes>
+  </Sector>
+  <Sector Name="ECT" Callsign="RJEC_TWR" FullName="Daisetsu Tower" Frequency="118.550">
+    <Volumes>RJEC TWR 1</Volumes>
+  </Sector>
+  <Sector Name="FAT" Callsign="RJFA_TWR" FullName="Ashiya Tower Tower" Frequency="123.100">
+    <Volumes>RJFA TWR 1,RJFA TWR 2,RJFA TWR 3</Volumes>
+  </Sector>
+  <Sector Name="FFA" Callsign="RJFF_APP" FullName="Fukuoka Approach" Frequency="118.900">
+    <Volumes>RJFF APP 1,RJFF APP 2,RJFF APP 3,RJFF APP 4,RJFF APP 5,RJFF APP 6,RJFF APP 7,RJFF APP 8,RJFF APP 9,RJFF APP 10,RJFF APP 11,RJFF APP 12,RJFF APP 13,RJFF APP 14,RJFF APP 15,RJFF APP 16</Volumes>
+  </Sector>
+  <Sector Name="FFT" Callsign="RJFF_TWR" FullName="Fukuoka Tower" Frequency="118.250">
+    <Volumes>RJFF TWR 1</Volumes>
+  </Sector>
+  <Sector Name="FKA" Callsign="RJFK_APP" FullName="Kagoshima Approach" Frequency="119.400">
+    <Volumes>RJFK APP 1,RJFK APP 2,RJFK APP 3,RJFK APP 4,RJFK APP 5,RJFK APP 6,RJFK APP 7</Volumes>
+  </Sector>
+  <Sector Name="FKT" Callsign="RJFK_TWR" FullName="Kagoshima Tower" Frequency="118.200">
+    <Volumes>RJFK TWR 1</Volumes>
+  </Sector>
+  <Sector Name="FMT" Callsign="RJFM_TWR" FullName="Miyazaki Tower" Frequency="118.300">
+    <Volumes>RJFM TWR 1</Volumes>
+  </Sector>
+  <Sector Name="FNT" Callsign="RJFN_TWR" FullName="Nyuta Tower" Frequency="120.100">
+    <Volumes>RJFN TWR 1</Volumes>
+  </Sector>
+  <Sector Name="FOT" Callsign="RJFO_TWR" FullName="Oita Tower" Frequency="118.800">
+    <Volumes>RJFO TWR 1</Volumes>
+  </Sector>
+  <Sector Name="FRT" Callsign="RJFR_TWR" FullName="Kitakyushu Tower" Frequency="118.850">
+    <Volumes>RJFR TWR 1</Volumes>
+  </Sector>
+  <Sector Name="FST" Callsign="RJFS_TWR" FullName="Saga Tower" Frequency="118.025">
+    <Volumes>RJFS TWR 1</Volumes>
+  </Sector>
+  <Sector Name="FTT" Callsign="RJFT_TWR" FullName="Kumamoto Tower" Frequency="118.700">
+    <Volumes>RJFT TWR 1</Volumes>
+  </Sector>
+  <Sector Name="FUT" Callsign="RJFU_TWR" FullName="Nagasaki Tower" Frequency="118.500">
+    <Volumes>RJFU TWR 1</Volumes>
+  </Sector>
+  <Sector Name="FYA" Callsign="RJFY_APP" FullName="Kanoya Approach" Frequency="122.150">
+    <Volumes>RJFY APP 1,RJFY APP 2,RJFY APP 3</Volumes>
+  </Sector>
+  <Sector Name="FYT" Callsign="RJFY_TWR" FullName="Kanoya Tower" Frequency="126.200">
+    <Volumes>RJFY TWR 1,RJFY TWR 2,RJFY TWR 3</Volumes>
+  </Sector>
+  <Sector Name="FZA" Callsign="RJFZ_APP" FullName="Tsuiki Approach" Frequency="119.225">
+    <Volumes>RJFZ APP 1,RJFZ APP 2,RJFZ APP 3,RJFZ APP 4,RJFZ APP 5,RJFZ APP 6,RJFZ APP 7,RJFZ APP 8,RJFZ APP 9,RJFZ APP 10,RJFZ APP 11,RJFZ APP 12</Volumes>
+  </Sector>
+  <Sector Name="FZT" Callsign="RJFZ_TWR" FullName="Tsuiki Tower" Frequency="123.100">
+    <Volumes>RJFZ TWR 1,RJFZ TWR 2,RJFZ TWR 3</Volumes>
+  </Sector>
+  <Sector Name="GGA" Callsign="RJGG_APP" FullName="Centrair Approach" Frequency="119.175">
+    <Volumes>RJGG APP 1,RJGG APP 2,RJGG APP 3,RJGG APP 4,RJGG APP 5,RJGG APP 6,RJGG APP 7,RJGG APP 8,RJGG APP 9,RJGG APP 10,RJGG APP 11</Volumes>
+  </Sector>
+  <Sector Name="GGT" Callsign="RJGG_TWR" FullName="Centrair Tower" Frequency="118.850">
+    <Volumes>RJGG TWR 1</Volumes>
+  </Sector>
+  <Sector Name="NAT" Callsign="RJNA_TWR" FullName="Nagoya Tower" Frequency="118.700">
+    <Volumes>RJNA TWR 1</Volumes>
+  </Sector>
+  <Sector Name="NGT" Callsign="RJNG_TWR" FullName="Gifu Tower" Frequency="120.100">
+    <Volumes>RJNG TWR 1</Volumes>
+  </Sector>
+  <Sector Name="NHA" Callsign="RJNH_APP" FullName="Hamamatsu Approach" Frequency="120.100">
+    <Volumes>RJNH APP 1,RJNH APP 2,RJNH APP 3,RJNH APP 4</Volumes>
+  </Sector>
+  <Sector Name="NHT" Callsign="RJNH_TWR" FullName="Hamamatsu Tower" Frequency="123.100">
+    <Volumes>RJNH TWR 1</Volumes>
+  </Sector>
+  <Sector Name="NKA" Callsign="RJNK_APP" FullName="Komatsu Approach" Frequency="120.100">
+    <Volumes>RJNK APP 1,RJNK APP 2,RJNK APP 3,RJNK APP 4</Volumes>
+  </Sector>
+  <Sector Name="NKT" Callsign="RJNK_TWR" FullName="Komatsu Tower" Frequency="118.250">
+    <Volumes>RJNK TWR 1</Volumes>
+  </Sector>
+  <Sector Name="NTT" Callsign="RJNT_TWR" FullName="Toyama Tower" Frequency="124.300">
+    <Volumes>RJNT TWR 1</Volumes>
+  </Sector>
+  <Sector Name="NYT" Callsign="RJNY_TWR" FullName="Shizuhama Tower" Frequency="120.100">
+    <Volumes>RJNY TWR 1</Volumes>
+  </Sector>
+  <Sector Name="OAA" Callsign="RJOA_APP" FullName="Hiroshima Approach" Frequency="119.900">
+    <Volumes>RJOA APP 1,RJOA APP 2,RJOA APP 3,RJOA APP 4,RJOA APP 5</Volumes>
+  </Sector>
+  <Sector Name="OAT" Callsign="RJOA_TWR" FullName="Hiroshima Tower" Frequency="118.600">
+    <Volumes>RJOA TWR 1</Volumes>
+  </Sector>
+  <Sector Name="OBT" Callsign="RJOB_TWR" FullName="Okayama Tower" Frequency="124.300">
+    <Volumes>RJOB TWR 1</Volumes>
+  </Sector>
+  <Sector Name="OEA" Callsign="RJOE_APP" FullName="Akeno Approach" Frequency="120.100">
+    <Volumes>RJOE APP 1,RJOE APP 2,RJOE APP 3,RJOE APP 4</Volumes>
+  </Sector>
+  <Sector Name="OET" Callsign="RJOE_TWR" FullName="Akeno Tower" Frequency="125.500">
+    <Volumes>RJOE TWR 1</Volumes>
+  </Sector>
+  <Sector Name="OFT" Callsign="RJOF_TWR" FullName="Hofu Tower" Frequency="120.100">
+    <Volumes>RJOF TWR 1</Volumes>
+  </Sector>
+  <Sector Name="OHA" Callsign="RJOH_APP" FullName="Miho Approach" Frequency="120.100">
+    <Volumes>RJOH APP 1,RJOH APP 2,RJOH APP 3,RJOH APP 4</Volumes>
+  </Sector>
+  <Sector Name="OHT" Callsign="RJOH_TWR" FullName="Miho Tower" Frequency="118.000">
+    <Volumes>RJOH TWR 1</Volumes>
+  </Sector>
+  <Sector Name="OIA" Callsign="RJOI_APP" FullName="Iwakuni Approach" Frequency="128.000">
+    <Volumes>RJOI APP 1,RJOI APP 2,RJOI APP 3,RJOI APP 4,RJOI APP 5,RJOI APP 6,RJOI APP 7,RJOI APP 8,RJOI APP 9,RJOI APP 10,RJOI APP 11</Volumes>
+  </Sector>
+  <Sector Name="OIT" Callsign="RJOI_TWR" FullName="Iwakuni Tower" Frequency="123.800">
+    <Volumes>RJOI TWR 1</Volumes>
+  </Sector>
+  <Sector Name="OKT" Callsign="RJOK_TWR" FullName="Kochi Tower" Frequency="118.750">
+    <Volumes>RJOK TWR 1</Volumes>
+  </Sector>
+  <Sector Name="OMT" Callsign="RJOM_TWR" FullName="Matsuyama Tower" Frequency="118.350">
+    <Volumes>RJOM TWR 1</Volumes>
+  </Sector>
+  <Sector Name="OOT" Callsign="RJOO_TWR" FullName="Osaka Tower" Frequency="118.100">
+    <Volumes>RJOO TWR 1</Volumes>
+  </Sector>
+  <Sector Name="OPT" Callsign="RJOP_TWR" FullName="Komatsushima Tower" Frequency="123.100">
+    <Volumes>RJOP TWR 1</Volumes>
+  </Sector>
+  <Sector Name="OSA" Callsign="RJOS_APP" FullName="Tokushima Approach" Frequency="120.100">
+    <Volumes>RJOS APP 1,RJOS APP 2,RJOS APP 3,RJOS APP 4</Volumes>
+  </Sector>
+  <Sector Name="OST" Callsign="RJOS_TWR" FullName="Tokushima Tower" Frequency="118.000">
+    <Volumes>RJOS TWR 1</Volumes>
+  </Sector>
+  <Sector Name="OTT" Callsign="RJOT_TWR" FullName="Takamatsu Tower" Frequency="118.300">
+    <Volumes>RJOT TWR 1</Volumes>
+  </Sector>
+  <Sector Name="OYT" Callsign="RJOY_TWR" FullName="Yao Tower" Frequency="124.350">
+    <Volumes>RJOY TWR 1,RJOY TWR 2,RJOY TWR 3</Volumes>
+  </Sector>
+  <Sector Name="OZT" Callsign="RJOZ_TWR" FullName="Ozuki Tower" Frequency="122.000">
+    <Volumes>RJOZ TWR 1</Volumes>
+  </Sector>
+  <Sector Name="SAT" Callsign="RJSA_TWR" FullName="Aomori Tower" Frequency="118.300">
+    <Volumes>RJSA TWR 1</Volumes>
+  </Sector>
+  <Sector Name="SHT" Callsign="RJSH_TWR" FullName="Hachinohe Tower" Frequency="123.100">
+    <Volumes>RJSH TWR 1</Volumes>
+  </Sector>
+  <Sector Name="SKA" Callsign="RJSK_APP" FullName="Shirakami Approach" Frequency="119.250">
+    <Volumes>RJSK APP 1,RJSK APP 2,RJSK APP 3,RJSK APP 4,RJSK APP 5</Volumes>
+  </Sector>
+  <Sector Name="SKT" Callsign="RJSK_TWR" FullName="Akita Tower" Frequency="118.600">
+    <Volumes>RJSK TWR 1</Volumes>
+  </Sector>
+  <Sector Name="SMA" Callsign="RJSM_APP" FullName="Misawa Approach" Frequency="120.100">
+    <Volumes>RJSM APP 1,RJSM APP 2,RJSM APP 3,RJSM APP 4,RJSM APP 5</Volumes>
+  </Sector>
+  <Sector Name="SMT" Callsign="RJSM_TWR" FullName="Misawa Tower" Frequency="118.100">
+    <Volumes>RJSM TWR 1</Volumes>
+  </Sector>
+  <Sector Name="SNA" Callsign="RJSN_APP" FullName="Niigata Approach" Frequency="119.050">
+    <Volumes>RJSN APP 1,RJSN APP 2,RJSN APP 3</Volumes>
+  </Sector>
+  <Sector Name="SNT" Callsign="RJSN_TWR" FullName="Niigata Tower" Frequency="118.000">
+    <Volumes>RJSN TWR 1</Volumes>
+  </Sector>
+  <Sector Name="SOT" Callsign="RJSO_TWR" FullName="Ominato Tower" Frequency="122.000">
+    <Volumes>RJSO TWR 1</Volumes>
+  </Sector>
+  <Sector Name="SSA" Callsign="RJSS_APP" FullName="Sendai Approach" Frequency="120.000">
+    <Volumes>RJSS APP 1</Volumes>
+  </Sector>
+  <Sector Name="SST" Callsign="RJSS_TWR" FullName="Sendai Tower" Frequency="118.700">
+    <Volumes>RJSS TWR 1</Volumes>
+  </Sector>
+  <Sector Name="STA" Callsign="RJST_APP" FullName="Matsushima Approach" Frequency="120.100">
+    <Volumes>RJST APP 1,RJST APP 2,RJST APP 3,RJST APP 4</Volumes>
+  </Sector>
+  <Sector Name="STT" Callsign="RJST_TWR" FullName="Matsushima Tower" Frequency="123.100">
+    <Volumes>RJST TWR 1</Volumes>
+  </Sector>
+  <Sector Name="SUT" Callsign="RJSU_TWR" FullName="Miyagi Tower" Frequency="122.200">
+    <Volumes>RJSU TWR 1</Volumes>
+  </Sector>
+  <Sector Name="TAT" Callsign="RJTA_TWR" FullName="Atsugi Tower" Frequency="123.100">
+    <Volumes>RJTA TWR 1,RJTA TWR 2,RJTA TWR 3</Volumes>
+  </Sector>
+  <Sector Name="TCT" Callsign="RJTC_TWR" FullName="Tachikawa Tower" Frequency="118.850">
+    <Volumes>RJTC TWR 1</Volumes>
+  </Sector>
+  <Sector Name="TET" Callsign="RJTE_TWR" FullName="Tateyama Tower Tower" Frequency="122.000">
+    <Volumes>RJTE TWR 1</Volumes>
+  </Sector>
+  <Sector Name="TJT" Callsign="RJTJ_TWR" FullName="Iruma Tower" Frequency="122.050">
+    <Volumes>RJTJ TWR 1</Volumes>
+  </Sector>
+  <Sector Name="TKT" Callsign="RJTK_TWR" FullName="Kisarazu Tower" Frequency="123.100">
+    <Volumes>RJTK TWR 1,RJTK TWR 2,RJTK TWR 3,RJTK TWR 4</Volumes>
+  </Sector>
+  <Sector Name="TLT" Callsign="RJTL_TWR" FullName="Shimofusa Tower" Frequency="126.200">
+    <Volumes>RJTL TWR 1,RJTL TWR 2,RJTL TWR 3</Volumes>
+  </Sector>
+  <Sector Name="TTA" Callsign="RJTT_APP" FullName="Tokyo Approach" Frequency="119.100">
+    <Volumes>RJTT APP 1,RJTT APP 2,RJTT APP 3,RJTT APP 4,RJTT APP 5,RJTT APP 6</Volumes>
+  </Sector>
+  <Sector Name="TTT" Callsign="RJTT_TWR" FullName="Tokyo Tower" Frequency="118.100">
+    <Volumes>RJTT TWR 1</Volumes>
+  </Sector>
+  <Sector Name="TUA" Callsign="RJTU_APP" FullName="Utsunomiya Approach" Frequency="120.100">
+    <Volumes>RJTU APP 1,RJTU APP 2,RJTU APP 3</Volumes>
+  </Sector>
+  <Sector Name="TUT" Callsign="RJTU_TWR" FullName="Utsunomiya Tower" Frequency="122.200">
+    <Volumes>RJTU TWR 1</Volumes>
+  </Sector>
+  <Sector Name="TYA" Callsign="RJTY_APP" FullName="Yokota Approach" Frequency="118.300">
+    <Volumes>RJTY APP 1,RJTY APP 2,RJTY APP 3,RJTY APP 4,RJTY APP 5,RJTY APP 6,RJTY APP 7,RJTY APP 8</Volumes>
+  </Sector>
+  <Sector Name="TYT" Callsign="RJTY_TWR" FullName="Yokota Tower" Frequency="134.300">
+    <Volumes>RJTY TWR 1</Volumes>
+  </Sector>
+  <Sector Name="OAHA" Callsign="ROAH_APP" FullName="Naha Approach" Frequency="118.850">
+    <Volumes>ROAH APP 1,ROAH APP 2,ROAH APP 3</Volumes>
+  </Sector>
+  <Sector Name="OAHT" Callsign="ROAH_TWR" FullName="Naha Tower" Frequency="118.100">
+    <Volumes>ROAH TWR 1,ROAH TWR 2,ROAH TWR 3</Volumes>
+  </Sector>
+  <Sector Name="ODNT" Callsign="RODN_TWR" FullName="Kadena Tower" Frequency="134.100">
+    <Volumes>RODN TWR 1</Volumes>
+  </Sector>
+  <Sector Name="OIGT" Callsign="ROIG_TWR" FullName="Ishigaki Tower" Frequency="118.000">
+    <Volumes>ROIG TWR 1</Volumes>
+  </Sector>
+  <Sector Name="OMYA" Callsign="ROMY_APP" FullName="Sakishima Approach" Frequency="120.300">
+    <Volumes>ROMY APP 1,ROMY APP 2,ROMY APP 3,ROMY APP 4,ROMY APP 5</Volumes>
+  </Sector>
+  <Sector Name="OMYT" Callsign="ROMY_TWR" FullName="Miyako Tower" Frequency="118.200">
+    <Volumes>ROMY TWR 1</Volumes>
+  </Sector>
+  <Sector Name="ORST" Callsign="RORS_TWR" FullName="Shimoji Tower" Frequency="118.300">
+    <Volumes>RORS TWR 1</Volumes>
+  </Sector>
+  <Sector Name="OTMT" Callsign="ROTM_TWR" FullName="Futenma Tower" Frequency="118.800">
+    <Volumes>ROTM TWR 1</Volumes>
+  </Sector>
+</Sectors>

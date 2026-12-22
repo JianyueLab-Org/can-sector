@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Maps>
+  <Map Type="System2" Name="SID CONV · IWT5 12" Priority="4" Center="+340204.000+1313247.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+34.065486+131.925472/+34.079900+132.147308</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="FMT19">+34.065486+131.925472</Point>
+      <Point Name="IWT">+34.079900+132.147308</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · IWT5 30" Priority="4" Center="+340204.000+1313247.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+34.065486+131.925472/+34.079900+132.147308</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="FMT19">+34.065486+131.925472</Point>
+      <Point Name="IWT">+34.079900+132.147308</Point>
+    </Label>
+  </Map>
+</Maps>

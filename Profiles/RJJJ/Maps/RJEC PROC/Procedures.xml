@@ -1,0 +1,118 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Maps>
+  <Map Type="System2" Name="IAP · 16 RNP Y" Priority="3" Center="+434015.000+1422651.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+43.566467+142.375872/+43.637422+142.346022</Line>
+    <Line Width="1.3">+43.637422+142.346022/+43.675008+142.330181</Line>
+    <Line Width="1.3">+43.675008+142.330181/+43.714106+142.353103</Line>
+    <Line Width="1.3">+43.714106+142.353103/+43.718631+142.365403</Line>
+    <Line Width="1.3">+43.718631+142.365403/+43.703969+142.425389</Line>
+    <Line Width="1.3">+43.703969+142.425389/+43.680844+142.440822</Line>
+    <Line Width="1.3">+43.451106+142.283592/+43.566467+142.375872</Line>
+    <Line Width="0.8" Pattern="Dashed">+43.680844+142.440822/+43.572217+142.513153</Line>
+    <Line Width="0.8" Pattern="Dashed">+43.572217+142.513153/+43.667264+142.456847</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="ASIBE">+43.451106+142.283592</Point>
+      <Point Name="SUPSI">+43.566467+142.375872</Point>
+      <Point Name="GORYO">+43.637422+142.346022</Point>
+      <Point Name="EC651">+43.675008+142.330181</Point>
+      <Point Name="EC652">+43.714106+142.353103</Point>
+      <Point Name="EC653">+43.718631+142.365403</Point>
+      <Point Name="EC654">+43.703969+142.425389</Point>
+      <Point Name="EC660">+43.572217+142.513153</Point>
+      <Point Name="AWE">+43.667264+142.456847</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 16 RNP Z" Priority="3" Center="+434015.000+1422651.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+43.882211+142.395244/+43.799039+142.403003</Line>
+    <Line Width="1.3">+43.799039+142.403003/+43.727511+142.409661</Line>
+    <Line Width="1.3">+43.727511+142.409661/+43.680844+142.440822</Line>
+    <Line Width="1.3">+43.874681+142.243206/+43.882211+142.395244</Line>
+    <Line Width="0.8" Pattern="Dashed">+43.680844+142.440822/+43.572217+142.513153</Line>
+    <Line Width="0.8" Pattern="Dashed">+43.572217+142.513153/+43.667264+142.456847</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="OSOBA">+43.874681+142.243206</Point>
+      <Point Name="PIPPU">+43.882211+142.395244</Point>
+      <Point Name="YONKA">+43.799039+142.403003</Point>
+      <Point Name="TYUBE">+43.727511+142.409661</Point>
+      <Point Name="EC660">+43.572217+142.513153</Point>
+      <Point Name="AWE">+43.667264+142.456847</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 34 ILS Y" Priority="3" Center="+434015.000+1422651.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+43.566144+142.517181/+43.589644+142.501564</Line>
+    <Line Width="1.3">+43.589644+142.501564/+43.660589+142.454331</Line>
+    <Line Width="1.3">+43.667264+142.456847/+43.543444+142.357425</Line>
+    <Line Width="1.3">+43.543444+142.357425/+43.524256+142.443103</Line>
+    <Line Width="1.3">+43.524256+142.443103/+43.536253+142.537031</Line>
+    <Line Width="1.3">+43.536253+142.537031/+43.566144+142.517181</Line>
+    <Line Width="0.8" Pattern="Dashed">+43.660589+142.454331/+43.667264+142.456847</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="AWE">+43.667264+142.456847</Point>
+      <Point Name="D220I">+43.543444+142.357425</Point>
+      <Point Name="D193I">+43.524256+142.443103</Point>
+      <Point Name="AOIKE">+43.536253+142.537031</Point>
+      <Point Name="CF34">+43.566144+142.517181</Point>
+      <Point Name="BOUZU">+43.589644+142.501564</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 34 ILS Z" Priority="3" Center="+434015.000+1422651.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+43.566144+142.517181/+43.589644+142.501564</Line>
+    <Line Width="1.3">+43.589644+142.501564/+43.660589+142.454331</Line>
+    <Line Width="1.3">+43.451106+142.283592/+43.543444+142.357425</Line>
+    <Line Width="1.3">+43.543444+142.357425/+43.524256+142.443103</Line>
+    <Line Width="1.3">+43.524256+142.443103/+43.536253+142.537031</Line>
+    <Line Width="1.3">+43.536253+142.537031/+43.566144+142.517181</Line>
+    <Line Width="0.8" Pattern="Dashed">+43.660589+142.454331/+43.667264+142.456847</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="ASIBE">+43.451106+142.283592</Point>
+      <Point Name="D220I">+43.543444+142.357425</Point>
+      <Point Name="D193I">+43.524256+142.443103</Point>
+      <Point Name="AOIKE">+43.536253+142.537031</Point>
+      <Point Name="CF34">+43.566144+142.517181</Point>
+      <Point Name="BOUZU">+43.589644+142.501564</Point>
+      <Point Name="AWE">+43.667264+142.456847</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · AWE5R 16" Priority="4" Center="+434015.000+1422651.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+43.808600+142.443197/+43.667264+142.456847</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D005I">+43.808600+142.443197</Point>
+      <Point Name="AWE">+43.667264+142.456847</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · AWE5R 34" Priority="4" Center="+434015.000+1422651.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+43.699772+142.428844/+43.808600+142.443197</Line>
+    <Line Width="0.8" Pattern="Dashed">+43.808600+142.443197/+43.667264+142.456847</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="AWE02">+43.699772+142.428844</Point>
+      <Point Name="D005I">+43.808600+142.443197</Point>
+      <Point Name="AWE">+43.667264+142.456847</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · KAGRA4 16" Priority="4" Center="+434015.000+1422651.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+43.660589+142.454331/+43.667264+142.456847</Line>
+    <Line Width="0.8" Pattern="Dashed">+43.667264+142.456847/+43.672972+142.330367</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DER16">+43.660589+142.454331</Point>
+      <Point Name="AWE">+43.667264+142.456847</Point>
+      <Point Name="KAGRA">+43.672972+142.330367</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · KAGRA4 34" Priority="4" Center="+434015.000+1422651.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+43.699772+142.428844/+43.667264+142.456847</Line>
+    <Line Width="0.8" Pattern="Dashed">+43.667264+142.456847/+43.672972+142.330367</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="AWE02">+43.699772+142.428844</Point>
+      <Point Name="AWE">+43.667264+142.456847</Point>
+      <Point Name="KAGRA">+43.672972+142.330367</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · OSOBA 16" Priority="5" Center="+434015.000+1422651.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">+43.451106+142.283592/+43.874681+142.243206</Line>
+    <Line Width="0.8">+43.874681+142.243206/+43.451106+142.283592</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="ASIBE">+43.451106+142.283592</Point>
+      <Point Name="OSOBA">+43.874681+142.243206</Point>
+    </Label>
+  </Map>
+</Maps>

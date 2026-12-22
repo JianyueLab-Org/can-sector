@@ -5,11 +5,13 @@ namespace LevelTools;
 /// <summary>
 /// 显示单位：高度米 / 英尺，速度公里每小时 / 节，非管辖航迹缩略标牌。
 /// 存在客户端数据目录 LevelTools\units.txt；默认米、公里每小时、缩略标牌开。
+/// 配置包目录里有 Units.txt（同样的写法，如 RJJJ 的 level=ft、speed=kt）时以它为默认，选择另存 units-<配置包>.txt。
 /// 只改显示：计划和网络上的高度、速度始终是英尺和节。
 /// </summary>
 internal static class Units
 {
-    private static string File_ => Path.Combine(Helpers.GetClientDataFolder(), "LevelTools", "units.txt");
+    private static string fileName = "units.txt";
+    private static string File_ => Path.Combine(Helpers.GetClientDataFolder(), "LevelTools", fileName);
 
     public static bool Metric { get; private set; } = true;
     public static bool MetricSpeed { get; private set; } = true;
@@ -17,12 +19,24 @@ internal static class Units
 
     public static event Action? Changed;
 
-    public static void Load()
+    /// <param name="pluginDirectory">插件目录：&lt;配置包&gt;\CanPlugins\LevelTools。</param>
+    public static void Load(string pluginDirectory)
+    {
+        var profile = new DirectoryInfo(pluginDirectory).Parent?.Parent;
+        if (profile != null && Path.Combine(profile.FullName, "Units.txt") is var defaults && File.Exists(defaults))
+        {
+            fileName = $"units-{profile.Name}.txt";
+            Read(defaults);
+        }
+        Read(File_);
+    }
+
+    private static void Read(string path)
     {
         try
         {
-            if (!File.Exists(File_)) return;
-            foreach (var line in File.ReadAllLines(File_))
+            if (!File.Exists(path)) return;
+            foreach (var line in File.ReadAllLines(path))
             {
                 var kv = line.Split('=', 2, StringSplitOptions.TrimEntries);
                 if (kv.Length != 2) continue;

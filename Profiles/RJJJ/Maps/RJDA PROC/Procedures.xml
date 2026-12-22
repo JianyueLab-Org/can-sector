@@ -1,0 +1,165 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Maps>
+  <Map Type="System2" Name="IAP · 13 RNP X" Priority="3" Center="+322856.000+1300932.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+32.558797+130.027892/+32.527581+130.081533</Line>
+    <Line Width="1.3">+32.527581+130.081533/+32.485058+130.154486</Line>
+    <Line Width="1.3">+32.598906+130.106939/+32.605836+130.048303</Line>
+    <Line Width="1.3">+32.605836+130.048303/+32.558797+130.027892</Line>
+    <Line Width="0.8" Pattern="Dashed">+32.485058+130.154486/+32.456633+130.203172</Line>
+    <Line Width="0.8" Pattern="Dashed">+32.456633+130.203172/+32.655411+130.490411</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="TSUJI">+32.598906+130.106939</Point>
+      <Point Name="ITUWA">+32.605836+130.048303</Point>
+      <Point Name="SAKIZ">+32.558797+130.027892</Point>
+      <Point Name="MIZKA">+32.527581+130.081533</Point>
+      <Point Name="DZ350">+32.456633+130.203172</Point>
+      <Point Name="FUGEN">+32.655411+130.490411</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 13 RNP Y" Priority="3" Center="+322856.000+1300932.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+32.558797+130.027892/+32.527892+130.081000</Line>
+    <Line Width="1.3">+32.527892+130.081000/+32.485058+130.154486</Line>
+    <Line Width="1.3">+32.598906+130.106939/+32.605836+130.048303</Line>
+    <Line Width="1.3">+32.605836+130.048303/+32.558797+130.027892</Line>
+    <Line Width="0.8" Pattern="Dashed">+32.485058+130.154486/+32.456633+130.203172</Line>
+    <Line Width="0.8" Pattern="Dashed">+32.456633+130.203172/+32.655411+130.490411</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="TSUJI">+32.598906+130.106939</Point>
+      <Point Name="ITUWA">+32.605836+130.048303</Point>
+      <Point Name="SAKIZ">+32.558797+130.027892</Point>
+      <Point Name="VELGO">+32.527892+130.081000</Point>
+      <Point Name="DZ350">+32.456633+130.203172</Point>
+      <Point Name="FUGEN">+32.655411+130.490411</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 13 RNP Z" Priority="3" Center="+322856.000+1300932.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+32.558797+130.027892/+32.527581+130.081533</Line>
+    <Line Width="1.3">+32.527581+130.081533/+32.485058+130.154486</Line>
+    <Line Width="1.3">+32.598906+130.106939/+32.605836+130.048303</Line>
+    <Line Width="1.3">+32.605836+130.048303/+32.558797+130.027892</Line>
+    <Line Width="0.8" Pattern="Dashed">+32.485058+130.154486/+32.655411+130.490411</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="TSUJI">+32.598906+130.106939</Point>
+      <Point Name="ITUWA">+32.605836+130.048303</Point>
+      <Point Name="SAKIZ">+32.558797+130.027892</Point>
+      <Point Name="MIZKA">+32.527581+130.081533</Point>
+      <Point Name="FUGEN">+32.655411+130.490411</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 31 RNP X" Priority="3" Center="+322856.000+1300932.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+32.382233+130.330314/+32.413550+130.276844</Line>
+    <Line Width="1.3">+32.413550+130.276844/+32.448108+130.217761</Line>
+    <Line Width="1.3">+32.448108+130.217761/+32.471417+130.177858</Line>
+    <Line Width="1.3">+32.460133+130.454167/+32.382233+130.330314</Line>
+    <Line Width="0.8" Pattern="Dashed">+32.471417+130.177858/+32.518578+130.096994</Line>
+    <Line Width="0.8" Pattern="Dashed">+32.518578+130.096994/+32.460133+130.454167</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="IRUKA">+32.460133+130.454167</Point>
+      <Point Name="DATEK">+32.382233+130.330314</Point>
+      <Point Name="GOSKI">+32.413550+130.276844</Point>
+      <Point Name="DZ150">+32.448108+130.217761</Point>
+      <Point Name="DZ152">+32.471417+130.177858</Point>
+      <Point Name="DZ153">+32.518578+130.096994</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 31 RNP Y" Priority="3" Center="+322856.000+1300932.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+32.382233+130.330314/+32.413239+130.277381</Line>
+    <Line Width="1.3">+32.413239+130.277381/+32.448108+130.217761</Line>
+    <Line Width="1.3">+32.448108+130.217761/+32.471417+130.177858</Line>
+    <Line Width="1.3">+32.460133+130.454167/+32.382233+130.330314</Line>
+    <Line Width="0.8" Pattern="Dashed">+32.471417+130.177858/+32.518578+130.096994</Line>
+    <Line Width="0.8" Pattern="Dashed">+32.518578+130.096994/+32.460133+130.454167</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="IRUKA">+32.460133+130.454167</Point>
+      <Point Name="DATEK">+32.382233+130.330314</Point>
+      <Point Name="OBDAX">+32.413239+130.277381</Point>
+      <Point Name="DZ150">+32.448108+130.217761</Point>
+      <Point Name="DZ152">+32.471417+130.177858</Point>
+      <Point Name="DZ153">+32.518578+130.096994</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 31 RNP Z" Priority="3" Center="+322856.000+1300932.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+32.382233+130.330314/+32.413550+130.276844</Line>
+    <Line Width="1.3">+32.413550+130.276844/+32.448108+130.217761</Line>
+    <Line Width="1.3">+32.448108+130.217761/+32.476539+130.169086</Line>
+    <Line Width="1.3">+32.460133+130.454167/+32.382233+130.330314</Line>
+    <Line Width="0.8" Pattern="Dashed">+32.476539+130.169086/+32.460133+130.454167</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="IRUKA">+32.460133+130.454167</Point>
+      <Point Name="DATEK">+32.382233+130.330314</Point>
+      <Point Name="GOSKI">+32.413550+130.276844</Point>
+      <Point Name="DZ150">+32.448108+130.217761</Point>
+      <Point Name="DZ151">+32.476539+130.169086</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 31 VOR DME" Priority="3" Center="+322856.000+1300932.000" CustomColourName="ApproachOther">
+    <Line Width="1.3" Pattern="Dashed">+32.389572+130.349208/+32.415761+130.294922</Line>
+    <Line Width="1.3" Pattern="Dashed">+32.415761+130.294922/+32.438258+130.248217</Line>
+    <Line Width="1.3" Pattern="Dashed">+32.438258+130.248217/+32.456392+130.210531</Line>
+    <Line Width="1.3" Pattern="Dashed">+32.456392+130.210531/+32.472867+130.176258</Line>
+    <Line Width="1.3" Pattern="Dashed">+32.480236+130.160967/+32.389572+130.349208</Line>
+    <Line Width="0.8" Pattern="Dashed">+32.472867+130.176258/+32.480236+130.160967</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="AKE">+32.480236+130.160967</Point>
+      <Point Name="CF31">+32.389572+130.349208</Point>
+      <Point Name="SUMOT">+32.415761+130.294922</Point>
+      <Point Name="51VOR">+32.438258+130.248217</Point>
+      <Point Name="29VOR">+32.456392+130.210531</Point>
+      <Point Name="MA31">+32.472867+130.176258</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · HABOH4 13" Priority="4" Center="+322856.000+1300932.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+32.589308+130.364706/+32.655411+130.490411</Line>
+    <Line Width="0.8" Pattern="Dashed">+32.655411+130.490411/+32.756694+130.654647</Line>
+    <Line Width="0.8" Pattern="Dashed">+32.655411+130.490411/+33.058944+130.450392</Line>
+    <Line Width="0.8" Pattern="Dashed">+33.058944+130.450392/+33.142169+130.442239</Line>
+    <Line Width="0.8" Pattern="Dashed">+33.142169+130.442239/+33.335094+130.279942</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="HABOH">+32.589308+130.364706</Point>
+      <Point Name="FUGEN">+32.655411+130.490411</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · HABOH4 31" Priority="4" Center="+322856.000+1300932.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+32.589308+130.364706/+32.655411+130.490411</Line>
+    <Line Width="0.8" Pattern="Dashed">+32.655411+130.490411/+32.756694+130.654647</Line>
+    <Line Width="0.8" Pattern="Dashed">+32.655411+130.490411/+33.058944+130.450392</Line>
+    <Line Width="0.8" Pattern="Dashed">+33.058944+130.450392/+33.142169+130.442239</Line>
+    <Line Width="0.8" Pattern="Dashed">+33.142169+130.442239/+33.335094+130.279942</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="HABOH">+32.589308+130.364706</Point>
+      <Point Name="FUGEN">+32.655411+130.490411</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · IRUKA 13" Priority="5" Center="+322856.000+1300932.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">+32.655411+130.490411/+32.460133+130.454167</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="FUGEN">+32.655411+130.490411</Point>
+      <Point Name="IRUKA">+32.460133+130.454167</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · IRUKA 31" Priority="5" Center="+322856.000+1300932.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">+32.655411+130.490411/+32.460133+130.454167</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="FUGEN">+32.655411+130.490411</Point>
+      <Point Name="IRUKA">+32.460133+130.454167</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · TSUJI 13" Priority="5" Center="+322856.000+1300932.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">+32.655411+130.490411/+32.629797+130.315533</Line>
+    <Line Width="0.8">+32.629797+130.315533/+32.598906+130.106939</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="FUGEN">+32.655411+130.490411</Point>
+      <Point Name="SETME">+32.629797+130.315533</Point>
+      <Point Name="TSUJI">+32.598906+130.106939</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · TSUJI 31" Priority="5" Center="+322856.000+1300932.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">+32.655411+130.490411/+32.629797+130.315533</Line>
+    <Line Width="0.8">+32.629797+130.315533/+32.598906+130.106939</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="FUGEN">+32.655411+130.490411</Point>
+      <Point Name="SETME">+32.629797+130.315533</Point>
+      <Point Name="TSUJI">+32.598906+130.106939</Point>
+    </Label>
+  </Map>
+</Maps>

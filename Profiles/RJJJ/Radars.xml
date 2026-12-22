@@ -1,0 +1,1299 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Radars>
+  <Radar Name="SIM RJAA SSR_ModeC" Type="SSR_ModeC" Elevation="235" MaxRange="200">
+    <Lat>35.765278</Lat>
+    <Long>140.385556</Long>
+  </Radar>
+  <Radar Name="SIM RJAA SMR_ADSB" Type="SMR_ADSB" Elevation="150" MaxRange="6">
+    <Lat>35.765278</Lat>
+    <Long>140.385556</Long>
+  </Radar>
+  <Radar Name="SIM RJAF SSR_ModeC" Type="SSR_ModeC" Elevation="2257" MaxRange="200">
+    <Lat>36.166667</Lat>
+    <Long>137.922778</Long>
+  </Radar>
+  <Radar Name="SIM RJAF SMR_ADSB" Type="SMR_ADSB" Elevation="2172" MaxRange="6">
+    <Lat>36.166667</Lat>
+    <Long>137.922778</Long>
+  </Radar>
+  <Radar Name="SIM RJAH SSR_ModeC" Type="SSR_ModeC" Elevation="207" MaxRange="200">
+    <Lat>36.181667</Lat>
+    <Long>140.414722</Long>
+  </Radar>
+  <Radar Name="SIM RJAH SMR_ADSB" Type="SMR_ADSB" Elevation="122" MaxRange="6">
+    <Lat>36.181667</Lat>
+    <Long>140.414722</Long>
+  </Radar>
+  <Radar Name="SIM RJAN SSR_ModeC" Type="SSR_ModeC" Elevation="194" MaxRange="200">
+    <Lat>34.369444</Lat>
+    <Long>139.268611</Long>
+  </Radar>
+  <Radar Name="SIM RJAN SMR_ADSB" Type="SMR_ADSB" Elevation="109" MaxRange="6">
+    <Lat>34.369444</Lat>
+    <Long>139.268611</Long>
+  </Radar>
+  <Radar Name="SIM RJAW SSR_ModeC" Type="SSR_ModeC" Elevation="519" MaxRange="200">
+    <Lat>24.784167</Lat>
+    <Long>141.322778</Long>
+  </Radar>
+  <Radar Name="SIM RJAW SMR_ADSB" Type="SMR_ADSB" Elevation="434" MaxRange="6">
+    <Lat>24.784167</Lat>
+    <Long>141.322778</Long>
+  </Radar>
+  <Radar Name="SIM RJAZ SSR_ModeC" Type="SSR_ModeC" Elevation="554" MaxRange="200">
+    <Lat>34.189444</Lat>
+    <Long>139.133611</Long>
+  </Radar>
+  <Radar Name="SIM RJAZ SMR_ADSB" Type="SMR_ADSB" Elevation="469" MaxRange="6">
+    <Lat>34.189444</Lat>
+    <Long>139.133611</Long>
+  </Radar>
+  <Radar Name="SIM RJBB SSR_ModeC" Type="SSR_ModeC" Elevation="117" MaxRange="200">
+    <Lat>34.434167</Lat>
+    <Long>135.232778</Long>
+  </Radar>
+  <Radar Name="SIM RJBB SMR_ADSB" Type="SMR_ADSB" Elevation="32" MaxRange="6">
+    <Lat>34.434167</Lat>
+    <Long>135.232778</Long>
+  </Radar>
+  <Radar Name="SIM RJBD SSR_ModeC" Type="SSR_ModeC" Elevation="393" MaxRange="200">
+    <Lat>33.662222</Lat>
+    <Long>135.364444</Long>
+  </Radar>
+  <Radar Name="SIM RJBD SMR_ADSB" Type="SMR_ADSB" Elevation="308" MaxRange="6">
+    <Lat>33.662222</Lat>
+    <Long>135.364444</Long>
+  </Radar>
+  <Radar Name="SIM RJBE SSR_ModeC" Type="SSR_ModeC" Elevation="118" MaxRange="200">
+    <Lat>34.632778</Lat>
+    <Long>135.223889</Long>
+  </Radar>
+  <Radar Name="SIM RJBE SMR_ADSB" Type="SMR_ADSB" Elevation="33" MaxRange="6">
+    <Lat>34.632778</Lat>
+    <Long>135.223889</Long>
+  </Radar>
+  <Radar Name="SIM RJBK SSR_ModeC" Type="SSR_ModeC" Elevation="101" MaxRange="200">
+    <Lat>34.591389</Lat>
+    <Long>133.933333</Long>
+  </Radar>
+  <Radar Name="SIM RJBK SMR_ADSB" Type="SMR_ADSB" Elevation="16" MaxRange="6">
+    <Lat>34.591389</Lat>
+    <Long>133.933333</Long>
+  </Radar>
+  <Radar Name="SIM RJBT SSR_ModeC" Type="SSR_ModeC" Elevation="678" MaxRange="200">
+    <Lat>35.512778</Lat>
+    <Long>134.786944</Long>
+  </Radar>
+  <Radar Name="SIM RJBT SMR_ADSB" Type="SMR_ADSB" Elevation="593" MaxRange="6">
+    <Lat>35.512778</Lat>
+    <Long>134.786944</Long>
+  </Radar>
+  <Radar Name="SIM RJCA SSR_ModeC" Type="SSR_ModeC" Elevation="477" MaxRange="200">
+    <Lat>43.794444</Lat>
+    <Long>142.365000</Long>
+  </Radar>
+  <Radar Name="SIM RJCA SMR_ADSB" Type="SMR_ADSB" Elevation="392" MaxRange="6">
+    <Lat>43.794444</Lat>
+    <Long>142.365000</Long>
+  </Radar>
+  <Radar Name="SIM RJCB SSR_ModeC" Type="SSR_ModeC" Elevation="590" MaxRange="200">
+    <Lat>42.733333</Lat>
+    <Long>143.217222</Long>
+  </Radar>
+  <Radar Name="SIM RJCB SMR_ADSB" Type="SMR_ADSB" Elevation="505" MaxRange="6">
+    <Lat>42.733333</Lat>
+    <Long>143.217222</Long>
+  </Radar>
+  <Radar Name="SIM RJCC SSR_ModeC" Type="SSR_ModeC" Elevation="170" MaxRange="200">
+    <Lat>42.775278</Lat>
+    <Long>141.692500</Long>
+  </Radar>
+  <Radar Name="SIM RJCC SMR_ADSB" Type="SMR_ADSB" Elevation="85" MaxRange="6">
+    <Lat>42.775278</Lat>
+    <Long>141.692500</Long>
+  </Radar>
+  <Radar Name="SIM RJCH SSR_ModeC" Type="SSR_ModeC" Elevation="212" MaxRange="200">
+    <Lat>41.770000</Lat>
+    <Long>140.821944</Long>
+  </Radar>
+  <Radar Name="SIM RJCH SMR_ADSB" Type="SMR_ADSB" Elevation="127" MaxRange="6">
+    <Lat>41.770000</Lat>
+    <Long>140.821944</Long>
+  </Radar>
+  <Radar Name="SIM RJCJ SSR_ModeC" Type="SSR_ModeC" Elevation="189" MaxRange="200">
+    <Lat>42.794444</Lat>
+    <Long>141.666389</Long>
+  </Radar>
+  <Radar Name="SIM RJCJ SMR_ADSB" Type="SMR_ADSB" Elevation="104" MaxRange="6">
+    <Lat>42.794444</Lat>
+    <Long>141.666389</Long>
+  </Radar>
+  <Radar Name="SIM RJCK SSR_ModeC" Type="SSR_ModeC" Elevation="411" MaxRange="200">
+    <Lat>43.040833</Lat>
+    <Long>144.193056</Long>
+  </Radar>
+  <Radar Name="SIM RJCK SMR_ADSB" Type="SMR_ADSB" Elevation="326" MaxRange="6">
+    <Lat>43.040833</Lat>
+    <Long>144.193056</Long>
+  </Radar>
+  <Radar Name="SIM RJCM SSR_ModeC" Type="SSR_ModeC" Elevation="209" MaxRange="200">
+    <Lat>43.880556</Lat>
+    <Long>144.164167</Long>
+  </Radar>
+  <Radar Name="SIM RJCM SMR_ADSB" Type="SMR_ADSB" Elevation="124" MaxRange="6">
+    <Lat>43.880556</Lat>
+    <Long>144.164167</Long>
+  </Radar>
+  <Radar Name="SIM RJCN SSR_ModeC" Type="SSR_ModeC" Elevation="314" MaxRange="200">
+    <Lat>43.577500</Lat>
+    <Long>144.960000</Long>
+  </Radar>
+  <Radar Name="SIM RJCN SMR_ADSB" Type="SMR_ADSB" Elevation="229" MaxRange="6">
+    <Lat>43.577500</Lat>
+    <Long>144.960000</Long>
+  </Radar>
+  <Radar Name="SIM RJCO SSR_ModeC" Type="SSR_ModeC" Elevation="126" MaxRange="200">
+    <Lat>43.117500</Lat>
+    <Long>141.381389</Long>
+  </Radar>
+  <Radar Name="SIM RJCO SMR_ADSB" Type="SMR_ADSB" Elevation="41" MaxRange="6">
+    <Lat>43.117500</Lat>
+    <Long>141.381389</Long>
+  </Radar>
+  <Radar Name="SIM RJCT SSR_ModeC" Type="SSR_ModeC" Elevation="381" MaxRange="200">
+    <Lat>42.890278</Lat>
+    <Long>143.158333</Long>
+  </Radar>
+  <Radar Name="SIM RJCT SMR_ADSB" Type="SMR_ADSB" Elevation="296" MaxRange="6">
+    <Lat>42.890278</Lat>
+    <Long>143.158333</Long>
+  </Radar>
+  <Radar Name="SIM RJCW SSR_ModeC" Type="SSR_ModeC" Elevation="127" MaxRange="200">
+    <Lat>45.404444</Lat>
+    <Long>141.802222</Long>
+  </Radar>
+  <Radar Name="SIM RJCW SMR_ADSB" Type="SMR_ADSB" Elevation="42" MaxRange="6">
+    <Lat>45.404444</Lat>
+    <Long>141.802222</Long>
+  </Radar>
+  <Radar Name="SIM RJDA SSR_ModeC" Type="SSR_ModeC" Elevation="440" MaxRange="200">
+    <Lat>32.482222</Lat>
+    <Long>130.158889</Long>
+  </Radar>
+  <Radar Name="SIM RJDA SMR_ADSB" Type="SMR_ADSB" Elevation="355" MaxRange="6">
+    <Lat>32.482222</Lat>
+    <Long>130.158889</Long>
+  </Radar>
+  <Radar Name="SIM RJDB SSR_ModeC" Type="SSR_ModeC" Elevation="141" MaxRange="200">
+    <Lat>33.749167</Lat>
+    <Long>129.785833</Long>
+  </Radar>
+  <Radar Name="SIM RJDB SMR_ADSB" Type="SMR_ADSB" Elevation="56" MaxRange="6">
+    <Lat>33.749167</Lat>
+    <Long>129.785833</Long>
+  </Radar>
+  <Radar Name="SIM RJDC SSR_ModeC" Type="SSR_ModeC" Elevation="115" MaxRange="200">
+    <Lat>33.930000</Lat>
+    <Long>131.278611</Long>
+  </Radar>
+  <Radar Name="SIM RJDC SMR_ADSB" Type="SMR_ADSB" Elevation="30" MaxRange="6">
+    <Lat>33.930000</Lat>
+    <Long>131.278611</Long>
+  </Radar>
+  <Radar Name="SIM RJDK SSR_ModeC" Type="SSR_ModeC" Elevation="363" MaxRange="200">
+    <Lat>33.013611</Lat>
+    <Long>129.192500</Long>
+  </Radar>
+  <Radar Name="SIM RJDK SMR_ADSB" Type="SMR_ADSB" Elevation="278" MaxRange="6">
+    <Lat>33.013611</Lat>
+    <Long>129.192500</Long>
+  </Radar>
+  <Radar Name="SIM RJDM SSR_ModeC" Type="SSR_ModeC" Elevation="156" MaxRange="200">
+    <Lat>33.325278</Lat>
+    <Long>130.413611</Long>
+  </Radar>
+  <Radar Name="SIM RJDM SMR_ADSB" Type="SMR_ADSB" Elevation="71" MaxRange="6">
+    <Lat>33.325278</Lat>
+    <Long>130.413611</Long>
+  </Radar>
+  <Radar Name="SIM RJDO SSR_ModeC" Type="SSR_ModeC" Elevation="125" MaxRange="200">
+    <Lat>33.190833</Lat>
+    <Long>129.090278</Long>
+  </Radar>
+  <Radar Name="SIM RJDO SMR_ADSB" Type="SMR_ADSB" Elevation="40" MaxRange="6">
+    <Lat>33.190833</Lat>
+    <Long>129.090278</Long>
+  </Radar>
+  <Radar Name="SIM RJDT SSR_ModeC" Type="SSR_ModeC" Elevation="307" MaxRange="200">
+    <Lat>34.285000</Lat>
+    <Long>129.330556</Long>
+  </Radar>
+  <Radar Name="SIM RJDT SMR_ADSB" Type="SMR_ADSB" Elevation="222" MaxRange="6">
+    <Lat>34.285000</Lat>
+    <Long>129.330556</Long>
+  </Radar>
+  <Radar Name="SIM RJDU SSR_ModeC" Type="SSR_ModeC" Elevation="119" MaxRange="200">
+    <Lat>32.928056</Lat>
+    <Long>129.934167</Long>
+  </Radar>
+  <Radar Name="SIM RJDU SMR_ADSB" Type="SMR_ADSB" Elevation="34" MaxRange="6">
+    <Lat>32.928056</Lat>
+    <Long>129.934167</Long>
+  </Radar>
+  <Radar Name="SIM RJEB SSR_ModeC" Type="SSR_ModeC" Elevation="158" MaxRange="200">
+    <Lat>44.304167</Lat>
+    <Long>143.404167</Long>
+  </Radar>
+  <Radar Name="SIM RJEB SMR_ADSB" Type="SMR_ADSB" Elevation="73" MaxRange="6">
+    <Lat>44.304167</Lat>
+    <Long>143.404167</Long>
+  </Radar>
+  <Radar Name="SIM RJEC SSR_ModeC" Type="SSR_ModeC" Elevation="790" MaxRange="200">
+    <Lat>43.670833</Lat>
+    <Long>142.447500</Long>
+  </Radar>
+  <Radar Name="SIM RJEC SMR_ADSB" Type="SMR_ADSB" Elevation="705" MaxRange="6">
+    <Lat>43.670833</Lat>
+    <Long>142.447500</Long>
+  </Radar>
+  <Radar Name="SIM RJEO SSR_ModeC" Type="SSR_ModeC" Elevation="261" MaxRange="200">
+    <Lat>42.071667</Lat>
+    <Long>139.432778</Long>
+  </Radar>
+  <Radar Name="SIM RJEO SMR_ADSB" Type="SMR_ADSB" Elevation="176" MaxRange="6">
+    <Lat>42.071667</Lat>
+    <Long>139.432778</Long>
+  </Radar>
+  <Radar Name="SIM RJER SSR_ModeC" Type="SSR_ModeC" Elevation="199" MaxRange="200">
+    <Lat>45.241944</Lat>
+    <Long>141.187500</Long>
+  </Radar>
+  <Radar Name="SIM RJER SMR_ADSB" Type="SMR_ADSB" Elevation="114" MaxRange="6">
+    <Lat>45.241944</Lat>
+    <Long>141.187500</Long>
+  </Radar>
+  <Radar Name="SIM RJFA SSR_ModeC" Type="SSR_ModeC" Elevation="198" MaxRange="200">
+    <Lat>33.881389</Lat>
+    <Long>130.651667</Long>
+  </Radar>
+  <Radar Name="SIM RJFA SMR_ADSB" Type="SMR_ADSB" Elevation="113" MaxRange="6">
+    <Lat>33.881389</Lat>
+    <Long>130.651667</Long>
+  </Radar>
+  <Radar Name="SIM RJFC SSR_ModeC" Type="SSR_ModeC" Elevation="222" MaxRange="200">
+    <Lat>30.385556</Lat>
+    <Long>130.659167</Long>
+  </Radar>
+  <Radar Name="SIM RJFC SMR_ADSB" Type="SMR_ADSB" Elevation="137" MaxRange="6">
+    <Lat>30.385556</Lat>
+    <Long>130.659167</Long>
+  </Radar>
+  <Radar Name="SIM RJFE SSR_ModeC" Type="SSR_ModeC" Elevation="351" MaxRange="200">
+    <Lat>32.666389</Lat>
+    <Long>128.832778</Long>
+  </Radar>
+  <Radar Name="SIM RJFE SMR_ADSB" Type="SMR_ADSB" Elevation="266" MaxRange="6">
+    <Lat>32.666389</Lat>
+    <Long>128.832778</Long>
+  </Radar>
+  <Radar Name="SIM RJFF SSR_ModeC" Type="SSR_ModeC" Elevation="130" MaxRange="200">
+    <Lat>33.584444</Lat>
+    <Long>130.451667</Long>
+  </Radar>
+  <Radar Name="SIM RJFF SMR_ADSB" Type="SMR_ADSB" Elevation="45" MaxRange="6">
+    <Lat>33.584444</Lat>
+    <Long>130.451667</Long>
+  </Radar>
+  <Radar Name="SIM RJFG SSR_ModeC" Type="SSR_ModeC" Elevation="868" MaxRange="200">
+    <Lat>30.605000</Lat>
+    <Long>130.991667</Long>
+  </Radar>
+  <Radar Name="SIM RJFG SMR_ADSB" Type="SMR_ADSB" Elevation="783" MaxRange="6">
+    <Lat>30.605000</Lat>
+    <Long>130.991667</Long>
+  </Radar>
+  <Radar Name="SIM RJFK SSR_ModeC" Type="SSR_ModeC" Elevation="991" MaxRange="200">
+    <Lat>31.803333</Lat>
+    <Long>130.719444</Long>
+  </Radar>
+  <Radar Name="SIM RJFK SMR_ADSB" Type="SMR_ADSB" Elevation="906" MaxRange="6">
+    <Lat>31.803333</Lat>
+    <Long>130.719444</Long>
+  </Radar>
+  <Radar Name="SIM RJFM SSR_ModeC" Type="SSR_ModeC" Elevation="119" MaxRange="200">
+    <Lat>31.877222</Lat>
+    <Long>131.448611</Long>
+  </Radar>
+  <Radar Name="SIM RJFM SMR_ADSB" Type="SMR_ADSB" Elevation="34" MaxRange="6">
+    <Lat>31.877222</Lat>
+    <Long>131.448611</Long>
+  </Radar>
+  <Radar Name="SIM RJFN SSR_ModeC" Type="SSR_ModeC" Elevation="359" MaxRange="200">
+    <Lat>32.083611</Lat>
+    <Long>131.451389</Long>
+  </Radar>
+  <Radar Name="SIM RJFN SMR_ADSB" Type="SMR_ADSB" Elevation="274" MaxRange="6">
+    <Lat>32.083611</Lat>
+    <Long>131.451389</Long>
+  </Radar>
+  <Radar Name="SIM RJFO SSR_ModeC" Type="SSR_ModeC" Elevation="117" MaxRange="200">
+    <Lat>33.479444</Lat>
+    <Long>131.737222</Long>
+  </Radar>
+  <Radar Name="SIM RJFO SMR_ADSB" Type="SMR_ADSB" Elevation="32" MaxRange="6">
+    <Lat>33.479444</Lat>
+    <Long>131.737222</Long>
+  </Radar>
+  <Radar Name="SIM RJFR SSR_ModeC" Type="SSR_ModeC" Elevation="121" MaxRange="200">
+    <Lat>33.845556</Lat>
+    <Long>131.035000</Long>
+  </Radar>
+  <Radar Name="SIM RJFR SMR_ADSB" Type="SMR_ADSB" Elevation="36" MaxRange="6">
+    <Lat>33.845556</Lat>
+    <Long>131.035000</Long>
+  </Radar>
+  <Radar Name="SIM RJFS SSR_ModeC" Type="SSR_ModeC" Elevation="106" MaxRange="200">
+    <Lat>33.149722</Lat>
+    <Long>130.302222</Long>
+  </Radar>
+  <Radar Name="SIM RJFS SMR_ADSB" Type="SMR_ADSB" Elevation="21" MaxRange="6">
+    <Lat>33.149722</Lat>
+    <Long>130.302222</Long>
+  </Radar>
+  <Radar Name="SIM RJFT SSR_ModeC" Type="SSR_ModeC" Elevation="732" MaxRange="200">
+    <Lat>32.837222</Lat>
+    <Long>130.855278</Long>
+  </Radar>
+  <Radar Name="SIM RJFT SMR_ADSB" Type="SMR_ADSB" Elevation="647" MaxRange="6">
+    <Lat>32.837222</Lat>
+    <Long>130.855278</Long>
+  </Radar>
+  <Radar Name="SIM RJFU SSR_ModeC" Type="SSR_ModeC" Elevation="108" MaxRange="200">
+    <Lat>32.916944</Lat>
+    <Long>129.913611</Long>
+  </Radar>
+  <Radar Name="SIM RJFU SMR_ADSB" Type="SMR_ADSB" Elevation="23" MaxRange="6">
+    <Lat>32.916944</Lat>
+    <Long>129.913611</Long>
+  </Radar>
+  <Radar Name="SIM RJFY SSR_ModeC" Type="SSR_ModeC" Elevation="302" MaxRange="200">
+    <Lat>31.368056</Lat>
+    <Long>130.838056</Long>
+  </Radar>
+  <Radar Name="SIM RJFY SMR_ADSB" Type="SMR_ADSB" Elevation="217" MaxRange="6">
+    <Lat>31.368056</Lat>
+    <Long>130.838056</Long>
+  </Radar>
+  <Radar Name="SIM RJFZ SSR_ModeC" Type="SSR_ModeC" Elevation="155" MaxRange="200">
+    <Lat>33.685000</Lat>
+    <Long>131.040278</Long>
+  </Radar>
+  <Radar Name="SIM RJFZ SMR_ADSB" Type="SMR_ADSB" Elevation="70" MaxRange="6">
+    <Lat>33.685000</Lat>
+    <Long>131.040278</Long>
+  </Radar>
+  <Radar Name="SIM RJGG SSR_ModeC" Type="SSR_ModeC" Elevation="112" MaxRange="200">
+    <Lat>34.858333</Lat>
+    <Long>136.805278</Long>
+  </Radar>
+  <Radar Name="SIM RJGG SMR_ADSB" Type="SMR_ADSB" Elevation="27" MaxRange="6">
+    <Lat>34.858333</Lat>
+    <Long>136.805278</Long>
+  </Radar>
+  <Radar Name="SIM RJKA SSR_ModeC" Type="SSR_ModeC" Elevation="114" MaxRange="200">
+    <Lat>28.430833</Lat>
+    <Long>129.712500</Long>
+  </Radar>
+  <Radar Name="SIM RJKA SMR_ADSB" Type="SMR_ADSB" Elevation="29" MaxRange="6">
+    <Lat>28.430833</Lat>
+    <Long>129.712500</Long>
+  </Radar>
+  <Radar Name="SIM RJKB SSR_ModeC" Type="SSR_ModeC" Elevation="188" MaxRange="200">
+    <Lat>27.431667</Lat>
+    <Long>128.705556</Long>
+  </Radar>
+  <Radar Name="SIM RJKB SMR_ADSB" Type="SMR_ADSB" Elevation="103" MaxRange="6">
+    <Lat>27.431667</Lat>
+    <Long>128.705556</Long>
+  </Radar>
+  <Radar Name="SIM RJKI SSR_ModeC" Type="SSR_ModeC" Elevation="115" MaxRange="200">
+    <Lat>28.321389</Lat>
+    <Long>129.928056</Long>
+  </Radar>
+  <Radar Name="SIM RJKI SMR_ADSB" Type="SMR_ADSB" Elevation="30" MaxRange="6">
+    <Lat>28.321389</Lat>
+    <Long>129.928056</Long>
+  </Radar>
+  <Radar Name="SIM RJKN SSR_ModeC" Type="SSR_ModeC" Elevation="108" MaxRange="200">
+    <Lat>27.836389</Lat>
+    <Long>128.881389</Long>
+  </Radar>
+  <Radar Name="SIM RJKN SMR_ADSB" Type="SMR_ADSB" Elevation="23" MaxRange="6">
+    <Lat>27.836389</Lat>
+    <Long>128.881389</Long>
+  </Radar>
+  <Radar Name="SIM RJNA SSR_ModeC" Type="SSR_ModeC" Elevation="146" MaxRange="200">
+    <Lat>35.255000</Lat>
+    <Long>136.924444</Long>
+  </Radar>
+  <Radar Name="SIM RJNA SMR_ADSB" Type="SMR_ADSB" Elevation="61" MaxRange="6">
+    <Lat>35.255000</Lat>
+    <Long>136.924444</Long>
+  </Radar>
+  <Radar Name="SIM RJNF SSR_ModeC" Type="SSR_ModeC" Elevation="118" MaxRange="200">
+    <Lat>36.142778</Lat>
+    <Long>136.223889</Long>
+  </Radar>
+  <Radar Name="SIM RJNF SMR_ADSB" Type="SMR_ADSB" Elevation="33" MaxRange="6">
+    <Lat>36.142778</Lat>
+    <Long>136.223889</Long>
+  </Radar>
+  <Radar Name="SIM RJNG SSR_ModeC" Type="SSR_ModeC" Elevation="228" MaxRange="200">
+    <Lat>35.394444</Lat>
+    <Long>136.869444</Long>
+  </Radar>
+  <Radar Name="SIM RJNG SMR_ADSB" Type="SMR_ADSB" Elevation="143" MaxRange="6">
+    <Lat>35.394444</Lat>
+    <Long>136.869444</Long>
+  </Radar>
+  <Radar Name="SIM RJNH SSR_ModeC" Type="SSR_ModeC" Elevation="250" MaxRange="200">
+    <Lat>34.750278</Lat>
+    <Long>137.703056</Long>
+  </Radar>
+  <Radar Name="SIM RJNH SMR_ADSB" Type="SMR_ADSB" Elevation="165" MaxRange="6">
+    <Lat>34.750278</Lat>
+    <Long>137.703056</Long>
+  </Radar>
+  <Radar Name="SIM RJNK SSR_ModeC" Type="SSR_ModeC" Elevation="122" MaxRange="200">
+    <Lat>36.393889</Lat>
+    <Long>136.407500</Long>
+  </Radar>
+  <Radar Name="SIM RJNK SMR_ADSB" Type="SMR_ADSB" Elevation="37" MaxRange="6">
+    <Lat>36.393889</Lat>
+    <Long>136.407500</Long>
+  </Radar>
+  <Radar Name="SIM RJNO SSR_ModeC" Type="SSR_ModeC" Elevation="362" MaxRange="200">
+    <Lat>36.178333</Lat>
+    <Long>133.323333</Long>
+  </Radar>
+  <Radar Name="SIM RJNO SMR_ADSB" Type="SMR_ADSB" Elevation="277" MaxRange="6">
+    <Lat>36.178333</Lat>
+    <Long>133.323333</Long>
+  </Radar>
+  <Radar Name="SIM RJNS SSR_ModeC" Type="SSR_ModeC" Elevation="533" MaxRange="200">
+    <Lat>34.796111</Lat>
+    <Long>138.189444</Long>
+  </Radar>
+  <Radar Name="SIM RJNS SMR_ADSB" Type="SMR_ADSB" Elevation="448" MaxRange="6">
+    <Lat>34.796111</Lat>
+    <Long>138.189444</Long>
+  </Radar>
+  <Radar Name="SIM RJNT SSR_ModeC" Type="SSR_ModeC" Elevation="177" MaxRange="200">
+    <Lat>36.648333</Lat>
+    <Long>137.187500</Long>
+  </Radar>
+  <Radar Name="SIM RJNT SMR_ADSB" Type="SMR_ADSB" Elevation="92" MaxRange="6">
+    <Lat>36.648333</Lat>
+    <Long>137.187500</Long>
+  </Radar>
+  <Radar Name="SIM RJNW SSR_ModeC" Type="SSR_ModeC" Elevation="818" MaxRange="200">
+    <Lat>37.293333</Lat>
+    <Long>136.962222</Long>
+  </Radar>
+  <Radar Name="SIM RJNW SMR_ADSB" Type="SMR_ADSB" Elevation="733" MaxRange="6">
+    <Lat>37.293333</Lat>
+    <Long>136.962222</Long>
+  </Radar>
+  <Radar Name="SIM RJNY SSR_ModeC" Type="SSR_ModeC" Elevation="123" MaxRange="200">
+    <Lat>34.812778</Lat>
+    <Long>138.298056</Long>
+  </Radar>
+  <Radar Name="SIM RJNY SMR_ADSB" Type="SMR_ADSB" Elevation="38" MaxRange="6">
+    <Lat>34.812778</Lat>
+    <Long>138.298056</Long>
+  </Radar>
+  <Radar Name="SIM RJOA SSR_ModeC" Type="SSR_ModeC" Elevation="1186" MaxRange="200">
+    <Lat>34.436111</Lat>
+    <Long>132.919444</Long>
+  </Radar>
+  <Radar Name="SIM RJOA SMR_ADSB" Type="SMR_ADSB" Elevation="1101" MaxRange="6">
+    <Lat>34.436111</Lat>
+    <Long>132.919444</Long>
+  </Radar>
+  <Radar Name="SIM RJOB SSR_ModeC" Type="SSR_ModeC" Elevation="885" MaxRange="200">
+    <Lat>34.756944</Lat>
+    <Long>133.855278</Long>
+  </Radar>
+  <Radar Name="SIM RJOB SMR_ADSB" Type="SMR_ADSB" Elevation="800" MaxRange="6">
+    <Lat>34.756944</Lat>
+    <Long>133.855278</Long>
+  </Radar>
+  <Radar Name="SIM RJOC SSR_ModeC" Type="SSR_ModeC" Elevation="106" MaxRange="200">
+    <Lat>35.413611</Lat>
+    <Long>132.890000</Long>
+  </Radar>
+  <Radar Name="SIM RJOC SMR_ADSB" Type="SMR_ADSB" Elevation="21" MaxRange="6">
+    <Lat>35.413611</Lat>
+    <Long>132.890000</Long>
+  </Radar>
+  <Radar Name="SIM RJOE SSR_ModeC" Type="SSR_ModeC" Elevation="120" MaxRange="200">
+    <Lat>34.533889</Lat>
+    <Long>136.671667</Long>
+  </Radar>
+  <Radar Name="SIM RJOE SMR_ADSB" Type="SMR_ADSB" Elevation="35" MaxRange="6">
+    <Lat>34.533889</Lat>
+    <Long>136.671667</Long>
+  </Radar>
+  <Radar Name="SIM RJOF SSR_ModeC" Type="SSR_ModeC" Elevation="107" MaxRange="200">
+    <Lat>34.034444</Lat>
+    <Long>131.546389</Long>
+  </Radar>
+  <Radar Name="SIM RJOF SMR_ADSB" Type="SMR_ADSB" Elevation="22" MaxRange="6">
+    <Lat>34.034444</Lat>
+    <Long>131.546389</Long>
+  </Radar>
+  <Radar Name="SIM RJOH SSR_ModeC" Type="SSR_ModeC" Elevation="113" MaxRange="200">
+    <Lat>35.493333</Lat>
+    <Long>133.239167</Long>
+  </Radar>
+  <Radar Name="SIM RJOH SMR_ADSB" Type="SMR_ADSB" Elevation="28" MaxRange="6">
+    <Lat>35.493333</Lat>
+    <Long>133.239167</Long>
+  </Radar>
+  <Radar Name="SIM RJOI SSR_ModeC" Type="SSR_ModeC" Elevation="110" MaxRange="200">
+    <Lat>34.144919</Lat>
+    <Long>132.246978</Long>
+  </Radar>
+  <Radar Name="SIM RJOI SMR_ADSB" Type="SMR_ADSB" Elevation="25" MaxRange="6">
+    <Lat>34.144919</Lat>
+    <Long>132.246978</Long>
+  </Radar>
+  <Radar Name="SIM RJOK SSR_ModeC" Type="SSR_ModeC" Elevation="129" MaxRange="200">
+    <Lat>33.546111</Lat>
+    <Long>133.669444</Long>
+  </Radar>
+  <Radar Name="SIM RJOK SMR_ADSB" Type="SMR_ADSB" Elevation="44" MaxRange="6">
+    <Lat>33.546111</Lat>
+    <Long>133.669444</Long>
+  </Radar>
+  <Radar Name="SIM RJOM SSR_ModeC" Type="SSR_ModeC" Elevation="113" MaxRange="200">
+    <Lat>33.827222</Lat>
+    <Long>132.699722</Long>
+  </Radar>
+  <Radar Name="SIM RJOM SMR_ADSB" Type="SMR_ADSB" Elevation="28" MaxRange="6">
+    <Lat>33.827222</Lat>
+    <Long>132.699722</Long>
+  </Radar>
+  <Radar Name="SIM RJOO SSR_ModeC" Type="SSR_ModeC" Elevation="139" MaxRange="200">
+    <Lat>34.784444</Lat>
+    <Long>135.439167</Long>
+  </Radar>
+  <Radar Name="SIM RJOO SMR_ADSB" Type="SMR_ADSB" Elevation="54" MaxRange="6">
+    <Lat>34.784444</Lat>
+    <Long>135.439167</Long>
+  </Radar>
+  <Radar Name="SIM RJOP SSR_ModeC" Type="SSR_ModeC" Elevation="108" MaxRange="200">
+    <Lat>34.005278</Lat>
+    <Long>134.626389</Long>
+  </Radar>
+  <Radar Name="SIM RJOP SMR_ADSB" Type="SMR_ADSB" Elevation="23" MaxRange="6">
+    <Lat>34.005278</Lat>
+    <Long>134.626389</Long>
+  </Radar>
+  <Radar Name="SIM RJOR SSR_ModeC" Type="SSR_ModeC" Elevation="148" MaxRange="200">
+    <Lat>35.530000</Lat>
+    <Long>134.165000</Long>
+  </Radar>
+  <Radar Name="SIM RJOR SMR_ADSB" Type="SMR_ADSB" Elevation="63" MaxRange="6">
+    <Lat>35.530000</Lat>
+    <Long>134.165000</Long>
+  </Radar>
+  <Radar Name="SIM RJOS SSR_ModeC" Type="SSR_ModeC" Elevation="137" MaxRange="200">
+    <Lat>34.132222</Lat>
+    <Long>134.609167</Long>
+  </Radar>
+  <Radar Name="SIM RJOS SMR_ADSB" Type="SMR_ADSB" Elevation="52" MaxRange="6">
+    <Lat>34.132222</Lat>
+    <Long>134.609167</Long>
+  </Radar>
+  <Radar Name="SIM RJOT SSR_ModeC" Type="SSR_ModeC" Elevation="707" MaxRange="200">
+    <Lat>34.214167</Lat>
+    <Long>134.015556</Long>
+  </Radar>
+  <Radar Name="SIM RJOT SMR_ADSB" Type="SMR_ADSB" Elevation="622" MaxRange="6">
+    <Lat>34.214167</Lat>
+    <Long>134.015556</Long>
+  </Radar>
+  <Radar Name="SIM RJOW SSR_ModeC" Type="SSR_ModeC" Elevation="277" MaxRange="200">
+    <Lat>34.676389</Lat>
+    <Long>131.790278</Long>
+  </Radar>
+  <Radar Name="SIM RJOW SMR_ADSB" Type="SMR_ADSB" Elevation="192" MaxRange="6">
+    <Lat>34.676389</Lat>
+    <Long>131.790278</Long>
+  </Radar>
+  <Radar Name="SIM RJOY SSR_ModeC" Type="SSR_ModeC" Elevation="133" MaxRange="200">
+    <Lat>34.596667</Lat>
+    <Long>135.600556</Long>
+  </Radar>
+  <Radar Name="SIM RJOY SMR_ADSB" Type="SMR_ADSB" Elevation="48" MaxRange="6">
+    <Lat>34.596667</Lat>
+    <Long>135.600556</Long>
+  </Radar>
+  <Radar Name="SIM RJOZ SSR_ModeC" Type="SSR_ModeC" Elevation="116" MaxRange="200">
+    <Lat>34.046944</Lat>
+    <Long>131.052500</Long>
+  </Radar>
+  <Radar Name="SIM RJOZ SMR_ADSB" Type="SMR_ADSB" Elevation="31" MaxRange="6">
+    <Lat>34.046944</Lat>
+    <Long>131.052500</Long>
+  </Radar>
+  <Radar Name="SIM RJSA SSR_ModeC" Type="SSR_ModeC" Elevation="750" MaxRange="200">
+    <Lat>40.733333</Lat>
+    <Long>140.688611</Long>
+  </Radar>
+  <Radar Name="SIM RJSA SMR_ADSB" Type="SMR_ADSB" Elevation="665" MaxRange="6">
+    <Lat>40.733333</Lat>
+    <Long>140.688611</Long>
+  </Radar>
+  <Radar Name="SIM RJSC SSR_ModeC" Type="SSR_ModeC" Elevation="445" MaxRange="200">
+    <Lat>38.411944</Lat>
+    <Long>140.371111</Long>
+  </Radar>
+  <Radar Name="SIM RJSC SMR_ADSB" Type="SMR_ADSB" Elevation="360" MaxRange="6">
+    <Lat>38.411944</Lat>
+    <Long>140.371111</Long>
+  </Radar>
+  <Radar Name="SIM RJSD SSR_ModeC" Type="SSR_ModeC" Elevation="175" MaxRange="200">
+    <Lat>38.060556</Lat>
+    <Long>138.415000</Long>
+  </Radar>
+  <Radar Name="SIM RJSD SMR_ADSB" Type="SMR_ADSB" Elevation="90" MaxRange="6">
+    <Lat>38.060556</Lat>
+    <Long>138.415000</Long>
+  </Radar>
+  <Radar Name="SIM RJSF SSR_ModeC" Type="SSR_ModeC" Elevation="1320" MaxRange="200">
+    <Lat>37.227500</Lat>
+    <Long>140.428056</Long>
+  </Radar>
+  <Radar Name="SIM RJSF SMR_ADSB" Type="SMR_ADSB" Elevation="1235" MaxRange="6">
+    <Lat>37.227500</Lat>
+    <Long>140.428056</Long>
+  </Radar>
+  <Radar Name="SIM RJSH SSR_ModeC" Type="SSR_ModeC" Elevation="252" MaxRange="200">
+    <Lat>40.551944</Lat>
+    <Long>141.467222</Long>
+  </Radar>
+  <Radar Name="SIM RJSH SMR_ADSB" Type="SMR_ADSB" Elevation="167" MaxRange="6">
+    <Lat>40.551944</Lat>
+    <Long>141.467222</Long>
+  </Radar>
+  <Radar Name="SIM RJSI SSR_ModeC" Type="SSR_ModeC" Elevation="394" MaxRange="200">
+    <Lat>39.428611</Lat>
+    <Long>141.135278</Long>
+  </Radar>
+  <Radar Name="SIM RJSI SMR_ADSB" Type="SMR_ADSB" Elevation="309" MaxRange="6">
+    <Lat>39.428611</Lat>
+    <Long>141.135278</Long>
+  </Radar>
+  <Radar Name="SIM RJSK SSR_ModeC" Type="SSR_ModeC" Elevation="405" MaxRange="200">
+    <Lat>39.615556</Lat>
+    <Long>140.218611</Long>
+  </Radar>
+  <Radar Name="SIM RJSK SMR_ADSB" Type="SMR_ADSB" Elevation="320" MaxRange="6">
+    <Lat>39.615556</Lat>
+    <Long>140.218611</Long>
+  </Radar>
+  <Radar Name="SIM RJSM SSR_ModeC" Type="SSR_ModeC" Elevation="219" MaxRange="200">
+    <Lat>40.703214</Lat>
+    <Long>141.368364</Long>
+  </Radar>
+  <Radar Name="SIM RJSM SMR_ADSB" Type="SMR_ADSB" Elevation="134" MaxRange="6">
+    <Lat>40.703214</Lat>
+    <Long>141.368364</Long>
+  </Radar>
+  <Radar Name="SIM RJSN SSR_ModeC" Type="SSR_ModeC" Elevation="105" MaxRange="200">
+    <Lat>37.955833</Lat>
+    <Long>139.111667</Long>
+  </Radar>
+  <Radar Name="SIM RJSN SMR_ADSB" Type="SMR_ADSB" Elevation="20" MaxRange="6">
+    <Lat>37.955833</Lat>
+    <Long>139.111667</Long>
+  </Radar>
+  <Radar Name="SIM RJSO SSR_ModeC" Type="SSR_ModeC" Elevation="124" MaxRange="200">
+    <Lat>41.232778</Lat>
+    <Long>141.132222</Long>
+  </Radar>
+  <Radar Name="SIM RJSO SMR_ADSB" Type="SMR_ADSB" Elevation="39" MaxRange="6">
+    <Lat>41.232778</Lat>
+    <Long>141.132222</Long>
+  </Radar>
+  <Radar Name="SIM RJSR SSR_ModeC" Type="SSR_ModeC" Elevation="376" MaxRange="200">
+    <Lat>40.191944</Lat>
+    <Long>140.371667</Long>
+  </Radar>
+  <Radar Name="SIM RJSR SMR_ADSB" Type="SMR_ADSB" Elevation="291" MaxRange="6">
+    <Lat>40.191944</Lat>
+    <Long>140.371667</Long>
+  </Radar>
+  <Radar Name="SIM RJSS SSR_ModeC" Type="SSR_ModeC" Elevation="106" MaxRange="200">
+    <Lat>38.139722</Lat>
+    <Long>140.916944</Long>
+  </Radar>
+  <Radar Name="SIM RJSS SMR_ADSB" Type="SMR_ADSB" Elevation="21" MaxRange="6">
+    <Lat>38.139722</Lat>
+    <Long>140.916944</Long>
+  </Radar>
+  <Radar Name="SIM RJST SSR_ModeC" Type="SSR_ModeC" Elevation="107" MaxRange="200">
+    <Lat>38.403056</Lat>
+    <Long>141.211944</Long>
+  </Radar>
+  <Radar Name="SIM RJST SMR_ADSB" Type="SMR_ADSB" Elevation="22" MaxRange="6">
+    <Lat>38.403056</Lat>
+    <Long>141.211944</Long>
+  </Radar>
+  <Radar Name="SIM RJSU SSR_ModeC" Type="SSR_ModeC" Elevation="123" MaxRange="200">
+    <Lat>38.235556</Lat>
+    <Long>140.923056</Long>
+  </Radar>
+  <Radar Name="SIM RJSU SMR_ADSB" Type="SMR_ADSB" Elevation="38" MaxRange="6">
+    <Lat>38.235556</Lat>
+    <Long>140.923056</Long>
+  </Radar>
+  <Radar Name="SIM RJSY SSR_ModeC" Type="SSR_ModeC" Elevation="172" MaxRange="200">
+    <Lat>38.812222</Lat>
+    <Long>139.787222</Long>
+  </Radar>
+  <Radar Name="SIM RJSY SMR_ADSB" Type="SMR_ADSB" Elevation="87" MaxRange="6">
+    <Lat>38.812222</Lat>
+    <Long>139.787222</Long>
+  </Radar>
+  <Radar Name="SIM RJTA SSR_ModeC" Type="SSR_ModeC" Elevation="305" MaxRange="200">
+    <Lat>35.454722</Lat>
+    <Long>139.450000</Long>
+  </Radar>
+  <Radar Name="SIM RJTA SMR_ADSB" Type="SMR_ADSB" Elevation="220" MaxRange="6">
+    <Lat>35.454722</Lat>
+    <Long>139.450000</Long>
+  </Radar>
+  <Radar Name="SIM RJTC SSR_ModeC" Type="SSR_ModeC" Elevation="413" MaxRange="200">
+    <Lat>35.710833</Lat>
+    <Long>139.403333</Long>
+  </Radar>
+  <Radar Name="SIM RJTC SMR_ADSB" Type="SMR_ADSB" Elevation="328" MaxRange="6">
+    <Lat>35.710833</Lat>
+    <Long>139.403333</Long>
+  </Radar>
+  <Radar Name="SIM RJTE SSR_ModeC" Type="SSR_ModeC" Elevation="110" MaxRange="200">
+    <Lat>34.987500</Lat>
+    <Long>139.831944</Long>
+  </Radar>
+  <Radar Name="SIM RJTE SMR_ADSB" Type="SMR_ADSB" Elevation="25" MaxRange="6">
+    <Lat>34.987500</Lat>
+    <Long>139.831944</Long>
+  </Radar>
+  <Radar Name="SIM RJTF SSR_ModeC" Type="SSR_ModeC" Elevation="239" MaxRange="200">
+    <Lat>35.671667</Lat>
+    <Long>139.528056</Long>
+  </Radar>
+  <Radar Name="SIM RJTF SMR_ADSB" Type="SMR_ADSB" Elevation="154" MaxRange="6">
+    <Lat>35.671667</Lat>
+    <Long>139.528056</Long>
+  </Radar>
+  <Radar Name="SIM RJTH SSR_ModeC" Type="SSR_ModeC" Elevation="401" MaxRange="200">
+    <Lat>33.115000</Lat>
+    <Long>139.785833</Long>
+  </Radar>
+  <Radar Name="SIM RJTH SMR_ADSB" Type="SMR_ADSB" Elevation="316" MaxRange="6">
+    <Lat>33.115000</Lat>
+    <Long>139.785833</Long>
+  </Radar>
+  <Radar Name="SIM RJTJ SSR_ModeC" Type="SSR_ModeC" Elevation="395" MaxRange="200">
+    <Lat>35.841944</Lat>
+    <Long>139.410556</Long>
+  </Radar>
+  <Radar Name="SIM RJTJ SMR_ADSB" Type="SMR_ADSB" Elevation="310" MaxRange="6">
+    <Lat>35.841944</Lat>
+    <Long>139.410556</Long>
+  </Radar>
+  <Radar Name="SIM RJTK SSR_ModeC" Type="SSR_ModeC" Elevation="110" MaxRange="200">
+    <Lat>35.398281</Lat>
+    <Long>139.909817</Long>
+  </Radar>
+  <Radar Name="SIM RJTK SMR_ADSB" Type="SMR_ADSB" Elevation="25" MaxRange="6">
+    <Lat>35.398281</Lat>
+    <Long>139.909817</Long>
+  </Radar>
+  <Radar Name="SIM RJTL SSR_ModeC" Type="SSR_ModeC" Elevation="196" MaxRange="200">
+    <Lat>35.798889</Lat>
+    <Long>140.012222</Long>
+  </Radar>
+  <Radar Name="SIM RJTL SMR_ADSB" Type="SMR_ADSB" Elevation="111" MaxRange="6">
+    <Lat>35.798889</Lat>
+    <Long>140.012222</Long>
+  </Radar>
+  <Radar Name="SIM RJTO SSR_ModeC" Type="SSR_ModeC" Elevation="224" MaxRange="200">
+    <Lat>34.781944</Lat>
+    <Long>139.360278</Long>
+  </Radar>
+  <Radar Name="SIM RJTO SMR_ADSB" Type="SMR_ADSB" Elevation="139" MaxRange="6">
+    <Lat>34.781944</Lat>
+    <Long>139.360278</Long>
+  </Radar>
+  <Radar Name="SIM RJTQ SSR_ModeC" Type="SSR_ModeC" Elevation="165" MaxRange="200">
+    <Lat>34.073611</Lat>
+    <Long>139.560278</Long>
+  </Radar>
+  <Radar Name="SIM RJTQ SMR_ADSB" Type="SMR_ADSB" Elevation="80" MaxRange="6">
+    <Lat>34.073611</Lat>
+    <Long>139.560278</Long>
+  </Radar>
+  <Radar Name="SIM RJTR SSR_ModeC" Type="SSR_ModeC" Elevation="461" MaxRange="200">
+    <Lat>35.513806</Lat>
+    <Long>139.393639</Long>
+  </Radar>
+  <Radar Name="SIM RJTR SMR_ADSB" Type="SMR_ADSB" Elevation="376" MaxRange="6">
+    <Lat>35.513806</Lat>
+    <Long>139.393639</Long>
+  </Radar>
+  <Radar Name="SIM RJTT SSR_ModeC" Type="SSR_ModeC" Elevation="121" MaxRange="200">
+    <Lat>35.553333</Lat>
+    <Long>139.781111</Long>
+  </Radar>
+  <Radar Name="SIM RJTT SMR_ADSB" Type="SMR_ADSB" Elevation="36" MaxRange="6">
+    <Lat>35.553333</Lat>
+    <Long>139.781111</Long>
+  </Radar>
+  <Radar Name="SIM RJTU SSR_ModeC" Type="SSR_ModeC" Elevation="435" MaxRange="200">
+    <Lat>36.514444</Lat>
+    <Long>139.871111</Long>
+  </Radar>
+  <Radar Name="SIM RJTU SMR_ADSB" Type="SMR_ADSB" Elevation="350" MaxRange="6">
+    <Lat>36.514444</Lat>
+    <Long>139.871111</Long>
+  </Radar>
+  <Radar Name="SIM RJTY SSR_ModeC" Type="SSR_ModeC" Elevation="562" MaxRange="200">
+    <Lat>35.748492</Lat>
+    <Long>139.348483</Long>
+  </Radar>
+  <Radar Name="SIM RJTY SMR_ADSB" Type="SMR_ADSB" Elevation="477" MaxRange="6">
+    <Lat>35.748492</Lat>
+    <Long>139.348483</Long>
+  </Radar>
+  <Radar Name="SIM ROAH SSR_ModeC" Type="SSR_ModeC" Elevation="111" MaxRange="200">
+    <Lat>26.193333</Lat>
+    <Long>127.639722</Long>
+  </Radar>
+  <Radar Name="SIM ROAH SMR_ADSB" Type="SMR_ADSB" Elevation="26" MaxRange="6">
+    <Lat>26.193333</Lat>
+    <Long>127.639722</Long>
+  </Radar>
+  <Radar Name="SIM RODN SSR_ModeC" Type="SSR_ModeC" Elevation="243" MaxRange="200">
+    <Lat>26.355606</Lat>
+    <Long>127.767639</Long>
+  </Radar>
+  <Radar Name="SIM RODN SMR_ADSB" Type="SMR_ADSB" Elevation="158" MaxRange="6">
+    <Lat>26.355606</Lat>
+    <Long>127.767639</Long>
+  </Radar>
+  <Radar Name="SIM ROIG SSR_ModeC" Type="SSR_ModeC" Elevation="202" MaxRange="200">
+    <Lat>24.396389</Lat>
+    <Long>124.245000</Long>
+  </Radar>
+  <Radar Name="SIM ROIG SMR_ADSB" Type="SMR_ADSB" Elevation="117" MaxRange="6">
+    <Lat>24.396389</Lat>
+    <Long>124.245000</Long>
+  </Radar>
+  <Radar Name="SIM ROKJ SSR_ModeC" Type="SSR_ModeC" Elevation="123" MaxRange="200">
+    <Lat>26.363611</Lat>
+    <Long>126.713889</Long>
+  </Radar>
+  <Radar Name="SIM ROKJ SMR_ADSB" Type="SMR_ADSB" Elevation="38" MaxRange="6">
+    <Lat>26.363611</Lat>
+    <Long>126.713889</Long>
+  </Radar>
+  <Radar Name="SIM ROKR SSR_ModeC" Type="SSR_ModeC" Elevation="256" MaxRange="200">
+    <Lat>26.168333</Lat>
+    <Long>127.293333</Long>
+  </Radar>
+  <Radar Name="SIM ROKR SMR_ADSB" Type="SMR_ADSB" Elevation="171" MaxRange="6">
+    <Lat>26.168333</Lat>
+    <Long>127.293333</Long>
+  </Radar>
+  <Radar Name="SIM ROMD SSR_ModeC" Type="SSR_ModeC" Elevation="258" MaxRange="200">
+    <Lat>25.846667</Lat>
+    <Long>131.263611</Long>
+  </Radar>
+  <Radar Name="SIM ROMD SMR_ADSB" Type="SMR_ADSB" Elevation="173" MaxRange="6">
+    <Lat>25.846667</Lat>
+    <Long>131.263611</Long>
+  </Radar>
+  <Radar Name="SIM ROMY SSR_ModeC" Type="SSR_ModeC" Elevation="240" MaxRange="200">
+    <Lat>24.782778</Lat>
+    <Long>125.295000</Long>
+  </Radar>
+  <Radar Name="SIM ROMY SMR_ADSB" Type="SMR_ADSB" Elevation="155" MaxRange="6">
+    <Lat>24.782778</Lat>
+    <Long>125.295000</Long>
+  </Radar>
+  <Radar Name="SIM RORA SSR_ModeC" Type="SSR_ModeC" Elevation="138" MaxRange="200">
+    <Lat>26.592778</Lat>
+    <Long>127.240278</Long>
+  </Radar>
+  <Radar Name="SIM RORA SMR_ADSB" Type="SMR_ADSB" Elevation="53" MaxRange="6">
+    <Lat>26.592778</Lat>
+    <Long>127.240278</Long>
+  </Radar>
+  <Radar Name="SIM RORE SSR_ModeC" Type="SSR_ModeC" Elevation="338" MaxRange="200">
+    <Lat>26.722500</Lat>
+    <Long>127.786944</Long>
+  </Radar>
+  <Radar Name="SIM RORE SMR_ADSB" Type="SMR_ADSB" Elevation="253" MaxRange="6">
+    <Lat>26.722500</Lat>
+    <Long>127.786944</Long>
+  </Radar>
+  <Radar Name="SIM RORK SSR_ModeC" Type="SSR_ModeC" Elevation="171" MaxRange="200">
+    <Lat>25.944722</Lat>
+    <Long>131.326944</Long>
+  </Radar>
+  <Radar Name="SIM RORK SMR_ADSB" Type="SMR_ADSB" Elevation="86" MaxRange="6">
+    <Lat>25.944722</Lat>
+    <Long>131.326944</Long>
+  </Radar>
+  <Radar Name="SIM RORS SSR_ModeC" Type="SSR_ModeC" Elevation="125" MaxRange="200">
+    <Lat>24.826667</Lat>
+    <Long>125.144722</Long>
+  </Radar>
+  <Radar Name="SIM RORS SMR_ADSB" Type="SMR_ADSB" Elevation="40" MaxRange="6">
+    <Lat>24.826667</Lat>
+    <Long>125.144722</Long>
+  </Radar>
+  <Radar Name="SIM RORT SSR_ModeC" Type="SSR_ModeC" Elevation="134" MaxRange="200">
+    <Lat>24.653889</Lat>
+    <Long>124.675278</Long>
+  </Radar>
+  <Radar Name="SIM RORT SMR_ADSB" Type="SMR_ADSB" Elevation="49" MaxRange="6">
+    <Lat>24.653889</Lat>
+    <Long>124.675278</Long>
+  </Radar>
+  <Radar Name="SIM RORY SSR_ModeC" Type="SSR_ModeC" Elevation="147" MaxRange="200">
+    <Lat>27.043889</Lat>
+    <Long>128.401667</Long>
+  </Radar>
+  <Radar Name="SIM RORY SMR_ADSB" Type="SMR_ADSB" Elevation="62" MaxRange="6">
+    <Lat>27.043889</Lat>
+    <Long>128.401667</Long>
+  </Radar>
+  <Radar Name="SIM ROTM SSR_ModeC" Type="SSR_ModeC" Elevation="348" MaxRange="200">
+    <Lat>26.274269</Lat>
+    <Long>127.756500</Long>
+  </Radar>
+  <Radar Name="SIM ROTM SMR_ADSB" Type="SMR_ADSB" Elevation="263" MaxRange="6">
+    <Lat>26.274269</Lat>
+    <Long>127.756500</Long>
+  </Radar>
+  <Radar Name="SIM ROYN SSR_ModeC" Type="SSR_ModeC" Elevation="149" MaxRange="200">
+    <Lat>24.467500</Lat>
+    <Long>122.979722</Long>
+  </Radar>
+  <Radar Name="SIM ROYN SMR_ADSB" Type="SMR_ADSB" Elevation="64" MaxRange="6">
+    <Lat>24.467500</Lat>
+    <Long>122.979722</Long>
+  </Radar>
+  <Radar Name="SIM RJJJ GAP01" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>47.0000</Lat>
+    <Long>157.8528</Long>
+  </Radar>
+  <Radar Name="SIM RJJJ GAP02" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>40.0000</Lat>
+    <Long>147.8528</Long>
+  </Radar>
+  <Radar Name="SIM RJJJ GAP03" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>43.0000</Lat>
+    <Long>151.3528</Long>
+  </Radar>
+  <Radar Name="SIM RJJJ GAP04" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>40.0000</Lat>
+    <Long>154.8528</Long>
+  </Radar>
+  <Radar Name="SIM RJJJ GAP05" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>43.5000</Lat>
+    <Long>156.8528</Long>
+  </Radar>
+  <Radar Name="SIM RJJJ GAP06" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>40.0000</Lat>
+    <Long>160.3528</Long>
+  </Radar>
+  <Radar Name="SIM RJJJ GAP07" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>37.0000</Lat>
+    <Long>151.3528</Long>
+  </Radar>
+  <Radar Name="SIM RJJJ GAP08" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>43.5000</Lat>
+    <Long>161.8528</Long>
+  </Radar>
+  <Radar Name="SIM RJJJ GAP09" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>31.0000</Lat>
+    <Long>143.8528</Long>
+  </Radar>
+  <Radar Name="SIM RJJJ GAP10" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>34.0000</Lat>
+    <Long>147.3528</Long>
+  </Radar>
+  <Radar Name="SIM RJJJ GAP11" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>31.0000</Lat>
+    <Long>150.8528</Long>
+  </Radar>
+  <Radar Name="SIM RJJJ GAP12" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>33.5000</Lat>
+    <Long>154.8528</Long>
+  </Radar>
+  <Radar Name="SIM RJJJ GAP13" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>36.5000</Lat>
+    <Long>158.3528</Long>
+  </Radar>
+  <Radar Name="SIM RJJJ GAP14" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>31.0000</Lat>
+    <Long>158.8528</Long>
+  </Radar>
+  <Radar Name="SIM RJJJ GAP15" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>34.0000</Lat>
+    <Long>162.3528</Long>
+  </Radar>
+  <Radar Name="SIM RJJJ GAP16" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>28.0000</Lat>
+    <Long>135.3528</Long>
+  </Radar>
+  <Radar Name="SIM RJJJ GAP17" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>28.5000</Lat>
+    <Long>139.8528</Long>
+  </Radar>
+  <Radar Name="SIM RJJJ GAP18" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>28.0000</Lat>
+    <Long>147.3528</Long>
+  </Radar>
+  <Radar Name="SIM RJJJ GAP19" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>28.0000</Lat>
+    <Long>154.3528</Long>
+  </Radar>
+  <Radar Name="SIM RJJJ GAP20" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>30.0000</Lat>
+    <Long>162.8528</Long>
+  </Radar>
+  <Radar Name="SIM RJJJ GAP21" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>37.5000</Lat>
+    <Long>162.8528</Long>
+  </Radar>
+  <Radar Name="SIM RJJJ GAP22" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>23.0000</Lat>
+    <Long>134.3528</Long>
+  </Radar>
+  <Radar Name="SIM RJJJ GAP23" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>23.0000</Lat>
+    <Long>145.3528</Long>
+  </Radar>
+  <Radar Name="SIM RJJJ GAP24" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>24.5000</Lat>
+    <Long>149.3528</Long>
+  </Radar>
+  <Radar Name="SIM RJJJ GAP25" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>24.5000</Lat>
+    <Long>153.8528</Long>
+  </Radar>
+  <Radar Name="SIM RJJJ GAP26" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>27.5000</Lat>
+    <Long>158.8528</Long>
+  </Radar>
+  <Radar Name="SIM RJJJ GAP27" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>25.5000</Lat>
+    <Long>137.3528</Long>
+  </Radar>
+  <Radar Name="SIM RJJJ GAP28" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>27.5000</Lat>
+    <Long>143.8528</Long>
+  </Radar>
+  <Radar Name="SIM RJJJ GAP29" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>22.5000</Lat>
+    <Long>130.3528</Long>
+  </Radar>
+  <Radar Name="SIM RJJJ GAP30" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>22.0000</Lat>
+    <Long>138.3528</Long>
+  </Radar>
+  <Radar Name="SIM RJJJ GAP31" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>27.5000</Lat>
+    <Long>151.3528</Long>
+  </Radar>
+  <Radar Name="SIM RJJJ GAP32" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>45.5000</Lat>
+    <Long>153.3528</Long>
+  </Radar>
+  <Radar Name="SIM RJJJ GAP33" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>37.0000</Lat>
+    <Long>146.8528</Long>
+  </Radar>
+  <Radar Name="SIM RJJJ GAP34" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>34.5000</Lat>
+    <Long>151.3528</Long>
+  </Radar>
+  <Radar Name="SIM RJJJ GAP35" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>30.0000</Lat>
+    <Long>155.3528</Long>
+  </Radar>
+  <Radar Name="SIM RJJJ GAP36" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>22.5000</Lat>
+    <Long>150.3528</Long>
+  </Radar>
+  <Radar Name="SIM RJJJ GAP37" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>37.0000</Lat>
+    <Long>155.3528</Long>
+  </Radar>
+  <Radar Name="SIM RJJJ GAP38" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>41.0000</Lat>
+    <Long>163.3528</Long>
+  </Radar>
+  <Radar Name="SIM RJJJ GAP39" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>30.5000</Lat>
+    <Long>146.8528</Long>
+  </Radar>
+  <Radar Name="SIM RJJJ GAP40" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>33.5000</Lat>
+    <Long>157.8528</Long>
+  </Radar>
+  <Radar Name="SIM RJJJ GAP41" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>30.0000</Lat>
+    <Long>135.8528</Long>
+  </Radar>
+  <Radar Name="SIM RJJJ GAP42" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>25.5000</Lat>
+    <Long>145.3528</Long>
+  </Radar>
+  <Radar Name="SIM RJJJ GAP43" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>25.5000</Lat>
+    <Long>156.8528</Long>
+  </Radar>
+  <Radar Name="SIM RJJJ GAP44" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>22.5000</Lat>
+    <Long>142.3528</Long>
+  </Radar>
+  <Radar Name="SIM RJJJ GAP45" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>46.0000</Lat>
+    <Long>160.3528</Long>
+  </Radar>
+  <Radar Name="SIM RJJJ GAP46" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>40.5000</Lat>
+    <Long>149.8528</Long>
+  </Radar>
+  <Radar Name="SIM RJJJ GAP47" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>33.0000</Lat>
+    <Long>163.3528</Long>
+  </Radar>
+  <Radar Name="SIM RJJJ GAP48" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>26.5000</Lat>
+    <Long>133.8528</Long>
+  </Radar>
+  <Radar Name="SIM RJJJ GAP49" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>40.5000</Lat>
+    <Long>145.8528</Long>
+  </Radar>
+  <Radar Name="SIM RJJJ GAP50" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>48.5000</Lat>
+    <Long>157.3528</Long>
+  </Radar>
+  <Radar Name="SIM RJJJ GAP51" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>42.0000</Lat>
+    <Long>156.8528</Long>
+  </Radar>
+  <Radar Name="SIM RJJJ GAP52" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>30.0000</Lat>
+    <Long>139.8528</Long>
+  </Radar>
+  <Radar Name="SIM RJJJ GAP53" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>43.5000</Lat>
+    <Long>148.8528</Long>
+  </Radar>
+  <Radar Name="SIM RJJJ GAP54" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>27.5000</Lat>
+    <Long>160.8528</Long>
+  </Radar>
+  <Radar Name="SIM RJJJ GAP55" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>33.0000</Lat>
+    <Long>142.8528</Long>
+  </Radar>
+  <Radar Name="SIM RJJJ GAP56" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>22.0000</Lat>
+    <Long>146.3528</Long>
+  </Radar>
+  <Radar Name="SIM RJJJ GAP57" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>38.0000</Lat>
+    <Long>157.8528</Long>
+  </Radar>
+  <Radar Name="SIM RJJJ GAP58" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>27.5000</Lat>
+    <Long>148.8528</Long>
+  </Radar>
+  <Radar Name="SIM RJJJ GAP59" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>35.0000</Lat>
+    <Long>162.8528</Long>
+  </Radar>
+  <Radar Name="SIM RJJJ GAP60" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>21.5000</Lat>
+    <Long>127.3528</Long>
+  </Radar>
+  <Radar Name="SIM RJJJ GAP61" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>26.5000</Lat>
+    <Long>139.3528</Long>
+  </Radar>
+  <Radar Name="SIM RJJJ GAP62" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>24.0000</Lat>
+    <Long>152.3528</Long>
+  </Radar>
+  <Radar Name="SIM RJJJ GAP63" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>22.5000</Lat>
+    <Long>131.3528</Long>
+  </Radar>
+  <Radar Name="SIM RJJJ GAP64" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>29.5000</Lat>
+    <Long>132.3528</Long>
+  </Radar>
+  <Radar Name="SIM RJJJ GAP65" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>40.5000</Lat>
+    <Long>152.3528</Long>
+  </Radar>
+  <Radar Name="SIM RJJJ GAP66" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>23.0000</Lat>
+    <Long>134.8528</Long>
+  </Radar>
+  <Radar Name="SIM RJJJ GAP67" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>42.5000</Lat>
+    <Long>162.3528</Long>
+  </Radar>
+  <Radar Name="SIM RJJJ GAP68" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>23.5000</Lat>
+    <Long>136.8528</Long>
+  </Radar>
+  <Radar Name="SIM RJJJ GAP69" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>28.5000</Lat>
+    <Long>140.3528</Long>
+  </Radar>
+  <Radar Name="SIM RJJJ GAP70" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>30.5000</Lat>
+    <Long>151.3528</Long>
+  </Radar>
+  <Radar Name="SIM RJJJ GAP71" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>28.5000</Lat>
+    <Long>155.3528</Long>
+  </Radar>
+  <Radar Name="SIM RJJJ GAP72" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>47.0000</Lat>
+    <Long>158.3528</Long>
+  </Radar>
+  <Radar Name="SIM RJJJ GAP73" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>39.0000</Lat>
+    <Long>162.3528</Long>
+  </Radar>
+  <Radar Name="SIM RJJJ GAP74" Type="SSR_ModeC" Elevation="20000" MaxRange="200">
+    <Lat>28.5000</Lat>
+    <Long>162.8528</Long>
+  </Radar>
+</Radars>

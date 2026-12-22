@@ -1,0 +1,99 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Maps>
+  <Map Type="System2" Name="IAP · 17 T" Priority="3" Center="+355031.000+1392438.000" CustomColourName="ApproachOther">
+    <Line Width="1.3" Pattern="Dashed">+35.957536+139.338056/+35.866186+139.397831</Line>
+    <Line Width="1.3" Pattern="Dashed">+36.281425+139.124831/+35.957536+139.338056</Line>
+    <Line Width="1.3" Pattern="Dashed">+36.060633+139.270400/+35.957536+139.338056</Line>
+    <Line Width="0.8" Pattern="Dashed">+35.866186+139.397831/+35.988394+139.580067</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="JOSHU">+36.281425+139.124831</Point>
+      <Point Name="FF17">+35.957536+139.338056</Point>
+      <Point Name="OGAWA">+36.060633+139.270400</Point>
+      <Point Name="MA17">+35.866186+139.397831</Point>
+      <Point Name="D050L">+35.988394+139.580067</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 35 T" Priority="3" Center="+355031.000+1392438.000" CustomColourName="ApproachOther">
+    <Line Width="1.3" Pattern="Dashed">+35.711292+139.460289/+35.818800+139.422503</Line>
+    <Line Width="1.3" Pattern="Dashed">+35.598953+139.499661/+35.711292+139.460289</Line>
+    <Line Width="1.3" Pattern="Dashed">+35.343739+139.500219/+35.518700+139.527714</Line>
+    <Line Width="1.3" Pattern="Dashed">+35.518700+139.527714/+35.711292+139.460289</Line>
+    <Line Width="0.8" Pattern="Dashed">+35.818800+139.422503/+35.988394+139.580067</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="KANAI">+35.598953+139.499661</Point>
+      <Point Name="FF35">+35.711292+139.460289</Point>
+      <Point Name="TOMEI">+35.343739+139.500219</Point>
+      <Point Name="D172T">+35.518700+139.527714</Point>
+      <Point Name="MA35">+35.818800+139.422503</Point>
+      <Point Name="D050L">+35.988394+139.580067</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · BUSYU1 17" Priority="4" Center="+355031.000+1392438.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+36.002619+139.459553/+35.839661+139.415161</Line>
+    <Line Width="0.8" Pattern="Dashed">+35.839661+139.415161/+35.817586+139.108911</Line>
+    <Line Width="0.8" Pattern="Dashed">+35.817586+139.108911/+35.794425+138.798733</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="SUPAX">+36.002619+139.459553</Point>
+      <Point Name="YLT">+35.839661+139.415161</Point>
+      <Point Name="D273O">+35.817586+139.108911</Point>
+      <Point Name="BUSYU">+35.794425+138.798733</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · BUSYU1 35" Priority="4" Center="+355031.000+1392438.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+36.002619+139.459553/+35.839661+139.415161</Line>
+    <Line Width="0.8" Pattern="Dashed">+35.839661+139.415161/+35.817586+139.108911</Line>
+    <Line Width="0.8" Pattern="Dashed">+35.817586+139.108911/+35.794425+138.798733</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="SUPAX">+36.002619+139.459553</Point>
+      <Point Name="YLT">+35.839661+139.415161</Point>
+      <Point Name="D273O">+35.817586+139.108911</Point>
+      <Point Name="BUSYU">+35.794425+138.798733</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · HATAR1 17" Priority="4" Center="+355031.000+1392438.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+36.002619+139.459553/+36.338444+139.606747</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="SUPAX">+36.002619+139.459553</Point>
+      <Point Name="HATAR">+36.338444+139.606747</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · HATAR1 35" Priority="4" Center="+355031.000+1392438.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+36.002619+139.459553/+36.338444+139.606747</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="SUPAX">+36.002619+139.459553</Point>
+      <Point Name="HATAR">+36.338444+139.606747</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · HATSU1 17" Priority="4" Center="+355031.000+1392438.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+36.002619+139.459553/+35.839661+139.415161</Line>
+    <Line Width="0.8" Pattern="Dashed">+35.839661+139.415161/+34.976544+139.498081</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="SUPAX">+36.002619+139.459553</Point>
+      <Point Name="YLT">+35.839661+139.415161</Point>
+      <Point Name="HATSU">+34.976544+139.498081</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · HATSU1 35" Priority="4" Center="+355031.000+1392438.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+36.002619+139.459553/+35.839661+139.415161</Line>
+    <Line Width="0.8" Pattern="Dashed">+35.839661+139.415161/+34.976544+139.498081</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="SUPAX">+36.002619+139.459553</Point>
+      <Point Name="YLT">+35.839661+139.415161</Point>
+      <Point Name="HATSU">+34.976544+139.498081</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · IRUM1R 17" Priority="4" Center="+355031.000+1392438.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+36.002619+139.459553/+35.839661+139.415161</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="SUPAX">+36.002619+139.459553</Point>
+      <Point Name="YLT">+35.839661+139.415161</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · IRUM1R 35" Priority="4" Center="+355031.000+1392438.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+36.002619+139.459553/+35.839661+139.415161</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="SUPAX">+36.002619+139.459553</Point>
+      <Point Name="YLT">+35.839661+139.415161</Point>
+    </Label>
+  </Map>
+</Maps>

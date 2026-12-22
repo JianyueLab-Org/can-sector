@@ -1,0 +1,140 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Maps>
+  <Map Type="System2" Name="IAP · 07 RNP X" Priority="3" Center="+371736.000+1365744.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+37.230986+136.781169/+37.259869+136.864978</Line>
+    <Line Width="1.3">+37.259869+136.864978/+37.289700+136.951772</Line>
+    <Line Width="1.3">+37.145292+137.422158/+37.154367+136.822486</Line>
+    <Line Width="1.3">+37.154367+136.822486/+37.230986+136.781169</Line>
+    <Line Width="0.8" Pattern="Dashed">+37.289700+136.951772/+37.370747+137.188892</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="KILCO">+37.145292+137.422158</Point>
+      <Point Name="NW770">+37.154367+136.822486</Point>
+      <Point Name="NW771">+37.230986+136.781169</Point>
+      <Point Name="NW772">+37.259869+136.864978</Point>
+      <Point Name="NOPPY">+37.370747+137.188892</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 07 RNP Y" Priority="3" Center="+371736.000+1365744.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+37.363406+137.100947/+37.349956+136.941861</Line>
+    <Line Width="1.3">+37.349956+136.941861/+37.346364+136.899806</Line>
+    <Line Width="1.3">+37.346364+136.899806/+37.279403+136.921786</Line>
+    <Line Width="1.3">+37.279403+136.921786/+37.289700+136.951772</Line>
+    <Line Width="1.3">+37.370747+137.188892/+37.363406+137.100947</Line>
+    <Line Width="0.8" Pattern="Dashed">+37.289700+136.951772/+37.370747+137.188892</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="NOPPY">+37.370747+137.188892</Point>
+      <Point Name="BENKO">+37.363406+137.100947</Point>
+      <Point Name="KONOS">+37.349956+136.941861</Point>
+      <Point Name="NW760">+37.346364+136.899806</Point>
+      <Point Name="NW761">+37.279403+136.921786</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 07 RNP Z" Priority="3" Center="+371736.000+1365744.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+37.171558+137.132942/+37.185739+136.973403</Line>
+    <Line Width="1.3">+37.185739+136.973403/+37.188950+136.936922</Line>
+    <Line Width="1.3">+37.188950+136.936922/+37.278833+136.920125</Line>
+    <Line Width="1.3">+37.278833+136.920125/+37.289700+136.951772</Line>
+    <Line Width="1.3">+37.145292+137.422158/+37.171558+137.132942</Line>
+    <Line Width="0.8" Pattern="Dashed">+37.289700+136.951772/+37.370747+137.188892</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="KILCO">+37.145292+137.422158</Point>
+      <Point Name="TABNO">+37.171558+137.132942</Point>
+      <Point Name="ENDOH">+37.185739+136.973403</Point>
+      <Point Name="NW750">+37.188950+136.936922</Point>
+      <Point Name="NW751">+37.278833+136.920125</Point>
+      <Point Name="NOPPY">+37.370747+137.188892</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 07 VOR DME" Priority="3" Center="+371736.000+1365744.000" CustomColourName="ApproachOther">
+    <Line Width="1.3" Pattern="Dashed">+37.248456+136.760667/+37.269253+136.861764</Line>
+    <Line Width="1.3" Pattern="Dashed">+37.269253+136.861764/+37.289700+136.951772</Line>
+    <Line Width="1.3" Pattern="Dashed">+37.289961+136.962911/+37.248456+136.760667</Line>
+    <Line Width="0.8" Pattern="Dashed">+37.289700+136.951772/+37.289961+136.962911</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="NTE">+37.289961+136.962911</Point>
+      <Point Name="CF07">+37.248456+136.760667</Point>
+      <Point Name="SIZMI">+37.269253+136.861764</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 25 ILS Y" Priority="3" Center="+371736.000+1365744.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+37.365194+137.172578/+37.336283+137.087822</Line>
+    <Line Width="1.3">+37.336283+137.087822/+37.296811+136.972500</Line>
+    <Line Width="1.3">+37.289961+136.962911/+37.365194+137.172578</Line>
+    <Line Width="0.8" Pattern="Dashed">+37.296811+136.972500/+37.289961+136.962911</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="NTE">+37.289961+136.962911</Point>
+      <Point Name="CF25">+37.365194+137.172578</Point>
+      <Point Name="NONOC">+37.336283+137.087822</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 25 ILS Z" Priority="3" Center="+371736.000+1365744.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+37.370747+137.188892/+37.336283+137.087822</Line>
+    <Line Width="1.3">+37.336283+137.087822/+37.296811+136.972500</Line>
+    <Line Width="0.8" Pattern="Dashed">+37.296811+136.972500/+37.289961+136.962911</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="NOPPY">+37.370747+137.188892</Point>
+      <Point Name="NONOC">+37.336283+137.087822</Point>
+      <Point Name="NTE">+37.289961+136.962911</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 25 RNP" Priority="3" Center="+371736.000+1365744.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+37.370747+137.188892/+37.336936+137.089731</Line>
+    <Line Width="1.3">+37.336936+137.089731/+37.296811+136.972500</Line>
+    <Line Width="0.8" Pattern="Dashed">+37.296811+136.972500/+37.277047+136.914931</Line>
+    <Line Width="0.8" Pattern="Dashed">+37.277047+136.914931/+37.370747+137.188892</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="NOPPY">+37.370747+137.188892</Point>
+      <Point Name="NW550">+37.336936+137.089731</Point>
+      <Point Name="NW551">+37.277047+136.914931</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 25 VOR DME" Priority="3" Center="+371736.000+1365744.000" CustomColourName="ApproachOther">
+    <Line Width="1.3" Pattern="Dashed">+37.353031+137.110236/+37.323097+137.040228</Line>
+    <Line Width="1.3" Pattern="Dashed">+37.323097+137.040228/+37.296811+136.972500</Line>
+    <Line Width="1.3" Pattern="Dashed">+37.289961+136.962911/+37.376636+137.165547</Line>
+    <Line Width="1.3" Pattern="Dashed">+37.376636+137.165547/+37.353031+137.110236</Line>
+    <Line Width="0.8" Pattern="Dashed">+37.296811+136.972500/+37.289961+136.962911</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="NTE">+37.289961+136.962911</Point>
+      <Point Name="D070K">+37.376636+137.165547</Point>
+      <Point Name="CS25">+37.353031+137.110236</Point>
+      <Point Name="HALKI">+37.323097+137.040228</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · GORYU 07" Priority="5" Center="+371736.000+1365744.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">+37.198486+137.769542/+37.370747+137.188892</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="GORYU">+37.198486+137.769542</Point>
+      <Point Name="NOPPY">+37.370747+137.188892</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · GORYU 25" Priority="5" Center="+371736.000+1365744.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">+37.198486+137.769542/+37.370747+137.188892</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="GORYU">+37.198486+137.769542</Point>
+      <Point Name="NOPPY">+37.370747+137.188892</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · HAPPO 07" Priority="5" Center="+371736.000+1365744.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">+37.101361+137.889092/+37.370747+137.188892</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="HAPPO">+37.101361+137.889092</Point>
+      <Point Name="NOPPY">+37.370747+137.188892</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · HAPPO 25" Priority="5" Center="+371736.000+1365744.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">+37.101361+137.889092/+37.370747+137.188892</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="HAPPO">+37.101361+137.889092</Point>
+      <Point Name="NOPPY">+37.370747+137.188892</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · KILCO 07" Priority="5" Center="+371736.000+1365744.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">+37.101361+137.889092/+37.145292+137.422158</Line>
+    <Line Width="0.8">+37.145292+137.422158/+37.101361+137.889092</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="HAPPO">+37.101361+137.889092</Point>
+      <Point Name="KILCO">+37.145292+137.422158</Point>
+    </Label>
+  </Map>
+</Maps>

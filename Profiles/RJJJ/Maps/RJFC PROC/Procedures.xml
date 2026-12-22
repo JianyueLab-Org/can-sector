@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Maps>
+  <Map Type="System2" Name="IAP · 14 RNP" Priority="3" Center="+302308.000+1303933.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+30.507606+130.512367/+30.449797+130.581994</Line>
+    <Line Width="1.3">+30.449797+130.581994/+30.390261+130.653575</Line>
+    <Line Width="1.3">+30.623036+130.648072/+30.558192+130.546256</Line>
+    <Line Width="1.3">+30.558192+130.546256/+30.507606+130.512367</Line>
+    <Line Width="1.3">+30.602156+130.991533/+30.558192+130.546256</Line>
+    <Line Width="1.3">+30.558192+130.546256/+30.507606+130.512367</Line>
+    <Line Width="0.8" Pattern="Dashed">+30.390261+130.653575/+30.355539+130.695261</Line>
+    <Line Width="0.8" Pattern="Dashed">+30.355539+130.695261/+30.623036+130.648072</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="ONSKE">+30.623036+130.648072</Point>
+      <Point Name="SOTMA">+30.558192+130.546256</Point>
+      <Point Name="PANRI">+30.507606+130.512367</Point>
+      <Point Name="TGE">+30.602156+130.991533</Point>
+      <Point Name="OKEMI">+30.449797+130.581994</Point>
+      <Point Name="FC450">+30.355539+130.695261</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 32 RNP" Priority="3" Center="+302308.000+1303933.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+30.281694+130.783769/+30.332658+130.722706</Line>
+    <Line Width="1.3">+30.332658+130.722706/+30.380889+130.664833</Line>
+    <Line Width="1.3">+30.623036+130.648072/+30.327428+130.834517</Line>
+    <Line Width="1.3">+30.327428+130.834517/+30.281694+130.783769</Line>
+    <Line Width="1.3">+30.602156+130.991533/+30.327428+130.834517</Line>
+    <Line Width="1.3">+30.327428+130.834517/+30.281694+130.783769</Line>
+    <Line Width="0.8" Pattern="Dashed">+30.380889+130.664833/+30.415603+130.623125</Line>
+    <Line Width="0.8" Pattern="Dashed">+30.415603+130.623125/+30.623036+130.648072</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="ONSKE">+30.623036+130.648072</Point>
+      <Point Name="IDIKO">+30.327428+130.834517</Point>
+      <Point Name="NOLIM">+30.281694+130.783769</Point>
+      <Point Name="TGE">+30.602156+130.991533</Point>
+      <Point Name="MALOM">+30.332658+130.722706</Point>
+      <Point Name="FC250">+30.415603+130.623125</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 32 VOR DME" Priority="3" Center="+302308.000+1303933.000" CustomColourName="ApproachOther">
+    <Line Width="1.3" Pattern="Dashed">+30.312658+130.796317/+30.358603+130.704456</Line>
+    <Line Width="0.8" Pattern="Dashed">+30.358603+130.704456/+30.312658+130.796317</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="CEDAR">+30.312658+130.796317</Point>
+      <Point Name="MA32">+30.358603+130.704456</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · AMMON4 14" Priority="4" Center="+302308.000+1303933.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+30.729678+130.641731/+31.178544+130.614506</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="KOUKI">+30.729678+130.641731</Point>
+      <Point Name="AMMON">+31.178544+130.614506</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · AMMON4 32" Priority="4" Center="+302308.000+1303933.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+30.729678+130.641731/+31.178544+130.614506</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="KOUKI">+30.729678+130.641731</Point>
+      <Point Name="AMMON">+31.178544+130.614506</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · CEDAR 14" Priority="5" Center="+302308.000+1303933.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">+30.602156+130.991533/+30.312658+130.796317</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="TGE">+30.602156+130.991533</Point>
+      <Point Name="CEDAR">+30.312658+130.796317</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · CEDAR 32" Priority="5" Center="+302308.000+1303933.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">+30.602156+130.991533/+30.312658+130.796317</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="TGE">+30.602156+130.991533</Point>
+      <Point Name="CEDAR">+30.312658+130.796317</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · TOLOT 14" Priority="5" Center="+302308.000+1303933.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">+30.602156+130.991533/+30.544531+130.652797</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="TGE">+30.602156+130.991533</Point>
+      <Point Name="TOLOT">+30.544531+130.652797</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · TOLOT 32" Priority="5" Center="+302308.000+1303933.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">+30.602156+130.991533/+30.544531+130.652797</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="TGE">+30.602156+130.991533</Point>
+      <Point Name="TOLOT">+30.544531+130.652797</Point>
+    </Label>
+  </Map>
+</Maps>

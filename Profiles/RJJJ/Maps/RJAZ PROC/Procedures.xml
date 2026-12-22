@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Maps>
+  <Map Type="System2" Name="IAP · 11 RNP" Priority="3" Center="+341122.000+1390801.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+34.221114+139.051911/+34.196025+139.104092</Line>
+    <Line Width="1.3">+34.348100+139.271253/+34.349619+139.025250</Line>
+    <Line Width="1.3">+34.349619+139.025250/+34.262878+138.964878</Line>
+    <Line Width="1.3">+34.262878+138.964878/+34.221114+139.051911</Line>
+    <Line Width="0.8" Pattern="Dashed">+34.196025+139.104092/+34.152142+139.196325</Line>
+    <Line Width="0.8" Pattern="Dashed">+34.152142+139.196325/+34.348100+139.271253</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="KOUGA">+34.348100+139.271253</Point>
+      <Point Name="SENOL">+34.349619+139.025250</Point>
+      <Point Name="AZ150">+34.262878+138.964878</Point>
+      <Point Name="ONBAS">+34.221114+139.051911</Point>
+      <Point Name="AZ151">+34.196025+139.104092</Point>
+      <Point Name="AZ152">+34.152142+139.196325</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 29 RNP" Priority="3" Center="+341122.000+1390801.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+34.182744+139.223150/+34.182853+139.162878</Line>
+    <Line Width="1.3">+34.348100+139.271253/+34.282681+139.324022</Line>
+    <Line Width="1.3">+34.282681+139.324022/+34.182497+139.323608</Line>
+    <Line Width="1.3">+34.182497+139.323608/+34.182744+139.223150</Line>
+    <Line Width="0.8" Pattern="Dashed">+34.182853+139.162878/+34.182961+139.072472</Line>
+    <Line Width="0.8" Pattern="Dashed">+34.182961+139.072472/+34.348100+139.271253</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="KOUGA">+34.348100+139.271253</Point>
+      <Point Name="TENJO">+34.282681+139.324022</Point>
+      <Point Name="AZ950">+34.182497+139.323608</Point>
+      <Point Name="TAKOU">+34.182744+139.223150</Point>
+      <Point Name="AZ951">+34.182853+139.162878</Point>
+      <Point Name="AZ952">+34.182961+139.072472</Point>
+    </Label>
+  </Map>
+</Maps>

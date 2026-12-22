@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Maps>
+  <Map Type="System2" Name="IAP · 14 RNP" Priority="3" Center="+441815.000+1432415.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+44.249778+143.158856/+44.333456+143.226708</Line>
+    <Line Width="1.3">+44.333456+143.226708/+44.354414+143.243739</Line>
+    <Line Width="1.3">+44.354414+143.243739/+44.354106+143.336256</Line>
+    <Line Width="1.3">+44.354106+143.336256/+44.345419+143.343164</Line>
+    <Line Width="1.3">+44.345419+143.343164/+44.337083+143.352542</Line>
+    <Line Width="1.3">+44.337083+143.352542/+44.309925+143.394703</Line>
+    <Line Width="1.3">+44.019103+142.973006/+44.249778+143.158856</Line>
+    <Line Width="0.8" Pattern="Dashed">+44.309925+143.394703/+44.232847+143.514017</Line>
+    <Line Width="0.8" Pattern="Dashed">+44.232847+143.514017/+44.126308+143.402628</Line>
+    <Line Width="0.8" Pattern="Dashed">+44.126308+143.402628/+44.019103+142.973006</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="LUBEK">+44.019103+142.973006</Point>
+      <Point Name="EB450">+44.249778+143.158856</Point>
+      <Point Name="EB451">+44.333456+143.226708</Point>
+      <Point Name="EB452">+44.354414+143.243739</Point>
+      <Point Name="EB453">+44.354106+143.336256</Point>
+      <Point Name="EB454">+44.345419+143.343164</Point>
+      <Point Name="EB455">+44.337083+143.352542</Point>
+      <Point Name="EB456">+44.232847+143.514017</Point>
+      <Point Name="EB457">+44.126308+143.402628</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 32 ILS" Priority="3" Center="+441815.000+1432415.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+44.173944+143.604933/+44.216456+143.539325</Line>
+    <Line Width="1.3">+44.216456+143.539325/+44.297900+143.413350</Line>
+    <Line Width="1.3">+44.305267+143.395092/+44.173944+143.604933</Line>
+    <Line Width="0.8" Pattern="Dashed">+44.297900+143.413350/+44.305267+143.395092</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="MVE">+44.305267+143.395092</Point>
+      <Point Name="CF32">+44.173944+143.604933</Point>
+      <Point Name="KOMKE">+44.216456+143.539325</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 32 RNP" Priority="3" Center="+441815.000+1432415.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+44.149350+143.295869/+44.177714+143.366681</Line>
+    <Line Width="1.3">+44.177714+143.366681/+44.198772+143.419367</Line>
+    <Line Width="1.3">+44.198772+143.419367/+44.209389+143.445967</Line>
+    <Line Width="1.3">+44.209389+143.445967/+44.270608+143.455628</Line>
+    <Line Width="1.3">+44.270608+143.455628/+44.297900+143.413350</Line>
+    <Line Width="1.3">+44.019103+142.973006/+44.149350+143.295869</Line>
+    <Line Width="0.8" Pattern="Dashed">+44.297900+143.413350/+44.371864+143.298458</Line>
+    <Line Width="0.8" Pattern="Dashed">+44.371864+143.298458/+44.294297+143.183333</Line>
+    <Line Width="0.8" Pattern="Dashed">+44.294297+143.183333/+44.019103+142.973006</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="LUBEK">+44.019103+142.973006</Point>
+      <Point Name="EB250">+44.149350+143.295869</Point>
+      <Point Name="EB251">+44.177714+143.366681</Point>
+      <Point Name="EB252">+44.198772+143.419367</Point>
+      <Point Name="EB253">+44.209389+143.445967</Point>
+      <Point Name="EB254">+44.270608+143.455628</Point>
+      <Point Name="EB255">+44.371864+143.298458</Point>
+      <Point Name="EB256">+44.294297+143.183333</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · LUBEK1 32" Priority="4" Center="+441815.000+1432415.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+44.330861+143.530306/+44.219917+143.498167</Line>
+    <Line Width="0.8" Pattern="Dashed">+44.219917+143.498167/+44.019103+142.973006</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="EB210">+44.330861+143.530306</Point>
+      <Point Name="EB211">+44.219917+143.498167</Point>
+      <Point Name="LUBEK">+44.019103+142.973006</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · MVE5R 14" Priority="4" Center="+441815.000+1432415.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+44.305267+143.395092/+44.019103+142.973006</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="MVE">+44.305267+143.395092</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · MVE5R 32" Priority="4" Center="+441815.000+1432415.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+44.305267+143.395092/+44.019103+142.973006</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="MVE">+44.305267+143.395092</Point>
+    </Label>
+  </Map>
+</Maps>

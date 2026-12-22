@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Maps>
+  <Map Type="System" Name="塔台 · 跑道道面" Priority="7" Center="+28.321389+129.928056" CustomColourName="TowerRunway">
+    <Infill>+28.319552+129.922189/+28.323991+129.933348/+28.323620+129.933536/+28.319181+129.922377/+28.319552+129.922189</Infill>
+  </Map>
+  <Map Type="System2" Name="进近 · 跑道延长线" Priority="4" Center="+28.321389+129.928056" CustomColourName="Centreline">
+    <Line Width="1">+28.327237+129.942069/+28.392437+130.105972</Line>
+    <Line Width="1">+28.333735+129.969898/+28.341329+129.966000</Line>
+    <Line Width="1">+28.347461+130.004404/+28.355055+130.000506</Line>
+    <Line Width="1">+28.361188+130.038909/+28.368782+130.035011</Line>
+    <Line Width="1">+28.374914+130.073415/+28.382508+130.069517</Line>
+    <Line Width="1">+28.385603+130.109480/+28.399272+130.102464</Line>
+    <Line Width="1">+28.315935+129.913656/+28.250735+129.749753</Line>
+    <Line Width="1">+28.309437+129.885827/+28.301843+129.889725</Line>
+    <Line Width="1">+28.295711+129.851321/+28.288117+129.855219</Line>
+    <Line Width="1">+28.281984+129.816816/+28.274390+129.820714</Line>
+    <Line Width="1">+28.268258+129.782310/+28.260664+129.786208</Line>
+    <Line Width="1">+28.257569+129.746245/+28.243900+129.753261</Line>
+  </Map>
+  <Map Type="System" Name="塔台 · 跑道编号" Priority="1" Center="+28.321389+129.928056" CustomColourName="RunwayMark">
+    <Label HasLeader="False" Alignment="Center" VerticalAlignment="Middle">
+      <Point Name="07">+28.317652+129.917973</Point>
+      <Point Name="25">+28.325520+129.937752</Point>
+    </Label>
+  </Map>
+</Maps>

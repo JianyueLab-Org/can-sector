@@ -1,0 +1,97 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Maps>
+  <Map Type="System2" Name="IAP · 13 RNP" Priority="3" Center="+420418.000+1392558.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+42.127253+139.304172/+42.100492+139.366181</Line>
+    <Line Width="1.3">+42.100492+139.366181/+42.074969+139.425197</Line>
+    <Line Width="1.3">+42.020300+139.679839/+41.977750+139.371967</Line>
+    <Line Width="1.3">+41.977750+139.371967/+42.004575+139.313525</Line>
+    <Line Width="1.3">+42.004575+139.313525/+42.048364+139.281072</Line>
+    <Line Width="1.3">+42.048364+139.281072/+42.098389+139.281731</Line>
+    <Line Width="1.3">+42.098389+139.281731/+42.127253+139.304172</Line>
+    <Line Width="0.8" Pattern="Dashed">+42.074969+139.425197/+42.049819+139.483236</Line>
+    <Line Width="0.8" Pattern="Dashed">+42.049819+139.483236/+42.020300+139.679839</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="IKORU">+42.020300+139.679839</Point>
+      <Point Name="EO350">+41.977750+139.371967</Point>
+      <Point Name="EO351">+42.004575+139.313525</Point>
+      <Point Name="EO352">+42.048364+139.281072</Point>
+      <Point Name="EO353">+42.098389+139.281731</Point>
+      <Point Name="LEDOP">+42.127253+139.304172</Point>
+      <Point Name="SABOX">+42.100492+139.366181</Point>
+      <Point Name="EO354">+42.049819+139.483236</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 13 VOR DME" Priority="3" Center="+420418.000+1392558.000" CustomColourName="ApproachOther">
+    <Line Width="1.3" Pattern="Dashed">+42.113731+139.312169/+42.079792+139.414775</Line>
+    <Line Width="1.3" Pattern="Dashed">+42.070303+139.443403/+42.113731+139.312169</Line>
+    <Line Width="0.8" Pattern="Dashed">+42.079792+139.414775/+42.070303+139.443403</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="ORE">+42.070303+139.443403</Point>
+      <Point Name="FF13">+42.113731+139.312169</Point>
+      <Point Name="MA13">+42.079792+139.414775</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 31 RNP" Priority="3" Center="+420418.000+1392558.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+42.010408+139.573958/+42.038961+139.508261</Line>
+    <Line Width="1.3">+42.038961+139.508261/+42.066303+139.445211</Line>
+    <Line Width="1.3">+42.020300+139.679839/+42.010408+139.573958</Line>
+    <Line Width="0.8" Pattern="Dashed">+42.066303+139.445211/+42.091625+139.386700</Line>
+    <Line Width="0.8" Pattern="Dashed">+42.091625+139.386700/+42.014256+139.386458</Line>
+    <Line Width="0.8" Pattern="Dashed">+42.014256+139.386458/+42.020300+139.679839</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="IKORU">+42.020300+139.679839</Point>
+      <Point Name="WOONY">+42.010408+139.573958</Point>
+      <Point Name="MARUU">+42.038961+139.508261</Point>
+      <Point Name="EO150">+42.066303+139.445211</Point>
+      <Point Name="EO151">+42.091625+139.386700</Point>
+      <Point Name="EO152">+42.014256+139.386458</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 31 VOR DME" Priority="3" Center="+420418.000+1392558.000" CustomColourName="ApproachOther">
+    <Line Width="1.3" Pattern="Dashed">+42.012803+139.526042/+42.061203+139.456492</Line>
+    <Line Width="1.3" Pattern="Dashed">+42.070303+139.443403/+42.012803+139.526042</Line>
+    <Line Width="0.8" Pattern="Dashed">+42.061203+139.456492/+42.070303+139.443403</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="ORE">+42.070303+139.443403</Point>
+      <Point Name="FF31">+42.012803+139.526042</Point>
+      <Point Name="MA31">+42.061203+139.456492</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · AONAE1 13" Priority="4" Center="+420418.000+1392558.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+42.006328+139.746011/+41.913411+140.190125</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="AONAE">+42.006328+139.746011</Point>
+      <Point Name="ESASI">+41.913411+140.190125</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · AONAE1 31" Priority="4" Center="+420418.000+1392558.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+41.981750+139.365167/+42.006328+139.746011</Line>
+    <Line Width="0.8" Pattern="Dashed">+42.006328+139.746011/+41.913411+140.190125</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="EO100">+41.981750+139.365167</Point>
+      <Point Name="AONAE">+42.006328+139.746011</Point>
+      <Point Name="ESASI">+41.913411+140.190125</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · UKIBI1 31" Priority="4" Center="+420418.000+1392558.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+42.016250+139.502806/+42.152386+139.898147</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="EO101">+42.016250+139.502806</Point>
+      <Point Name="UKIBI">+42.152386+139.898147</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · ESASI1 13" Priority="5" Center="+420418.000+1392558.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">+41.913411+140.190125/+42.020300+139.679839</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="ESASI">+41.913411+140.190125</Point>
+      <Point Name="IKORU">+42.020300+139.679839</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · ESASI1 31" Priority="5" Center="+420418.000+1392558.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">+41.913411+140.190125/+42.020300+139.679839</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="ESASI">+41.913411+140.190125</Point>
+      <Point Name="IKORU">+42.020300+139.679839</Point>
+    </Label>
+  </Map>
+</Maps>

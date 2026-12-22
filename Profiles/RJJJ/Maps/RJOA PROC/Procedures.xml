@@ -1,0 +1,282 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Maps>
+  <Map Type="System2" Name="IAP · 10 ILS Y" Priority="3" Center="+342610.000+1325510.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+34.435933+132.768475/+34.435967+132.798694</Line>
+    <Line Width="1.3">+34.435967+132.798694/+34.436025+132.903125</Line>
+    <Line Width="1.3">+34.570269+132.925656/+34.546719+132.845986</Line>
+    <Line Width="1.3">+34.546719+132.845986/+34.518569+132.751039</Line>
+    <Line Width="1.3">+34.518569+132.751039/+34.470778+132.717850</Line>
+    <Line Width="1.3">+34.470778+132.717850/+34.435933+132.768475</Line>
+    <Line Width="0.8" Pattern="Dashed">+34.436025+132.903125/+34.407144+133.177967</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="PUNUP">+34.570269+132.925656</Point>
+      <Point Name="PEGLU">+34.546719+132.845986</Point>
+      <Point Name="OA054">+34.518569+132.751039</Point>
+      <Point Name="OA055">+34.470778+132.717850</Point>
+      <Point Name="OA056">+34.435933+132.768475</Point>
+      <Point Name="IGBAM">+34.435967+132.798694</Point>
+      <Point Name="BINGO">+34.407144+133.177967</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 10 ILS Z" Priority="3" Center="+342610.000+1325510.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+34.435728+132.641914/+34.435919+132.749936</Line>
+    <Line Width="1.3">+34.435919+132.749936/+34.436025+132.903125</Line>
+    <Line Width="0.8" Pattern="Dashed">+34.436025+132.903125/+34.407144+133.177967</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="MISEN">+34.435728+132.641914</Point>
+      <Point Name="MACKY">+34.435919+132.749936</Point>
+      <Point Name="BINGO">+34.407144+133.177967</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 10 LOC" Priority="3" Center="+342610.000+1325510.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+34.435728+132.641914/+34.435919+132.749936</Line>
+    <Line Width="1.3">+34.435919+132.749936/+34.436000+132.836183</Line>
+    <Line Width="1.3">+34.436000+132.836183/+34.436022+132.894619</Line>
+    <Line Width="0.8" Pattern="Dashed">+34.436022+132.894619/+34.407144+133.177967</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="MISEN">+34.435728+132.641914</Point>
+      <Point Name="MACKY">+34.435919+132.749936</Point>
+      <Point Name="35LOC">+34.436000+132.836183</Point>
+      <Point Name="ML10">+34.436022+132.894619</Point>
+      <Point Name="BINGO">+34.407144+133.177967</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 10 RNP Y" Priority="3" Center="+342610.000+1325510.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+34.342889+132.926333/+34.342858+132.855892</Line>
+    <Line Width="1.3">+34.342858+132.855892/+34.393031+132.799822</Line>
+    <Line Width="1.3">+34.393031+132.799822/+34.436008+132.855789</Line>
+    <Line Width="1.3">+34.436008+132.855789/+34.436025+132.903125</Line>
+    <Line Width="0.8" Pattern="Dashed">+34.436025+132.903125/+34.436019+133.028753</Line>
+    <Line Width="0.8" Pattern="Dashed">+34.436019+133.028753/+34.407144+133.177967</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="AXELA">+34.342889+132.926333</Point>
+      <Point Name="OA061">+34.342858+132.855892</Point>
+      <Point Name="OA062">+34.393031+132.799822</Point>
+      <Point Name="OA052">+34.436008+132.855789</Point>
+      <Point Name="OA053">+34.436019+133.028753</Point>
+      <Point Name="BINGO">+34.407144+133.177967</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 10 RNP Z" Priority="3" Center="+342610.000+1325510.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+34.546797+132.920139/+34.517497+132.835897</Line>
+    <Line Width="1.3">+34.517497+132.835897/+34.481272+132.804669</Line>
+    <Line Width="1.3">+34.481272+132.804669/+34.436008+132.855789</Line>
+    <Line Width="1.3">+34.436008+132.855789/+34.436025+132.903125</Line>
+    <Line Width="0.8" Pattern="Dashed">+34.436025+132.903125/+34.436019+133.028753</Line>
+    <Line Width="0.8" Pattern="Dashed">+34.436019+133.028753/+34.407144+133.177967</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DEMIO">+34.546797+132.920139</Point>
+      <Point Name="OA050">+34.517497+132.835897</Point>
+      <Point Name="OA051">+34.481272+132.804669</Point>
+      <Point Name="OA052">+34.436008+132.855789</Point>
+      <Point Name="OA053">+34.436019+133.028753</Point>
+      <Point Name="BINGO">+34.407144+133.177967</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 10 VOR DME" Priority="3" Center="+342610.000+1325510.000" CustomColourName="ApproachOther">
+    <Line Width="1.3" Pattern="Dashed">+34.439103+132.702406/+34.436972+132.793050</Line>
+    <Line Width="1.3" Pattern="Dashed">+34.436972+132.793050/+34.436003+132.833333</Line>
+    <Line Width="1.3" Pattern="Dashed">+34.436003+132.833333/+34.434425+132.897786</Line>
+    <Line Width="1.3" Pattern="Dashed">+34.433775+132.923969/+34.439103+132.702406</Line>
+    <Line Width="0.8" Pattern="Dashed">+34.434425+132.897786/+34.433775+132.923969</Line>
+    <Line Width="0.8" Pattern="Dashed">+34.433775+132.923969/+34.407144+133.177967</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="HGE">+34.433775+132.923969</Point>
+      <Point Name="CF10">+34.439103+132.702406</Point>
+      <Point Name="MANJU">+34.436972+132.793050</Point>
+      <Point Name="45VOR">+34.436003+132.833333</Point>
+      <Point Name="MA10">+34.434425+132.897786</Point>
+      <Point Name="BINGO">+34.407144+133.177967</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 28 RNP" Priority="3" Center="+342610.000+1325510.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+34.435828+133.139025/+34.435964+133.042300</Line>
+    <Line Width="1.3">+34.435964+133.042300/+34.435994+133.008303</Line>
+    <Line Width="1.3">+34.435994+133.008303/+34.436022+132.955914</Line>
+    <Line Width="1.3">+34.340661+133.138769/+34.435828+133.139025</Line>
+    <Line Width="1.3">+34.530992+133.139272/+34.435828+133.139025</Line>
+    <Line Width="0.8" Pattern="Dashed">+34.436022+132.955914/+34.435728+132.641914</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="ISOLA">+34.340661+133.138769</Point>
+      <Point Name="VISTA">+34.435828+133.139025</Point>
+      <Point Name="MONTA">+34.530992+133.139272</Point>
+      <Point Name="BUENA">+34.435964+133.042300</Point>
+      <Point Name="OA851">+34.435994+133.008303</Point>
+      <Point Name="OA850">+34.436022+132.955914</Point>
+      <Point Name="MISEN">+34.435728+132.641914</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 28 VOR DME" Priority="3" Center="+342610.000+1325510.000" CustomColourName="ApproachOther">
+    <Line Width="1.3" Pattern="Dashed">+34.446200+133.074356/+34.440422+133.004169</Line>
+    <Line Width="1.3" Pattern="Dashed">+34.440422+133.004169/+34.435942+132.950033</Line>
+    <Line Width="1.3" Pattern="Dashed">+34.433775+132.923969/+34.446200+133.074356</Line>
+    <Line Width="0.8" Pattern="Dashed">+34.435942+132.950033/+34.407144+133.177967</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="HGE">+34.433775+132.923969</Point>
+      <Point Name="VELLA">+34.446200+133.074356</Point>
+      <Point Name="40VOR">+34.440422+133.004169</Point>
+      <Point Name="MA28">+34.435942+132.950033</Point>
+      <Point Name="BINGO">+34.407144+133.177967</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · BOLIG2 10" Priority="4" Center="+342610.000+1325510.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+34.436000+132.983556/+34.882086+133.280167</Line>
+    <Line Width="0.8" Pattern="Dashed">+34.882086+133.280167/+35.066181+134.175497</Line>
+    <Line Width="0.8" Pattern="Dashed">+35.066181+134.175497/+35.201333+134.856889</Line>
+    <Line Width="0.8" Pattern="Dashed">+35.201333+134.856889/+35.017047+135.826003</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="OA021">+34.436000+132.983556</Point>
+      <Point Name="TOJYO">+34.882086+133.280167</Point>
+      <Point Name="BOLIG">+35.066181+134.175497</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · BOLIG2 28" Priority="4" Center="+342610.000+1325510.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+34.427861+132.823139/+34.882086+133.280167</Line>
+    <Line Width="0.8" Pattern="Dashed">+34.882086+133.280167/+35.066181+134.175497</Line>
+    <Line Width="0.8" Pattern="Dashed">+35.066181+134.175497/+35.201333+134.856889</Line>
+    <Line Width="0.8" Pattern="Dashed">+35.201333+134.856889/+35.017047+135.826003</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="OA811">+34.427861+132.823139</Point>
+      <Point Name="TOJYO">+34.882086+133.280167</Point>
+      <Point Name="BOLIG">+35.066181+134.175497</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · KIJYY3 10" Priority="4" Center="+342610.000+1325510.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+34.436000+132.983556/+34.882086+133.280167</Line>
+    <Line Width="0.8" Pattern="Dashed">+34.882086+133.280167/+35.150500+134.098592</Line>
+    <Line Width="0.8" Pattern="Dashed">+35.150500+134.098592/+35.270956+134.484492</Line>
+    <Line Width="0.8" Pattern="Dashed">+35.270956+134.484492/+35.480692+135.137022</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="OA021">+34.436000+132.983556</Point>
+      <Point Name="TOJYO">+34.882086+133.280167</Point>
+      <Point Name="KIJYY">+35.150500+134.098592</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · KIJYY3 28" Priority="4" Center="+342610.000+1325510.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+34.427861+132.823139/+34.882086+133.280167</Line>
+    <Line Width="0.8" Pattern="Dashed">+34.882086+133.280167/+35.150500+134.098592</Line>
+    <Line Width="0.8" Pattern="Dashed">+35.150500+134.098592/+35.270956+134.484492</Line>
+    <Line Width="0.8" Pattern="Dashed">+35.270956+134.484492/+35.480692+135.137022</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="OA811">+34.427861+132.823139</Point>
+      <Point Name="TOJYO">+34.882086+133.280167</Point>
+      <Point Name="KIJYY">+35.150500+134.098592</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · MARCO2 10" Priority="4" Center="+342610.000+1325510.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+34.436000+132.983556/+34.224683+132.463589</Line>
+    <Line Width="0.8" Pattern="Dashed">+34.224683+132.463589/+34.079456+132.147269</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="OA021">+34.436000+132.983556</Point>
+      <Point Name="LEMON">+34.224683+132.463589</Point>
+      <Point Name="MARCO">+34.079456+132.147269</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · MARCO2 28" Priority="4" Center="+342610.000+1325510.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+34.427861+132.823139/+34.224683+132.463589</Line>
+    <Line Width="0.8" Pattern="Dashed">+34.224683+132.463589/+34.079456+132.147269</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="OA811">+34.427861+132.823139</Point>
+      <Point Name="LEMON">+34.224683+132.463589</Point>
+      <Point Name="MARCO">+34.079456+132.147269</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · SINFO3 10" Priority="4" Center="+342610.000+1325510.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+34.436000+132.983556/+34.963464+132.817986</Line>
+    <Line Width="0.8" Pattern="Dashed">+34.963464+132.817986/+35.200169+132.770389</Line>
+    <Line Width="0.8" Pattern="Dashed">+35.200169+132.770389/+35.581019+132.693242</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="OA021">+34.436000+132.983556</Point>
+      <Point Name="AKANA">+34.963464+132.817986</Point>
+      <Point Name="SINFO">+35.200169+132.770389</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · SINFO3 28" Priority="4" Center="+342610.000+1325510.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+34.427861+132.823139/+34.963464+132.817986</Line>
+    <Line Width="0.8" Pattern="Dashed">+34.963464+132.817986/+35.200169+132.770389</Line>
+    <Line Width="0.8" Pattern="Dashed">+35.200169+132.770389/+35.581019+132.693242</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="OA811">+34.427861+132.823139</Point>
+      <Point Name="AKANA">+34.963464+132.817986</Point>
+      <Point Name="SINFO">+35.200169+132.770389</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR CONV · HGE 10" Priority="5" Center="+342610.000+1325510.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">+34.433775+132.923969/+34.320208+132.677572</Line>
+    <Line Width="0.8">+34.320208+132.677572/+34.435728+132.641914</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="HGE">+34.433775+132.923969</Point>
+      <Point Name="D249N">+34.320208+132.677572</Point>
+      <Point Name="MISEN">+34.435728+132.641914</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR CONV · HGE 28" Priority="5" Center="+342610.000+1325510.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">+34.433775+132.923969/+34.320208+132.677572</Line>
+    <Line Width="0.8">+34.320208+132.677572/+34.435728+132.641914</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="HGE">+34.433775+132.923969</Point>
+      <Point Name="D249N">+34.320208+132.677572</Point>
+      <Point Name="MISEN">+34.435728+132.641914</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · AXELA 10" Priority="5" Center="+342610.000+1325510.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">+34.691917+133.340722/+34.598589+133.267047</Line>
+    <Line Width="0.8">+34.598589+133.267047/+34.515822+133.201872</Line>
+    <Line Width="0.8">+34.515822+133.201872/+34.435828+133.139025</Line>
+    <Line Width="0.8">+34.435828+133.139025/+34.342836+133.066142</Line>
+    <Line Width="0.8">+34.342836+133.066142/+34.342889+132.926333</Line>
+    <Line Width="0.8">+34.342889+132.926333/+34.691917+133.340722</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="AMURO">+34.691917+133.340722</Point>
+      <Point Name="CAROL">+34.598589+133.267047</Point>
+      <Point Name="TIIDA">+34.515822+133.201872</Point>
+      <Point Name="VISTA">+34.435828+133.139025</Point>
+      <Point Name="ATENZ">+34.342836+133.066142</Point>
+      <Point Name="AXELA">+34.342889+132.926333</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · DEMIO 10" Priority="5" Center="+342610.000+1325510.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">+34.691917+133.340722/+34.651286+133.222400</Line>
+    <Line Width="0.8">+34.651286+133.222400/+34.546797+132.920139</Line>
+    <Line Width="0.8">+34.546797+132.920139/+34.691917+133.340722</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="AMURO">+34.691917+133.340722</Point>
+      <Point Name="MIATA">+34.651286+133.222400</Point>
+      <Point Name="DEMIO">+34.546797+132.920139</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · MISEN 10" Priority="5" Center="+342610.000+1325510.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">+34.691917+133.340722/+34.662103+133.210461</Line>
+    <Line Width="0.8">+34.662103+133.210461/+34.530014+132.641606</Line>
+    <Line Width="0.8">+34.530014+132.641606/+34.435728+132.641914</Line>
+    <Line Width="0.8">+34.435728+132.641914/+34.691917+133.340722</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="AMURO">+34.691917+133.340722</Point>
+      <Point Name="SAILA">+34.662103+133.210461</Point>
+      <Point Name="SEAWA">+34.530014+132.641606</Point>
+      <Point Name="MISEN">+34.435728+132.641914</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · PUNUP 10" Priority="5" Center="+342610.000+1325510.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">+34.691917+133.340722/+34.655972+133.217461</Line>
+    <Line Width="0.8">+34.655972+133.217461/+34.570269+132.925656</Line>
+    <Line Width="0.8">+34.570269+132.925656/+34.691917+133.340722</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="AMURO">+34.691917+133.340722</Point>
+      <Point Name="AVDAK">+34.655972+133.217461</Point>
+      <Point Name="PUNUP">+34.570269+132.925656</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · VISTA 28" Priority="5" Center="+342610.000+1325510.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">+34.691917+133.340722/+34.598589+133.267047</Line>
+    <Line Width="0.8">+34.598589+133.267047/+34.515822+133.201872</Line>
+    <Line Width="0.8">+34.515822+133.201872/+34.435828+133.139025</Line>
+    <Line Width="0.8">+34.435828+133.139025/+34.691917+133.340722</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="AMURO">+34.691917+133.340722</Point>
+      <Point Name="CAROL">+34.598589+133.267047</Point>
+      <Point Name="TIIDA">+34.515822+133.201872</Point>
+      <Point Name="VISTA">+34.435828+133.139025</Point>
+    </Label>
+  </Map>
+</Maps>

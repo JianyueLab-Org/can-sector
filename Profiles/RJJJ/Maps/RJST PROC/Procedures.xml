@@ -1,0 +1,106 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Maps>
+  <Map Type="System2" Name="IAP · 25 T Y" Priority="3" Center="+382411.000+1411243.000" CustomColourName="ApproachOther">
+    <Line Width="1.3" Pattern="Dashed">+38.585711+141.444522/+38.525108+141.371361</Line>
+    <Line Width="1.3" Pattern="Dashed">+38.525108+141.371361/+38.488850+141.327517</Line>
+    <Line Width="1.3" Pattern="Dashed">+38.488850+141.327517/+38.468203+141.302708</Line>
+    <Line Width="1.3" Pattern="Dashed">+38.468203+141.302708/+38.416028+141.240100</Line>
+    <Line Width="1.3" Pattern="Dashed">+38.687378+141.221789/+38.585711+141.444522</Line>
+    <Line Width="0.8" Pattern="Dashed">+38.416028+141.240100/+38.687378+141.221789</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="MOLLI">+38.687378+141.221789</Point>
+      <Point Name="OLKUN">+38.585711+141.444522</Point>
+      <Point Name="TAC10">+38.525108+141.371361</Point>
+      <Point Name="SEBRO">+38.488850+141.327517</Point>
+      <Point Name="53TAC">+38.468203+141.302708</Point>
+      <Point Name="MA25">+38.416028+141.240100</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 25 T Z" Priority="3" Center="+382411.000+1411243.000" CustomColourName="ApproachOther">
+    <Line Width="1.3" Pattern="Dashed">+38.585711+141.444522/+38.525108+141.371361</Line>
+    <Line Width="1.3" Pattern="Dashed">+38.525108+141.371361/+38.488850+141.327517</Line>
+    <Line Width="1.3" Pattern="Dashed">+38.488850+141.327517/+38.468203+141.302708</Line>
+    <Line Width="1.3" Pattern="Dashed">+38.468203+141.302708/+38.416028+141.240100</Line>
+    <Line Width="1.3" Pattern="Dashed">+38.706831+141.591481/+38.585711+141.444522</Line>
+    <Line Width="0.8" Pattern="Dashed">+38.416028+141.240100/+38.687378+141.221789</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="MIHAR">+38.706831+141.591481</Point>
+      <Point Name="OLKUN">+38.585711+141.444522</Point>
+      <Point Name="TAC10">+38.525108+141.371361</Point>
+      <Point Name="SEBRO">+38.488850+141.327517</Point>
+      <Point Name="53TAC">+38.468203+141.302708</Point>
+      <Point Name="MA25">+38.416028+141.240100</Point>
+      <Point Name="MOLLI">+38.687378+141.221789</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · MXT3R 07" Priority="4" Center="+382411.000+1411243.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+38.197425+141.558222/+38.403889+141.225556</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D137T">+38.197425+141.558222</Point>
+      <Point Name="MXT">+38.403889+141.225556</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · MXT3R 25" Priority="4" Center="+382411.000+1411243.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+38.197425+141.558222/+38.403889+141.225556</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D137T">+38.197425+141.558222</Point>
+      <Point Name="MXT">+38.403889+141.225556</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · NORTH4 07" Priority="4" Center="+382411.000+1411243.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+38.773219+141.656744/+40.703783+141.381131</Line>
+    <Line Width="0.8" Pattern="Dashed">+38.773219+141.656744/+39.865639+141.951067</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="RIASU">+38.773219+141.656744</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · NORTH4 25" Priority="4" Center="+382411.000+1411243.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+38.773219+141.656744/+40.703783+141.381131</Line>
+    <Line Width="0.8" Pattern="Dashed">+38.773219+141.656744/+39.865639+141.951067</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="RIASU">+38.773219+141.656744</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · RIASU3 07" Priority="4" Center="+382411.000+1411243.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+38.606019+141.808269/+38.773219+141.656744</Line>
+    <Line Width="0.8" Pattern="Dashed">+38.773219+141.656744/+40.703783+141.381131</Line>
+    <Line Width="0.8" Pattern="Dashed">+38.773219+141.656744/+39.865639+141.951067</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="MX30A">+38.606019+141.808269</Point>
+      <Point Name="RIASU">+38.773219+141.656744</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · RIASU3 25" Priority="4" Center="+382411.000+1411243.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+38.606019+141.808269/+38.773219+141.656744</Line>
+    <Line Width="0.8" Pattern="Dashed">+38.773219+141.656744/+40.703783+141.381131</Line>
+    <Line Width="0.8" Pattern="Dashed">+38.773219+141.656744/+39.865639+141.951067</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="MX30A">+38.606019+141.808269</Point>
+      <Point Name="RIASU">+38.773219+141.656744</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · SOUTH5 07" Priority="4" Center="+382411.000+1411243.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+38.093578+141.724272/+36.744853+140.349561</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="MATSU">+38.093578+141.724272</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · SOUTH5 25" Priority="4" Center="+382411.000+1411243.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+38.093578+141.724272/+36.744853+140.349561</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="MATSU">+38.093578+141.724272</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · WEST4 07" Priority="4" Center="+382411.000+1411243.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+38.332683+140.875731/+38.138572+140.921483</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DAIWA">+38.332683+140.875731</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · WEST4 25" Priority="4" Center="+382411.000+1411243.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+38.332683+140.875731/+38.138572+140.921483</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="DAIWA">+38.332683+140.875731</Point>
+    </Label>
+  </Map>
+</Maps>

@@ -1,0 +1,122 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Maps>
+  <Map Type="System2" Name="IAP · 13 RNP" Priority="3" Center="+303618.000+1305930.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+30.688083+130.843014/+30.643389+130.923083</Line>
+    <Line Width="1.3">+30.643389+130.923083/+30.609981+130.982828</Line>
+    <Line Width="1.3">+30.793103+130.920944/+30.688083+130.843014</Line>
+    <Line Width="0.8" Pattern="Dashed">+30.609981+130.982828/+30.582753+131.031461</Line>
+    <Line Width="0.8" Pattern="Dashed">+30.582753+131.031461/+30.793103+130.920944</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="KAGYA">+30.793103+130.920944</Point>
+      <Point Name="ASERO">+30.688083+130.843014</Point>
+      <Point Name="SEMDA">+30.643389+130.923083</Point>
+      <Point Name="FG351">+30.582753+131.031461</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 13 VOR DME" Priority="3" Center="+303618.000+1305930.000" CustomColourName="ApproachOther">
+    <Line Width="1.3" Pattern="Dashed">+30.650933+130.921858/+30.609981+130.982828</Line>
+    <Line Width="1.3" Pattern="Dashed">+30.602156+130.991533/+30.650933+130.921858</Line>
+    <Line Width="0.8" Pattern="Dashed">+30.609981+130.982828/+30.602156+130.991533</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="TGE">+30.602156+130.991533</Point>
+      <Point Name="LUGNO">+30.650933+130.921858</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 31 ILS Y" Priority="3" Center="+303618.000+1305930.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+30.550236+131.089458/+30.563864+131.065161</Line>
+    <Line Width="1.3">+30.563864+131.065161/+30.600181+131.000342</Line>
+    <Line Width="1.3">+30.760117+131.134306/+30.591700+131.163758</Line>
+    <Line Width="1.3">+30.591700+131.163758/+30.550236+131.089458</Line>
+    <Line Width="0.8" Pattern="Dashed">+30.600181+131.000342/+30.602156+130.991533</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="TEPPO">+30.760117+131.134306</Point>
+      <Point Name="FG152">+30.591700+131.163758</Point>
+      <Point Name="FG153">+30.550236+131.089458</Point>
+      <Point Name="IPNEX">+30.563864+131.065161</Point>
+      <Point Name="TGE">+30.602156+130.991533</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 31 ILS Z" Priority="3" Center="+303618.000+1305930.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+30.531572+131.122708/+30.563864+131.065161</Line>
+    <Line Width="1.3">+30.563864+131.065161/+30.600181+131.000342</Line>
+    <Line Width="1.3">+30.602156+130.991533/+30.531572+131.122708</Line>
+    <Line Width="0.8" Pattern="Dashed">+30.600181+131.000342/+30.602156+130.991533</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="TGE">+30.602156+130.991533</Point>
+      <Point Name="CF31">+30.531572+131.122708</Point>
+      <Point Name="IPNEX">+30.563864+131.065161</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 31 LOC" Priority="3" Center="+303618.000+1305930.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+30.531572+131.122708/+30.563864+131.065161</Line>
+    <Line Width="1.3">+30.563864+131.065161/+30.596250+131.007358</Line>
+    <Line Width="1.3">+30.602156+130.991533/+30.531572+131.122708</Line>
+    <Line Width="0.8" Pattern="Dashed">+30.596250+131.007358/+30.602156+130.991533</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="TGE">+30.602156+130.991533</Point>
+      <Point Name="CF31">+30.531572+131.122708</Point>
+      <Point Name="IPNEX">+30.563864+131.065161</Point>
+      <Point Name="MA31">+30.596250+131.007358</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 31 RNP" Priority="3" Center="+303618.000+1305930.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+30.529183+131.126967/+30.569161+131.055711</Line>
+    <Line Width="1.3">+30.569161+131.055711/+30.600181+131.000342</Line>
+    <Line Width="1.3">+30.793103+130.920944/+30.592233+131.174253</Line>
+    <Line Width="1.3">+30.592233+131.174253/+30.529183+131.126967</Line>
+    <Line Width="1.3">+30.760117+131.134306/+30.592233+131.174253</Line>
+    <Line Width="1.3">+30.592233+131.174253/+30.529183+131.126967</Line>
+    <Line Width="0.8" Pattern="Dashed">+30.600181+131.000342/+30.646592+130.917353</Line>
+    <Line Width="0.8" Pattern="Dashed">+30.646592+130.917353/+30.793103+130.920944</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="KAGYA">+30.793103+130.920944</Point>
+      <Point Name="MABIT">+30.592233+131.174253</Point>
+      <Point Name="ATSOP">+30.529183+131.126967</Point>
+      <Point Name="TEPPO">+30.760117+131.134306</Point>
+      <Point Name="AROSI">+30.569161+131.055711</Point>
+      <Point Name="FG150">+30.646592+130.917353</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · FREDY2 13" Priority="4" Center="+303618.000+1305930.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+30.900464+131.262072/+31.226283+131.560158</Line>
+    <Line Width="0.8" Pattern="Dashed">+31.226283+131.560158/+31.554661+131.863114</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="FREDY">+30.900464+131.262072</Point>
+      <Point Name="QUEEN">+31.226283+131.560158</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · FREDY2 31" Priority="4" Center="+303618.000+1305930.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+30.900464+131.262072/+31.226283+131.560158</Line>
+    <Line Width="0.8" Pattern="Dashed">+31.226283+131.560158/+31.554661+131.863114</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="FREDY">+30.900464+131.262072</Point>
+      <Point Name="QUEEN">+31.226283+131.560158</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · KAGYA2 13" Priority="4" Center="+303618.000+1305930.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+30.793103+130.920944/+30.924944+130.872056</Line>
+    <Line Width="0.8" Pattern="Dashed">+30.924944+130.872056/+31.332836+130.720008</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="KAGYA">+30.793103+130.920944</Point>
+      <Point Name="FG801">+30.924944+130.872056</Point>
+      <Point Name="KINKO">+31.332836+130.720008</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · KAGYA2 31" Priority="4" Center="+303618.000+1305930.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+30.793103+130.920944/+30.924944+130.872056</Line>
+    <Line Width="0.8" Pattern="Dashed">+30.924944+130.872056/+31.332836+130.720008</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="KAGYA">+30.793103+130.920944</Point>
+      <Point Name="FG801">+30.924944+130.872056</Point>
+      <Point Name="KINKO">+31.332836+130.720008</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · TEPPO 13" Priority="5" Center="+303618.000+1305930.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">+30.760117+131.134306/+30.793103+130.920944</Line>
+    <Line Width="0.8">+30.793103+130.920944/+30.760117+131.134306</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="TEPPO">+30.760117+131.134306</Point>
+      <Point Name="KAGYA">+30.793103+130.920944</Point>
+    </Label>
+  </Map>
+</Maps>

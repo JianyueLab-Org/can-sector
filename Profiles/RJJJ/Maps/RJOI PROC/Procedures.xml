@@ -1,0 +1,138 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Maps>
+  <Map Type="System2" Name="IAP · 02 ILS" Priority="3" Center="+340841.710+1321449.120" CustomColourName="ApproachPath">
+    <Line Width="1.3">+33.964711+132.217317/+34.017664+132.225850</Line>
+    <Line Width="1.3">+34.017664+132.225850/+34.134058+132.244869</Line>
+    <Line Width="1.3">+34.079900+132.147308/+33.921675+132.210389</Line>
+    <Line Width="1.3">+33.921675+132.210389/+33.964711+132.217317</Line>
+    <Line Width="1.3">+33.830103+132.692222/+33.921675+132.210389</Line>
+    <Line Width="1.3">+33.921675+132.210389/+33.964711+132.217317</Line>
+    <Line Width="1.3">+33.489714+131.728756/+33.921675+132.210389</Line>
+    <Line Width="1.3">+33.921675+132.210389/+33.964711+132.217317</Line>
+    <Line Width="0.8" Pattern="Dashed">+34.134058+132.244869/+33.830103+132.692222</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="IWT">+34.079900+132.147308</Point>
+      <Point Name="MUTHA">+33.921675+132.210389</Point>
+      <Point Name="MOOOE">+33.964711+132.217317</Point>
+      <Point Name="MYE">+33.830103+132.692222</Point>
+      <Point Name="TFE">+33.489714+131.728756</Point>
+      <Point Name="BUCKI">+34.017664+132.225850</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 02 RNP" Priority="3" Center="+340841.710+1321449.120" CustomColourName="ApproachPath">
+    <Line Width="1.3">+33.890008+132.197628/+33.971794+132.213431</Line>
+    <Line Width="1.3">+33.971794+132.213431/+34.035164+132.225692</Line>
+    <Line Width="1.3">+34.035164+132.225692/+34.082964+132.234953</Line>
+    <Line Width="1.3">+34.082964+132.234953/+34.134058+132.244869</Line>
+    <Line Width="1.3">+33.830103+132.692222/+33.890008+132.197628</Line>
+    <Line Width="1.3">+33.489714+131.728756/+33.890008+132.197628</Line>
+    <Line Width="0.8" Pattern="Dashed">+34.134058+132.244869/+33.830103+132.692222</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="MYE">+33.830103+132.692222</Point>
+      <Point Name="PPOPS">+33.890008+132.197628</Point>
+      <Point Name="TFE">+33.489714+131.728756</Point>
+      <Point Name="TAZZZ">+33.971794+132.213431</Point>
+      <Point Name="STYNE">+34.035164+132.225692</Point>
+      <Point Name="ORLFD">+34.082964+132.234953</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 02 T Y" Priority="3" Center="+340841.710+1321449.120" CustomColourName="ApproachOther">
+    <Line Width="1.3" Pattern="Dashed">+33.924981+132.230828/+33.975003+132.233967</Line>
+    <Line Width="1.3" Pattern="Dashed">+33.975003+132.233967/+34.025022+132.237108</Line>
+    <Line Width="1.3" Pattern="Dashed">+34.025022+132.237108/+34.075042+132.240253</Line>
+    <Line Width="1.3" Pattern="Dashed">+34.075042+132.240253/+34.125061+132.243400</Line>
+    <Line Width="1.3" Pattern="Dashed">+33.691542+132.216233/+33.924981+132.230828</Line>
+    <Line Width="0.8" Pattern="Dashed">+34.125061+132.243400/+34.027478+132.478250</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="SHIMN">+33.691542+132.216233</Point>
+      <Point Name="STADK">+33.924981+132.230828</Point>
+      <Point Name="SACOG">+33.975003+132.233967</Point>
+      <Point Name="WEGAT">+34.025022+132.237108</Point>
+      <Point Name="JELIP">+34.075042+132.240253</Point>
+      <Point Name="MORIW">+34.125061+132.243400</Point>
+      <Point Name="BAALL">+34.027478+132.478250</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 02 T Z" Priority="3" Center="+340841.710+1321449.120" CustomColourName="ApproachOther">
+    <Line Width="1.3" Pattern="Dashed">+33.924981+132.230828/+33.975003+132.233967</Line>
+    <Line Width="1.3" Pattern="Dashed">+33.975003+132.233967/+34.025022+132.237108</Line>
+    <Line Width="1.3" Pattern="Dashed">+34.025022+132.237108/+34.075042+132.240253</Line>
+    <Line Width="1.3" Pattern="Dashed">+34.075042+132.240253/+34.125061+132.243400</Line>
+    <Line Width="0.8" Pattern="Dashed">+34.125061+132.243400/+34.027478+132.478250</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="STADK">+33.924981+132.230828</Point>
+      <Point Name="SACOG">+33.975003+132.233967</Point>
+      <Point Name="WEGAT">+34.025022+132.237108</Point>
+      <Point Name="JELIP">+34.075042+132.240253</Point>
+      <Point Name="MORIW">+34.125061+132.243400</Point>
+      <Point Name="BAALL">+34.027478+132.478250</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 20 RNP Y" Priority="3" Center="+340841.710+1321449.120" CustomColourName="ApproachPath">
+    <Line Width="1.3">+34.317311+132.317728/+34.265214+132.270411</Line>
+    <Line Width="1.3">+34.265214+132.270411/+34.238183+132.265139</Line>
+    <Line Width="1.3">+34.238183+132.265139/+34.155778+132.249086</Line>
+    <Line Width="1.3">+34.179117+132.485250/+34.314014+132.397453</Line>
+    <Line Width="1.3">+34.314014+132.397453/+34.317311+132.317728</Line>
+    <Line Width="0.8" Pattern="Dashed">+34.155778+132.249086/+33.890008+132.197628</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="LOBRY">+34.179117+132.485250</Point>
+      <Point Name="JASNN">+34.314014+132.397453</Point>
+      <Point Name="NUBSO">+34.317311+132.317728</Point>
+      <Point Name="BUPMA">+34.265214+132.270411</Point>
+      <Point Name="WK005">+34.238183+132.265139</Point>
+      <Point Name="PPOPS">+33.890008+132.197628</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 20 RNP Z" Priority="3" Center="+340841.710+1321449.120" CustomColourName="ApproachPath">
+    <Line Width="1.3">+34.173614+132.426986/+34.206947+132.386500</Line>
+    <Line Width="1.3">+34.206947+132.386500/+34.222072+132.338228</Line>
+    <Line Width="1.3">+34.222072+132.338228/+34.220928+132.315042</Line>
+    <Line Width="1.3">+34.220928+132.315042/+34.210158+132.276047</Line>
+    <Line Width="1.3">+34.210158+132.276047/+34.190392+132.255811</Line>
+    <Line Width="1.3">+34.190392+132.255811/+34.155778+132.249086</Line>
+    <Line Width="1.3">+34.084350+132.421739/+34.173614+132.426986</Line>
+    <Line Width="1.3">+34.179117+132.485250/+34.173614+132.426986</Line>
+    <Line Width="0.8" Pattern="Dashed">+34.155778+132.249086/+33.890008+132.197628</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="IPMER">+34.084350+132.421739</Point>
+      <Point Name="GURTA">+34.173614+132.426986</Point>
+      <Point Name="LOBRY">+34.179117+132.485250</Point>
+      <Point Name="WK001">+34.206947+132.386500</Point>
+      <Point Name="WK002">+34.222072+132.338228</Point>
+      <Point Name="SAGPA">+34.220928+132.315042</Point>
+      <Point Name="WK003">+34.210158+132.276047</Point>
+      <Point Name="WK004">+34.190392+132.255811</Point>
+      <Point Name="PPOPS">+33.890008+132.197628</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 20 T" Priority="3" Center="+340841.710+1321449.120" CustomColourName="ApproachOther">
+    <Line Width="1.3" Pattern="Dashed">+34.314014+132.397453/+34.249203+132.334072</Line>
+    <Line Width="1.3" Pattern="Dashed">+34.249203+132.334072/+34.197328+132.283439</Line>
+    <Line Width="1.3" Pattern="Dashed">+34.197328+132.283439/+34.164894+132.251822</Line>
+    <Line Width="1.3" Pattern="Dashed">+34.179117+132.485250/+34.314014+132.397453</Line>
+    <Line Width="0.8" Pattern="Dashed">+34.164894+132.251822/+33.924981+132.230828</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="LOBRY">+34.179117+132.485250</Point>
+      <Point Name="JASNN">+34.314014+132.397453</Point>
+      <Point Name="GEEGE">+34.249203+132.334072</Point>
+      <Point Name="RANNO">+34.197328+132.283439</Point>
+      <Point Name="HERST">+34.164894+132.251822</Point>
+      <Point Name="STADK">+33.924981+132.230828</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · MYESE4 02" Priority="4" Center="+340841.710+1321449.120" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+33.830103+132.692222/+33.973936+133.214314</Line>
+    <Line Width="0.8" Pattern="Dashed">+33.830103+132.692222/+33.550908+133.659111</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="MYE">+33.830103+132.692222</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · MYESE4 20" Priority="4" Center="+340841.710+1321449.120" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+33.830103+132.692222/+33.973936+133.214314</Line>
+    <Line Width="0.8" Pattern="Dashed">+33.830103+132.692222/+33.550908+133.659111</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="MYE">+33.830103+132.692222</Point>
+    </Label>
+  </Map>
+</Maps>

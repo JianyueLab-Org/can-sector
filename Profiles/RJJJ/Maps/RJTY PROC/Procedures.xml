@@ -1,0 +1,139 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Maps>
+  <Map Type="System2" Name="IAP · 18 ILS Y" Priority="3" Center="+354454.570+1392054.540" CustomColourName="ApproachPath">
+    <Line Width="1.3">+35.913225+139.313822/+35.845314+139.328133</Line>
+    <Line Width="1.3">+35.845314+139.328133/+35.763386+139.345364</Line>
+    <Line Width="1.3">+35.761683+139.043500/+35.971894+139.210244</Line>
+    <Line Width="1.3">+35.971894+139.210244/+35.995478+139.296447</Line>
+    <Line Width="1.3">+35.995478+139.296447/+35.913225+139.313822</Line>
+    <Line Width="0.8" Pattern="Dashed">+35.763386+139.345364/+35.452203+139.407708</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="IMOTU">+35.761683+139.043500</Point>
+      <Point Name="KAVEV">+35.971894+139.210244</Point>
+      <Point Name="ULENI">+35.995478+139.296447</Point>
+      <Point Name="SETEE">+35.913225+139.313822</Point>
+      <Point Name="STRAZ">+35.845314+139.328133</Point>
+      <Point Name="BREEE">+35.452203+139.407708</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 18 ILS Z" Priority="3" Center="+354454.570+1392054.540" CustomColourName="ApproachPath">
+    <Line Width="1.3">+35.913225+139.313822/+35.845314+139.328133</Line>
+    <Line Width="1.3">+35.845314+139.328133/+35.763386+139.345364</Line>
+    <Line Width="1.3">+35.995478+139.296447/+35.913225+139.313822</Line>
+    <Line Width="0.8" Pattern="Dashed">+35.763386+139.345364/+35.452203+139.407708</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="ULENI">+35.995478+139.296447</Point>
+      <Point Name="SETEE">+35.913225+139.313822</Point>
+      <Point Name="STRAZ">+35.845314+139.328133</Point>
+      <Point Name="BREEE">+35.452203+139.407708</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 18 RNP" Priority="3" Center="+354454.570+1392054.540" CustomColourName="ApproachPath">
+    <Line Width="1.3">+36.010161+139.293436/+35.862097+139.324628</Line>
+    <Line Width="1.3">+35.862097+139.324628/+35.804514+139.336728</Line>
+    <Line Width="1.3">+35.804514+139.336728/+35.763386+139.345364</Line>
+    <Line Width="0.8" Pattern="Dashed">+35.763386+139.345364/+35.503242+139.399758</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="BODAI">+36.010161+139.293436</Point>
+      <Point Name="RISSA">+35.862097+139.324628</Point>
+      <Point Name="HANIV">+35.804514+139.336728</Point>
+      <Point Name="MESTR">+35.503242+139.399758</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 18 T Y" Priority="3" Center="+354454.570+1392054.540" CustomColourName="ApproachOther">
+    <Line Width="1.3" Pattern="Dashed">+35.995478+139.296447/+35.913314+139.314422</Line>
+    <Line Width="1.3" Pattern="Dashed">+35.913314+139.314422/+35.844292+139.329494</Line>
+    <Line Width="1.3" Pattern="Dashed">+35.844292+139.329494/+35.771983+139.345256</Line>
+    <Line Width="1.3" Pattern="Dashed">+35.761683+139.043500/+35.971894+139.210244</Line>
+    <Line Width="1.3" Pattern="Dashed">+35.971894+139.210244/+35.995478+139.296447</Line>
+    <Line Width="0.8" Pattern="Dashed">+35.771983+139.345256/+35.452203+139.407708</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="IMOTU">+35.761683+139.043500</Point>
+      <Point Name="KAVEV">+35.971894+139.210244</Point>
+      <Point Name="ULENI">+35.995478+139.296447</Point>
+      <Point Name="KILEE">+35.913314+139.314422</Point>
+      <Point Name="COYEE">+35.844292+139.329494</Point>
+      <Point Name="WURDI">+35.771983+139.345256</Point>
+      <Point Name="BREEE">+35.452203+139.407708</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 18 T Z" Priority="3" Center="+354454.570+1392054.540" CustomColourName="ApproachOther">
+    <Line Width="1.3" Pattern="Dashed">+35.995478+139.296447/+35.913314+139.314422</Line>
+    <Line Width="1.3" Pattern="Dashed">+35.913314+139.314422/+35.844292+139.329494</Line>
+    <Line Width="1.3" Pattern="Dashed">+35.844292+139.329494/+35.771983+139.345256</Line>
+    <Line Width="0.8" Pattern="Dashed">+35.771983+139.345256/+35.452203+139.407708</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="ULENI">+35.995478+139.296447</Point>
+      <Point Name="KILEE">+35.913314+139.314422</Point>
+      <Point Name="COYEE">+35.844292+139.329494</Point>
+      <Point Name="WURDI">+35.771983+139.345256</Point>
+      <Point Name="BREEE">+35.452203+139.407708</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 36 ILS Y" Priority="3" Center="+354454.570+1392054.540" CustomColourName="ApproachPath">
+    <Line Width="1.3">+35.501917+139.400061/+35.620019+139.375408</Line>
+    <Line Width="1.3">+35.620019+139.375408/+35.733600+139.351614</Line>
+    <Line Width="1.3">+35.761683+139.043500/+35.504992+139.281383</Line>
+    <Line Width="1.3">+35.504992+139.281383/+35.498631+139.355606</Line>
+    <Line Width="1.3">+35.498631+139.355606/+35.501917+139.400061</Line>
+    <Line Width="0.8" Pattern="Dashed">+35.733600+139.351614/+36.048681+139.324458</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="IMOTU">+35.761683+139.043500</Point>
+      <Point Name="TIDEM">+35.504992+139.281383</Point>
+      <Point Name="D186O">+35.498631+139.355606</Point>
+      <Point Name="OKURA">+35.501917+139.400061</Point>
+      <Point Name="JENEL">+35.620019+139.375408</Point>
+      <Point Name="TIMAP">+36.048681+139.324458</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 36 ILS Z" Priority="3" Center="+354454.570+1392054.540" CustomColourName="ApproachPath">
+    <Line Width="1.3">+35.501917+139.400061/+35.620019+139.375408</Line>
+    <Line Width="1.3">+35.620019+139.375408/+35.733600+139.351614</Line>
+    <Line Width="0.8" Pattern="Dashed">+35.733600+139.351614/+36.048681+139.324458</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="OKURA">+35.501917+139.400061</Point>
+      <Point Name="JENEL">+35.620019+139.375408</Point>
+      <Point Name="TIMAP">+36.048681+139.324458</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 36 RNP" Priority="3" Center="+354454.570+1392054.540" CustomColourName="ApproachPath">
+    <Line Width="1.3">+35.503242+139.399758/+35.634878+139.372278</Line>
+    <Line Width="1.3">+35.634878+139.372278/+35.682594+139.362294</Line>
+    <Line Width="1.3">+35.682594+139.362294/+35.733600+139.351614</Line>
+    <Line Width="1.3">+35.518322+139.574250/+35.503242+139.399758</Line>
+    <Line Width="0.8" Pattern="Dashed">+35.733600+139.351614/+36.010161+139.293436</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="MESTR">+35.503242+139.399758</Point>
+      <Point Name="WHILY">+35.518322+139.574250</Point>
+      <Point Name="KARMN">+35.634878+139.372278</Point>
+      <Point Name="FONUD">+35.682594+139.362294</Point>
+      <Point Name="BODAI">+36.010161+139.293436</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 36 T Y" Priority="3" Center="+354454.570+1392054.540" CustomColourName="ApproachOther">
+    <Line Width="1.3" Pattern="Dashed">+35.501917+139.400061/+35.628744+139.374536</Line>
+    <Line Width="1.3" Pattern="Dashed">+35.628744+139.374536/+35.724272+139.355258</Line>
+    <Line Width="1.3" Pattern="Dashed">+35.761683+139.043500/+35.504992+139.281383</Line>
+    <Line Width="1.3" Pattern="Dashed">+35.504992+139.281383/+35.501917+139.400061</Line>
+    <Line Width="0.8" Pattern="Dashed">+35.724272+139.355258/+36.048681+139.324458</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="IMOTU">+35.761683+139.043500</Point>
+      <Point Name="TIDEM">+35.504992+139.281383</Point>
+      <Point Name="OKURA">+35.501917+139.400061</Point>
+      <Point Name="CORRN">+35.628744+139.374536</Point>
+      <Point Name="CACAY">+35.724272+139.355258</Point>
+      <Point Name="TIMAP">+36.048681+139.324458</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 36 T Z" Priority="3" Center="+354454.570+1392054.540" CustomColourName="ApproachOther">
+    <Line Width="1.3" Pattern="Dashed">+35.501917+139.400061/+35.628744+139.374536</Line>
+    <Line Width="1.3" Pattern="Dashed">+35.628744+139.374536/+35.724272+139.355258</Line>
+    <Line Width="0.8" Pattern="Dashed">+35.724272+139.355258/+36.048681+139.324458</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="OKURA">+35.501917+139.400061</Point>
+      <Point Name="CORRN">+35.628744+139.374536</Point>
+      <Point Name="CACAY">+35.724272+139.355258</Point>
+      <Point Name="TIMAP">+36.048681+139.324458</Point>
+    </Label>
+  </Map>
+</Maps>

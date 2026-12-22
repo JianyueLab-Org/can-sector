@@ -1,0 +1,105 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Maps>
+  <Map Type="System2" Name="IAP · 11 ILS" Priority="3" Center="+344035.000+1314725.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+34.733553+131.526503/+34.708242+131.643689</Line>
+    <Line Width="1.3">+34.708242+131.643689/+34.678689+131.779753</Line>
+    <Line Width="1.3">+34.866394+131.906414/+34.767731+131.541522</Line>
+    <Line Width="1.3">+34.767731+131.541522/+34.733553+131.526503</Line>
+    <Line Width="0.8" Pattern="Dashed">+34.678689+131.779753/+34.866394+131.906414</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="BLUES">+34.866394+131.906414</Point>
+      <Point Name="D303M">+34.767731+131.541522</Point>
+      <Point Name="KADAD">+34.733553+131.526503</Point>
+      <Point Name="TOGIL">+34.708242+131.643689</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 11 RNP" Priority="3" Center="+344035.000+1314725.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+34.866394+131.906414/+34.759419+131.755144</Line>
+    <Line Width="1.3">+34.759419+131.755144/+34.743661+131.732919</Line>
+    <Line Width="1.3">+34.743661+131.732919/+34.685350+131.749164</Line>
+    <Line Width="1.3">+34.685350+131.749164/+34.678689+131.779753</Line>
+    <Line Width="0.8" Pattern="Dashed">+34.678689+131.779753/+34.866394+131.906414</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="BLUES">+34.866394+131.906414</Point>
+      <Point Name="OW150">+34.759419+131.755144</Point>
+      <Point Name="OW151">+34.743661+131.732919</Point>
+      <Point Name="OW152">+34.685350+131.749164</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 11 VOR DME" Priority="3" Center="+344035.000+1314725.000" CustomColourName="ApproachOther">
+    <Line Width="1.3" Pattern="Dashed">+34.746719+131.531400/+34.703408+131.684364</Line>
+    <Line Width="1.3" Pattern="Dashed">+34.703408+131.684364/+34.693644+131.718733</Line>
+    <Line Width="1.3" Pattern="Dashed">+34.693644+131.718733/+34.678689+131.779753</Line>
+    <Line Width="1.3" Pattern="Dashed">+34.866394+131.906414/+34.746719+131.531400</Line>
+    <Line Width="0.8" Pattern="Dashed">+34.678689+131.779753/+34.676244+131.779881</Line>
+    <Line Width="0.8" Pattern="Dashed">+34.676244+131.779881/+34.866394+131.906414</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="BLUES">+34.866394+131.906414</Point>
+      <Point Name="ENRAB">+34.746719+131.531400</Point>
+      <Point Name="ANPEP">+34.703408+131.684364</Point>
+      <Point Name="32VOR">+34.693644+131.718733</Point>
+      <Point Name="IME">+34.676244+131.779881</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 29 RNP" Priority="3" Center="+344035.000+1314725.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+34.866394+131.906414/+34.768603+131.882258</Line>
+    <Line Width="1.3">+34.768603+131.882258/+34.682853+131.861133</Line>
+    <Line Width="1.3">+34.682853+131.861133/+34.667472+131.831169</Line>
+    <Line Width="1.3">+34.667472+131.831169/+34.674089+131.800853</Line>
+    <Line Width="0.8" Pattern="Dashed">+34.674089+131.800853/+34.866394+131.906414</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="BLUES">+34.866394+131.906414</Point>
+      <Point Name="OW950">+34.768603+131.882258</Point>
+      <Point Name="OW951">+34.682853+131.861133</Point>
+      <Point Name="OW952">+34.667472+131.831169</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · SAMBA3 11" Priority="4" Center="+344035.000+1314725.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+35.090653+132.056569/+35.155350+132.220394</Line>
+    <Line Width="0.8" Pattern="Dashed">+35.155350+132.220394/+35.251417+132.465225</Line>
+    <Line Width="0.8" Pattern="Dashed">+35.251417+132.465225/+35.417239+132.892372</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="SAMBA">+35.090653+132.056569</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · SAMBA3 29" Priority="4" Center="+344035.000+1314725.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+35.090653+132.056569/+35.155350+132.220394</Line>
+    <Line Width="0.8" Pattern="Dashed">+35.155350+132.220394/+35.251417+132.465225</Line>
+    <Line Width="0.8" Pattern="Dashed">+35.251417+132.465225/+35.417239+132.892372</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="SAMBA">+35.090653+132.056569</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · SEKIS1 11" Priority="4" Center="+344035.000+1314725.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+34.804639+131.865250/+35.090653+132.056569</Line>
+    <Line Width="0.8" Pattern="Dashed">+35.090653+132.056569/+35.151003+132.256628</Line>
+    <Line Width="0.8" Pattern="Dashed">+35.151003+132.256628/+35.209503+132.451928</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="OW100">+34.804639+131.865250</Point>
+      <Point Name="SAMBA">+35.090653+132.056569</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · SEKIS1 29" Priority="4" Center="+344035.000+1314725.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+34.804639+131.865250/+35.090653+132.056569</Line>
+    <Line Width="0.8" Pattern="Dashed">+35.090653+132.056569/+35.151003+132.256628</Line>
+    <Line Width="0.8" Pattern="Dashed">+35.151003+132.256628/+35.209503+132.451928</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="OW100">+34.804639+131.865250</Point>
+      <Point Name="SAMBA">+35.090653+132.056569</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · SAMBA 11" Priority="5" Center="+344035.000+1314725.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">+35.090653+132.056569/+34.866394+131.906414</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="SAMBA">+35.090653+132.056569</Point>
+      <Point Name="BLUES">+34.866394+131.906414</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · SAMBA 29" Priority="5" Center="+344035.000+1314725.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">+35.090653+132.056569/+34.866394+131.906414</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="SAMBA">+35.090653+132.056569</Point>
+      <Point Name="BLUES">+34.866394+131.906414</Point>
+    </Label>
+  </Map>
+</Maps>

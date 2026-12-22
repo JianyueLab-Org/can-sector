@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Maps>
+  <Map Type="System2" Name="IAP · 18 RNP" Priority="3" Center="+360834.000+1361326.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+36.306436+136.209447/+36.223178+136.216822</Line>
+    <Line Width="1.3">+36.223178+136.216822/+36.148242+136.223447</Line>
+    <Line Width="1.3">+36.299819+136.096442/+36.306436+136.209447</Line>
+    <Line Width="1.3">+36.418033+136.199047/+36.306436+136.209447</Line>
+    <Line Width="0.8" Pattern="Dashed">+36.148242+136.223447/+36.095964+136.228064</Line>
+    <Line Width="0.8" Pattern="Dashed">+36.095964+136.228064/+36.299819+136.096442</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="AWARA">+36.299819+136.096442</Point>
+      <Point Name="KAGAR">+36.306436+136.209447</Point>
+      <Point Name="GOZEN">+36.418033+136.199047</Point>
+      <Point Name="NF181">+36.223178+136.216822</Point>
+      <Point Name="NF182">+36.095964+136.228064</Point>
+    </Label>
+  </Map>
+</Maps>
