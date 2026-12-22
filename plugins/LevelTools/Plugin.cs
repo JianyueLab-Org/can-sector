@@ -14,6 +14,7 @@ namespace LevelTools;
 ///         LEVELTOOLS_GS 地速（左键切换公里每小时 / 节）、LEVELTOOLS_RFL 申请高度带单位（左键切换米 / 英尺）、
 ///         LEVELTOOLS_DUPE 应答机重号
 ///   进程单：LEVELTOOLS_RFL、LEVELTOOLS_STRIPCFL（块高度 BLK）、LEVELTOOLS_PRL、LEVELTOOLS_TAS（K0880 / N0476）
+/// 配置包固定单位（Units.Fixed）时没有“单位”菜单，左键点地速、申请高度也不切换。
 /// 另有“非管辖航迹缩略标牌”：非管辖、预激活、移交后的航迹画 Limited 标牌（中键手动展开的除外）。
 /// </summary>
 public sealed class Plugin : ICanPlugin, ILabelPlugin, IStripPlugin
@@ -56,7 +57,7 @@ public sealed class Plugin : ICanPlugin, ILabelPlugin, IStripPlugin
             item.Click += (_, _) => click();
             return item;
         }
-        var units = new MenuItem { Header = "单位" };
+        var units = new MenuItem { Header = "单位", IsVisible = !Units.Fixed };
         units.Items.Add(Radio("高度：米 (m)", "can-level", () => Units.Metric, () => Units.SetMetric(true)));
         units.Items.Add(Radio("高度：英尺 (ft)", "can-level", () => !Units.Metric, () => Units.SetMetric(false)));
         units.Items.Add(new Separator());
@@ -115,7 +116,7 @@ public sealed class Plugin : ICanPlugin, ILabelPlugin, IStripPlugin
             {
                 if (rt == null) return null;
                 var gs = new CustomLabelItem { Type = itemType, Text = LevelFormat.Speed(rt.GroundSpeed, Units.MetricSpeed) };
-                gs.OnMouseClick = e =>
+                if (!Units.Fixed) gs.OnMouseClick = e =>
                 {
                     if (e.Button != CustomLabelItemMouseButton.Left) return;
                     e.Handled = true;
@@ -127,7 +128,7 @@ public sealed class Plugin : ICanPlugin, ILabelPlugin, IStripPlugin
             {
                 if (fdr == null || fdr.RFL <= 0) return null;
                 var rfl = new CustomLabelItem { Type = itemType, Text = LevelFormat.Level(fdr.RFL, metric) + (metric ? "M" : "FT") };
-                rfl.OnMouseClick = e =>
+                if (!Units.Fixed) rfl.OnMouseClick = e =>
                 {
                     if (e.Button != CustomLabelItemMouseButton.Left) return;
                     e.Handled = true;

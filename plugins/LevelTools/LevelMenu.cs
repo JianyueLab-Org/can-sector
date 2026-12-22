@@ -17,6 +17,7 @@ namespace LevelTools;
 /// <summary>
 /// S / FT 双制式许可高度菜单，样式与客户端的标牌菜单相同（标题栏、25 像素等宽粗体列表、按钮）。
 /// 顶部按钮切换公制（S，中国高度层表）与英制（FT，vatSys 高度列表 + 席位 CFL 选项），与“设置 → 单位”的高度单位同步；
+/// 配置包固定单位时没有这个按钮。
 /// 单击一项即设许可高度，VSA 目视、NONE 清除，VISUAL 按下为目视条件（许可进近 CA）。
 /// 输入框可手输后回车：S0890、0890、8900、89（公制），F350、350、35000（英制），0890B1010 为块高度，CA 为许可进近。
 /// 中键、Esc 关闭。高度按英尺保存（与 vatSys 一致），公制项取高度层表里对应的英尺值。
@@ -33,7 +34,7 @@ internal static class LevelMenu
         if (TopLevel.GetTopLevel(anchor) is not Window owner) return;
         current?.Close();
 
-        var unit = new Button { Width = 100, Height = 28, Classes = { "wbutton" } };
+        var unit = new Button { IsVisible = !Units.Fixed, Width = 100, Height = 28, Classes = { "wbutton" } };
         var input = new TextBox { Width = 100, Height = 28, Margin = new Thickness(0, 1),
             PlaceholderText = "输入高度", FontFamily = MonoFont, FontWeight = FontWeight.Bold, HorizontalContentAlignment = HorizontalAlignment.Center };
         var list = new ListBox { Width = 100, Height = 239, Margin = new Thickness(1), Classes = { "wlist" } };
