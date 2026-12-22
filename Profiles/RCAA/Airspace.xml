@@ -1,0 +1,749 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Airspace>
+  <SystemRunways>
+    <Airport Name="RCAY">
+      <Runway Name="18" DataRunway="18" />
+      <Runway Name="36" DataRunway="36" />
+    </Airport>
+    <Airport Name="RCBS">
+      <Runway Name="06" DataRunway="06">
+        <SID Name="^(CUBO1A|INDI1A|SAND1A)$" />
+        <STAR Name="^(CUBO1C)$" />
+      </Runway>
+      <Runway Name="24" DataRunway="24">
+        <SID Name="^(CUBO1B|INDI1B|SAND1B)$" />
+        <STAR Name="^(CUBO2D)$" />
+      </Runway>
+    </Airport>
+    <Airport Name="RCCM">
+      <Runway Name="02" DataRunway="02">
+        <STAR Name="^(MA1R|SA1R)$" />
+      </Runway>
+      <Runway Name="20" DataRunway="20">
+        <STAR Name="^(MA1R|SA1R)$" />
+      </Runway>
+    </Airport>
+    <Airport Name="RCDC">
+      <Runway Name="09" DataRunway="09">
+        <STAR Name="^(TNN)$" />
+      </Runway>
+      <Runway Name="27" DataRunway="27">
+        <SID Name="^(KT2B|PT2B)$" />
+      </Runway>
+    </Airport>
+    <Airport Name="RCFG">
+      <Runway Name="03" DataRunway="03">
+        <SID Name="^(HAPY1A|HIPO1A)$" />
+      </Runway>
+      <Runway Name="21" DataRunway="21">
+        <SID Name="^(HAPY1B|HIPO1B)$" />
+      </Runway>
+    </Airport>
+    <Airport Name="RCFN">
+      <Runway Name="04" DataRunway="04">
+        <SID Name="^(DONA1A|FONG1A|GAMA1A|HYPE1C|HYPE2A|TACL1A)$" />
+      </Runway>
+      <Runway Name="22" DataRunway="22">
+        <SID Name="^(DONA1B|FONG1B|GAMA2B|HYPE1B|TACL1B)$" />
+      </Runway>
+    </Airport>
+    <Airport Name="RCGI">
+      <Runway Name="17" DataRunway="17" />
+      <Runway Name="35" DataRunway="35" />
+    </Airport>
+    <Airport Name="RCKH">
+      <Runway Name="09" DataRunway="09">
+        <SID Name="^(ANDR2A|GLIG2A|HCN1C|HCN2A|PARA2A|SPRA1L|TNN1C|TNN2G)$" />
+        <STAR Name="^(HCN1G|LUGI1A|PARP1C|PORC1A|POTI1A|TNN1J|YANM1A)$" />
+      </Runway>
+      <Runway Name="27" DataRunway="27">
+        <SID Name="^(ANDR1B|GLIG1B|HCN1B|HCN1D|HCN1F|PARA1B|PARP1B|TNN1F|TNN1H|TNN2D)$" />
+        <STAR Name="^(HCN1H|LUGI2B|POTI2B|TNN1M|YANM2B)$" />
+      </Runway>
+    </Airport>
+    <Airport Name="RCKU">
+      <Runway Name="18" DataRunway="18">
+        <SID Name="^(HOUP1A|TNN1N)$" />
+      </Runway>
+      <Runway Name="36" DataRunway="36">
+        <SID Name="^(HOUP1B|TNN1P)$" />
+      </Runway>
+    </Airport>
+    <Airport Name="RCKW">
+      <Runway Name="14" DataRunway="14" />
+      <Runway Name="32" DataRunway="32" />
+    </Airport>
+    <Airport Name="RCLY">
+      <Runway Name="13" DataRunway="13" />
+      <Runway Name="31" DataRunway="31" />
+    </Airport>
+    <Airport Name="RCMQ">
+      <Runway Name="18" DataRunway="18">
+        <SID Name="^(HLG1A|HOME1A|MKG1C|TENL1A)$" />
+      </Runway>
+      <Runway Name="36" DataRunway="36">
+        <SID Name="^(HLG1B|HOME1B|MKG1D|TENL1B)$" />
+      </Runway>
+    </Airport>
+    <Airport Name="RCMT">
+      <Runway Name="03" DataRunway="03">
+        <SID Name="^(LOTA1A|RALT1A)$" />
+      </Runway>
+      <Runway Name="21" DataRunway="21">
+        <SID Name="^(HOPA1B|LOTA1B|MEDI2B|RALT1B)$" />
+      </Runway>
+    </Airport>
+    <Airport Name="RCNN">
+      <Runway Name="18L" DataRunway="18L">
+        <SID Name="^(CASA1A|TNN1S|TORO1C)$" />
+      </Runway>
+      <Runway Name="18R" DataRunway="18R" />
+      <Runway Name="36L" DataRunway="36L" />
+      <Runway Name="36R" DataRunway="36R">
+        <SID Name="^(CASA1B|TNN1T)$" />
+      </Runway>
+    </Airport>
+    <Airport Name="RCQC">
+      <Runway Name="02" DataRunway="02">
+        <SID Name="^(MKG1A|SWOR1A|TORO1A)$" />
+      </Runway>
+      <Runway Name="20" DataRunway="20">
+        <SID Name="^(MKG1B|SWOR1B|TORO1B)$" />
+      </Runway>
+    </Airport>
+    <Airport Name="RCQS">
+      <Runway Name="04" DataRunway="04" />
+      <Runway Name="22" DataRunway="22" />
+    </Airport>
+    <Airport Name="RCSS">
+      <Runway Name="10" DataRunway="10">
+        <SID Name="^(APU1A|HLG1C|KUDO1G|MOLK1G|PIAN1J|ROBI1G|RONE1A|RONE1C|XEBE1A|XEBE1C|YILA1A|YILA1C)$" />
+        <STAR Name="^(APU1C|APU1E|HLG1E|HLG1G|YILA1E)$" />
+      </Runway>
+      <Runway Name="28" DataRunway="28">
+        <SID Name="^(APU1B|HLG1D|KUDO2H|MOLK2H|PIAN1K|PIAN2H|ROBI2H|RONE1B|XEBE1B|YILA1B|YILA1D)$" />
+        <STAR Name="^(ANNA1B|APU1F|BAKE1D|CARO1B|HLG1F|HLG1H|KUDO1K|YILA1F)$" />
+      </Runway>
+    </Airport>
+    <Airport Name="RCTP">
+      <Runway Name="05L" DataRunway="05L">
+        <SID Name="^(CHAL1C|KUDO1C|MOLK1C|PIAN1C|ROBI1C|SPRA1C|TINH1C)$" />
+        <STAR Name="^(BAKE1A|DRAK1A|GRAC1A|TNN1A|TONG1A)$" />
+      </Runway>
+      <Runway Name="05R" DataRunway="05R">
+        <SID Name="^(CHAL1A|KUDO1A|MOLK1A|PIAN1A|ROBI1A|SPRA1A|TINH1A)$" />
+        <STAR Name="^(BAKE1A|DRAK1A|GRAC1A|TNN1A|TONG1A)$" />
+      </Runway>
+      <Runway Name="23L" DataRunway="23L">
+        <SID Name="^(CHAL1B|KUDO1B|MOLK1B|PIAN1B|ROBI1B|SPRA1B|TINH1B)$" />
+        <STAR Name="^(BAKE1B|DRAK1B|GRAC1B|TNN1B|TONG1B)$" />
+      </Runway>
+      <Runway Name="23R" DataRunway="23R">
+        <SID Name="^(CHAL1D|KUDO1D|MOLK1D|PIAN1D|ROBI1D|SPRA1D|TINH1D)$" />
+        <STAR Name="^(BAKE1B|DRAK1B|GRAC1B|TNN1B|TONG1B)$" />
+      </Runway>
+    </Airport>
+    <Airport Name="RCWA">
+      <Runway Name="02" DataRunway="02">
+        <STAR Name="^(MA1F|SA1T)$" />
+      </Runway>
+      <Runway Name="20" DataRunway="20">
+        <STAR Name="^(MA1F|SA1T)$" />
+      </Runway>
+    </Airport>
+    <Airport Name="RCYU">
+      <Runway Name="03" DataRunway="03">
+        <SID Name="^(PEIP1A|PEIP2A|TINH1G|TINH2G|WAGO1A|WAGO2A)$" />
+        <STAR Name="^(POLKA1|POLKA2|TINHO1|TINHO2|WADER1|WADER2)$" />
+      </Runway>
+      <Runway Name="21" DataRunway="21">
+        <SID Name="^(PEIP1B|PEIP2B|TINH1H|WAGO1B|WAGO2B)$" />
+        <STAR Name="^(POLKA1|POLKA2|TINHO1|TINHO2|WADER1|WADER2)$" />
+      </Runway>
+    </Airport>
+  </SystemRunways>
+  <SIDSTARs>
+    <SID Name="CUBO1A" Airport="RCBS" Runways="06">
+      <Route Runway="06">BS001/INDIA/CUBON</Route>
+    </SID>
+    <SID Name="CUBO1B" Airport="RCBS" Runways="24">
+      <Route Runway="24">BS002/CUBON</Route>
+    </SID>
+    <SID Name="INDI1A" Airport="RCBS" Runways="06">
+      <Route Runway="06">BS001/INDIA</Route>
+    </SID>
+    <SID Name="INDI1B" Airport="RCBS" Runways="24">
+      <Route Runway="24">BS002/INDIA</Route>
+    </SID>
+    <SID Name="SAND1A" Airport="RCBS" Runways="06">
+      <Route Runway="06">SANDY</Route>
+    </SID>
+    <SID Name="SAND1B" Airport="RCBS" Runways="24">
+      <Route Runway="24">SANDY</Route>
+    </SID>
+    <STAR Name="CUBO1C" Airport="RCBS" Runways="06">
+      <Route Runway="06">CUBON/SPICA</Route>
+    </STAR>
+    <STAR Name="CUBO2D" Airport="RCBS" Runways="24">
+      <Route Runway="24">CUBON/POSTY/MELOG</Route>
+    </STAR>
+    <STAR Name="MA1R" Airport="RCCM" Runways="02,20">
+      <Route Runway="02">MKG VOR/JULLY/OTTER/MALIC</Route>
+      <Route Runway="20">MKG VOR/JULLY/OTTER/MALIC</Route>
+    </STAR>
+    <STAR Name="SA1R" Airport="RCCM" Runways="02,20">
+      <Route Runway="02">TNN VOR/MALAY/OTTER/MALIC</Route>
+      <Route Runway="20">TNN VOR/MALAY/OTTER/MALIC</Route>
+    </STAR>
+    <SID Name="KT2B" Airport="RCDC" Runways="27">
+      <Route Runway="27">DC NDB/TIMER/HCN VOR</Route>
+    </SID>
+    <SID Name="PT2B" Airport="RCDC" Runways="27">
+      <Route Runway="27">DC NDB/TNN28/TNN VOR</Route>
+    </SID>
+    <STAR Name="TNN" Airport="RCDC" Runways="09">
+      <Route Runway="09">TNN VOR/YUNAN</Route>
+    </STAR>
+    <SID Name="HAPY1A" Airport="RCFG" Runways="03">
+      <Route Runway="03">HAPPY</Route>
+    </SID>
+    <SID Name="HAPY1B" Airport="RCFG" Runways="21">
+      <Route Runway="21">HAPPY</Route>
+    </SID>
+    <SID Name="HIPO1A" Airport="RCFG" Runways="03">
+      <Route Runway="03">HIPPO</Route>
+    </SID>
+    <SID Name="HIPO1B" Airport="RCFG" Runways="21">
+      <Route Runway="21">HIPPO</Route>
+    </SID>
+    <SID Name="DONA1A" Airport="RCFN" Runways="04">
+      <Route Runway="04">DONNA</Route>
+    </SID>
+    <SID Name="DONA1B" Airport="RCFN" Runways="22">
+      <Route Runway="22">ZN VOR/DONNA</Route>
+    </SID>
+    <SID Name="FONG1A" Airport="RCFN" Runways="04">
+      <Route Runway="04">DER04</Route>
+    </SID>
+    <SID Name="FONG1B" Airport="RCFN" Runways="22">
+      <Route Runway="22">DER22</Route>
+    </SID>
+    <SID Name="GAMA1A" Airport="RCFN" Runways="04">
+      <Route Runway="04">GAMMA</Route>
+    </SID>
+    <SID Name="GAMA2B" Airport="RCFN" Runways="22">
+      <Route Runway="22">GAMMA</Route>
+    </SID>
+    <SID Name="HYPE1B" Airport="RCFN" Runways="22">
+      <Route Runway="22">HYPER</Route>
+    </SID>
+    <SID Name="HYPE1C" Airport="RCFN" Runways="04">
+      <Route Runway="04">HYPER</Route>
+    </SID>
+    <SID Name="HYPE2A" Airport="RCFN" Runways="04">
+      <Route Runway="04">HYPER</Route>
+    </SID>
+    <SID Name="TACL1A" Airport="RCFN" Runways="04">
+      <Route Runway="04">TACLE</Route>
+    </SID>
+    <SID Name="TACL1B" Airport="RCFN" Runways="22">
+      <Route Runway="22">TACLE</Route>
+    </SID>
+    <SID Name="ANDR1B" Airport="RCKH" Runways="27">
+      <Route Runway="27">WP605/WP609/WP608/WP561/ANDRE</Route>
+    </SID>
+    <SID Name="ANDR2A" Airport="RCKH" Runways="09">
+      <Route Runway="09">DER09/WP552/WP561/ANDRE</Route>
+    </SID>
+    <SID Name="GLIG1B" Airport="RCKH" Runways="27">
+      <Route Runway="27">WP728/WP140/GLIGA</Route>
+    </SID>
+    <SID Name="GLIG2A" Airport="RCKH" Runways="09">
+      <Route Runway="09">DER09/WP164/WP171/GLIGA</Route>
+    </SID>
+    <SID Name="HCN1B" Airport="RCKH" Runways="27">
+      <Route Runway="27">WP605/WP609/WP608/WP561/WP777/WP526/HCN VOR</Route>
+    </SID>
+    <SID Name="HCN1C" Airport="RCKH" Runways="09">
+      <Route Runway="09">DER09/OPTIC/HCN VOR</Route>
+    </SID>
+    <SID Name="HCN1D" Airport="RCKH" Runways="27">
+      <Route Runway="27">OPTIC/HCN VOR</Route>
+    </SID>
+    <SID Name="HCN1F" Airport="RCKH" Runways="27">
+      <Route Runway="27">SOSAN/OPTIC/HCN VOR</Route>
+    </SID>
+    <SID Name="HCN2A" Airport="RCKH" Runways="09">
+      <Route Runway="09">DER09/WP552/WP561/WP777/WP526/HCN VOR</Route>
+    </SID>
+    <SID Name="PARA1B" Airport="RCKH" Runways="27">
+      <Route Runway="27">WP605/WP609/WP608/PARAS</Route>
+    </SID>
+    <SID Name="PARA2A" Airport="RCKH" Runways="09">
+      <Route Runway="09">DER09/WP552/WP553/PARAS</Route>
+    </SID>
+    <SID Name="PARP1B" Airport="RCKH" Runways="27">
+      <Route Runway="27">SOSAN/PARPA</Route>
+    </SID>
+    <SID Name="SPRA1L" Airport="RCKH" Runways="09">
+      <Route Runway="09">DER09</Route>
+    </SID>
+    <SID Name="TNN1C" Airport="RCKH" Runways="09">
+      <Route Runway="09">DER09/LAGER/TNN VOR</Route>
+    </SID>
+    <SID Name="TNN1F" Airport="RCKH" Runways="27">
+      <Route Runway="27">SOSAN/TNN VOR</Route>
+    </SID>
+    <SID Name="TNN1H" Airport="RCKH" Runways="27">
+      <Route Runway="27">LIUCU/TNN VOR</Route>
+    </SID>
+    <SID Name="TNN2D" Airport="RCKH" Runways="27">
+      <Route Runway="27">DOSER/TNN VOR</Route>
+    </SID>
+    <SID Name="TNN2G" Airport="RCKH" Runways="09">
+      <Route Runway="09">DER09/WP164/WP171/TNN VOR</Route>
+    </SID>
+    <STAR Name="HCN1G" Airport="RCKH" Runways="09">
+      <Route Runway="09">HCN VOR/OASIS/ORION/KIZIN</Route>
+    </STAR>
+    <STAR Name="HCN1H" Airport="RCKH" Runways="27">
+      <Route Runway="27">HCN VOR/ROTOM/FORKY</Route>
+    </STAR>
+    <STAR Name="LUGI1A" Airport="RCKH" Runways="09">
+      <Route Runway="09">LUGIA/WP345/KIZIN</Route>
+    </STAR>
+    <STAR Name="LUGI2B" Airport="RCKH" Runways="27">
+      <Route Runway="27">LUGIA/WP738/WP430/FORKY</Route>
+    </STAR>
+    <STAR Name="PARP1C" Airport="RCKH" Runways="09">
+      <Route Runway="09">PARPA/ORION/KIZIN</Route>
+    </STAR>
+    <STAR Name="PORC1A" Airport="RCKH" Runways="09">
+      <Route Runway="09">PORCH/ORION/KIZIN</Route>
+    </STAR>
+    <STAR Name="POTI1A" Airport="RCKH" Runways="09">
+      <Route Runway="09">POTIB/WP946/WP406/WP381/WP382/WP383/WP620/KIZIN</Route>
+    </STAR>
+    <STAR Name="POTI2B" Airport="RCKH" Runways="27">
+      <Route Runway="27">POTIB/WP946/WP406/WP381/WP382/WP571/FORKY</Route>
+    </STAR>
+    <STAR Name="TNN1J" Airport="RCKH" Runways="09">
+      <Route Runway="09">TNN VOR/NUMEL/KIZIN</Route>
+    </STAR>
+    <STAR Name="TNN1M" Airport="RCKH" Runways="27">
+      <Route Runway="27">TNN VOR/SK VOR/FORKY</Route>
+    </STAR>
+    <STAR Name="YANM1A" Airport="RCKH" Runways="09">
+      <Route Runway="09">YANMA/WP407/WP381/WP382/WP383/WP620/KIZIN</Route>
+    </STAR>
+    <STAR Name="YANM2B" Airport="RCKH" Runways="27">
+      <Route Runway="27">YANMA/WP407/WP381/WP382/WP571/FORKY</Route>
+    </STAR>
+    <SID Name="HOUP1A" Airport="RCKU" Runways="18">
+      <Route Runway="18">HOUPI</Route>
+    </SID>
+    <SID Name="HOUP1B" Airport="RCKU" Runways="36">
+      <Route Runway="36">HOUPI</Route>
+    </SID>
+    <SID Name="TNN1N" Airport="RCKU" Runways="18">
+      <Route Runway="18">PAIHO/TNN VOR</Route>
+    </SID>
+    <SID Name="TNN1P" Airport="RCKU" Runways="36">
+      <Route Runway="36">TNN VOR</Route>
+    </SID>
+    <SID Name="HLG1A" Airport="RCMQ" Runways="18">
+      <Route Runway="18">HLG VOR</Route>
+    </SID>
+    <SID Name="HLG1B" Airport="RCMQ" Runways="36">
+      <Route Runway="36">HLG VOR</Route>
+    </SID>
+    <SID Name="HOME1A" Airport="RCMQ" Runways="18">
+      <Route Runway="18">HOMEI</Route>
+    </SID>
+    <SID Name="HOME1B" Airport="RCMQ" Runways="36">
+      <Route Runway="36">HOMEI</Route>
+    </SID>
+    <SID Name="MKG1C" Airport="RCMQ" Runways="18">
+      <Route Runway="18">MOODY/MKG VOR</Route>
+    </SID>
+    <SID Name="MKG1D" Airport="RCMQ" Runways="36">
+      <Route Runway="36">MOODY/MKG VOR</Route>
+    </SID>
+    <SID Name="TENL1A" Airport="RCMQ" Runways="18">
+      <Route Runway="18">TENLI</Route>
+    </SID>
+    <SID Name="TENL1B" Airport="RCMQ" Runways="36">
+      <Route Runway="36">TENLI</Route>
+    </SID>
+    <SID Name="HOPA1B" Airport="RCMT" Runways="21">
+      <Route Runway="21">HOOPA</Route>
+    </SID>
+    <SID Name="LOTA1A" Airport="RCMT" Runways="03">
+      <Route Runway="03">MT035/LOTAD</Route>
+    </SID>
+    <SID Name="LOTA1B" Airport="RCMT" Runways="21">
+      <Route Runway="21">MT215/LOTAD</Route>
+    </SID>
+    <SID Name="MEDI2B" Airport="RCMT" Runways="21">
+      <Route Runway="21">MEDIT</Route>
+    </SID>
+    <SID Name="RALT1A" Airport="RCMT" Runways="03">
+      <Route Runway="03">MT035/RALTS</Route>
+    </SID>
+    <SID Name="RALT1B" Airport="RCMT" Runways="21">
+      <Route Runway="21">MT215/RALTS</Route>
+    </SID>
+    <SID Name="CASA1A" Airport="RCNN" Runways="18L">
+      <Route Runway="18L">CASAR</Route>
+    </SID>
+    <SID Name="CASA1B" Airport="RCNN" Runways="36R">
+      <Route Runway="36R">CASAR</Route>
+    </SID>
+    <SID Name="TNN1S" Airport="RCNN" Runways="18L">
+      <Route Runway="18L">KARLI/TNN VOR</Route>
+    </SID>
+    <SID Name="TNN1T" Airport="RCNN" Runways="36R">
+      <Route Runway="36R">TNN VOR</Route>
+    </SID>
+    <SID Name="TORO1C" Airport="RCNN" Runways="18L">
+      <Route Runway="18L">KARLI/TOROX</Route>
+    </SID>
+    <SID Name="MKG1A" Airport="RCQC" Runways="02">
+      <Route Runway="02">MKG VOR</Route>
+    </SID>
+    <SID Name="MKG1B" Airport="RCQC" Runways="20">
+      <Route Runway="20">MKG VOR</Route>
+    </SID>
+    <SID Name="SWOR1A" Airport="RCQC" Runways="02">
+      <Route Runway="02">SWORD</Route>
+    </SID>
+    <SID Name="SWOR1B" Airport="RCQC" Runways="20">
+      <Route Runway="20">SWORD</Route>
+    </SID>
+    <SID Name="TORO1A" Airport="RCQC" Runways="02">
+      <Route Runway="02">TOROX</Route>
+    </SID>
+    <SID Name="TORO1B" Airport="RCQC" Runways="20">
+      <Route Runway="20">TOROX</Route>
+    </SID>
+    <SID Name="APU1A" Airport="RCSS" Runways="10">
+      <Route Runway="10">SITZE/APU VOR</Route>
+    </SID>
+    <SID Name="APU1B" Airport="RCSS" Runways="28">
+      <Route Runway="28">WUGOO/WINTO/APU VOR</Route>
+    </SID>
+    <SID Name="HLG1C" Airport="RCSS" Runways="10">
+      <Route Runway="10">MUKKA/BOSKO/HLG VOR</Route>
+    </SID>
+    <SID Name="HLG1D" Airport="RCSS" Runways="28">
+      <Route Runway="28">SULIN/HLG VOR</Route>
+    </SID>
+    <SID Name="KUDO1G" Airport="RCSS" Runways="10">
+      <Route Runway="10">SITZE/KUDOS</Route>
+    </SID>
+    <SID Name="KUDO2H" Airport="RCSS" Runways="28">
+      <Route Runway="28">WUGOO/WINTO/LU NDB/KUDOS</Route>
+    </SID>
+    <SID Name="MOLK1G" Airport="RCSS" Runways="10">
+      <Route Runway="10">SITZE/LU NDB/ROBIN/PABSO/KIKIT/MOLKA</Route>
+    </SID>
+    <SID Name="MOLK2H" Airport="RCSS" Runways="28">
+      <Route Runway="28">WUGOO/WINTO/LU NDB/ROBIN/PABSO/KIKIT/MOLKA</Route>
+    </SID>
+    <SID Name="PIAN1J" Airport="RCSS" Runways="10">
+      <Route Runway="10">VIVID/PIANO</Route>
+    </SID>
+    <SID Name="PIAN1K" Airport="RCSS" Runways="28">
+      <Route Runway="28">DICTA/LOBAR/SENNA/VIVID/PIANO</Route>
+    </SID>
+    <SID Name="PIAN2H" Airport="RCSS" Runways="28">
+      <Route Runway="28">WUGOO/WINTO/LU NDB/PIANO</Route>
+    </SID>
+    <SID Name="ROBI1G" Airport="RCSS" Runways="10">
+      <Route Runway="10">SITZE/LU NDB/ROBIN</Route>
+    </SID>
+    <SID Name="ROBI2H" Airport="RCSS" Runways="28">
+      <Route Runway="28">WUGOO/WINTO/LU NDB/ROBIN</Route>
+    </SID>
+    <SID Name="RONE1A" Airport="RCSS" Runways="10">
+      <Route Runway="10">MUKKA/BOSKO/RONEO</Route>
+    </SID>
+    <SID Name="RONE1B" Airport="RCSS" Runways="28">
+      <Route Runway="28">SULIN/RONEO</Route>
+    </SID>
+    <SID Name="RONE1C" Airport="RCSS" Runways="10">
+      <Route Runway="10">SITZE/BITAN/RONEO</Route>
+    </SID>
+    <SID Name="XEBE1A" Airport="RCSS" Runways="10">
+      <Route Runway="10">MUKKA/DEINO/HERBS/XEBEC</Route>
+    </SID>
+    <SID Name="XEBE1B" Airport="RCSS" Runways="28">
+      <Route Runway="28">WUGOO/TINCA/DEINO/HERBS/XEBEC</Route>
+    </SID>
+    <SID Name="XEBE1C" Airport="RCSS" Runways="10">
+      <Route Runway="10">SITZE/BITAN/XEBEC</Route>
+    </SID>
+    <SID Name="YILA1A" Airport="RCSS" Runways="10">
+      <Route Runway="10">GLEAM/TRINO/YILAN</Route>
+    </SID>
+    <SID Name="YILA1B" Airport="RCSS" Runways="28">
+      <Route Runway="28">KUMAR/SASHA/YILAN</Route>
+    </SID>
+    <SID Name="YILA1C" Airport="RCSS" Runways="10">
+      <Route Runway="10">SITZE/YILAN</Route>
+    </SID>
+    <SID Name="YILA1D" Airport="RCSS" Runways="28">
+      <Route Runway="28">WUGOO/WINTO/YILAN</Route>
+    </SID>
+    <STAR Name="ANNA1B" Airport="RCSS" Runways="28">
+      <Route Runway="28">ANNNA/D054S/DUPAR/BESOM</Route>
+    </STAR>
+    <STAR Name="APU1C" Airport="RCSS" Runways="10">
+      <Route Runway="10">APU VOR/MENIT/PUTIN</Route>
+    </STAR>
+    <STAR Name="APU1E" Airport="RCSS" Runways="10">
+      <Route Runway="10">APU VOR/COOKY/ZONLI</Route>
+    </STAR>
+    <STAR Name="APU1F" Airport="RCSS" Runways="28">
+      <Route Runway="28">APU VOR/DUPAR/BESOM</Route>
+    </STAR>
+    <STAR Name="BAKE1D" Airport="RCSS" Runways="28">
+      <Route Runway="28">BAKER/D040S/DUPAR/BESOM</Route>
+    </STAR>
+    <STAR Name="CARO1B" Airport="RCSS" Runways="28">
+      <Route Runway="28">CAROL/D001S/DUPAR/BESOM</Route>
+    </STAR>
+    <STAR Name="HLG1E" Airport="RCSS" Runways="10">
+      <Route Runway="10">HLG VOR/ZONLI</Route>
+    </STAR>
+    <STAR Name="HLG1F" Airport="RCSS" Runways="28">
+      <Route Runway="28">HLG VOR/FUSIN/SIDIN/PINSI/BESOM</Route>
+    </STAR>
+    <STAR Name="HLG1G" Airport="RCSS" Runways="10">
+      <Route Runway="10">HLG VOR/PUTIN</Route>
+    </STAR>
+    <STAR Name="HLG1H" Airport="RCSS" Runways="28">
+      <Route Runway="28">HLG VOR/JONHO/FUSIN/SIDIN/PINSI/BESOM</Route>
+    </STAR>
+    <STAR Name="KUDO1K" Airport="RCSS" Runways="28">
+      <Route Runway="28">KUDOS/BESOM</Route>
+    </STAR>
+    <STAR Name="YILA1E" Airport="RCSS" Runways="10">
+      <Route Runway="10">YILAN/ROLUT/COOKY/ZONLI</Route>
+    </STAR>
+    <STAR Name="YILA1F" Airport="RCSS" Runways="28">
+      <Route Runway="28">YILAN/EPKAT/PINSI/BESOM</Route>
+    </STAR>
+    <SID Name="CHAL1A" Airport="RCTP" Runways="05R">
+      <Route Runway="05R">TP060/NOVAS/DECOY/SUMER/CHALI</Route>
+    </SID>
+    <SID Name="CHAL1B" Airport="RCTP" Runways="23L">
+      <Route Runway="23L">TP240/SUMER/CHALI</Route>
+    </SID>
+    <SID Name="CHAL1C" Airport="RCTP" Runways="05L">
+      <Route Runway="05L">TP050/NOVAS/DECOY/SUMER/CHALI</Route>
+    </SID>
+    <SID Name="CHAL1D" Airport="RCTP" Runways="23R">
+      <Route Runway="23R">TP230/SUMER/CHALI</Route>
+    </SID>
+    <SID Name="KUDO1A" Airport="RCTP" Runways="05R">
+      <Route Runway="05R">TP064/NEPAS/KUDOS</Route>
+    </SID>
+    <SID Name="KUDO1B" Airport="RCTP" Runways="23L">
+      <Route Runway="23L">TP240/DECOY/OCTAN/KUDOS</Route>
+    </SID>
+    <SID Name="KUDO1C" Airport="RCTP" Runways="05L">
+      <Route Runway="05L">TP050/NEPAS/KUDOS</Route>
+    </SID>
+    <SID Name="KUDO1D" Airport="RCTP" Runways="23R">
+      <Route Runway="23R">TP230/DECOY/OCTAN/KUDOS</Route>
+    </SID>
+    <SID Name="MOLK1A" Airport="RCTP" Runways="05R">
+      <Route Runway="05R">TP064/NEPAS/ROBIN/PABSO/KIKIT/MOLKA</Route>
+    </SID>
+    <SID Name="MOLK1B" Airport="RCTP" Runways="23L">
+      <Route Runway="23L">TP240/DECOY/OCTAN/ROBIN/PABSO/KIKIT/MOLKA</Route>
+    </SID>
+    <SID Name="MOLK1C" Airport="RCTP" Runways="05L">
+      <Route Runway="05L">TP050/NEPAS/ROBIN/PABSO/KIKIT/MOLKA</Route>
+    </SID>
+    <SID Name="MOLK1D" Airport="RCTP" Runways="23R">
+      <Route Runway="23R">TP230/DECOY/OCTAN/ROBIN/PABSO/KIKIT/MOLKA</Route>
+    </SID>
+    <SID Name="PIAN1A" Airport="RCTP" Runways="05R">
+      <Route Runway="05R">TP064/OCTAN/PIANO</Route>
+    </SID>
+    <SID Name="PIAN1B" Airport="RCTP" Runways="23L">
+      <Route Runway="23L">TP240/DECOY/OCTAN/PIANO</Route>
+    </SID>
+    <SID Name="PIAN1C" Airport="RCTP" Runways="05L">
+      <Route Runway="05L">TP050/OCTAN/PIANO</Route>
+    </SID>
+    <SID Name="PIAN1D" Airport="RCTP" Runways="23R">
+      <Route Runway="23R">TP230/DECOY/OCTAN/PIANO</Route>
+    </SID>
+    <SID Name="ROBI1A" Airport="RCTP" Runways="05R">
+      <Route Runway="05R">TP064/NEPAS/ROBIN</Route>
+    </SID>
+    <SID Name="ROBI1B" Airport="RCTP" Runways="23L">
+      <Route Runway="23L">TP240/DECOY/OCTAN/ROBIN</Route>
+    </SID>
+    <SID Name="ROBI1C" Airport="RCTP" Runways="05L">
+      <Route Runway="05L">TP050/NEPAS/ROBIN</Route>
+    </SID>
+    <SID Name="ROBI1D" Airport="RCTP" Runways="23R">
+      <Route Runway="23R">TP230/DECOY/OCTAN/ROBIN</Route>
+    </SID>
+    <SID Name="SPRA1A" Airport="RCTP" Runways="05R">
+      <Route Runway="05R">DE05R</Route>
+    </SID>
+    <SID Name="SPRA1B" Airport="RCTP" Runways="23L">
+      <Route Runway="23L">DE23L</Route>
+    </SID>
+    <SID Name="SPRA1C" Airport="RCTP" Runways="05L">
+      <Route Runway="05L">DE05L</Route>
+    </SID>
+    <SID Name="SPRA1D" Airport="RCTP" Runways="23R">
+      <Route Runway="23R">DE23R</Route>
+    </SID>
+    <SID Name="TINH1A" Airport="RCTP" Runways="05R">
+      <Route Runway="05R">TP064/NEPAS/TINHO</Route>
+    </SID>
+    <SID Name="TINH1B" Airport="RCTP" Runways="23L">
+      <Route Runway="23L">TP240/DECOY/OCTAN/TINHO</Route>
+    </SID>
+    <SID Name="TINH1C" Airport="RCTP" Runways="05L">
+      <Route Runway="05L">TP050/NEPAS/TINHO</Route>
+    </SID>
+    <SID Name="TINH1D" Airport="RCTP" Runways="23R">
+      <Route Runway="23R">TP230/DECOY/OCTAN/TINHO</Route>
+    </SID>
+    <STAR Name="BAKE1A" Airport="RCTP" Runways="05L,05R">
+      <Route Runway="05L">BAKER/SEPIA/AUGUR/APRIL/MARCH/FETUS/JAMMY</Route>
+      <Route Runway="05R">BAKER/SEPIA/AUGUR/APRIL/MARCH/FETUS/JAMMY</Route>
+    </STAR>
+    <STAR Name="BAKE1B" Airport="RCTP" Runways="23L,23R">
+      <Route Runway="23L">BAKER/SEPIA/AUGUR</Route>
+      <Route Runway="23R">BAKER/SEPIA/AUGUR</Route>
+    </STAR>
+    <STAR Name="DRAK1A" Airport="RCTP" Runways="05L,05R">
+      <Route Runway="05L">DRAKE/SEPIA/AUGUR/APRIL/MARCH/FETUS/JAMMY</Route>
+      <Route Runway="05R">DRAKE/SEPIA/AUGUR/APRIL/MARCH/FETUS/JAMMY</Route>
+    </STAR>
+    <STAR Name="DRAK1B" Airport="RCTP" Runways="23L,23R">
+      <Route Runway="23L">DRAKE/SEPIA/AUGUR</Route>
+      <Route Runway="23R">DRAKE/SEPIA/AUGUR</Route>
+    </STAR>
+    <STAR Name="GRAC1A" Airport="RCTP" Runways="05L,05R">
+      <Route Runway="05L">GRACE/SEPIA/AUGUR/APRIL/MARCH/FETUS/JAMMY</Route>
+      <Route Runway="05R">GRACE/SEPIA/AUGUR/APRIL/MARCH/FETUS/JAMMY</Route>
+    </STAR>
+    <STAR Name="GRAC1B" Airport="RCTP" Runways="23L,23R">
+      <Route Runway="23L">GRACE/SEPIA/AUGUR</Route>
+      <Route Runway="23R">GRACE/SEPIA/AUGUR</Route>
+    </STAR>
+    <STAR Name="TNN1A" Airport="RCTP" Runways="05L,05R">
+      <Route Runway="05L">TNN VOR/MEICH/BRAVO/JAMMY</Route>
+      <Route Runway="05R">TNN VOR/MEICH/BRAVO/JAMMY</Route>
+    </STAR>
+    <STAR Name="TNN1B" Airport="RCTP" Runways="23L,23R">
+      <Route Runway="23L">TNN VOR/MEICH/BRAVO/JAMMY/MAYOR/JUNTA/JUROR/AUGUR</Route>
+      <Route Runway="23R">TNN VOR/MEICH/BRAVO/JAMMY/MAYOR/JUNTA/JUROR/AUGUR</Route>
+    </STAR>
+    <STAR Name="TONG1A" Airport="RCTP" Runways="05L,05R">
+      <Route Runway="05L">TONGA/BOCCA/ELBER/BRAVO/JAMMY</Route>
+      <Route Runway="05R">TONGA/BOCCA/ELBER/BRAVO/JAMMY</Route>
+    </STAR>
+    <STAR Name="TONG1B" Airport="RCTP" Runways="23L,23R">
+      <Route Runway="23L">TONGA/BOCCA/ELBER/BRAVO/JAMMY/MAYOR/JUNTA/JUROR/AUGUR</Route>
+      <Route Runway="23R">TONGA/BOCCA/ELBER/BRAVO/JAMMY/MAYOR/JUNTA/JUROR/AUGUR</Route>
+    </STAR>
+    <STAR Name="MA1F" Airport="RCWA" Runways="02,20">
+      <Route Runway="02">MKG VOR/GUMMY/FIVER</Route>
+      <Route Runway="20">MKG VOR/GUMMY/FIVER</Route>
+    </STAR>
+    <STAR Name="SA1T" Airport="RCWA" Runways="02,20">
+      <Route Runway="02">TNN VOR/RIPEN/TABOR</Route>
+      <Route Runway="20">TNN VOR/RIPEN/TABOR</Route>
+    </STAR>
+    <SID Name="PEIP1A" Airport="RCYU" Runways="03">
+      <Route Runway="03">PEIPU</Route>
+    </SID>
+    <SID Name="PEIP1B" Airport="RCYU" Runways="21">
+      <Route Runway="21">PEIPU</Route>
+    </SID>
+    <SID Name="PEIP2A" Airport="RCYU" Runways="03">
+      <Route Runway="03">PEIPU</Route>
+    </SID>
+    <SID Name="PEIP2B" Airport="RCYU" Runways="21">
+      <Route Runway="21">PEIPU</Route>
+    </SID>
+    <SID Name="TINH1G" Airport="RCYU" Runways="03">
+      <Route Runway="03">TINHO</Route>
+    </SID>
+    <SID Name="TINH1H" Airport="RCYU" Runways="21">
+      <Route Runway="21">DER21/YU001/TINHO</Route>
+    </SID>
+    <SID Name="TINH2G" Airport="RCYU" Runways="03">
+      <Route Runway="03">TINHO</Route>
+    </SID>
+    <SID Name="WAGO1A" Airport="RCYU" Runways="03">
+      <Route Runway="03">WAGON</Route>
+    </SID>
+    <SID Name="WAGO1B" Airport="RCYU" Runways="21">
+      <Route Runway="21">WAGON</Route>
+    </SID>
+    <SID Name="WAGO2A" Airport="RCYU" Runways="03">
+      <Route Runway="03">WAGON</Route>
+    </SID>
+    <SID Name="WAGO2B" Airport="RCYU" Runways="21">
+      <Route Runway="21">WAGON</Route>
+    </SID>
+    <STAR Name="POLKA1" Airport="RCYU" Runways="03,21">
+      <Route Runway="03">POLKA/LARGO/MEZZO</Route>
+      <Route Runway="21">POLKA/LARGO/MEZZO</Route>
+    </STAR>
+    <STAR Name="POLKA2" Airport="RCYU" Runways="03,21">
+      <Route Runway="03">POLKA/LARGO/MEZZO</Route>
+      <Route Runway="21">POLKA/LARGO/MEZZO</Route>
+    </STAR>
+    <STAR Name="TINHO1" Airport="RCYU" Runways="03,21">
+      <Route Runway="03">TINHO/LARGO/MEZZO</Route>
+      <Route Runway="21">TINHO/LARGO/MEZZO</Route>
+    </STAR>
+    <STAR Name="TINHO2" Airport="RCYU" Runways="03,21">
+      <Route Runway="03">TINHO/LARGO/MEZZO</Route>
+      <Route Runway="21">TINHO/LARGO/MEZZO</Route>
+    </STAR>
+    <STAR Name="WADER1" Airport="RCYU" Runways="03,21">
+      <Route Runway="03">WADER/LARGO/MEZZO</Route>
+      <Route Runway="21">WADER/LARGO/MEZZO</Route>
+    </STAR>
+    <STAR Name="WADER2" Airport="RCYU" Runways="03,21">
+      <Route Runway="03">WADER/LARGO/MEZZO</Route>
+      <Route Runway="21">WADER/LARGO/MEZZO</Route>
+    </STAR>
+  </SIDSTARs>
+  <Airports>
+    <Airport ICAO="RCAY" FullName="Gangshan" Elevation="34" Position="+224654.000+1201542.000" />
+    <Airport ICAO="RCBS" FullName="Kinmen" Elevation="56" Position="+242544.000+1182140.000" />
+    <Airport ICAO="RCCM" FullName="Qimei" Elevation="63" Position="+231247.000+1192503.000" />
+    <Airport ICAO="RCDC" FullName="Pingtung South" Elevation="81" Position="+224020.000+1202740.000" />
+    <Airport ICAO="RCFG" FullName="Nangan" Elevation="232" Position="+260935.000+1195730.000" />
+    <Airport ICAO="RCFN" FullName="Fongnian" Elevation="143" Position="+224519.000+1210601.000" />
+    <Airport ICAO="RCGI" FullName="Ludao" Elevation="28" Position="+224024.000+1212758.000" />
+    <Airport ICAO="RCKH" FullName="Kaohsiung International" Elevation="32" Position="+223437.000+1202101.000" />
+    <Airport ICAO="RCKU" FullName="Chiayi" Elevation="85" Position="+232716.000+1202412.000" />
+    <Airport ICAO="RCKW" FullName="Hengchun" Elevation="46" Position="+220227.000+1204349.000" />
+    <Airport ICAO="RCLY" FullName="Lanyu" Elevation="44" Position="+220140.000+1213205.000" />
+    <Airport ICAO="RCMQ" FullName="Cingcyuangang" Elevation="665" Position="+241554.000+1203715.000" />
+    <Airport ICAO="RCMT" FullName="Beigan" Elevation="41" Position="+261327.000+1200010.000" />
+    <Airport ICAO="RCNN" FullName="Tainan" Elevation="64" Position="+225657.000+1201240.000" />
+    <Airport ICAO="RCQC" FullName="Penghu" Elevation="103" Position="+233407.000+1193742.000" />
+    <Airport ICAO="RCQS" FullName="Jhihhang" Elevation="121" Position="+224736.000+1211054.000" />
+    <Airport ICAO="RCSS" FullName="Songshan" Elevation="18" Position="+250411.000+1213309.000" />
+    <Airport ICAO="RCTP" FullName="Taiwan Taoyuan International" Elevation="108" Position="+250449.000+1211356.000" />
+    <Airport ICAO="RCWA" FullName="Wang-An" Elevation="114" Position="+232209.000+1193013.000" />
+    <Airport ICAO="RCYU" FullName="Hualien" Elevation="51" Position="+240124.000+1213636.000" />
+  </Airports>
+</Airspace>

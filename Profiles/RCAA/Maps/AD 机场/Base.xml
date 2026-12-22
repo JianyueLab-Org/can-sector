@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Maps>
+  <Map Name="机场" Type="System" Priority="2" Center="+240000.000+1210000.000" CustomColourName="AirportMark">
+    <Symbol Type="HollowSquare">
+      <Point>+22.781667+120.261667</Point>
+      <Point>+24.428889+118.361111</Point>
+      <Point>+23.213056+119.417500</Point>
+      <Point>+22.672222+120.461111</Point>
+      <Point>+26.159722+119.958333</Point>
+      <Point>+22.755278+121.100278</Point>
+      <Point>+22.673333+121.466111</Point>
+      <Point>+22.576944+120.350278</Point>
+      <Point>+23.454444+120.403333</Point>
+      <Point>+22.040833+120.730278</Point>
+      <Point>+22.027778+121.534722</Point>
+      <Point>+24.265000+120.620833</Point>
+      <Point>+26.224167+120.002778</Point>
+      <Point>+22.949167+120.211111</Point>
+      <Point>+23.568611+119.628333</Point>
+      <Point>+22.793333+121.181667</Point>
+      <Point>+25.069722+121.552500</Point>
+      <Point>+25.080278+121.232222</Point>
+      <Point>+23.369167+119.503611</Point>
+      <Point>+24.023333+121.610000</Point>
+    </Symbol>
+  </Map>
+  <Map Name="跑道" Type="System" Priority="1" Center="+240000.000+1210000.000" CustomColourName="RunwayMark">
+    <Line Width="2">+22.792767+120.261603/+22.771975+120.261314</Line>
+    <Line Width="2">+24.423778+118.349889/+24.434000+118.372139</Line>
+    <Line Width="2">+23.209750+119.416306/+23.216436+119.418797</Line>
+    <Line Width="2">+22.672178+120.450106/+22.672994+120.473319</Line>
+    <Line Width="2">+26.153389+119.954969/+26.166167+119.961958</Line>
+    <Line Width="2">+22.746275+121.094231/+22.763469+121.109069</Line>
+    <Line Width="2">+22.677217+121.464992/+22.669242+121.467397</Line>
+    <Line Width="2">+22.577492+120.336417/+22.576728+120.361161</Line>
+    <Line Width="2">+23.477375+120.390383/+23.449814+120.390714</Line>
+    <Line Width="2">+22.046669+120.724761/+22.035131+120.735628</Line>
+    <Line Width="2">+22.031906+121.529658/+22.025317+121.538036</Line>
+    <Line Width="2">+24.281550+120.619625/+24.248572+120.621811</Line>
+    <Line Width="2">+26.219708+120.000072/+26.228861+120.005500</Line>
+    <Line Width="2">+22.964192+120.207222/+22.936656+120.207889</Line>
+    <Line Width="2">+22.964119+120.203786/+22.936583+120.204456</Line>
+    <Line Width="2">+23.555758+119.623644/+23.581489+119.632833</Line>
+    <Line Width="2">+22.780494+121.172611/+22.805389+121.191167</Line>
+    <Line Width="2">+25.070050+121.539622/+25.069136+121.565425</Line>
+    <Line Width="2">+25.072894+121.215986/+25.094497+121.243442</Line>
+    <Line Width="2">+25.061431+121.224247/+25.081203+121.249369</Line>
+    <Line Width="2">+23.365733+119.502150/+23.372661+119.505033</Line>
+    <Line Width="2">+24.012572+121.610939/+24.034836+121.622925</Line>
+  </Map>
+  <Map Name="机场代码 · 全部" Type="System" Priority="2" Center="+240000.000+1210000.000" CustomColourName="AirportText">
+    <Label LabelOrientation="NE">
+      <Point Name="RCAY">+22.781667+120.261667</Point>
+      <Point Name="RCBS">+24.428889+118.361111</Point>
+      <Point Name="RCCM">+23.213056+119.417500</Point>
+      <Point Name="RCDC">+22.672222+120.461111</Point>
+      <Point Name="RCFG">+26.159722+119.958333</Point>
+      <Point Name="RCFN">+22.755278+121.100278</Point>
+      <Point Name="RCGI">+22.673333+121.466111</Point>
+      <Point Name="RCKH">+22.576944+120.350278</Point>
+      <Point Name="RCKU">+23.454444+120.403333</Point>
+      <Point Name="RCKW">+22.040833+120.730278</Point>
+      <Point Name="RCLY">+22.027778+121.534722</Point>
+      <Point Name="RCMQ">+24.265000+120.620833</Point>
+      <Point Name="RCMT">+26.224167+120.002778</Point>
+      <Point Name="RCNN">+22.949167+120.211111</Point>
+      <Point Name="RCQC">+23.568611+119.628333</Point>
+      <Point Name="RCQS">+22.793333+121.181667</Point>
+      <Point Name="RCSS">+25.069722+121.552500</Point>
+      <Point Name="RCTP">+25.080278+121.232222</Point>
+      <Point Name="RCWA">+23.369167+119.503611</Point>
+      <Point Name="RCYU">+24.023333+121.610000</Point>
+    </Label>
+  </Map>
+  <Map Name="机场代码 · 主要" Type="System" Priority="2" Center="+240000.000+1210000.000" CustomColourName="AirportText">
+    <Label LabelOrientation="NE">
+      <Point Name="RCBS">+24.428889+118.361111</Point>
+      <Point Name="RCFN">+22.755278+121.100278</Point>
+      <Point Name="RCKH">+22.576944+120.350278</Point>
+      <Point Name="RCKU">+23.454444+120.403333</Point>
+      <Point Name="RCMQ">+24.265000+120.620833</Point>
+      <Point Name="RCNN">+22.949167+120.211111</Point>
+      <Point Name="RCQC">+23.568611+119.628333</Point>
+      <Point Name="RCSS">+25.069722+121.552500</Point>
+      <Point Name="RCTP">+25.080278+121.232222</Point>
+      <Point Name="RCYU">+24.023333+121.610000</Point>
+    </Label>
+  </Map>
+</Maps>

@@ -1,0 +1,1306 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Positions>
+  <Group Name="区域 ACC">
+    <Position Name="TPE_C_CTR" Type="ASD" DefaultCenter="+24.252589+120.309776" DefaultRange="150" VisibilityRange="200" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="AC" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+24.293056+120.149583</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ACC 区域/TPE_C_CTR 边界" />
+        <Map Name="ACC 区域/扇区频率" />
+        <Map Name="ACC 区域/区域扇区 · 低空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+      </Maps>
+      <ControllerInfo Callsign="TPE_C_CTR">
+        <Line>Taipei Control</Line>
+        <Line>Charts: ais.caa.gov.tw/eaip</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Taipei Control</Line>
+        <Line>Charts: ais.caa.gov.tw/eaip</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="TPE_E_CTR" Type="ASD" DefaultCenter="+22.699749+120.671093" DefaultRange="250" VisibilityRange="200" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="AE" />
+        <Sector Name="AS" />
+        <Sector Name="AO" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+22.493056+119.025000</Point>
+        <Point>+22.883333+122.275000</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ACC 区域/TPE_E_CTR 边界" />
+        <Map Name="ACC 区域/扇区频率" />
+        <Map Name="ACC 区域/区域扇区 · 高空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+      </Maps>
+      <ControllerInfo Callsign="TPE_E_CTR">
+        <Line>Taipei Control</Line>
+        <Line>Charts: ais.caa.gov.tw/eaip</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Taipei Control</Line>
+        <Line>Charts: ais.caa.gov.tw/eaip</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="TPE_L_CTR" Type="ASD" DefaultCenter="+26.259181+122.765816" DefaultRange="200" VisibilityRange="200" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="AL" />
+        <Sector Name="AN" />
+        <Sector Name="AM" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+26.825000+122.293056</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ACC 区域/TPE_L_CTR 边界" />
+        <Map Name="ACC 区域/扇区频率" />
+        <Map Name="ACC 区域/区域扇区 · 高空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+      </Maps>
+      <ControllerInfo Callsign="TPE_L_CTR">
+        <Line>Taipei Control</Line>
+        <Line>Charts: ais.caa.gov.tw/eaip</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Taipei Control</Line>
+        <Line>Charts: ais.caa.gov.tw/eaip</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="TPE_M_CTR" Type="ASD" DefaultCenter="+25.745561+122.044302" DefaultRange="150" VisibilityRange="200" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="AM" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+25.931944+121.793056</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ACC 区域/TPE_M_CTR 边界" />
+        <Map Name="ACC 区域/扇区频率" />
+        <Map Name="ACC 区域/区域扇区 · 低空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+      </Maps>
+      <ControllerInfo Callsign="TPE_M_CTR">
+        <Line>Taipei Control</Line>
+        <Line>Charts: ais.caa.gov.tw/eaip</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Taipei Control</Line>
+        <Line>Charts: ais.caa.gov.tw/eaip</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="TPE_N_CTR" Type="ASD" DefaultCenter="+25.867520+122.636702" DefaultRange="150" VisibilityRange="200" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="AN" />
+        <Sector Name="AM" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+26.274167+122.293056</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ACC 区域/TPE_N_CTR 边界" />
+        <Map Name="ACC 区域/扇区频率" />
+        <Map Name="ACC 区域/区域扇区 · 高空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+      </Maps>
+      <ControllerInfo Callsign="TPE_N_CTR">
+        <Line>Taipei Control</Line>
+        <Line>Charts: ais.caa.gov.tw/eaip</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Taipei Control</Line>
+        <Line>Charts: ais.caa.gov.tw/eaip</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="TPE_O_CTR" Type="ASD" DefaultCenter="+23.409786+122.391623" DefaultRange="150" VisibilityRange="200" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="AO" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+23.065417+122.370972</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ACC 区域/TPE_O_CTR 边界" />
+        <Map Name="ACC 区域/扇区频率" />
+        <Map Name="ACC 区域/区域扇区 · 高空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+      </Maps>
+      <ControllerInfo Callsign="TPE_O_CTR">
+        <Line>Taipei Control</Line>
+        <Line>Charts: ais.caa.gov.tw/eaip</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Taipei Control</Line>
+        <Line>Charts: ais.caa.gov.tw/eaip</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="TPE_S_CTR" Type="ASD" DefaultCenter="+22.645557+118.382178" DefaultRange="150" VisibilityRange="200" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="AS" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+22.493056+118.761250</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ACC 区域/TPE_S_CTR 边界" />
+        <Map Name="ACC 区域/扇区频率" />
+        <Map Name="ACC 区域/区域扇区 · 高空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+      </Maps>
+      <ControllerInfo Callsign="TPE_S_CTR">
+        <Line>Taipei Control</Line>
+        <Line>Charts: ais.caa.gov.tw/eaip</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Taipei Control</Line>
+        <Line>Charts: ais.caa.gov.tw/eaip</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="TPE_W_CTR" Type="ASD" DefaultCenter="+23.950808+121.237139" DefaultRange="350" VisibilityRange="200" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="AW" />
+        <Sector Name="AL" />
+        <Sector Name="AN" />
+        <Sector Name="AM" />
+        <Sector Name="AC" />
+        <Sector Name="AE" />
+        <Sector Name="AS" />
+        <Sector Name="AO" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+22.000000+119.682083</Point>
+        <Point>+23.743056+121.366250</Point>
+        <Point>+27.000000+122.000000</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="ACC 区域/TPE_W_CTR 边界" />
+        <Map Name="ACC 区域/扇区频率" />
+        <Map Name="ACC 区域/区域扇区 · 高空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+      </Maps>
+      <ControllerInfo Callsign="TPE_W_CTR">
+        <Line>Taipei Control</Line>
+        <Line>Charts: ais.caa.gov.tw/eaip</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Taipei Control</Line>
+        <Line>Charts: ais.caa.gov.tw/eaip</Line>
+      </ControllerInfo>
+    </Position>
+  </Group>
+  <Group Name="进近 APP">
+    <Position Name="RCKH_B_APP" Type="ASD" DefaultCenter="+24.428889+118.361111" DefaultRange="75" VisibilityRange="100" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="BS" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+24.279028+118.480556</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RCKH_B_APP 边界" />
+        <Map Name="ACC 区域/扇区频率" />
+        <Map Name="ACC 区域/区域扇区 · 低空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+        <Map Name="RCBS/进近 · 跑道延长线" />
+      </Maps>
+      <ControllerInfo Callsign="RCKH_B_APP">
+        <Line>Kaohsiung Approach</Line>
+        <Line>Charts: ais.caa.gov.tw/eaip</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Kaohsiung Approach</Line>
+        <Line>Charts: ais.caa.gov.tw/eaip</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RCKH_F_APP" Type="ASD" DefaultCenter="+22.755278+121.100278" DefaultRange="75" VisibilityRange="100" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="FN" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+22.626944+121.358056</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RCKH_F_APP 边界" />
+        <Map Name="ACC 区域/扇区频率" />
+        <Map Name="ACC 区域/区域扇区 · 低空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+        <Map Name="RCFN/进近 · 跑道延长线" />
+        <Map Name="RCLY/进近 · 跑道延长线" />
+        <Map Name="RCQS/进近 · 跑道延长线" />
+      </Maps>
+      <ControllerInfo Callsign="RCKH_F_APP">
+        <Line>Kaohsiung Approach</Line>
+        <Line>Charts: ais.caa.gov.tw/eaip</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Kaohsiung Approach</Line>
+        <Line>Charts: ais.caa.gov.tw/eaip</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RCKH_K_APP" Type="ASD" DefaultCenter="+22.576944+120.350278" DefaultRange="75" VisibilityRange="100" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="KH" />
+        <Sector Name="KU" />
+        <Sector Name="QC" />
+        <Sector Name="BS" />
+        <Sector Name="NN" />
+        <Sector Name="FN" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+22.575694+121.358055</Point>
+        <Point>+22.802917+120.075972</Point>
+        <Point>+24.118333+119.446528</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RCKH_K_APP 边界" />
+        <Map Name="ACC 区域/扇区频率" />
+        <Map Name="ACC 区域/区域扇区 · 低空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+        <Map Name="RCAY/进近 · 跑道延长线" />
+        <Map Name="RCBS/进近 · 跑道延长线" />
+        <Map Name="RCDC/进近 · 跑道延长线" />
+        <Map Name="RCFN/进近 · 跑道延长线" />
+        <Map Name="RCKH/进近 · 跑道延长线" />
+        <Map Name="RCKU/进近 · 跑道延长线" />
+        <Map Name="RCKW/进近 · 跑道延长线" />
+        <Map Name="RCLY/进近 · 跑道延长线" />
+        <Map Name="RCNN/进近 · 跑道延长线" />
+        <Map Name="RCQC/进近 · 跑道延长线" />
+        <Map Name="RCQS/进近 · 跑道延长线" />
+      </Maps>
+      <ControllerInfo Callsign="RCKH_K_APP">
+        <Line>Kaohsiung Approach</Line>
+        <Line>Charts: ais.caa.gov.tw/eaip</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Kaohsiung Approach</Line>
+        <Line>Charts: ais.caa.gov.tw/eaip</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RCKH_N_APP" Type="ASD" DefaultCenter="+22.949167+120.211111" DefaultRange="75" VisibilityRange="100" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="NN" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+23.092917+120.155972</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RCKH_N_APP 边界" />
+        <Map Name="ACC 区域/扇区频率" />
+        <Map Name="ACC 区域/区域扇区 · 低空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+        <Map Name="RCAY/进近 · 跑道延长线" />
+        <Map Name="RCNN/进近 · 跑道延长线" />
+      </Maps>
+      <ControllerInfo Callsign="RCKH_N_APP">
+        <Line>Kaohsiung Approach</Line>
+        <Line>Charts: ais.caa.gov.tw/eaip</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Kaohsiung Approach</Line>
+        <Line>Charts: ais.caa.gov.tw/eaip</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RCKH_Q_APP" Type="ASD" DefaultCenter="+23.568611+119.628333" DefaultRange="75" VisibilityRange="100" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="QC" />
+        <Sector Name="BS" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+23.816111+119.154722</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RCKH_Q_APP 边界" />
+        <Map Name="ACC 区域/扇区频率" />
+        <Map Name="ACC 区域/区域扇区 · 低空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+        <Map Name="RCBS/进近 · 跑道延长线" />
+        <Map Name="RCQC/进近 · 跑道延长线" />
+      </Maps>
+      <ControllerInfo Callsign="RCKH_Q_APP">
+        <Line>Kaohsiung Approach</Line>
+        <Line>Charts: ais.caa.gov.tw/eaip</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Kaohsiung Approach</Line>
+        <Line>Charts: ais.caa.gov.tw/eaip</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RCKH_U_APP" Type="ASD" DefaultCenter="+23.454444+120.403333" DefaultRange="75" VisibilityRange="100" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="KU" />
+        <Sector Name="QC" />
+        <Sector Name="BS" />
+        <Sector Name="NN" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+23.629722+118.903194</Point>
+        <Point>+23.385972+120.232778</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RCKH_U_APP 边界" />
+        <Map Name="ACC 区域/扇区频率" />
+        <Map Name="ACC 区域/区域扇区 · 低空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+        <Map Name="RCAY/进近 · 跑道延长线" />
+        <Map Name="RCBS/进近 · 跑道延长线" />
+        <Map Name="RCKU/进近 · 跑道延长线" />
+        <Map Name="RCNN/进近 · 跑道延长线" />
+        <Map Name="RCQC/进近 · 跑道延长线" />
+      </Maps>
+      <ControllerInfo Callsign="RCKH_U_APP">
+        <Line>Kaohsiung Approach</Line>
+        <Line>Charts: ais.caa.gov.tw/eaip</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Kaohsiung Approach</Line>
+        <Line>Charts: ais.caa.gov.tw/eaip</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RCTP_A_APP" Type="ASD" DefaultCenter="+25.080278+121.232222" DefaultRange="75" VisibilityRange="100" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="GM" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+24.889583+120.897917</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RCTP_A_APP 边界" />
+        <Map Name="ACC 区域/扇区频率" />
+        <Map Name="ACC 区域/区域扇区 · 低空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+        <Map Name="RCTP/进近 · 跑道延长线" />
+      </Maps>
+      <ControllerInfo Callsign="RCTP_A_APP">
+        <Line>Taipei Approach</Line>
+        <Line>Charts: ais.caa.gov.tw/eaip</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Taipei Approach</Line>
+        <Line>Charts: ais.caa.gov.tw/eaip</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RCTP_E_APP" Type="ASD" DefaultCenter="+25.069722+121.552500" DefaultRange="75" VisibilityRange="100" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="SE" />
+        <Sector Name="YU" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+24.272917+121.797361</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RCTP_E_APP 边界" />
+        <Map Name="ACC 区域/扇区频率" />
+        <Map Name="ACC 区域/区域扇区 · 低空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+        <Map Name="RCSS/进近 · 跑道延长线" />
+        <Map Name="RCYU/进近 · 跑道延长线" />
+      </Maps>
+      <ControllerInfo Callsign="RCTP_E_APP">
+        <Line>Taipei Approach</Line>
+        <Line>Charts: ais.caa.gov.tw/eaip</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Taipei Approach</Line>
+        <Line>Charts: ais.caa.gov.tw/eaip</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RCTP_F_APP" Type="ASD" DefaultCenter="+26.224167+120.002778" DefaultRange="75" VisibilityRange="100" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="MT" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+26.092639+120.116111</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RCTP_F_APP 边界" />
+        <Map Name="ACC 区域/扇区频率" />
+        <Map Name="ACC 区域/区域扇区 · 低空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+        <Map Name="RCFG/进近 · 跑道延长线" />
+        <Map Name="RCMT/进近 · 跑道延长线" />
+      </Maps>
+      <ControllerInfo Callsign="RCTP_F_APP">
+        <Line>Taipei Approach</Line>
+        <Line>Charts: ais.caa.gov.tw/eaip</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Taipei Approach</Line>
+        <Line>Charts: ais.caa.gov.tw/eaip</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RCTP_M_APP" Type="ASD" DefaultCenter="+24.265000+120.620833" DefaultRange="75" VisibilityRange="100" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="MQ" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+24.318194+120.433611</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RCTP_M_APP 边界" />
+        <Map Name="ACC 区域/扇区频率" />
+        <Map Name="ACC 区域/区域扇区 · 低空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+        <Map Name="RCMQ/进近 · 跑道延长线" />
+      </Maps>
+      <ControllerInfo Callsign="RCTP_M_APP">
+        <Line>Taipei Approach</Line>
+        <Line>Charts: ais.caa.gov.tw/eaip</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Taipei Approach</Line>
+        <Line>Charts: ais.caa.gov.tw/eaip</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RCTP_N_APP" Type="ASD" DefaultCenter="+25.080278+121.232222" DefaultRange="75" VisibilityRange="100" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="TN" />
+        <Sector Name="MT" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+25.813889+120.385417</Point>
+        <Point>+25.397778+121.651667</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RCTP_N_APP 边界" />
+        <Map Name="ACC 区域/扇区频率" />
+        <Map Name="ACC 区域/区域扇区 · 低空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+        <Map Name="RCFG/进近 · 跑道延长线" />
+        <Map Name="RCMT/进近 · 跑道延长线" />
+        <Map Name="RCSS/进近 · 跑道延长线" />
+        <Map Name="RCTP/进近 · 跑道延长线" />
+      </Maps>
+      <ControllerInfo Callsign="RCTP_N_APP">
+        <Line>Taipei Approach</Line>
+        <Line>Charts: ais.caa.gov.tw/eaip</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Taipei Approach</Line>
+        <Line>Charts: ais.caa.gov.tw/eaip</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RCTP_S_APP" Type="ASD" DefaultCenter="+25.080278+121.232222" DefaultRange="75" VisibilityRange="100" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="TS" />
+        <Sector Name="TN" />
+        <Sector Name="MT" />
+        <Sector Name="SW" />
+        <Sector Name="SE" />
+        <Sector Name="YU" />
+        <Sector Name="MQ" />
+        <Sector Name="GM" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+26.092639+120.065694</Point>
+        <Point>+25.522083+121.353194</Point>
+        <Point>+24.168056+120.517917</Point>
+        <Point>+24.065000+121.768611</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RCTP_S_APP 边界" />
+        <Map Name="ACC 区域/扇区频率" />
+        <Map Name="ACC 区域/区域扇区 · 低空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+        <Map Name="RCFG/进近 · 跑道延长线" />
+        <Map Name="RCMQ/进近 · 跑道延长线" />
+        <Map Name="RCMT/进近 · 跑道延长线" />
+        <Map Name="RCSS/进近 · 跑道延长线" />
+        <Map Name="RCTP/进近 · 跑道延长线" />
+        <Map Name="RCYU/进近 · 跑道延长线" />
+      </Maps>
+      <ControllerInfo Callsign="RCTP_S_APP">
+        <Line>Taipei Approach</Line>
+        <Line>Charts: ais.caa.gov.tw/eaip</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Taipei Approach</Line>
+        <Line>Charts: ais.caa.gov.tw/eaip</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RCTP_W_APP" Type="ASD" DefaultCenter="+25.069722+121.552500" DefaultRange="75" VisibilityRange="100" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="SW" />
+        <Sector Name="SE" />
+        <Sector Name="YU" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+24.272917+121.402361</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RCTP_W_APP 边界" />
+        <Map Name="ACC 区域/扇区频率" />
+        <Map Name="ACC 区域/区域扇区 · 低空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+        <Map Name="RCMQ/进近 · 跑道延长线" />
+        <Map Name="RCSS/进近 · 跑道延长线" />
+        <Map Name="RCYU/进近 · 跑道延长线" />
+      </Maps>
+      <ControllerInfo Callsign="RCTP_W_APP">
+        <Line>Taipei Approach</Line>
+        <Line>Charts: ais.caa.gov.tw/eaip</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Taipei Approach</Line>
+        <Line>Charts: ais.caa.gov.tw/eaip</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RCTP_Y_APP" Type="ASD" DefaultCenter="+24.023333+121.610000" DefaultRange="75" VisibilityRange="100" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="YU" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+24.065000+121.768611</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RCTP_Y_APP 边界" />
+        <Map Name="ACC 区域/扇区频率" />
+        <Map Name="ACC 区域/区域扇区 · 低空" />
+        <Map Name="TMA 终端/全部进近扇区" />
+        <Map Name="RCYU/进近 · 跑道延长线" />
+      </Maps>
+      <ControllerInfo Callsign="RCTP_Y_APP">
+        <Line>Taipei Approach</Line>
+        <Line>Charts: ais.caa.gov.tw/eaip</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Taipei Approach</Line>
+        <Line>Charts: ais.caa.gov.tw/eaip</Line>
+      </ControllerInfo>
+    </Position>
+  </Group>
+  <Group Name="塔台 TWR">
+    <Position Name="RCBS_TWR" Type="ASD" DefaultCenter="+24.428889+118.361111" DefaultRange="20" VisibilityRange="50" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="BST" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+24.428889+118.361111</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RCBS_TWR 边界" />
+        <Map Name="RCBS/塔台 · 跑道道面" />
+        <Map Name="RCBS/进近 · 跑道延长线" />
+        <Map Name="RCBS/塔台 · 跑道编号" />
+        <Map Name="TMA 终端/全部塔台扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RCBS_TWR">
+        <Line>Kinmen Tower</Line>
+        <Line>Charts: ais.caa.gov.tw/eaip</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Kinmen Tower</Line>
+        <Line>Charts: ais.caa.gov.tw/eaip</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RCCM_TWR" Type="ASD" DefaultCenter="+23.213056+119.417500" DefaultRange="20" VisibilityRange="50" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="CMT" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+23.213056+119.417500</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RCCM_TWR 边界" />
+        <Map Name="RCCM/塔台 · 跑道道面" />
+        <Map Name="RCCM/塔台 · 跑道编号" />
+        <Map Name="TMA 终端/全部塔台扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RCCM_TWR">
+        <Line>Qimei Tower</Line>
+        <Line>Charts: ais.caa.gov.tw/eaip</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Qimei Tower</Line>
+        <Line>Charts: ais.caa.gov.tw/eaip</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RCFG_TWR" Type="ASD" DefaultCenter="+26.159722+119.958333" DefaultRange="20" VisibilityRange="50" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="FGT" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+26.159722+119.958333</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RCFG_TWR 边界" />
+        <Map Name="RCFG/塔台 · 跑道道面" />
+        <Map Name="RCFG/进近 · 跑道延长线" />
+        <Map Name="RCFG/塔台 · 跑道编号" />
+        <Map Name="TMA 终端/全部塔台扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RCFG_TWR">
+        <Line>Nangan Tower</Line>
+        <Line>Charts: ais.caa.gov.tw/eaip</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Nangan Tower</Line>
+        <Line>Charts: ais.caa.gov.tw/eaip</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RCFN_TWR" Type="ASD" DefaultCenter="+22.755278+121.100278" DefaultRange="20" VisibilityRange="50" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="FNT" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+22.755278+121.100278</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RCFN_TWR 边界" />
+        <Map Name="RCFN/塔台 · 跑道道面" />
+        <Map Name="RCFN/进近 · 跑道延长线" />
+        <Map Name="RCFN/塔台 · 跑道编号" />
+        <Map Name="TMA 终端/全部塔台扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RCFN_TWR">
+        <Line>Fongnian Tower</Line>
+        <Line>Charts: ais.caa.gov.tw/eaip</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Fongnian Tower</Line>
+        <Line>Charts: ais.caa.gov.tw/eaip</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RCGI_TWR" Type="ASD" DefaultCenter="+22.673333+121.466111" DefaultRange="20" VisibilityRange="50" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="GIT" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+22.673333+121.466111</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RCGI_TWR 边界" />
+        <Map Name="RCGI/塔台 · 跑道道面" />
+        <Map Name="RCGI/塔台 · 跑道编号" />
+        <Map Name="TMA 终端/全部塔台扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RCGI_TWR">
+        <Line>Ludao Tower</Line>
+        <Line>Charts: ais.caa.gov.tw/eaip</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Ludao Tower</Line>
+        <Line>Charts: ais.caa.gov.tw/eaip</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RCKH_TWR" Type="ASD" DefaultCenter="+22.576944+120.350278" DefaultRange="20" VisibilityRange="50" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="KHT" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+22.576944+120.350278</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RCKH_TWR 边界" />
+        <Map Name="RCKH/塔台 · 跑道道面" />
+        <Map Name="RCKH/进近 · 跑道延长线" />
+        <Map Name="RCKH/塔台 · 跑道编号" />
+        <Map Name="TMA 终端/全部塔台扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RCKH_TWR">
+        <Line>Kaohsiung Tower</Line>
+        <Line>Charts: ais.caa.gov.tw/eaip</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Kaohsiung Tower</Line>
+        <Line>Charts: ais.caa.gov.tw/eaip</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RCKU_TWR" Type="ASD" DefaultCenter="+23.454444+120.403333" DefaultRange="20" VisibilityRange="50" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="KUT" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+23.454444+120.403333</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RCKU_TWR 边界" />
+        <Map Name="RCKU/塔台 · 跑道道面" />
+        <Map Name="RCKU/进近 · 跑道延长线" />
+        <Map Name="RCKU/塔台 · 跑道编号" />
+        <Map Name="TMA 终端/全部塔台扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RCKU_TWR">
+        <Line>Chiayi Tower</Line>
+        <Line>Charts: ais.caa.gov.tw/eaip</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Chiayi Tower</Line>
+        <Line>Charts: ais.caa.gov.tw/eaip</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RCKW_TWR" Type="ASD" DefaultCenter="+22.040833+120.730278" DefaultRange="20" VisibilityRange="50" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="KWT" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+22.040833+120.730278</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RCKW_TWR 边界" />
+        <Map Name="RCKW/塔台 · 跑道道面" />
+        <Map Name="RCKW/进近 · 跑道延长线" />
+        <Map Name="RCKW/塔台 · 跑道编号" />
+        <Map Name="TMA 终端/全部塔台扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RCKW_TWR">
+        <Line>Hengchun Tower</Line>
+        <Line>Charts: ais.caa.gov.tw/eaip</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Hengchun Tower</Line>
+        <Line>Charts: ais.caa.gov.tw/eaip</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RCLY_TWR" Type="ASD" DefaultCenter="+22.027778+121.534722" DefaultRange="20" VisibilityRange="50" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="LYT" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+22.027778+121.534722</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RCLY_TWR 边界" />
+        <Map Name="RCLY/塔台 · 跑道道面" />
+        <Map Name="RCLY/进近 · 跑道延长线" />
+        <Map Name="RCLY/塔台 · 跑道编号" />
+        <Map Name="TMA 终端/全部塔台扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RCLY_TWR">
+        <Line>Lanyu Tower</Line>
+        <Line>Charts: ais.caa.gov.tw/eaip</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Lanyu Tower</Line>
+        <Line>Charts: ais.caa.gov.tw/eaip</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RCMQ_TWR" Type="ASD" DefaultCenter="+24.265000+120.620833" DefaultRange="20" VisibilityRange="50" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="MQT" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+24.265000+120.620833</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RCMQ_TWR 边界" />
+        <Map Name="RCMQ/塔台 · 跑道道面" />
+        <Map Name="RCMQ/进近 · 跑道延长线" />
+        <Map Name="RCMQ/塔台 · 跑道编号" />
+        <Map Name="TMA 终端/全部塔台扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RCMQ_TWR">
+        <Line>CCK Tower</Line>
+        <Line>Charts: ais.caa.gov.tw/eaip</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>CCK Tower</Line>
+        <Line>Charts: ais.caa.gov.tw/eaip</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RCMT_TWR" Type="ASD" DefaultCenter="+26.224167+120.002778" DefaultRange="20" VisibilityRange="50" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="MTT" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+26.224167+120.002778</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RCMT_TWR 边界" />
+        <Map Name="RCMT/塔台 · 跑道道面" />
+        <Map Name="RCMT/进近 · 跑道延长线" />
+        <Map Name="RCMT/塔台 · 跑道编号" />
+        <Map Name="TMA 终端/全部塔台扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RCMT_TWR">
+        <Line>Beigan Tower</Line>
+        <Line>Charts: ais.caa.gov.tw/eaip</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Beigan Tower</Line>
+        <Line>Charts: ais.caa.gov.tw/eaip</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RCNN_TWR" Type="ASD" DefaultCenter="+22.949167+120.211111" DefaultRange="20" VisibilityRange="50" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="NNT" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+22.949167+120.211111</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RCNN_TWR 边界" />
+        <Map Name="RCNN/塔台 · 跑道道面" />
+        <Map Name="RCNN/进近 · 跑道延长线" />
+        <Map Name="RCNN/塔台 · 跑道编号" />
+        <Map Name="TMA 终端/全部塔台扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RCNN_TWR">
+        <Line>Tainan Tower</Line>
+        <Line>Charts: ais.caa.gov.tw/eaip</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Tainan Tower</Line>
+        <Line>Charts: ais.caa.gov.tw/eaip</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RCQC_TWR" Type="ASD" DefaultCenter="+23.568611+119.628333" DefaultRange="20" VisibilityRange="50" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="QCT" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+23.568611+119.628333</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RCQC_TWR 边界" />
+        <Map Name="RCQC/塔台 · 跑道道面" />
+        <Map Name="RCQC/进近 · 跑道延长线" />
+        <Map Name="RCQC/塔台 · 跑道编号" />
+        <Map Name="TMA 终端/全部塔台扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RCQC_TWR">
+        <Line>Magong Tower</Line>
+        <Line>Charts: ais.caa.gov.tw/eaip</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Magong Tower</Line>
+        <Line>Charts: ais.caa.gov.tw/eaip</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RCSS_TWR" Type="ASD" DefaultCenter="+25.069722+121.552500" DefaultRange="20" VisibilityRange="50" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="SST" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+25.069722+121.552500</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RCSS_TWR 边界" />
+        <Map Name="RCSS/塔台 · 跑道道面" />
+        <Map Name="RCSS/进近 · 跑道延长线" />
+        <Map Name="RCSS/塔台 · 跑道编号" />
+        <Map Name="TMA 终端/全部塔台扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RCSS_TWR">
+        <Line>Songshan Tower</Line>
+        <Line>Charts: ais.caa.gov.tw/eaip</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Songshan Tower</Line>
+        <Line>Charts: ais.caa.gov.tw/eaip</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RCTP_TWR" Type="ASD" DefaultCenter="+25.080278+121.232222" DefaultRange="20" VisibilityRange="50" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="TPT" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+25.080278+121.232222</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RCTP_TWR 边界" />
+        <Map Name="RCTP/塔台 · 跑道道面" />
+        <Map Name="RCTP/进近 · 跑道延长线" />
+        <Map Name="RCTP/塔台 · 跑道编号" />
+        <Map Name="TMA 终端/全部塔台扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RCTP_TWR">
+        <Line>Taipei Tower</Line>
+        <Line>Charts: ais.caa.gov.tw/eaip</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Taipei Tower</Line>
+        <Line>Charts: ais.caa.gov.tw/eaip</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RCYU_TWR" Type="ASD" DefaultCenter="+24.023333+121.610000" DefaultRange="20" VisibilityRange="50" DynamicInfill="true">
+      <Sectors>
+        <Sector Name="YUT" />
+      </Sectors>
+      <ManualVisibility>
+        <Point>+24.023333+121.610000</Point>
+      </ManualVisibility>
+      <Maps>
+        <Map Name="ACC 区域/管制区外廓" />
+        <Map Name="ENR 航路/航路 · ABGR 区域干线" />
+        <Map Name="ENR 航路/航路 · RNAV" />
+        <Map Name="ENR 航路/航路 · HJVW 及其他" />
+        <Map Name="ENR 航路/航路点" />
+        <Map Name="TMA 终端/RCYU_TWR 边界" />
+        <Map Name="RCYU/塔台 · 跑道道面" />
+        <Map Name="RCYU/进近 · 跑道延长线" />
+        <Map Name="RCYU/塔台 · 跑道编号" />
+        <Map Name="TMA 终端/全部塔台扇区" />
+      </Maps>
+      <ControllerInfo Callsign="RCYU_TWR">
+        <Line>Hualien Tower</Line>
+        <Line>Charts: ais.caa.gov.tw/eaip</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Hualien Tower</Line>
+        <Line>Charts: ais.caa.gov.tw/eaip</Line>
+      </ControllerInfo>
+    </Position>
+  </Group>
+  <Group Name="机场地面 GND">
+    <Position Name="RCBS" Type="ASMGCS" ASMGCSAirport="RCBS" DefaultCenter="+24.428889+118.361111" DefaultRange="4">
+      <Maps>
+        <Map Name="RCBS/地面 · 机坪" />
+        <Map Name="RCBS/地面 · 建筑" />
+        <Map Name="RCBS/地面 · 跑道道面" />
+        <Map Name="RCBS/地面 · 滑行线" />
+        <Map Name="RCBS/地面 · 等待点" />
+        <Map Name="RCBS/地面 · 跑道编号" />
+      </Maps>
+      <ControllerInfo Callsign="RCBS_GND">
+        <Line>Kinmen Ground</Line>
+        <Line>Charts: ais.caa.gov.tw/eaip</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Kinmen Ground</Line>
+        <Line>Charts: ais.caa.gov.tw/eaip</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RCCM" Type="ASMGCS" ASMGCSAirport="RCCM" DefaultCenter="+23.213056+119.417500" DefaultRange="4">
+      <Maps>
+        <Map Name="RCCM/地面 · 机坪" />
+        <Map Name="RCCM/地面 · 建筑" />
+        <Map Name="RCCM/地面 · 跑道道面" />
+        <Map Name="RCCM/地面 · 滑行线" />
+        <Map Name="RCCM/地面 · 等待点" />
+        <Map Name="RCCM/地面 · 跑道编号" />
+      </Maps>
+      <ControllerInfo>
+        <Line>Qimei Ground</Line>
+        <Line>Charts: ais.caa.gov.tw/eaip</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RCFN" Type="ASMGCS" ASMGCSAirport="RCFN" DefaultCenter="+22.755278+121.100278" DefaultRange="4">
+      <Maps>
+        <Map Name="RCFN/地面 · 机坪" />
+        <Map Name="RCFN/地面 · 建筑" />
+        <Map Name="RCFN/地面 · 跑道道面" />
+        <Map Name="RCFN/地面 · 滑行线" />
+        <Map Name="RCFN/地面 · 等待点" />
+        <Map Name="RCFN/地面 · 跑道编号" />
+      </Maps>
+      <ControllerInfo>
+        <Line>Fongnian Ground</Line>
+        <Line>Charts: ais.caa.gov.tw/eaip</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RCKH" Type="ASMGCS" ASMGCSAirport="RCKH" DefaultCenter="+22.576944+120.350278" DefaultRange="4">
+      <Maps>
+        <Map Name="RCKH/地面 · 机坪" />
+        <Map Name="RCKH/地面 · 建筑" />
+        <Map Name="RCKH/地面 · 跑道道面" />
+        <Map Name="RCKH/地面 · 滑行线" />
+        <Map Name="RCKH/地面 · 等待点" />
+        <Map Name="RCKH/地面 · 跑道编号" />
+        <Map Name="RCKH/地面 · 机位号" />
+        <Map Name="RCKH/地面 · 滑行道名（全部）" />
+      </Maps>
+      <ControllerInfo Callsign="RCKH_GND">
+        <Line>Kaohsiung Ground</Line>
+        <Line>Charts: ais.caa.gov.tw/eaip</Line>
+      </ControllerInfo>
+      <ControllerInfo Callsign="RCKH_DEL">
+        <Line>Kaohsiung Delivery</Line>
+        <Line>Charts: ais.caa.gov.tw/eaip</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Kaohsiung Ground</Line>
+        <Line>Charts: ais.caa.gov.tw/eaip</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RCMQ" Type="ASMGCS" ASMGCSAirport="RCMQ" DefaultCenter="+24.265000+120.620833" DefaultRange="4">
+      <Maps>
+        <Map Name="RCMQ/地面 · 机坪" />
+        <Map Name="RCMQ/地面 · 建筑" />
+        <Map Name="RCMQ/地面 · 跑道道面" />
+        <Map Name="RCMQ/地面 · 滑行线" />
+        <Map Name="RCMQ/地面 · 等待点" />
+        <Map Name="RCMQ/地面 · 跑道编号" />
+      </Maps>
+      <ControllerInfo>
+        <Line>CCK Ground</Line>
+        <Line>Charts: ais.caa.gov.tw/eaip</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RCQC" Type="ASMGCS" ASMGCSAirport="RCQC" DefaultCenter="+23.568611+119.628333" DefaultRange="4">
+      <Maps>
+        <Map Name="RCQC/地面 · 机坪" />
+        <Map Name="RCQC/地面 · 建筑" />
+        <Map Name="RCQC/地面 · 跑道道面" />
+        <Map Name="RCQC/地面 · 滑行线" />
+        <Map Name="RCQC/地面 · 等待点" />
+        <Map Name="RCQC/地面 · 跑道编号" />
+      </Maps>
+      <ControllerInfo Callsign="RCQC_GND">
+        <Line>Magong Ground</Line>
+        <Line>Charts: ais.caa.gov.tw/eaip</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Magong Ground</Line>
+        <Line>Charts: ais.caa.gov.tw/eaip</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RCSS" Type="ASMGCS" ASMGCSAirport="RCSS" DefaultCenter="+25.069722+121.552500" DefaultRange="4">
+      <Maps>
+        <Map Name="RCSS/地面 · 机坪" />
+        <Map Name="RCSS/地面 · 建筑" />
+        <Map Name="RCSS/地面 · 跑道道面" />
+        <Map Name="RCSS/地面 · 滑行线" />
+        <Map Name="RCSS/地面 · 等待点" />
+        <Map Name="RCSS/地面 · 热点" />
+        <Map Name="RCSS/地面 · 跑道编号" />
+        <Map Name="RCSS/地面 · 机位号" />
+        <Map Name="RCSS/地面 · 滑行道名（全部）" />
+      </Maps>
+      <ControllerInfo Callsign="RCSS_GND">
+        <Line>Songshan Ground</Line>
+        <Line>Charts: ais.caa.gov.tw/eaip</Line>
+      </ControllerInfo>
+      <ControllerInfo Callsign="RCSS_DEL">
+        <Line>Songshan Delivery</Line>
+        <Line>Charts: ais.caa.gov.tw/eaip</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Songshan Ground</Line>
+        <Line>Charts: ais.caa.gov.tw/eaip</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RCTP" Type="ASMGCS" ASMGCSAirport="RCTP" DefaultCenter="+25.080278+121.232222" DefaultRange="4">
+      <Maps>
+        <Map Name="RCTP/地面 · 机坪" />
+        <Map Name="RCTP/地面 · 建筑" />
+        <Map Name="RCTP/地面 · 跑道道面" />
+        <Map Name="RCTP/地面 · 滑行线" />
+        <Map Name="RCTP/地面 · 等待点" />
+        <Map Name="RCTP/地面 · 跑道编号" />
+        <Map Name="RCTP/地面 · 机位号" />
+        <Map Name="RCTP/地面 · 滑行道名（全部）" />
+      </Maps>
+      <ControllerInfo Callsign="RCTP_N_GND">
+        <Line>Taipei Ground</Line>
+        <Line>Charts: ais.caa.gov.tw/eaip</Line>
+      </ControllerInfo>
+      <ControllerInfo Callsign="RCTP_S_GND">
+        <Line>Taipei Ground</Line>
+        <Line>Charts: ais.caa.gov.tw/eaip</Line>
+      </ControllerInfo>
+      <ControllerInfo Callsign="RCTP_DEL">
+        <Line>Taipei Delivery</Line>
+        <Line>Charts: ais.caa.gov.tw/eaip</Line>
+      </ControllerInfo>
+      <ControllerInfo>
+        <Line>Taipei Ground</Line>
+        <Line>Charts: ais.caa.gov.tw/eaip</Line>
+      </ControllerInfo>
+    </Position>
+    <Position Name="RCYU" Type="ASMGCS" ASMGCSAirport="RCYU" DefaultCenter="+24.023333+121.610000" DefaultRange="4">
+      <Maps>
+        <Map Name="RCYU/地面 · 机坪" />
+        <Map Name="RCYU/地面 · 建筑" />
+        <Map Name="RCYU/地面 · 跑道道面" />
+        <Map Name="RCYU/地面 · 滑行线" />
+        <Map Name="RCYU/地面 · 等待点" />
+        <Map Name="RCYU/地面 · 跑道编号" />
+      </Maps>
+      <ControllerInfo>
+        <Line>Hualien Ground</Line>
+        <Line>Charts: ais.caa.gov.tw/eaip</Line>
+      </ControllerInfo>
+    </Position>
+  </Group>
+</Positions>

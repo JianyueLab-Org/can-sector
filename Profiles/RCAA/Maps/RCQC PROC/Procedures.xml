@@ -1,0 +1,161 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Maps>
+  <Map Type="System2" Name="IAP · 02 ILS" Priority="3" Center="+233407.000+1193742.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+23.388969+119.564169/+23.479519+119.596439</Line>
+    <Line Width="1.3">+23.479519+119.596439/+23.555758+119.623644</Line>
+    <Line Width="1.3">+23.747222+119.806111/+23.452472+119.814889</Line>
+    <Line Width="1.3">+23.452472+119.814889/+23.380725+119.600436</Line>
+    <Line Width="1.3">+23.380725+119.600436/+23.388969+119.564169</Line>
+    <Line Width="1.3">+23.721058+119.444661/+23.480117+119.437408</Line>
+    <Line Width="1.3">+23.480117+119.437408/+23.405267+119.523081</Line>
+    <Line Width="1.3">+23.405267+119.523081/+23.388969+119.564169</Line>
+    <Line Width="1.3">+23.452472+119.814889/+23.380725+119.600436</Line>
+    <Line Width="1.3">+23.380725+119.600436/+23.388969+119.564169</Line>
+    <Line Width="0.8" Pattern="Dashed">+23.555758+119.623644/+23.595444+119.637278</Line>
+    <Line Width="0.8" Pattern="Dashed">+23.595444+119.637278/+23.747222+119.806111</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="MASON">+23.747222+119.806111</Point>
+      <Point Name="SEGMA">+23.452472+119.814889</Point>
+      <Point Name="D193M">+23.380725+119.600436</Point>
+      <Point Name="REGLE">+23.721058+119.444661</Point>
+      <Point Name="HYDEE">+23.480117+119.437408</Point>
+      <Point Name="D213M">+23.405267+119.523081</Point>
+      <Point Name="ARBOK">+23.388969+119.564169</Point>
+      <Point Name="FF02">+23.479519+119.596439</Point>
+      <Point Name="MKG">+23.595444+119.637278</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 02 LOC" Priority="3" Center="+233407.000+1193742.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+23.388969+119.564169/+23.479519+119.596439</Line>
+    <Line Width="1.3">+23.479519+119.596439/+23.555758+119.623644</Line>
+    <Line Width="1.3">+23.747222+119.806111/+23.452472+119.814889</Line>
+    <Line Width="1.3">+23.452472+119.814889/+23.380725+119.600436</Line>
+    <Line Width="1.3">+23.380725+119.600436/+23.388969+119.564169</Line>
+    <Line Width="1.3">+23.721058+119.444661/+23.480117+119.437408</Line>
+    <Line Width="1.3">+23.480117+119.437408/+23.405267+119.523081</Line>
+    <Line Width="1.3">+23.405267+119.523081/+23.388969+119.564169</Line>
+    <Line Width="1.3">+23.452472+119.814889/+23.380725+119.600436</Line>
+    <Line Width="1.3">+23.380725+119.600436/+23.388969+119.564169</Line>
+    <Line Width="0.8" Pattern="Dashed">+23.555758+119.623644/+23.595444+119.637278</Line>
+    <Line Width="0.8" Pattern="Dashed">+23.595444+119.637278/+23.747222+119.806111</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="MASON">+23.747222+119.806111</Point>
+      <Point Name="SEGMA">+23.452472+119.814889</Point>
+      <Point Name="D193M">+23.380725+119.600436</Point>
+      <Point Name="REGLE">+23.721058+119.444661</Point>
+      <Point Name="HYDEE">+23.480117+119.437408</Point>
+      <Point Name="D213M">+23.405267+119.523081</Point>
+      <Point Name="ARBOK">+23.388969+119.564169</Point>
+      <Point Name="FF02">+23.479519+119.596439</Point>
+      <Point Name="MKG">+23.595444+119.637278</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 02 RNP" Priority="3" Center="+233407.000+1193742.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+23.381022+119.561325/+23.476339+119.595297</Line>
+    <Line Width="1.3">+23.476339+119.595297/+23.555758+119.623644</Line>
+    <Line Width="1.3">+23.412369+119.458064/+23.381022+119.561325</Line>
+    <Line Width="1.3">+23.349608+119.664542/+23.381022+119.561325</Line>
+    <Line Width="0.8" Pattern="Dashed">+23.555758+119.623644/+23.349608+119.664542</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="HUAYU">+23.412369+119.458064</Point>
+      <Point Name="WANAN">+23.381022+119.561325</Point>
+      <Point Name="TONJI">+23.349608+119.664542</Point>
+      <Point Name="HUJIN">+23.476339+119.595297</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 02 VOR DME" Priority="3" Center="+233407.000+1193742.000" CustomColourName="ApproachOther">
+    <Line Width="1.3" Pattern="Dashed">+23.388675+119.564497/+23.484111+119.598058</Line>
+    <Line Width="1.3" Pattern="Dashed">+23.484111+119.598058/+23.555758+119.623644</Line>
+    <Line Width="1.3" Pattern="Dashed">+23.747222+119.806111/+23.452472+119.814889</Line>
+    <Line Width="1.3" Pattern="Dashed">+23.452472+119.814889/+23.388675+119.564497</Line>
+    <Line Width="1.3" Pattern="Dashed">+23.721058+119.444661/+23.480117+119.437408</Line>
+    <Line Width="1.3" Pattern="Dashed">+23.480117+119.437408/+23.388675+119.564497</Line>
+    <Line Width="1.3" Pattern="Dashed">+23.452472+119.814889/+23.388675+119.564497</Line>
+    <Line Width="0.8" Pattern="Dashed">+23.555758+119.623644/+23.595444+119.637278</Line>
+    <Line Width="0.8" Pattern="Dashed">+23.595444+119.637278/+23.747222+119.806111</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="MASON">+23.747222+119.806111</Point>
+      <Point Name="SEGMA">+23.452472+119.814889</Point>
+      <Point Name="CS02">+23.388675+119.564497</Point>
+      <Point Name="REGLE">+23.721058+119.444661</Point>
+      <Point Name="HYDEE">+23.480117+119.437408</Point>
+      <Point Name="FS02">+23.484111+119.598058</Point>
+      <Point Name="MKG">+23.595444+119.637278</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 20 ILS" Priority="3" Center="+233407.000+1193742.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+23.801244+119.711425/+23.661322+119.661353</Line>
+    <Line Width="1.3">+23.661322+119.661353/+23.581489+119.632833</Line>
+    <Line Width="1.3">+23.747222+119.806111/+23.785531+119.751803</Line>
+    <Line Width="1.3">+23.785531+119.751803/+23.801244+119.711425</Line>
+    <Line Width="1.3">+23.721058+119.444661/+23.810147+119.674236</Line>
+    <Line Width="1.3">+23.810147+119.674236/+23.801244+119.711425</Line>
+    <Line Width="1.3">+23.452472+119.814889/+23.747222+119.806111</Line>
+    <Line Width="1.3">+23.747222+119.806111/+23.785531+119.751803</Line>
+    <Line Width="1.3">+23.785531+119.751803/+23.801244+119.711425</Line>
+    <Line Width="0.8" Pattern="Dashed">+23.581489+119.632833/+23.452472+119.814889</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="MASON">+23.747222+119.806111</Point>
+      <Point Name="D033M">+23.785531+119.751803</Point>
+      <Point Name="REGLE">+23.721058+119.444661</Point>
+      <Point Name="D013M">+23.810147+119.674236</Point>
+      <Point Name="SEGMA">+23.452472+119.814889</Point>
+      <Point Name="TORIC">+23.801244+119.711425</Point>
+      <Point Name="FF20">+23.661322+119.661353</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 20 LOC" Priority="3" Center="+233407.000+1193742.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+23.801244+119.711425/+23.661322+119.661353</Line>
+    <Line Width="1.3">+23.661322+119.661353/+23.593022+119.636950</Line>
+    <Line Width="1.3">+23.747222+119.806111/+23.785531+119.751803</Line>
+    <Line Width="1.3">+23.785531+119.751803/+23.801244+119.711425</Line>
+    <Line Width="1.3">+23.721058+119.444661/+23.810147+119.674236</Line>
+    <Line Width="1.3">+23.810147+119.674236/+23.801244+119.711425</Line>
+    <Line Width="1.3">+23.452472+119.814889/+23.747222+119.806111</Line>
+    <Line Width="1.3">+23.747222+119.806111/+23.785531+119.751803</Line>
+    <Line Width="1.3">+23.785531+119.751803/+23.801244+119.711425</Line>
+    <Line Width="0.8" Pattern="Dashed">+23.593022+119.636950/+23.452472+119.814889</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="MASON">+23.747222+119.806111</Point>
+      <Point Name="D033M">+23.785531+119.751803</Point>
+      <Point Name="REGLE">+23.721058+119.444661</Point>
+      <Point Name="D013M">+23.810147+119.674236</Point>
+      <Point Name="SEGMA">+23.452472+119.814889</Point>
+      <Point Name="TORIC">+23.801244+119.711425</Point>
+      <Point Name="FF20">+23.661322+119.661353</Point>
+      <Point Name="MA20">+23.593022+119.636950</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 20 RNP" Priority="3" Center="+233407.000+1193742.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+23.756206+119.695319/+23.660911+119.661217</Line>
+    <Line Width="1.3">+23.660911+119.661217/+23.581489+119.632833</Line>
+    <Line Width="1.3">+23.787544+119.591761/+23.756206+119.695319</Line>
+    <Line Width="1.3">+23.744033+119.803514/+23.756206+119.695319</Line>
+    <Line Width="0.8" Pattern="Dashed">+23.581489+119.632833/+23.744033+119.803514</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="JIBEI">+23.787544+119.591761</Point>
+      <Point Name="MAUSE">+23.756206+119.695319</Point>
+      <Point Name="PINIT">+23.744033+119.803514</Point>
+      <Point Name="PAISA">+23.660911+119.661217</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 20 VOR DME" Priority="3" Center="+233407.000+1193742.000" CustomColourName="ApproachOther">
+    <Line Width="1.3" Pattern="Dashed">+23.803314+119.706353/+23.675397+119.663817</Line>
+    <Line Width="1.3" Pattern="Dashed">+23.675397+119.663817/+23.598642+119.638336</Line>
+    <Line Width="1.3" Pattern="Dashed">+23.747222+119.806111/+23.803314+119.706353</Line>
+    <Line Width="1.3" Pattern="Dashed">+23.721058+119.444661/+23.803314+119.706353</Line>
+    <Line Width="1.3" Pattern="Dashed">+23.452472+119.814889/+23.747222+119.806111</Line>
+    <Line Width="1.3" Pattern="Dashed">+23.747222+119.806111/+23.803314+119.706353</Line>
+    <Line Width="0.8" Pattern="Dashed">+23.598642+119.638336/+23.595444+119.637278</Line>
+    <Line Width="0.8" Pattern="Dashed">+23.595444+119.637278/+23.452472+119.814889</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="MASON">+23.747222+119.806111</Point>
+      <Point Name="CS20">+23.803314+119.706353</Point>
+      <Point Name="REGLE">+23.721058+119.444661</Point>
+      <Point Name="SEGMA">+23.452472+119.814889</Point>
+      <Point Name="FS20">+23.675397+119.663817</Point>
+      <Point Name="MS20">+23.598642+119.638336</Point>
+      <Point Name="MKG">+23.595444+119.637278</Point>
+    </Label>
+  </Map>
+</Maps>

@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AlertParameters>
+  <ConflictAlerts>
+    <STCA Name="Approach" LateralNM="3.02" SecondsLookahead="60" AlertPriority="1">
+      <Vertical LowerLevel="1" UpperLevel="29099" Height="900" HeightWithRVSM="900" />
+      <Vertical LowerLevel="29100" UpperLevel="41100" Height="1800" HeightWithRVSM="900" />
+      <Vertical LowerLevel="41101" UpperLevel="99999" Height="1800" HeightWithRVSM="1800" />
+      <Volumes>RCKH_B_APP 1,RCKH_F_APP 1,RCKH_K_APP 1,RCKH_N_APP 1,RCKH_Q_APP 1,RCKH_U_APP 1,RCTP_A_APP 1,RCTP_E_APP 1,RCTP_F_APP 1,RCTP_M_APP 1,RCTP_M_APP 2,RCTP_N_APP 1,RCTP_S_APP 1,RCTP_S_APP 2,RCTP_W_APP 1,RCTP_W_APP 2,RCTP_Y_APP 1</Volumes>
+    </STCA>
+    <STCA Name="Area" LateralNM="5.02" SecondsLookahead="90" AlertPriority="1">
+      <Vertical LowerLevel="1" UpperLevel="29099" Height="900" HeightWithRVSM="900" />
+      <Vertical LowerLevel="29100" UpperLevel="41100" Height="1800" HeightWithRVSM="900" />
+      <Vertical LowerLevel="41101" UpperLevel="99999" Height="1800" HeightWithRVSM="1800" />
+      <Volumes>TPE_C_CTR 1,TPE_E_CTR 1,TPE_L_CTR 1,TPE_M_CTR 1,TPE_N_CTR 1,TPE_N_CTR 2,TPE_O_CTR 1,TPE_S_CTR 1,TPE_W_CTR 1</Volumes>
+    </STCA>
+    <MTCA Name="Area" LateralNM="5.02" SecondsLookahead="300" AlertPriority="3">
+      <Vertical LowerLevel="1" UpperLevel="29099" Height="900" HeightWithRVSM="900" />
+      <Vertical LowerLevel="29100" UpperLevel="41100" Height="1800" HeightWithRVSM="900" />
+      <Vertical LowerLevel="41101" UpperLevel="99999" Height="1800" HeightWithRVSM="1800" />
+      <Volumes>TPE_C_CTR 1,TPE_E_CTR 1,TPE_L_CTR 1,TPE_M_CTR 1,TPE_N_CTR 1,TPE_N_CTR 2,TPE_O_CTR 1,TPE_S_CTR 1,TPE_W_CTR 1</Volumes>
+    </MTCA>
+  </ConflictAlerts>
+  <EMG SSRCode="7700" AlertPriority="2" />
+  <RAD SSRCode="7600" AlertPriority="2" />
+  <MSAW Height="1000" SecondsLookahead="30" AlertPriority="1" />
+  <RAM CorridorWidth="9999" WaypointNodeRadius="9999" AirportRadius="9999" AlertPriority="4" />
+  <DAIW SecondsLookahead="90" LateralNM="1" AlertPriority="1" />
+</AlertParameters>

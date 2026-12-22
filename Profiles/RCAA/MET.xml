@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<MET>
+  <GRIB url="https://sawbe.com/GRIB/" fileName="world.grib2" />
+  <ProductTypes>
+    <METAR url="https://aviationweather.gov/api/data/metar?ids=%ICAO&amp;format=raw" mostRecent="true" />
+    <TAF url="https://aviationweather.gov/api/data/taf?ids=%ICAO&amp;format=raw" mostRecent="true" />
+  </ProductTypes>
+  <Browsers>
+    <METAR url="https://metar.vatsim.net/" />
+    <VATSIM_Radar url="https://vatsim-radar.com/" />
+    <AIP_Taipei url="https://ais.caa.gov.tw/eaip/" />
+  </Browsers>
+</MET>

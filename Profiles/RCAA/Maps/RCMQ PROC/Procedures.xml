@@ -1,0 +1,140 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Maps>
+  <Map Type="System2" Name="IAP · 18 ILS" Priority="3" Center="+241554.000+1203715.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+24.478931+120.606494/+24.362103+120.614269</Line>
+    <Line Width="1.3">+24.362103+120.614269/+24.281550+120.619625</Line>
+    <Line Width="1.3">+24.559806+120.727167/+24.478931+120.606494</Line>
+    <Line Width="0.8" Pattern="Dashed">+24.281550+120.619625/+24.201053+120.318708</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="HLG">+24.559806+120.727167</Point>
+      <Point Name="KLINK">+24.478931+120.606494</Point>
+      <Point Name="FI18">+24.362103+120.614269</Point>
+      <Point Name="WUCHI">+24.201053+120.318708</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 18 LOC" Priority="3" Center="+241554.000+1203715.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+24.478931+120.606494/+24.362103+120.614269</Line>
+    <Line Width="1.3">+24.362103+120.614269/+24.281550+120.619625</Line>
+    <Line Width="1.3">+24.559806+120.727167/+24.478931+120.606494</Line>
+    <Line Width="0.8" Pattern="Dashed">+24.281550+120.619625/+24.201053+120.318708</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="HLG">+24.559806+120.727167</Point>
+      <Point Name="KLINK">+24.478931+120.606494</Point>
+      <Point Name="FI18">+24.362103+120.614269</Point>
+      <Point Name="WUCHI">+24.201053+120.318708</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 18 NDB DME" Priority="3" Center="+241554.000+1203715.000" CustomColourName="ApproachOther">
+    <Line Width="1.3" Pattern="Dashed">+24.464256+120.614647/+24.353917+120.616753</Line>
+    <Line Width="1.3" Pattern="Dashed">+24.353917+120.616753/+24.281550+120.619625</Line>
+    <Line Width="1.3" Pattern="Dashed">+24.559806+120.727167/+24.464256+120.614647</Line>
+    <Line Width="0.8" Pattern="Dashed">+24.281550+120.619625/+24.201053+120.318708</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="HLG">+24.559806+120.727167</Point>
+      <Point Name="CN18">+24.464256+120.614647</Point>
+      <Point Name="FN18">+24.353917+120.616753</Point>
+      <Point Name="WUCHI">+24.201053+120.318708</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 18 RNP" Priority="3" Center="+241554.000+1203715.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+24.465133+120.607436/+24.364997+120.614089</Line>
+    <Line Width="1.3">+24.364997+120.614089/+24.281550+120.619625</Line>
+    <Line Width="1.3">+24.459000+120.498039/+24.465133+120.607436</Line>
+    <Line Width="1.3">+24.565269+120.600772/+24.465133+120.607436</Line>
+    <Line Width="0.8" Pattern="Dashed">+24.281550+120.619625/+24.459000+120.498039</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="SARAR">+24.459000+120.498039</Point>
+      <Point Name="PATMI">+24.465133+120.607436</Point>
+      <Point Name="TELUS">+24.565269+120.600772</Point>
+      <Point Name="KANGA">+24.364997+120.614089</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 36 ILS Y" Priority="3" Center="+241554.000+1203715.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+24.047911+120.635033/+24.168083+120.627119</Line>
+    <Line Width="1.3">+24.168083+120.627119/+24.248572+120.621811</Line>
+    <Line Width="1.3">+24.042281+120.526014/+24.047911+120.635033</Line>
+    <Line Width="1.3">+24.201053+120.318708/+24.042281+120.526014</Line>
+    <Line Width="1.3">+24.042281+120.526014/+24.047911+120.635033</Line>
+    <Line Width="0.8" Pattern="Dashed">+24.248572+120.621811/+24.201053+120.318708</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="ARROZ">+24.042281+120.526014</Point>
+      <Point Name="BEILI">+24.047911+120.635033</Point>
+      <Point Name="WUCHI">+24.201053+120.318708</Point>
+      <Point Name="FI36">+24.168083+120.627119</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 36 ILS Z" Priority="3" Center="+241554.000+1203715.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+24.047911+120.635033/+24.168083+120.627119</Line>
+    <Line Width="1.3">+24.168083+120.627119/+24.248572+120.621811</Line>
+    <Line Width="1.3">+24.068731+120.546156/+24.052747+120.609806</Line>
+    <Line Width="1.3">+24.052747+120.609806/+24.047911+120.635033</Line>
+    <Line Width="1.3">+24.201053+120.318708/+24.068731+120.546156</Line>
+    <Line Width="1.3">+24.068731+120.546156/+24.052747+120.609806</Line>
+    <Line Width="1.3">+24.052747+120.609806/+24.047911+120.635033</Line>
+    <Line Width="0.8" Pattern="Dashed">+24.248572+120.621811/+24.201053+120.318708</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="FATAN">+24.068731+120.546156</Point>
+      <Point Name="HLG31">+24.052747+120.609806</Point>
+      <Point Name="WUCHI">+24.201053+120.318708</Point>
+      <Point Name="BEILI">+24.047911+120.635033</Point>
+      <Point Name="FI36">+24.168083+120.627119</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 36 LOC" Priority="3" Center="+241554.000+1203715.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+24.047911+120.635033/+24.168083+120.627119</Line>
+    <Line Width="1.3">+24.168083+120.627119/+24.248572+120.621811</Line>
+    <Line Width="1.3">+24.068731+120.546156/+24.052747+120.609806</Line>
+    <Line Width="1.3">+24.052747+120.609806/+24.047911+120.635033</Line>
+    <Line Width="1.3">+24.201053+120.318708/+24.068731+120.546156</Line>
+    <Line Width="1.3">+24.068731+120.546156/+24.052747+120.609806</Line>
+    <Line Width="1.3">+24.052747+120.609806/+24.047911+120.635033</Line>
+    <Line Width="0.8" Pattern="Dashed">+24.248572+120.621811/+24.201053+120.318708</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="FATAN">+24.068731+120.546156</Point>
+      <Point Name="HLG31">+24.052747+120.609806</Point>
+      <Point Name="WUCHI">+24.201053+120.318708</Point>
+      <Point Name="BEILI">+24.047911+120.635033</Point>
+      <Point Name="FI36">+24.168083+120.627119</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 36 NDB DME" Priority="3" Center="+241554.000+1203715.000" CustomColourName="ApproachOther">
+    <Line Width="1.3" Pattern="Dashed">+24.057044+120.637389/+24.170317+120.626603</Line>
+    <Line Width="1.3" Pattern="Dashed">+24.170317+120.626603/+24.248606+120.619136</Line>
+    <Line Width="0.8" Pattern="Dashed">+24.248606+120.619136/+24.201053+120.318708</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="CN36">+24.057044+120.637389</Point>
+      <Point Name="FN36">+24.170317+120.626603</Point>
+      <Point Name="MN36">+24.248606+120.619136</Point>
+      <Point Name="WUCHI">+24.201053+120.318708</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 36 RNP" Priority="3" Center="+241554.000+1203715.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+24.064983+120.633961/+24.165122+120.627339</Line>
+    <Line Width="1.3">+24.165122+120.627339/+24.248572+120.621811</Line>
+    <Line Width="1.3">+23.964839+120.640572/+24.064983+120.633961</Line>
+    <Line Width="1.3">+24.058867+120.524903/+24.064983+120.633961</Line>
+    <Line Width="0.8" Pattern="Dashed">+24.248572+120.621811/+24.058867+120.524903</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="BASIR">+23.964839+120.640572</Point>
+      <Point Name="PIKAT">+24.064983+120.633961</Point>
+      <Point Name="KADET">+24.058867+120.524903</Point>
+      <Point Name="MIDEL">+24.165122+120.627339</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · MKG1C 18" Priority="4" Center="+241554.000+1203715.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+23.835089+120.272719/+23.595444+119.637278</Line>
+    <Line Width="0.8" Pattern="Dashed">+23.595444+119.637278/+23.835089+120.272719</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="MOODY">+23.835089+120.272719</Point>
+      <Point Name="MKG">+23.595444+119.637278</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · MKG1D 36" Priority="4" Center="+241554.000+1203715.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+23.835089+120.272719/+23.595444+119.637278</Line>
+    <Line Width="0.8" Pattern="Dashed">+23.595444+119.637278/+23.835089+120.272719</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="MOODY">+23.835089+120.272719</Point>
+      <Point Name="MKG">+23.595444+119.637278</Point>
+    </Label>
+  </Map>
+</Maps>

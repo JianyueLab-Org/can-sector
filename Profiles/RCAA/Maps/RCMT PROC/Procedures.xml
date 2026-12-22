@@ -1,0 +1,81 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Maps>
+  <Map Type="System2" Name="IAP · 03 LDA" Priority="3" Center="+261327.000+1200010.000" CustomColourName="ApproachOther">
+    <Line Width="1.3" Pattern="Dashed">+26.056694+119.915222/+26.133981+119.955083</Line>
+    <Line Width="1.3" Pattern="Dashed">+26.133981+119.955083/+26.164283+119.970728</Line>
+    <Line Width="1.3" Pattern="Dashed">+26.164283+119.970728/+26.191558+119.984814</Line>
+    <Line Width="0.8" Pattern="Dashed">+26.191558+119.984814/+26.146944+120.153611</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="ARMOS">+26.056694+119.915222</Point>
+      <Point Name="FF03">+26.133981+119.955083</Point>
+      <Point Name="40LOC">+26.164283+119.970728</Point>
+      <Point Name="MA03">+26.191558+119.984814</Point>
+      <Point Name="ZIPPY">+26.146944+120.153611</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 03 NDB DME" Priority="3" Center="+261327.000+1200010.000" CustomColourName="ApproachOther">
+    <Line Width="1.3" Pattern="Dashed">+26.076014+119.936842/+26.161861+119.973308</Line>
+    <Line Width="1.3" Pattern="Dashed">+26.161861+119.973308/+26.200878+119.989900</Line>
+    <Line Width="0.8" Pattern="Dashed">+26.200878+119.989900/+26.146944+120.153611</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="MATIS">+26.076014+119.936842</Point>
+      <Point Name="FQ03">+26.161861+119.973308</Point>
+      <Point Name="MQ03">+26.200878+119.989900</Point>
+      <Point Name="ZIPPY">+26.146944+120.153611</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 03 RNP" Priority="3" Center="+261327.000+1200010.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+26.072278+119.912775/+26.146000+119.956397</Line>
+    <Line Width="1.3">+26.146000+119.956397/+26.219708+120.000072</Line>
+    <Line Width="1.3">+26.032836+119.994358/+26.072278+119.912775</Line>
+    <Line Width="0.8" Pattern="Dashed">+26.219708+120.000072/+26.032836+119.994358</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="MT033">+26.032836+119.994358</Point>
+      <Point Name="MT032">+26.072278+119.912775</Point>
+      <Point Name="MT031">+26.146000+119.956397</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 21 LDA" Priority="3" Center="+261327.000+1200010.000" CustomColourName="ApproachOther">
+    <Line Width="1.3" Pattern="Dashed">+26.309425+120.058403/+26.275042+120.035467</Line>
+    <Line Width="1.3" Pattern="Dashed">+26.275042+120.035467/+26.249256+120.018272</Line>
+    <Line Width="0.8" Pattern="Dashed">+26.249256+120.018272/+26.146944+120.151111</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="PIXEL">+26.309425+120.058403</Point>
+      <Point Name="FF21">+26.275042+120.035467</Point>
+      <Point Name="MA21">+26.249256+120.018272</Point>
+      <Point Name="SEDGA">+26.146944+120.151111</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · LOTA1A 03" Priority="4" Center="+261327.000+1200010.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+26.302553+120.049236/+26.133611+120.455556</Line>
+    <Line Width="0.8" Pattern="Dashed">+26.133611+120.455556/+26.302553+120.049236</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="MT035">+26.302553+120.049236</Point>
+      <Point Name="LOTAD">+26.133611+120.455556</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · LOTA1B 21" Priority="4" Center="+261327.000+1200010.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+26.146000+119.956397/+26.133611+120.455556</Line>
+    <Line Width="0.8" Pattern="Dashed">+26.133611+120.455556/+26.146000+119.956397</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="MT215">+26.146000+119.956397</Point>
+      <Point Name="LOTAD">+26.133611+120.455556</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · RALT1A 03" Priority="4" Center="+261327.000+1200010.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+26.302553+120.049236/+25.907500+120.350556</Line>
+    <Line Width="0.8" Pattern="Dashed">+25.907500+120.350556/+26.302553+120.049236</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="MT035">+26.302553+120.049236</Point>
+      <Point Name="RALTS">+25.907500+120.350556</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · RALT1B 21" Priority="4" Center="+261327.000+1200010.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+26.146000+119.956397/+25.907500+120.350556</Line>
+    <Line Width="0.8" Pattern="Dashed">+25.907500+120.350556/+26.146000+119.956397</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="MT215">+26.146000+119.956397</Point>
+      <Point Name="RALTS">+25.907500+120.350556</Point>
+    </Label>
+  </Map>
+</Maps>

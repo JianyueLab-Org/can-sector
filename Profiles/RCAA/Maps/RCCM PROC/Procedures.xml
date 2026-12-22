@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Maps>
+  <Map Type="System2" Name="STAR RNAV · MA1R 02" Priority="5" Center="+231247.000+1192503.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">+23.595444+119.637278/+23.322433+119.582861</Line>
+    <Line Width="0.8">+23.322433+119.582861/+23.190942+119.557881</Line>
+    <Line Width="0.8">+23.190942+119.557881/+23.198458+119.467794</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="MKG">+23.595444+119.637278</Point>
+      <Point Name="JULLY">+23.322433+119.582861</Point>
+      <Point Name="OTTER">+23.190942+119.557881</Point>
+      <Point Name="MALIC">+23.198458+119.467794</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · MA1R 20" Priority="5" Center="+231247.000+1192503.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">+23.595444+119.637278/+23.322433+119.582861</Line>
+    <Line Width="0.8">+23.322433+119.582861/+23.190942+119.557881</Line>
+    <Line Width="0.8">+23.190942+119.557881/+23.198458+119.467794</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="MKG">+23.595444+119.637278</Point>
+      <Point Name="JULLY">+23.322433+119.582861</Point>
+      <Point Name="OTTER">+23.190942+119.557881</Point>
+      <Point Name="MALIC">+23.198458+119.467794</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · SA1R 02" Priority="5" Center="+231247.000+1192503.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">+23.135306+120.206194/+23.178808+119.701994</Line>
+    <Line Width="0.8">+23.178808+119.701994/+23.190942+119.557881</Line>
+    <Line Width="0.8">+23.190942+119.557881/+23.198458+119.467794</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="TNN">+23.135306+120.206194</Point>
+      <Point Name="MALAY">+23.178808+119.701994</Point>
+      <Point Name="OTTER">+23.190942+119.557881</Point>
+      <Point Name="MALIC">+23.198458+119.467794</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · SA1R 20" Priority="5" Center="+231247.000+1192503.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">+23.135306+120.206194/+23.178808+119.701994</Line>
+    <Line Width="0.8">+23.178808+119.701994/+23.190942+119.557881</Line>
+    <Line Width="0.8">+23.190942+119.557881/+23.198458+119.467794</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="TNN">+23.135306+120.206194</Point>
+      <Point Name="MALAY">+23.178808+119.701994</Point>
+      <Point Name="OTTER">+23.190942+119.557881</Point>
+      <Point Name="MALIC">+23.198458+119.467794</Point>
+    </Label>
+  </Map>
+</Maps>

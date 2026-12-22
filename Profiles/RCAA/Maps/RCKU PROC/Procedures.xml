@@ -1,0 +1,92 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Maps>
+  <Map Type="System2" Name="IAP · 18 ILS" Priority="3" Center="+232716.000+1202412.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+23.668306+120.388117/+23.574667+120.389231</Line>
+    <Line Width="1.3">+23.574667+120.389231/+23.477375+120.390383</Line>
+    <Line Width="1.3">+23.737808+120.425067/+23.668306+120.388117</Line>
+    <Line Width="0.8" Pattern="Dashed">+23.477375+120.390383/+23.737808+120.425067</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="HOUPI">+23.737808+120.425067</Point>
+      <Point Name="PASTA">+23.668306+120.388117</Point>
+      <Point Name="FF18">+23.574667+120.389231</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 18 LOC" Priority="3" Center="+232716.000+1202412.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+23.668306+120.388117/+23.574667+120.389231</Line>
+    <Line Width="1.3">+23.574667+120.389231/+23.486044+120.390283</Line>
+    <Line Width="1.3">+23.737808+120.425067/+23.668306+120.388117</Line>
+    <Line Width="0.8" Pattern="Dashed">+23.486044+120.390283/+23.737808+120.425067</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="HOUPI">+23.737808+120.425067</Point>
+      <Point Name="PASTA">+23.668306+120.388117</Point>
+      <Point Name="FF18">+23.574667+120.389231</Point>
+      <Point Name="ML18">+23.486044+120.390283</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 18 NDB DME" Priority="3" Center="+232716.000+1202412.000" CustomColourName="ApproachOther">
+    <Line Width="1.3" Pattern="Dashed">+23.584194+120.389111/+23.485531+120.389111</Line>
+    <Line Width="1.3" Pattern="Dashed">+23.737808+120.425067/+23.584194+120.389111</Line>
+    <Line Width="0.8" Pattern="Dashed">+23.485531+120.389111/+23.737808+120.425067</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="HOUPI">+23.737808+120.425067</Point>
+      <Point Name="KU">+23.584194+120.389111</Point>
+      <Point Name="MN18">+23.485531+120.389111</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 18 RNP" Priority="3" Center="+232716.000+1202412.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+23.661261+120.388183/+23.560931+120.389386</Line>
+    <Line Width="1.3">+23.560931+120.389386/+23.477375+120.390383</Line>
+    <Line Width="1.3">+23.761592+120.386978/+23.661261+120.388183</Line>
+    <Line Width="1.3">+23.660114+120.279267/+23.661261+120.388183</Line>
+    <Line Width="0.8" Pattern="Dashed">+23.477375+120.390383/+23.660114+120.279267</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="HSILO">+23.761592+120.386978</Point>
+      <Point Name="HUWEI">+23.661261+120.388183</Point>
+      <Point Name="TAISI">+23.660114+120.279267</Point>
+      <Point Name="PEKAN">+23.560931+120.389386</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 36 ILS" Priority="3" Center="+232716.000+1202412.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+23.252222+120.393078/+23.352553+120.391881</Line>
+    <Line Width="1.3">+23.352553+120.391881/+23.449814+120.390714</Line>
+    <Line Width="1.3">+23.135306+120.206194/+23.252222+120.393078</Line>
+    <Line Width="0.8" Pattern="Dashed">+23.449814+120.390714/+23.135306+120.206194</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="TNN">+23.135306+120.206194</Point>
+      <Point Name="LEOJA">+23.252222+120.393078</Point>
+      <Point Name="FF36">+23.352553+120.391881</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 36 LOC" Priority="3" Center="+232716.000+1202412.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+23.252222+120.393078/+23.352553+120.391881</Line>
+    <Line Width="1.3">+23.352553+120.391881/+23.449814+120.390714</Line>
+    <Line Width="1.3">+23.135306+120.206194/+23.252222+120.393078</Line>
+    <Line Width="0.8" Pattern="Dashed">+23.449814+120.390714/+23.135306+120.206194</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="TNN">+23.135306+120.206194</Point>
+      <Point Name="LEOJA">+23.252222+120.393078</Point>
+      <Point Name="FF36">+23.352553+120.391881</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="IAP · 36 RNP" Priority="3" Center="+232716.000+1202412.000" CustomColourName="ApproachPath">
+    <Line Width="1.3">+23.265944+120.392914/+23.366278+120.391714</Line>
+    <Line Width="1.3">+23.366278+120.391714/+23.449814+120.390714</Line>
+    <Line Width="1.3">+23.264800+120.284322/+23.265944+120.392914</Line>
+    <Line Width="1.3">+23.165608+120.394108/+23.265944+120.392914</Line>
+    <Line Width="0.8" Pattern="Dashed">+23.449814+120.390714/+23.264800+120.284322</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="POTZU">+23.264800+120.284322</Point>
+      <Point Name="KUANZ">+23.265944+120.392914</Point>
+      <Point Name="WUSAN">+23.165608+120.394108</Point>
+      <Point Name="WUFON">+23.366278+120.391714</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · TNN1N 18" Priority="4" Center="+232716.000+1202412.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+23.282936+120.291178/+23.135306+120.206194</Line>
+    <Line Width="0.8" Pattern="Dashed">+23.135306+120.206194/+23.282936+120.291178</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="PAIHO">+23.282936+120.291178</Point>
+      <Point Name="TNN">+23.135306+120.206194</Point>
+    </Label>
+  </Map>
+</Maps>

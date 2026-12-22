@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Misc>
+  <RVSMBand Lower="29000" Upper="41000" />
+  <RVSMStatus FAAEquipment="L, W, Z" ICAOEquipment="W" />
+  <ADSBStatus FAAEquipment="I, L, G, Z" ICAOEquipment="L, E, B1, B2" Remark="ADSB" />
+  <Transition Altitude="11000" />
+  <FilterGroundTracks>RCAY,RCBS,RCCM,RCDC,RCFG,RCFN,RCGI,RCKH,RCKU,RCKW,RCLY,RCMQ,RCMT,RCNN,RCQC,RCQS,RCSS,RCTP,RCWA,RCYU</FilterGroundTracks>
+</Misc>

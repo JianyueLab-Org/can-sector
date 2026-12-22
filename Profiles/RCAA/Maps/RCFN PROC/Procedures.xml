@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Maps>
+  <Map Type="System2" Name="IAP · 04 LDA" Priority="3" Center="+224519.000+1210601.000" CustomColourName="ApproachOther">
+    <Line Width="1.3" Pattern="Dashed">+22.483250+120.964378/+22.588703+121.014825</Line>
+    <Line Width="1.3" Pattern="Dashed">+22.588703+121.014825/+22.655942+121.047036</Line>
+    <Line Width="1.3" Pattern="Dashed">+22.655942+121.047036/+22.733869+121.084414</Line>
+    <Line Width="1.3" Pattern="Dashed">+22.672361+121.485972/+22.366983+121.034997</Line>
+    <Line Width="1.3" Pattern="Dashed">+22.366983+121.034997/+22.483250+120.964378</Line>
+    <Line Width="1.3" Pattern="Dashed">+22.268333+121.136389/+22.366983+121.034997</Line>
+    <Line Width="1.3" Pattern="Dashed">+22.366983+121.034997/+22.483250+120.964378</Line>
+    <Line Width="0.8" Pattern="Dashed">+22.733869+121.084414/+22.672361+121.485972</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="GID">+22.672361+121.485972</Point>
+      <Point Name="RAZOR">+22.366983+121.034997</Point>
+      <Point Name="OPTIM">+22.483250+120.964378</Point>
+      <Point Name="ORRIS">+22.268333+121.136389</Point>
+      <Point Name="FX04">+22.588703+121.014825</Point>
+      <Point Name="60LDA">+22.655942+121.047036</Point>
+      <Point Name="MX04">+22.733869+121.084414</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · DONA1B 22" Priority="4" Center="+224519.000+1210601.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+22.759917+121.159139/+23.169444+121.645000</Line>
+    <Line Width="0.8" Pattern="Dashed">+23.169444+121.645000/+22.759917+121.159139</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="ZN">+22.759917+121.159139</Point>
+      <Point Name="DONNA">+23.169444+121.645000</Point>
+    </Label>
+  </Map>
+</Maps>
