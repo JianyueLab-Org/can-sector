@@ -15,6 +15,7 @@ namespace LevelTools;
 ///         LEVELTOOLS_DUPE 应答机重号
 ///   进程单：LEVELTOOLS_RFL、LEVELTOOLS_STRIPCFL（块高度 BLK）、LEVELTOOLS_PRL、LEVELTOOLS_TAS（K0880 / N0476）
 /// 配置包固定单位（Units.Fixed）时没有“单位”菜单，左键点地速、申请高度也不切换。
+/// 选完落地跑道自动选进场程序见 ArrivalPick（中国大陆配置包）。
 /// 另有“非管辖航迹缩略标牌”：非管辖、预激活、移交后的航迹画 Limited 标牌（中键手动展开的除外）。
 /// </summary>
 public sealed class Plugin : ICanPlugin, ILabelPlugin, IStripPlugin
@@ -31,6 +32,7 @@ public sealed class Plugin : ICanPlugin, ILabelPlugin, IStripPlugin
         Plugins.RegisterHost(this);
         AsdView.LabelTypeFilter = CompactLabel;
         DuplicateSquawk.Start();
+        ArrivalPick.Start(pluginDirectory);
         AddMenu(mainWindow);
     }
 
@@ -39,6 +41,7 @@ public sealed class Plugin : ICanPlugin, ILabelPlugin, IStripPlugin
         Plugins.UnregisterHost(this);
         if (AsdView.LabelTypeFilter == CompactLabel) AsdView.LabelTypeFilter = null;
         DuplicateSquawk.Stop();
+        ArrivalPick.Stop();
         LevelMenu.CloseCurrent();
         if (syncMenu != null) Units.Changed -= syncMenu;
         settings?.Items.Remove(unitsMenu);
