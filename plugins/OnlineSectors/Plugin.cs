@@ -8,6 +8,7 @@ namespace OnlineSectors;
 
 /// <summary>
 /// 在线扇区：
+/// - 连线后按在线管制员自动激活本席扇区（<see cref="AutoSectors"/>）；
 /// - 窗口 → 在线扇区：各席实际覆盖的空域、呼号、频率和机场天气（<see cref="CoverageWindow"/>）；
 /// - 窗口 → 扩展扇区：手动加管其他扇区（<see cref="Extend"/>，配置包写了 extend=on 才有）；
 /// - 连线后在 VSCS 里加入只收不发的 121.500 GUARD（<see cref="Guard"/>）。
@@ -71,12 +72,14 @@ public sealed class Plugin : ICanPlugin
     {
         Guard.Reset();
         Guard.Update();
+        AutoSectors.Reset();
         Refresh();
     });
 
     private void OnDisconnected(object? sender, EventArgs e) => Dispatcher.UIThread.Post(() =>
     {
         Guard.Reset();
+        AutoSectors.Reset();
         Refresh();
     });
 
@@ -84,15 +87,21 @@ public sealed class Plugin : ICanPlugin
 
     private void OnChanged(object? sender, EventArgs e) => Dispatcher.UIThread.Post(Refresh);
 
-    /// <summary>在线管制员或频率变了：扩展扇区重新算谁持有，再刷新两个窗口。</summary>
+    /// <summary>在线管制员或频率变了：重新算本席扇区和扩展扇区，再刷新两个窗口。</summary>
     private static void Refresh()
     {
+        AutoSectors.Update();
         Extend.Update();
         CoverageWindow.Changed();
         ExtendWindow.Changed();
     }
 
-    private void OnPositionChanged(object? sender, EventArgs e) => Dispatcher.UIThread.Post(Extend.PositionChanged);
+    private void OnPositionChanged(object? sender, EventArgs e) => Dispatcher.UIThread.Post(() =>
+    {
+        AutoSectors.Reset();   // 选席位时客户端把管辖扇区设成了席位的全部扇区
+        AutoSectors.Update();
+        Extend.PositionChanged();
+    });
 
     private void OnSectorsChanged(object? sender, EventArgs e) => Dispatcher.UIThread.Post(ExtendWindow.Changed);
 

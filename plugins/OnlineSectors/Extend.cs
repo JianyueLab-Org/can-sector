@@ -122,7 +122,8 @@ internal static class Extend
         // 其他在线管制员持有的扇区不加
         var owners = Coverage.Owners(Coverage.Holders());
         var want = Sectors().Where(s => !owners.TryGetValue(s, out var o) || o == null || o == me).ToList();
-        var drop = held.Where(s => added.Contains(s.Name) && !want.Contains(s)).ToList();
+        // 已按接管顺序归本席的（AutoSectors）取消勾选也不收回
+        var drop = held.Where(s => added.Contains(s.Name) && !want.Contains(s) && (me == null || owners.GetValueOrDefault(s) != me)).ToList();
         var add = want.Where(s => !held.Contains(s)).ToList();
         var mine = want.Where(s => added.Contains(s.Name) || !held.Contains(s)).Select(s => s.Name).ToList();
         added.Clear();
