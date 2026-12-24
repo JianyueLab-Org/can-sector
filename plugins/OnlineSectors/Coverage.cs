@@ -80,7 +80,11 @@ internal static class Coverage
     {
         var sectors = Sectors;
         var seated = new Dictionary<SectorsVolumes.Sector, string>();
+        // 与扇区同呼号的优先于只是挂了它频率的（如 ZSSS_CTR 兼挂 132.400）；都只挂频率时按呼号排，各客户端结果一致
         foreach (var h in holders.Values)
+            foreach (var s in h.Seats.Where(s => Key(s.Callsign) == h.Key))
+                seated.TryAdd(s, h.Key);
+        foreach (var h in holders.Values.OrderBy(h => h.Key, StringComparer.Ordinal))
             foreach (var s in h.Seats)
                 seated.TryAdd(s, h.Key);
         var parent = new Dictionary<SectorsVolumes.Sector, SectorsVolumes.Sector>();
