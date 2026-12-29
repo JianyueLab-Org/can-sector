@@ -126,9 +126,9 @@
     <B>16</B>
   </Colour>
   <Colour id="Infill">
-    <R>131</R>
-    <G>133</G>
-    <B>134</B>
+    <R>121</R>
+    <G>140</G>
+    <B>139</B>
   </Colour>
   <Colour id="GroundRunway">
     <R>43</R>
@@ -161,9 +161,9 @@
     <B>246</B>
   </Colour>
   <Colour id="Jurisdiction">
-    <R>196</R>
-    <G>248</G>
-    <B>196</B>
+    <R>208</R>
+    <G>255</G>
+    <B>208</B>
   </Colour>
   <Colour id="GhostJurisdiction">
     <R>242</R>
@@ -181,9 +181,9 @@
     <B>16</B>
   </Colour>
   <Colour id="Handover">
-    <R>248</R>
-    <G>200</G>
-    <B>96</B>
+    <R>255</R>
+    <G>217</G>
+    <B>128</B>
   </Colour>
   <Colour id="Announced">
     <R>16</R>
@@ -216,9 +216,9 @@
     <B>240</B>
   </Colour>
   <Colour id="Route">
-    <R>191</R>
-    <G>168</G>
-    <B>192</B>
+    <R>217</R>
+    <G>192</G>
+    <B>218</B>
   </Colour>
   <Colour id="PostJurisdictionFlash">
     <R>250</R>
@@ -251,9 +251,9 @@
     <B>16</B>
   </Colour>
   <Colour id="Emergency">
-    <R>200</R>
-    <G>48</G>
-    <B>48</B>
+    <R>184</R>
+    <G>24</G>
+    <B>24</B>
   </Colour>
   <Colour id="StaticTools">
     <R>248</R>
@@ -273,15 +273,15 @@
   </Colour>
   <Colour id="Custom">
     <Name>SectorBoundary</Name>
-    <R>30</R>
-    <G>32</G>
-    <B>34</B>
+    <R>26</R>
+    <G>28</G>
+    <B>30</B>
   </Colour>
   <Colour id="Custom">
     <Name>TerminalBoundary</Name>
-    <R>63</R>
-    <G>95</G>
-    <B>94</B>
+    <R>31</R>
+    <G>74</G>
+    <B>73</B>
   </Colour>
   <Colour id="Custom">
     <Name>AirwayMain</Name>
@@ -387,9 +387,9 @@
   </Colour>
   <Colour id="Custom">
     <Name>DeparturePath</Name>
-    <R>142</R>
-    <G>176</G>
-    <B>174</B>
+    <R>178</R>
+    <G>214</G>
+    <B>211</B>
   </Colour>
   <Colour id="Custom">
     <Name>MvaLine</Name>
@@ -405,21 +405,21 @@
   </Colour>
   <Colour id="Custom">
     <Name>SectorHigh</Name>
-    <R>79</R>
-    <G>95</G>
-    <B>106</B>
+    <R>67</R>
+    <G>83</G>
+    <B>95</B>
   </Colour>
   <Colour id="Custom">
     <Name>SectorLow</Name>
-    <R>108</R>
-    <G>96</G>
-    <B>64</B>
+    <R>94</R>
+    <G>82</G>
+    <B>48</B>
   </Colour>
   <Colour id="Custom">
     <Name>SectorTerminal</Name>
-    <R>74</R>
-    <G>100</G>
-    <B>100</B>
+    <R>66</R>
+    <G>97</G>
+    <B>96</B>
   </Colour>
   <Colour id="Custom">
     <Name>Ground_ground</Name>

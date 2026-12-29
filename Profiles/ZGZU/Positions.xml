@@ -44,6 +44,7 @@
         <Map Name="ENR 航路/航路 · RNAV" />
         <Map Name="ENR 航路/航路 · HJVW 及其他" />
         <Map Name="ENR 航路/航路点" />
+        <Map Name="ACC 区域/ZGGG_C_CTR 边界" />
         <Map Name="ACC 区域/区域扇区 · 高空" />
         <Map Name="TMA 终端/全部进近扇区" />
       </Maps>
@@ -69,6 +70,7 @@
         <Map Name="ENR 航路/航路 · RNAV" />
         <Map Name="ENR 航路/航路 · HJVW 及其他" />
         <Map Name="ENR 航路/航路点" />
+        <Map Name="ACC 区域/ZGGG_E_CTR 边界" />
         <Map Name="ACC 区域/区域扇区 · 高空" />
         <Map Name="TMA 终端/全部进近扇区" />
       </Maps>
@@ -93,6 +95,7 @@
         <Map Name="ENR 航路/航路 · RNAV" />
         <Map Name="ENR 航路/航路 · HJVW 及其他" />
         <Map Name="ENR 航路/航路点" />
+        <Map Name="ACC 区域/ZGGG_N_CTR 边界" />
         <Map Name="ACC 区域/区域扇区 · 高空" />
         <Map Name="TMA 终端/全部进近扇区" />
       </Maps>
@@ -118,6 +121,7 @@
         <Map Name="ENR 航路/航路 · RNAV" />
         <Map Name="ENR 航路/航路 · HJVW 及其他" />
         <Map Name="ENR 航路/航路点" />
+        <Map Name="ACC 区域/ZGGG_S_CTR 边界" />
         <Map Name="ACC 区域/区域扇区 · 高空" />
         <Map Name="TMA 终端/全部进近扇区" />
       </Maps>
@@ -143,6 +147,7 @@
         <Map Name="ENR 航路/航路 · RNAV" />
         <Map Name="ENR 航路/航路 · HJVW 及其他" />
         <Map Name="ENR 航路/航路点" />
+        <Map Name="ACC 区域/ZGGG_W_CTR 边界" />
         <Map Name="ACC 区域/区域扇区 · 高空" />
         <Map Name="TMA 终端/全部进近扇区" />
       </Maps>
