@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- 在雷达上圈出正在通话的航空器（共用设置见 ../Directory.Build.props） -->
+  <PropertyGroup>
+    <RootNamespace>RDF</RootNamespace>
+    <AssemblyName>RDF</AssemblyName>
+    <Description>在雷达上圈出正在通话的航空器</Description>
+  </PropertyGroup>
+
+</Project>
