@@ -10,15 +10,18 @@ namespace OnlineSectors;
 /// 在线扇区：
 /// - 连线后按在线管制员自动激活本席扇区（<see cref="AutoSectors"/>）；
 /// - 窗口 → 在线扇区：各席实际覆盖的空域、呼号、频率和机场天气（<see cref="CoverageWindow"/>）；
+/// - 雷达屏上用深红线描出下级和相邻在线管制员的空域边界，上级在线时描本席边界（<see cref="Borders"/>）；
 /// - 窗口 → 扩展扇区：手动加管其他扇区（<see cref="Extend"/>，配置包写了 extend=on 才有）；
 /// - 连线后在 VSCS 里加入只收不发的 121.500 GUARD（<see cref="Guard"/>）。
 /// </summary>
 public sealed class Plugin : ICanPlugin
 {
+    private MainWindow? main;
     private MenuItem? windows, settings, windowItem, extendItem, guardItem;
 
     public void Initialize(MainWindow mainWindow, string pluginDirectory)
     {
+        main = mainWindow;
         Guard.Load();
         Extend.Load(pluginDirectory);
         Coverage.LoadTakeover(Path.Combine(pluginDirectory, "..", "..", "OnlineSectors.txt"));
@@ -64,6 +67,7 @@ public sealed class Plugin : ICanPlugin
         Audio.VSCSFrequenciesChanged -= OnFrequenciesChanged;
         MMI.PrimePositonChanged -= OnPositionChanged;
         MMI.SectorsControlledChanged -= OnSectorsChanged;
+        if (main != null) Borders.Clear(main);
         windows?.Items.Remove(windowItem);
         if (extendItem != null) windows?.Items.Remove(extendItem);
         settings?.Items.Remove(guardItem);
@@ -88,11 +92,12 @@ public sealed class Plugin : ICanPlugin
 
     private void OnChanged(object? sender, EventArgs e) => Dispatcher.UIThread.Post(Refresh);
 
-    /// <summary>在线管制员或频率变了：重新算本席扇区和扩展扇区，再刷新两个窗口。</summary>
-    private static void Refresh()
+    /// <summary>在线管制员或频率变了：重新算本席扇区和扩展扇区，再刷新边界线和两个窗口。</summary>
+    private void Refresh()
     {
         AutoSectors.Update();
         Extend.Update();
+        if (main != null) Borders.Update(main);
         CoverageWindow.Changed();
         ExtendWindow.Changed();
     }
@@ -104,7 +109,11 @@ public sealed class Plugin : ICanPlugin
         Extend.PositionChanged();
     });
 
-    private void OnSectorsChanged(object? sender, EventArgs e) => Dispatcher.UIThread.Post(ExtendWindow.Changed);
+    private void OnSectorsChanged(object? sender, EventArgs e) => Dispatcher.UIThread.Post(() =>
+    {
+        if (main != null) Borders.Update(main);
+        ExtendWindow.Changed();
+    });
 
     private void OnFrequenciesChanged(object? sender, EventArgs e) => Dispatcher.UIThread.Post(() =>
     {
