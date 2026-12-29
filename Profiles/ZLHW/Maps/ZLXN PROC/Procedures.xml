@@ -63,14 +63,14 @@
       <Point Name="XN808">XN808</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · UPVO4K 11" Priority="4" Center="+363149.000+1020222.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · UPVO4K 11" Priority="4" Center="+363149.000+1020222.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">D100W/UPVOP</Line>
     <Label LabelOrientation="NE">
       <Point Name="D100W">D100W</Point>
       <Point Name="UPVOP">UPVOP</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · UPVO5T 29" Priority="4" Center="+363149.000+1020222.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · UPVO5T 29" Priority="4" Center="+363149.000+1020222.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">XNN/XNN30</Line>
     <Line Width="0.8" Pattern="Dashed">XNN30/UPVOP</Line>
     <Label LabelOrientation="NE">
@@ -79,7 +79,7 @@
       <Point Name="XNN30">XNN30</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · UPVO6N 29" Priority="4" Center="+363149.000+1020222.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · UPVO6N 29" Priority="4" Center="+363149.000+1020222.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">D282S/D282I</Line>
     <Line Width="0.8" Pattern="Dashed">D282I/LED</Line>
     <Line Width="0.8" Pattern="Dashed">LED/XNN30</Line>
@@ -99,7 +99,7 @@
       <Point Name="XNN">XNN</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · UPVO5C 11" Priority="4" Center="+363149.000+1020222.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · UPVO5C 11" Priority="4" Center="+363149.000+1020222.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">UPVOP/XNN30</Line>
     <Line Width="0.8">XNN30/LED</Line>
     <Line Width="0.8">LED/D334Q</Line>
@@ -110,14 +110,14 @@
       <Point Name="XNN30">XNN30</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · UPVO6G 29" Priority="4" Center="+363149.000+1020222.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · UPVO6G 29" Priority="4" Center="+363149.000+1020222.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">UPVOP/D100Y</Line>
     <Label LabelOrientation="NE">
       <Point Name="D100Y">D100Y</Point>
       <Point Name="UPVOP">UPVOP</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · UPVO7H 29" Priority="4" Center="+363149.000+1020222.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · UPVO7H 29" Priority="4" Center="+363149.000+1020222.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">UPVOP/D100Y</Line>
     <Line Width="0.8">D100Y/LED</Line>
     <Label LabelOrientation="NE">

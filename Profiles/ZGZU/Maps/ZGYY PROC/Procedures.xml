@@ -45,14 +45,14 @@
       <Point Name="GUSIV">GUSIV</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · GUD01A 18" Priority="4" Center="+291846.000+1131655.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · GUD01A 18" Priority="4" Center="+291846.000+1131655.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">GUDRO/D109K</Line>
     <Label LabelOrientation="NE">
       <Point Name="D109K">D109K</Point>
       <Point Name="GUDRO">GUDRO</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · GUD02A 18" Priority="4" Center="+291846.000+1131655.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · GUD02A 18" Priority="4" Center="+291846.000+1131655.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">GUDRO/D109K</Line>
     <Line Width="0.8">D109K/DYY</Line>
     <Label LabelOrientation="NE">
@@ -61,7 +61,7 @@
       <Point Name="GUDRO">GUDRO</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · GUD11A 36" Priority="4" Center="+291846.000+1131655.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · GUD11A 36" Priority="4" Center="+291846.000+1131655.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">GUDRO/D109K</Line>
     <Line Width="0.8">D109K/DYY</Line>
     <Label LabelOrientation="NE">

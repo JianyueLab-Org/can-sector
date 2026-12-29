@@ -190,7 +190,7 @@
       <Point Name="NOBUP">NOBUP</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · EXUV1D 01" Priority="4" Center="+365126.000+1171258.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · EXUV1D 01" Priority="4" Center="+365126.000+1171258.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">D006P/UNVON</Line>
     <Line Width="0.8" Pattern="Dashed">UNVON/PABTA</Line>
     <Line Width="0.8" Pattern="Dashed">PABTA/EXUVU</Line>
@@ -287,7 +287,7 @@
       <Point Name="OKALI">OKALI</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · TUML1D 01" Priority="4" Center="+365126.000+1171258.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · TUML1D 01" Priority="4" Center="+365126.000+1171258.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">D006P/UNVON</Line>
     <Line Width="0.8" Pattern="Dashed">UNVON/TUMLO</Line>
     <Label LabelOrientation="NE">
@@ -340,7 +340,7 @@
       <Point Name="UNVON">UNVON</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · ABTU2A 01" Priority="4" Center="+365126.000+1171258.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · ABTU2A 01" Priority="4" Center="+365126.000+1171258.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">ABTUB/DALIM</Line>
     <Line Width="0.8">DALIM/D186Q</Line>
     <Label LabelOrientation="NE">
@@ -474,7 +474,7 @@
       <Point Name="OKALI">OKALI</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · PANK2A 01" Priority="4" Center="+365126.000+1171258.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · PANK2A 01" Priority="4" Center="+365126.000+1171258.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">PANKI/D346Y</Line>
     <Line Width="0.8">D346Y/YQG</Line>
     <Label LabelOrientation="NE">
@@ -483,7 +483,7 @@
       <Point Name="YQG">YQG</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · PANK4C 19" Priority="4" Center="+365126.000+1171258.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · PANK4C 19" Priority="4" Center="+365126.000+1171258.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">PANKI/YQG27</Line>
     <Label LabelOrientation="NE">
       <Point Name="PANKI">PANKI</Point>

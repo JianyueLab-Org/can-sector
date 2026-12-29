@@ -74,7 +74,7 @@
       <Point Name="HDS">HDS</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · ALG01D 13" Priority="4" Center="+392930.000+1095150.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · ALG01D 13" Priority="4" Center="+392930.000+1095150.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">D011E/D011T</Line>
     <Line Width="0.8" Pattern="Dashed">D011T/ALGOV</Line>
     <Label LabelOrientation="NE">
@@ -83,7 +83,7 @@
       <Point Name="D011T">D011T</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · ALG11D 31" Priority="4" Center="+392930.000+1095150.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · ALG11D 31" Priority="4" Center="+392930.000+1095150.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">D011I/D011T</Line>
     <Line Width="0.8" Pattern="Dashed">D011T/ALGOV</Line>
     <Label LabelOrientation="NE">
@@ -110,7 +110,7 @@
       <Point Name="DS601">DS601</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · KIB01D 13" Priority="4" Center="+392930.000+1095150.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · KIB01D 13" Priority="4" Center="+392930.000+1095150.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">IDSOT/HDS27</Line>
     <Line Width="0.8" Pattern="Dashed">HDS27/IPNON</Line>
     <Line Width="0.8" Pattern="Dashed">IPNON/KIBIP</Line>
@@ -121,7 +121,7 @@
       <Point Name="KIBIP">KIBIP</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · KIB11D 31" Priority="4" Center="+392930.000+1095150.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · KIB11D 31" Priority="4" Center="+392930.000+1095150.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">IDSOT/HDS27</Line>
     <Line Width="0.8" Pattern="Dashed">HDS27/IPNON</Line>
     <Line Width="0.8" Pattern="Dashed">IPNON/KIBIP</Line>
@@ -162,7 +162,7 @@
       <Point Name="KIBIP">KIBIP</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · LAV01D 13" Priority="4" Center="+392930.000+1095150.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · LAV01D 13" Priority="4" Center="+392930.000+1095150.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">IDSOT/HDS33</Line>
     <Line Width="0.8" Pattern="Dashed">HDS33/LAVOM</Line>
     <Label LabelOrientation="NE">
@@ -171,7 +171,7 @@
       <Point Name="LAVOM">LAVOM</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · LAV11D 31" Priority="4" Center="+392930.000+1095150.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · LAV11D 31" Priority="4" Center="+392930.000+1095150.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">IDSOT/HDS33</Line>
     <Line Width="0.8" Pattern="Dashed">HDS33/LAVOM</Line>
     <Label LabelOrientation="NE">
@@ -213,7 +213,7 @@
       <Point Name="VEXEB">VEXEB</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · OMD11D 31" Priority="4" Center="+392930.000+1095150.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · OMD11D 31" Priority="4" Center="+392930.000+1095150.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">D196E/VEXEB</Line>
     <Line Width="0.8" Pattern="Dashed">VEXEB/OMDIS</Line>
     <Label LabelOrientation="NE">
@@ -248,7 +248,7 @@
       <Point Name="VEXEB">VEXEB</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · YLX01D 13" Priority="4" Center="+392930.000+1095150.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · YLX01D 13" Priority="4" Center="+392930.000+1095150.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">D196L/D196U</Line>
     <Line Width="0.8" Pattern="Dashed">D196U/TESAN</Line>
     <Line Width="0.8" Pattern="Dashed">TESAN/YLX</Line>
@@ -259,7 +259,7 @@
       <Point Name="YLX">YLX</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · YLX11D 31" Priority="4" Center="+392930.000+1095150.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · YLX11D 31" Priority="4" Center="+392930.000+1095150.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">D196E/D196U</Line>
     <Line Width="0.8" Pattern="Dashed">D196U/TESAN</Line>
     <Line Width="0.8" Pattern="Dashed">TESAN/YLX</Line>
@@ -296,7 +296,7 @@
       <Point Name="YLX">YLX</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · ALG01A 13" Priority="4" Center="+392930.000+1095150.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · ALG01A 13" Priority="4" Center="+392930.000+1095150.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">ALGOV/D011T</Line>
     <Line Width="0.8">D011T/D011O</Line>
     <Label LabelOrientation="NE">
@@ -305,7 +305,7 @@
       <Point Name="D011T">D011T</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · ALG02A 13" Priority="4" Center="+392930.000+1095150.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · ALG02A 13" Priority="4" Center="+392930.000+1095150.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">ALGOV/D011T</Line>
     <Line Width="0.8">D011T/D011O</Line>
     <Line Width="0.8">D011O/HDS</Line>
@@ -316,7 +316,7 @@
       <Point Name="HDS">HDS</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · ALG11A 31" Priority="4" Center="+392930.000+1095150.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · ALG11A 31" Priority="4" Center="+392930.000+1095150.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">ALGOV/D011T</Line>
     <Line Width="0.8">D011T/D011O</Line>
     <Label LabelOrientation="NE">
@@ -325,7 +325,7 @@
       <Point Name="D011T">D011T</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · ALG12A 31" Priority="4" Center="+392930.000+1095150.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · ALG12A 31" Priority="4" Center="+392930.000+1095150.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">ALGOV/D011T</Line>
     <Line Width="0.8">D011T/D011O</Line>
     <Line Width="0.8">D011O/HDS</Line>
@@ -376,7 +376,7 @@
       <Point Name="DS601">DS601</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · OMD01A 13" Priority="4" Center="+392930.000+1095150.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · OMD01A 13" Priority="4" Center="+392930.000+1095150.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">OMDIS/VEXEB</Line>
     <Line Width="0.8">VEXEB/D147O</Line>
     <Line Width="0.8">D147O/HDS</Line>
@@ -387,7 +387,7 @@
       <Point Name="VEXEB">VEXEB</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · OMD11A 31" Priority="4" Center="+392930.000+1095150.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · OMD11A 31" Priority="4" Center="+392930.000+1095150.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">OMDIS/VEXEB</Line>
     <Line Width="0.8">VEXEB/D147O</Line>
     <Label LabelOrientation="NE">
@@ -396,7 +396,7 @@
       <Point Name="VEXEB">VEXEB</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · OMD12A 31" Priority="4" Center="+392930.000+1095150.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · OMD12A 31" Priority="4" Center="+392930.000+1095150.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">OMDIS/VEXEB</Line>
     <Line Width="0.8">VEXEB/D147O</Line>
     <Line Width="0.8">D147O/HDS</Line>
@@ -442,7 +442,7 @@
       <Point Name="VEXEB">VEXEB</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · UGP01A 13" Priority="4" Center="+392930.000+1095150.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · UGP01A 13" Priority="4" Center="+392930.000+1095150.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">UGPOR/VEXEB</Line>
     <Line Width="0.8">VEXEB/D147O</Line>
     <Line Width="0.8">D147O/HDS</Line>
@@ -453,7 +453,7 @@
       <Point Name="VEXEB">VEXEB</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · UGP11A 31" Priority="4" Center="+392930.000+1095150.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · UGP11A 31" Priority="4" Center="+392930.000+1095150.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">UGPOR/VEXEB</Line>
     <Line Width="0.8">VEXEB/D147O</Line>
     <Label LabelOrientation="NE">
@@ -462,7 +462,7 @@
       <Point Name="VEXEB">VEXEB</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · UGP12A 31" Priority="4" Center="+392930.000+1095150.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · UGP12A 31" Priority="4" Center="+392930.000+1095150.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">UGPOR/VEXEB</Line>
     <Line Width="0.8">VEXEB/D147O</Line>
     <Line Width="0.8">D147O/HDS</Line>
@@ -502,7 +502,7 @@
       <Point Name="VEXEB">VEXEB</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · YLX01A 13" Priority="4" Center="+392930.000+1095150.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · YLX01A 13" Priority="4" Center="+392930.000+1095150.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">YLX/TESAN</Line>
     <Line Width="0.8">TESAN/D196U</Line>
     <Line Width="0.8">D196U/D196O</Line>
@@ -513,7 +513,7 @@
       <Point Name="YLX">YLX</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · YLX02A 13" Priority="4" Center="+392930.000+1095150.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · YLX02A 13" Priority="4" Center="+392930.000+1095150.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">YLX/TESAN</Line>
     <Line Width="0.8">TESAN/D196U</Line>
     <Line Width="0.8">D196U/D196O</Line>
@@ -526,7 +526,7 @@
       <Point Name="YLX">YLX</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · YLX11A 31" Priority="4" Center="+392930.000+1095150.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · YLX11A 31" Priority="4" Center="+392930.000+1095150.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">YLX/TESAN</Line>
     <Line Width="0.8">TESAN/D196U</Line>
     <Line Width="0.8">D196U/D196O</Line>
@@ -537,7 +537,7 @@
       <Point Name="YLX">YLX</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · YLX12A 31" Priority="4" Center="+392930.000+1095150.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · YLX12A 31" Priority="4" Center="+392930.000+1095150.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">YLX/TESAN</Line>
     <Line Width="0.8">TESAN/D196U</Line>
     <Line Width="0.8">D196U/D196O</Line>

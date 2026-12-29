@@ -29,7 +29,7 @@
       <Point Name="FD20">FD20</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · ADB11D 02" Priority="4" Center="+292041.000+1200156.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · ADB11D 02" Priority="4" Center="+292041.000+1200156.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">D316K/D316P</Line>
     <Line Width="0.8" Pattern="Dashed">D316P/UPVOM</Line>
     <Line Width="0.8" Pattern="Dashed">UPVOM/ADBAS</Line>
@@ -40,7 +40,7 @@
       <Point Name="UPVOM">UPVOM</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · ADB12D 20" Priority="4" Center="+292041.000+1200156.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · ADB12D 20" Priority="4" Center="+292041.000+1200156.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">YEU/D316P</Line>
     <Line Width="0.8" Pattern="Dashed">D316P/UPVOM</Line>
     <Line Width="0.8" Pattern="Dashed">UPVOM/ADBAS</Line>
@@ -77,7 +77,7 @@
       <Point Name="YW310">YW310</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · OSP11D 02" Priority="4" Center="+292041.000+1200156.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · OSP11D 02" Priority="4" Center="+292041.000+1200156.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">YEU/D240K</Line>
     <Line Width="0.8" Pattern="Dashed">D240K/OSPAM</Line>
     <Label LabelOrientation="NE">
@@ -86,7 +86,7 @@
       <Point Name="YEU">YEU</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · OSP12D 20" Priority="4" Center="+292041.000+1200156.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · OSP12D 20" Priority="4" Center="+292041.000+1200156.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">D240S/OSPAM</Line>
     <Label LabelOrientation="NE">
       <Point Name="D240S">D240S</Point>
@@ -113,7 +113,7 @@
       <Point Name="YW206">YW206</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · SHZ11D 02" Priority="4" Center="+292041.000+1200156.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · SHZ11D 02" Priority="4" Center="+292041.000+1200156.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">YEU/D074H</Line>
     <Line Width="0.8" Pattern="Dashed">D074H/SHZ</Line>
     <Label LabelOrientation="NE">
@@ -122,7 +122,7 @@
       <Point Name="YEU">YEU</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · SHZ12D 20" Priority="4" Center="+292041.000+1200156.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · SHZ12D 20" Priority="4" Center="+292041.000+1200156.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">YEU/D074H</Line>
     <Line Width="0.8" Pattern="Dashed">D074H/SHZ</Line>
     <Label LabelOrientation="NE">
@@ -153,7 +153,7 @@
       <Point Name="YW209">YW209</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · UGA11D 02" Priority="4" Center="+292041.000+1200156.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · UGA11D 02" Priority="4" Center="+292041.000+1200156.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">D316K/D316P</Line>
     <Line Width="0.8" Pattern="Dashed">D316P/UPVOM</Line>
     <Line Width="0.8" Pattern="Dashed">UPVOM/UGAGO</Line>
@@ -164,7 +164,7 @@
       <Point Name="UPVOM">UPVOM</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · UGA12D 20" Priority="4" Center="+292041.000+1200156.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · UGA12D 20" Priority="4" Center="+292041.000+1200156.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">YEU/D316P</Line>
     <Line Width="0.8" Pattern="Dashed">D316P/UPVOM</Line>
     <Line Width="0.8" Pattern="Dashed">UPVOM/UGAGO</Line>
@@ -201,14 +201,14 @@
       <Point Name="YW310">YW310</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · OSP01A 02" Priority="4" Center="+292041.000+1200156.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · OSP01A 02" Priority="4" Center="+292041.000+1200156.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">OSPAM/D240S</Line>
     <Label LabelOrientation="NE">
       <Point Name="D240S">D240S</Point>
       <Point Name="OSPAM">OSPAM</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · OSP02A 20" Priority="4" Center="+292041.000+1200156.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · OSP02A 20" Priority="4" Center="+292041.000+1200156.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">OSPAM/D240K</Line>
     <Line Width="0.8">D240K/YEU</Line>
     <Label LabelOrientation="NE">
@@ -217,7 +217,7 @@
       <Point Name="YEU">YEU</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · SHZ01A 02" Priority="4" Center="+292041.000+1200156.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · SHZ01A 02" Priority="4" Center="+292041.000+1200156.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">SHZ/D074H</Line>
     <Line Width="0.8">D074H/YEU</Line>
     <Label LabelOrientation="NE">
@@ -226,14 +226,14 @@
       <Point Name="YEU">YEU</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · SHZ02A 20" Priority="4" Center="+292041.000+1200156.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · SHZ02A 20" Priority="4" Center="+292041.000+1200156.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">SHZ/D074O</Line>
     <Label LabelOrientation="NE">
       <Point Name="D074O">D074O</Point>
       <Point Name="SHZ">SHZ</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · UGA01A 02" Priority="4" Center="+292041.000+1200156.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · UGA01A 02" Priority="4" Center="+292041.000+1200156.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">UGAGO/D316P</Line>
     <Line Width="0.8">D316P/D316J</Line>
     <Line Width="0.8">D316J/D015F</Line>
@@ -246,7 +246,7 @@
       <Point Name="YEU">YEU</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · UGA02A 20" Priority="4" Center="+292041.000+1200156.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · UGA02A 20" Priority="4" Center="+292041.000+1200156.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">UGAGO/D316P</Line>
     <Label LabelOrientation="NE">
       <Point Name="D316P">D316P</Point>

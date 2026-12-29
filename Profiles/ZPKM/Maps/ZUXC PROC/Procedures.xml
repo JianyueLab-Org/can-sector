@@ -80,14 +80,14 @@
       <Point Name="XIC">XIC</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · BOP01D 18" Priority="4" Center="+275920.000+1021103.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · BOP01D 18" Priority="4" Center="+275920.000+1021103.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">D112R/BOPTU</Line>
     <Label LabelOrientation="NE">
       <Point Name="BOPTU">BOPTU</Point>
       <Point Name="D112R">D112R</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · BOP11D 36" Priority="4" Center="+275920.000+1021103.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · BOP11D 36" Priority="4" Center="+275920.000+1021103.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">XIC/D112R</Line>
     <Line Width="0.8" Pattern="Dashed">D112R/BOPTU</Line>
     <Label LabelOrientation="NE">
@@ -96,7 +96,7 @@
       <Point Name="XIC">XIC</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · MUB01D 18" Priority="4" Center="+275920.000+1021103.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · MUB01D 18" Priority="4" Center="+275920.000+1021103.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">SB/XIC30</Line>
     <Line Width="0.8" Pattern="Dashed">XIC30/MUBOP</Line>
     <Label LabelOrientation="NE">
@@ -114,7 +114,7 @@
       <Point Name="XIC">XIC</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · BOP01A 18" Priority="4" Center="+275920.000+1021103.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · BOP01A 18" Priority="4" Center="+275920.000+1021103.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">BOPTU/D112R</Line>
     <Line Width="0.8">D112R/XIC</Line>
     <Label LabelOrientation="NE">
@@ -123,7 +123,7 @@
       <Point Name="XIC">XIC</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · BOP02A 18" Priority="4" Center="+275920.000+1021103.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · BOP02A 18" Priority="4" Center="+275920.000+1021103.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">BOPTU/D112R</Line>
     <Line Width="0.8">D112R/XIC</Line>
     <Line Width="0.8">XIC/UZ</Line>
@@ -134,7 +134,7 @@
       <Point Name="XIC">XIC</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · BOP11A 36" Priority="4" Center="+275920.000+1021103.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · BOP11A 36" Priority="4" Center="+275920.000+1021103.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">BOPTU/D112R</Line>
     <Line Width="0.8">D112R/SB</Line>
     <Label LabelOrientation="NE">
@@ -143,7 +143,7 @@
       <Point Name="SB">SB</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · MUB01A 18" Priority="4" Center="+275920.000+1021103.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · MUB01A 18" Priority="4" Center="+275920.000+1021103.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">MUBOP/XIC30</Line>
     <Line Width="0.8">XIC30/SB</Line>
     <Line Width="0.8">SB/XIC</Line>
@@ -154,7 +154,7 @@
       <Point Name="XIC30">XIC30</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · MUB02A 18" Priority="4" Center="+275920.000+1021103.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · MUB02A 18" Priority="4" Center="+275920.000+1021103.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">MUBOP/XIC30</Line>
     <Line Width="0.8">XIC30/SB</Line>
     <Line Width="0.8">SB/XIC</Line>
@@ -167,7 +167,7 @@
       <Point Name="XIC30">XIC30</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · MUB11A 36" Priority="4" Center="+275920.000+1021103.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · MUB11A 36" Priority="4" Center="+275920.000+1021103.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">MUBOP/XIC30</Line>
     <Line Width="0.8">XIC30/SB</Line>
     <Label LabelOrientation="NE">

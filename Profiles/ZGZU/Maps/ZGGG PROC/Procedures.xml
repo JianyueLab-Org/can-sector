@@ -542,7 +542,7 @@
       <Point Name="TAN">TAN</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID CONV · AGVIL4 19L 19R 20L 20R 21" Priority="4" Center="+232332.000+1131835.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID RNAV · AGVIL4 19L 19R 20L 20R 21" Priority="4" Center="+232332.000+1131835.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">GG571/GG575</Line>
     <Line Width="0.8" Pattern="Dashed">GG575/GG576</Line>
     <Line Width="0.8" Pattern="Dashed">GG576/GG570</Line>
@@ -574,7 +574,7 @@
       <Point Name="GG589">GG589</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID CONV · AGVIL5 20L 20R" Priority="4" Center="+232332.000+1131835.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID RNAV · AGVIL5 20L 20R" Priority="4" Center="+232332.000+1131835.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">DE20L/GG560</Line>
     <Line Width="0.8" Pattern="Dashed">GG560/GG561</Line>
     <Line Width="0.8" Pattern="Dashed">GG561/GG562</Line>
@@ -599,7 +599,7 @@
       <Point Name="GG589">GG589</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID CONV · AGVIL6 01L 01R 02L 02R 03 19L 19R 20L 20R" Priority="4" Center="+232332.000+1131835.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID RNAV · AGVIL6 01L 01R 02L 02R 03 19L 19R 20L 20R" Priority="4" Center="+232332.000+1131835.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">GG670/GG671</Line>
     <Line Width="0.8" Pattern="Dashed">GG671/GG672</Line>
     <Line Width="0.8" Pattern="Dashed">GG672/GG676</Line>
@@ -654,7 +654,7 @@
       <Point Name="CON">CON</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID CONV · BOVMA4 03 20L 20R 21" Priority="4" Center="+232332.000+1131835.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID RNAV · BOVMA4 03 20L 20R 21" Priority="4" Center="+232332.000+1131835.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">GG680/GG681</Line>
     <Line Width="0.8" Pattern="Dashed">GG681/GG686</Line>
     <Line Width="0.8" Pattern="Dashed">DE20L/GG560</Line>
@@ -684,7 +684,7 @@
       <Point Name="GG686">GG686</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID CONV · BOVMA6 01L 01R 02L 02R 03 19L 19R 20L 20R" Priority="4" Center="+232332.000+1131835.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID RNAV · BOVMA6 01L 01R 02L 02R 03 19L 19R 20L 20R" Priority="4" Center="+232332.000+1131835.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">GG670/GG666</Line>
     <Line Width="0.8" Pattern="Dashed">GG666/GG661</Line>
     <Line Width="0.8" Pattern="Dashed">GG661/GG667</Line>
@@ -826,7 +826,7 @@
       <Point Name="YIN">YIN</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID CONV · MIKIP4 19L 19R 20L 20R 21" Priority="4" Center="+232332.000+1131835.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID RNAV · MIKIP4 19L 19R 20L 20R 21" Priority="4" Center="+232332.000+1131835.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">GG571/GG575</Line>
     <Line Width="0.8" Pattern="Dashed">GG575/GG576</Line>
     <Line Width="0.8" Pattern="Dashed">GG576/GG570</Line>
@@ -858,7 +858,7 @@
       <Point Name="MIKIP">MIKIP</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID CONV · MIKIP5 20L 20R" Priority="4" Center="+232332.000+1131835.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID RNAV · MIKIP5 20L 20R" Priority="4" Center="+232332.000+1131835.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">DE20L/GG560</Line>
     <Line Width="0.8" Pattern="Dashed">GG560/GG561</Line>
     <Line Width="0.8" Pattern="Dashed">GG561/GG562</Line>
@@ -883,7 +883,7 @@
       <Point Name="MIKIP">MIKIP</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID CONV · MIKIP6 01L 01R 02L 02R 03 19L 19R 20L 20R" Priority="4" Center="+232332.000+1131835.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID RNAV · MIKIP6 01L 01R 02L 02R 03 19L 19R 20L 20R" Priority="4" Center="+232332.000+1131835.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">GG670/GG666</Line>
     <Line Width="0.8" Pattern="Dashed">GG660/GG661</Line>
     <Line Width="0.8" Pattern="Dashed">GG661/GG662</Line>
@@ -955,7 +955,7 @@
       <Point Name="SAREX">SAREX</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID CONV · SAREX4 03 21" Priority="4" Center="+232332.000+1131835.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID RNAV · SAREX4 03 21" Priority="4" Center="+232332.000+1131835.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">GG680/GG681</Line>
     <Line Width="0.8" Pattern="Dashed">GG681/GG684</Line>
     <Line Width="0.8" Pattern="Dashed">GG684/GG685</Line>
@@ -1050,7 +1050,7 @@
       <Point Name="VIBOS">VIBOS</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID CONV · VIBOS4 03 19L 19R 21" Priority="4" Center="+232332.000+1131835.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID RNAV · VIBOS4 03 19L 19R 21" Priority="4" Center="+232332.000+1131835.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">GG680/GG681</Line>
     <Line Width="0.8" Pattern="Dashed">GG681/GG684</Line>
     <Line Width="0.8" Pattern="Dashed">GG684/GG685</Line>
@@ -1163,7 +1163,7 @@
       <Point Name="MUBLO">MUBLO</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR CONV · ENVIP8 01L 01R 02L 02R 03 19L 19R 20L 20R 21" Priority="4" Center="+232332.000+1131835.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR RNAV · ENVIP8 01L 01R 02L 02R 03 19L 19R 20L 20R 21" Priority="4" Center="+232332.000+1131835.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">ENVIP/MUBLO</Line>
     <Line Width="0.8">MUBLO/GG635</Line>
     <Line Width="0.8">GG635/GG616</Line>
@@ -1185,7 +1185,7 @@
       <Point Name="MUBLO">MUBLO</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR CONV · ENVIP9 01L 01R 02L 02R 03" Priority="4" Center="+232332.000+1131835.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR RNAV · ENVIP9 01L 01R 02L 02R 03" Priority="4" Center="+232332.000+1131835.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">ENVIP/MUBLO</Line>
     <Line Width="0.8">MUBLO/GG635</Line>
     <Line Width="0.8">GG635/GG616</Line>
@@ -1237,7 +1237,7 @@
       <Point Name="GYA">GYA</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR CONV · GYA7 01L 01R 02L 02R 03" Priority="4" Center="+232332.000+1131835.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR RNAV · GYA7 01L 01R 02L 02R 03" Priority="4" Center="+232332.000+1131835.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">GYA/GG632</Line>
     <Line Width="0.8">GG632/GG610</Line>
     <Label LabelOrientation="NE">
@@ -1262,7 +1262,7 @@
       <Point Name="TAN">TAN</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR CONV · GYA9 19L 19R 20L 20R 21" Priority="4" Center="+232332.000+1131835.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR RNAV · GYA9 19L 19R 20L 20R 21" Priority="4" Center="+232332.000+1131835.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">GYA/GG534</Line>
     <Line Width="0.8">GG534/GG525</Line>
     <Line Width="0.8">GG525/GG524</Line>
@@ -1277,7 +1277,7 @@
       <Point Name="GYA">GYA</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR CONV · IDUMA9 01L 01R 02L 02R 03 19L 19R 20L 20R 21" Priority="4" Center="+232332.000+1131835.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR RNAV · IDUMA9 01L 01R 02L 02R 03 19L 19R 20L 20R 21" Priority="4" Center="+232332.000+1131835.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">IDUMA/GG538</Line>
     <Line Width="0.8">GG538/GG634</Line>
     <Line Width="0.8">GG634/GG633</Line>
@@ -1334,7 +1334,7 @@
       <Point Name="LUPVU">LUPVU</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR CONV · IKAVO8 01L 01R 02L 02R 03 19L 19R 20L 20R 21" Priority="4" Center="+232332.000+1131835.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR RNAV · IKAVO8 01L 01R 02L 02R 03 19L 19R 20L 20R 21" Priority="4" Center="+232332.000+1131835.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">IKAVO/GG631</Line>
     <Line Width="0.8">GG631/LUPVU</Line>
     <Line Width="0.8">LUPVU/TAN</Line>
@@ -1354,7 +1354,7 @@
       <Point Name="TAN">TAN</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR CONV · IKAVO9 01L 01R 02L 02R 03" Priority="4" Center="+232332.000+1131835.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR RNAV · IKAVO9 01L 01R 02L 02R 03" Priority="4" Center="+232332.000+1131835.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">IKAVO/GG631</Line>
     <Line Width="0.8">GG631/LUPVU</Line>
     <Line Width="0.8">LUPVU/TAN</Line>
@@ -1375,7 +1375,7 @@
       <Point Name="TAN">TAN</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR CONV · IRTAT4 01L 01R 02L 02R 03" Priority="4" Center="+232332.000+1131835.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR RNAV · IRTAT4 01L 01R 02L 02R 03" Priority="4" Center="+232332.000+1131835.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">IRTAT/GG802</Line>
     <Line Width="0.8">GG802/GG803</Line>
     <Line Width="0.8">GG803/GG804</Line>
@@ -1402,7 +1402,7 @@
       <Point Name="IRTAT">IRTAT</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR CONV · IRTAT5 01L 01R 02L 02R 03" Priority="4" Center="+232332.000+1131835.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR RNAV · IRTAT5 01L 01R 02L 02R 03" Priority="4" Center="+232332.000+1131835.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">IRTAT/GG802</Line>
     <Line Width="0.8">GG802/GG803</Line>
     <Line Width="0.8">GG803/GG804</Line>
@@ -1470,7 +1470,7 @@
       <Point Name="OLPAB">OLPAB</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR CONV · OLPAB4 01L 01R 02L 02R 03" Priority="4" Center="+232332.000+1131835.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR RNAV · OLPAB4 01L 01R 02L 02R 03" Priority="4" Center="+232332.000+1131835.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">OLPAB/GG814</Line>
     <Line Width="0.8">GG814/GG815</Line>
     <Line Width="0.8">GG815/GG816</Line>
@@ -1497,7 +1497,7 @@
       <Point Name="OLPAB">OLPAB</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR CONV · OLPAB5 01L 01R 02L 02R 03" Priority="4" Center="+232332.000+1131835.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR RNAV · OLPAB5 01L 01R 02L 02R 03" Priority="4" Center="+232332.000+1131835.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">OLPAB/GG814</Line>
     <Line Width="0.8">GG814/GG815</Line>
     <Line Width="0.8">GG815/GG816</Line>
@@ -1524,7 +1524,7 @@
       <Point Name="OLPAB">OLPAB</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR CONV · OLPAB8 01L 01R 02L 02R 03 19L 19R 20L 20R 21" Priority="4" Center="+232332.000+1131835.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR RNAV · OLPAB8 01L 01R 02L 02R 03 19L 19R 20L 20R 21" Priority="4" Center="+232332.000+1131835.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">OLPAB/GG637</Line>
     <Line Width="0.8">GG637/GG636</Line>
     <Line Width="0.8">GG636/GG635</Line>
@@ -1550,7 +1550,7 @@
       <Point Name="OLPAB">OLPAB</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR CONV · OLPAB9 01L 01R 02L 02R 03 19L 19R 20L 20R 21" Priority="4" Center="+232332.000+1131835.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR RNAV · OLPAB9 01L 01R 02L 02R 03 19L 19R 20L 20R 21" Priority="4" Center="+232332.000+1131835.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">OLPAB/GG637</Line>
     <Line Width="0.8">GG637/GG636</Line>
     <Line Width="0.8">GG636/GG635</Line>

@@ -345,7 +345,7 @@
       <Point Name="OVNEV">OVNEV</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · HSN01A 31" Priority="4" Center="+294930.000+1212754.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · HSN01A 31" Priority="4" Center="+294930.000+1212754.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">HSN/OVNEV</Line>
     <Line Width="0.8">OVNEV/D349E</Line>
     <Line Width="0.8">D349E/NGB</Line>
@@ -356,7 +356,7 @@
       <Point Name="OVNEV">OVNEV</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · HSN11A 13" Priority="4" Center="+294930.000+1212754.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · HSN11A 13" Priority="4" Center="+294930.000+1212754.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">HSN/OVNEV</Line>
     <Line Width="0.8">OVNEV/D053G</Line>
     <Line Width="0.8">D053G/BK</Line>
@@ -367,7 +367,7 @@
       <Point Name="OVNEV">OVNEV</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · HSN12A 13" Priority="4" Center="+294930.000+1212754.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · HSN12A 13" Priority="4" Center="+294930.000+1212754.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">HSN/OVNEV</Line>
     <Line Width="0.8">OVNEV/D053G</Line>
     <Line Width="0.8">D053G/NGB</Line>
@@ -428,7 +428,7 @@
       <Point Name="OVNEV">OVNEV</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · ISP01A 31" Priority="4" Center="+294930.000+1212754.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · ISP01A 31" Priority="4" Center="+294930.000+1212754.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">ISPUR/OVNEV</Line>
     <Line Width="0.8">OVNEV/D349E</Line>
     <Line Width="0.8">D349E/NGB</Line>
@@ -439,7 +439,7 @@
       <Point Name="OVNEV">OVNEV</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · ISP11A 13" Priority="4" Center="+294930.000+1212754.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · ISP11A 13" Priority="4" Center="+294930.000+1212754.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">ISPUR/OVNEV</Line>
     <Line Width="0.8">OVNEV/D053G</Line>
     <Line Width="0.8">D053G/BK</Line>
@@ -450,7 +450,7 @@
       <Point Name="OVNEV">OVNEV</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · ISP12A 13" Priority="4" Center="+294930.000+1212754.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · ISP12A 13" Priority="4" Center="+294930.000+1212754.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">ISPUR/OVNEV</Line>
     <Line Width="0.8">OVNEV/D053G</Line>
     <Line Width="0.8">D053G/NGB</Line>

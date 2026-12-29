@@ -27,7 +27,7 @@
       <Point Name="OW409">OW409</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · DKO3L 31" Priority="4" Center="+403334.000+1095954.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · DKO3L 31" Priority="4" Center="+403334.000+1095954.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">D314G/BA27A</Line>
     <Line Width="0.8" Pattern="Dashed">BA27A/ATSAV</Line>
     <Line Width="0.8" Pattern="Dashed">ATSAV/DKO</Line>
@@ -64,7 +64,7 @@
       <Point Name="OW403">OW403</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · DKO7Y 31" Priority="4" Center="+403334.000+1095954.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · DKO7Y 31" Priority="4" Center="+403334.000+1095954.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">BAV/EGILO</Line>
     <Line Width="0.8" Pattern="Dashed">EGILO/D314G</Line>
     <Line Width="0.8" Pattern="Dashed">D314G/BA27A</Line>
@@ -133,7 +133,7 @@
       <Point Name="RUSER">RUSER</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · RUSE4C 13" Priority="4" Center="+403334.000+1095954.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · RUSE4C 13" Priority="4" Center="+403334.000+1095954.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">D134M/BA27B</Line>
     <Line Width="0.8" Pattern="Dashed">BA27B/RUSER</Line>
     <Label LabelOrientation="NE">
@@ -151,7 +151,7 @@
       <Point Name="RUSER">RUSER</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · RUSE6K 13" Priority="4" Center="+403334.000+1095954.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · RUSE6K 13" Priority="4" Center="+403334.000+1095954.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">BAV/D134M</Line>
     <Line Width="0.8" Pattern="Dashed">D134M/BA27B</Line>
     <Line Width="0.8" Pattern="Dashed">BA27B/RUSER</Line>
@@ -162,7 +162,7 @@
       <Point Name="RUSER">RUSER</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · RUSE7Y 31" Priority="4" Center="+403334.000+1095954.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · RUSE7Y 31" Priority="4" Center="+403334.000+1095954.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">D269K/BAV</Line>
     <Line Width="0.8" Pattern="Dashed">BAV/OMGEL</Line>
     <Line Width="0.8" Pattern="Dashed">OMGEL/BA27B</Line>
@@ -259,7 +259,7 @@
       <Point Name="RINBI">RINBI</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · HDS1E 13" Priority="4" Center="+403334.000+1095954.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · HDS1E 13" Priority="4" Center="+403334.000+1095954.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">HDS/D189X</Line>
     <Line Width="0.8">D189X/ALGOV</Line>
     <Line Width="0.8">ALGOV/D189R</Line>
@@ -272,7 +272,7 @@
       <Point Name="HDS">HDS</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · HDS6H 31" Priority="4" Center="+403334.000+1095954.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · HDS6H 31" Priority="4" Center="+403334.000+1095954.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">HDS/D189X</Line>
     <Line Width="0.8">D189X/ALGOV</Line>
     <Line Width="0.8">ALGOV/D189R</Line>
@@ -287,7 +287,7 @@
       <Point Name="HDS">HDS</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · HDS7R 31" Priority="4" Center="+403334.000+1095954.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · HDS7R 31" Priority="4" Center="+403334.000+1095954.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">HDS/D189X</Line>
     <Line Width="0.8">D189X/ALGOV</Line>
     <Line Width="0.8">ALGOV/D189R</Line>

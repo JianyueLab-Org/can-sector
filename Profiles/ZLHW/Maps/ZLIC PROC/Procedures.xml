@@ -138,7 +138,7 @@
       <Point Name="YC504">YC504</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · BELI7H 21" Priority="4" Center="+381916.000+1062332.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · BELI7H 21" Priority="4" Center="+381916.000+1062332.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">D278K/BELIP</Line>
     <Label LabelOrientation="NE">
       <Point Name="BELIP">BELIP</Point>
@@ -194,7 +194,7 @@
       <Point Name="IVTEV">IVTEV</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · DOXE1D 03" Priority="4" Center="+381916.000+1062332.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · DOXE1D 03" Priority="4" Center="+381916.000+1062332.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">DWZ49/DOXED</Line>
     <Label LabelOrientation="NE">
       <Point Name="DOXED">DOXED</Point>
@@ -212,7 +212,7 @@
       <Point Name="YC506">YC506</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · DOXE7H 21" Priority="4" Center="+381916.000+1062332.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · DOXE7H 21" Priority="4" Center="+381916.000+1062332.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">D043W/DOXED</Line>
     <Label LabelOrientation="NE">
       <Point Name="D043W">D043W</Point>
@@ -230,7 +230,7 @@
       <Point Name="YC721">YC721</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · OPUL1D 03" Priority="4" Center="+381916.000+1062332.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · OPUL1D 03" Priority="4" Center="+381916.000+1062332.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">YHD/D294V</Line>
     <Line Width="0.8" Pattern="Dashed">D294V/OPULI</Line>
     <Label LabelOrientation="NE">
@@ -261,14 +261,14 @@
       <Point Name="YHD">YHD</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · OPUL6Z 21" Priority="4" Center="+381916.000+1062332.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · OPUL6Z 21" Priority="4" Center="+381916.000+1062332.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">D294V/OPULI</Line>
     <Label LabelOrientation="NE">
       <Point Name="D294V">D294V</Point>
       <Point Name="OPULI">OPULI</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · OPUL7H 21" Priority="4" Center="+381916.000+1062332.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · OPUL7H 21" Priority="4" Center="+381916.000+1062332.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">YHD/D294V</Line>
     <Line Width="0.8" Pattern="Dashed">D294V/OPULI</Line>
     <Label LabelOrientation="NE">
@@ -297,7 +297,7 @@
       <Point Name="YHD">YHD</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · AGVE1A 03" Priority="4" Center="+381916.000+1062332.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · AGVE1A 03" Priority="4" Center="+381916.000+1062332.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">AGVEN/DWZ56</Line>
     <Line Width="0.8">DWZ56/D029J</Line>
     <Label LabelOrientation="NE">
@@ -317,7 +317,7 @@
       <Point Name="YC720">YC720</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · AGVE7T 21" Priority="4" Center="+381916.000+1062332.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · AGVE7T 21" Priority="4" Center="+381916.000+1062332.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">AGVEN/YHD29</Line>
     <Line Width="0.8">YHD29/D032U</Line>
     <Label LabelOrientation="NE">
@@ -335,7 +335,7 @@
       <Point Name="YC820">YC820</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · IDGO1A 03" Priority="4" Center="+381916.000+1062332.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · IDGO1A 03" Priority="4" Center="+381916.000+1062332.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">IDGOB/YHD36</Line>
     <Line Width="0.8">YHD36/DWZ</Line>
     <Line Width="0.8">DWZ/D298J</Line>
@@ -357,7 +357,7 @@
       <Point Name="YC722">YC722</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · IDGO7T 21" Priority="4" Center="+381916.000+1062332.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · IDGO7T 21" Priority="4" Center="+381916.000+1062332.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">IDGOB/YHD36</Line>
     <Line Width="0.8">YHD36/D029R</Line>
     <Line Width="0.8">D029R/DWZ34</Line>
@@ -381,7 +381,7 @@
       <Point Name="YC804">YC804</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · LUVK1A 03" Priority="4" Center="+381916.000+1062332.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · LUVK1A 03" Priority="4" Center="+381916.000+1062332.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">LUVKO/D264M</Line>
     <Line Width="0.8">D264M/D298J</Line>
     <Label LabelOrientation="NE">
@@ -412,7 +412,7 @@
       <Point Name="YC723">YC723</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · LUVK7T 21" Priority="4" Center="+381916.000+1062332.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · LUVK7T 21" Priority="4" Center="+381916.000+1062332.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">LUVKO/DWZ</Line>
     <Line Width="0.8">DWZ/D029R</Line>
     <Line Width="0.8">D029R/DWZ34</Line>
@@ -493,7 +493,7 @@
       <Point Name="YHD30">YHD30</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR CONV · OPULQ3 03" Priority="4" Center="+381916.000+1062332.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR RNAV · OPULQ3 03" Priority="4" Center="+381916.000+1062332.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">OPULI/YC504</Line>
     <Line Width="0.8">YC504/YC716</Line>
     <Line Width="0.8">YC716/YHD</Line>
@@ -508,7 +508,7 @@
       <Point Name="YHD">YHD</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR CONV · OPULS9 21" Priority="4" Center="+381916.000+1062332.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR RNAV · OPULS9 21" Priority="4" Center="+381916.000+1062332.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">OPULI/YC504</Line>
     <Line Width="0.8">YC504/YC716</Line>
     <Line Width="0.8">YC716/YC812</Line>

@@ -173,7 +173,7 @@
       <Point Name="TEPOD">TEPOD</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · ELP01A 09" Priority="4" Center="+491222.000+1194941.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · ELP01A 09" Priority="4" Center="+491222.000+1194941.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">ELPUN/ABVAX</Line>
     <Line Width="0.8">ABVAX/HL30C</Line>
     <Line Width="0.8">HL30C/D173J</Line>
@@ -184,7 +184,7 @@
       <Point Name="HL30C">HL30C</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · ELP02A 09" Priority="4" Center="+491222.000+1194941.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · ELP02A 09" Priority="4" Center="+491222.000+1194941.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">ELPUN/ABVAX</Line>
     <Line Width="0.8">ABVAX/HL30C</Line>
     <Line Width="0.8">HL30C/D173J</Line>
@@ -197,7 +197,7 @@
       <Point Name="HLD">HLD</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · ELP11A 27" Priority="4" Center="+491222.000+1194941.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · ELP11A 27" Priority="4" Center="+491222.000+1194941.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">ELPUN/ABVAX</Line>
     <Line Width="0.8">ABVAX/HL30C</Line>
     <Line Width="0.8">HL30C/D173M</Line>
@@ -208,7 +208,7 @@
       <Point Name="HL30C">HL30C</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · ELP12A 27" Priority="4" Center="+491222.000+1194941.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · ELP12A 27" Priority="4" Center="+491222.000+1194941.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">ELPUN/ABVAX</Line>
     <Line Width="0.8">ABVAX/HL30C</Line>
     <Line Width="0.8">HL30C/D173M</Line>
@@ -221,7 +221,7 @@
       <Point Name="HLD">HLD</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · KAG01A 09" Priority="4" Center="+491222.000+1194941.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · KAG01A 09" Priority="4" Center="+491222.000+1194941.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">KAGAK/HL30B</Line>
     <Line Width="0.8">HL30B/D282J</Line>
     <Label LabelOrientation="NE">
@@ -230,7 +230,7 @@
       <Point Name="KAGAK">KAGAK</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · KAG02A 09" Priority="4" Center="+491222.000+1194941.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · KAG02A 09" Priority="4" Center="+491222.000+1194941.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">KAGAK/HL30B</Line>
     <Line Width="0.8">HL30B/D282J</Line>
     <Line Width="0.8">D282J/HLD</Line>
@@ -259,7 +259,7 @@
       <Point Name="TEPOD">TEPOD</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · TEP11A 27" Priority="4" Center="+491222.000+1194941.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · TEP11A 27" Priority="4" Center="+491222.000+1194941.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">TEPOD/HL30A</Line>
     <Line Width="0.8">HL30A/D136M</Line>
     <Label LabelOrientation="NE">
@@ -268,7 +268,7 @@
       <Point Name="TEPOD">TEPOD</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · TEP12A 27" Priority="4" Center="+491222.000+1194941.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · TEP12A 27" Priority="4" Center="+491222.000+1194941.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">TEPOD/HL30A</Line>
     <Line Width="0.8">HL30A/D136M</Line>
     <Line Width="0.8">D136M/HLD</Line>

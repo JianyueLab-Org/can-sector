@@ -172,7 +172,7 @@
       <Point Name="SB">SB</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · DAL0A 02" Priority="4" Center="+264046.000+1001444.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · DAL0A 02" Priority="4" Center="+264046.000+1001444.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">DAL/CEH43</Line>
     <Line Width="0.8">CEH43/OGAVA</Line>
     <Line Width="0.8">OGAVA/CEH</Line>
@@ -183,7 +183,7 @@
       <Point Name="OGAVA">OGAVA</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · DAL0B 02" Priority="4" Center="+264046.000+1001444.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · DAL0B 02" Priority="4" Center="+264046.000+1001444.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">DAL/CEH43</Line>
     <Label LabelOrientation="NE">
       <Point Name="CEH43">CEH43</Point>

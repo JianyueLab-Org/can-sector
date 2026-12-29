@@ -272,7 +272,7 @@
       <Point Name="YNG">YNG</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · BHY1A 04 05" Priority="4" Center="+223630.000+1081021.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · BHY1A 04 05" Priority="4" Center="+223630.000+1081021.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">D245N/D245H</Line>
     <Line Width="0.8" Pattern="Dashed">DER05/D050N</Line>
     <Line Width="0.8" Pattern="Dashed">D050N/YNG</Line>
@@ -324,7 +324,7 @@
       <Point Name="YNG">YNG</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · BHY5E 04 05" Priority="4" Center="+223630.000+1081021.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · BHY5E 04 05" Priority="4" Center="+223630.000+1081021.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">YNG/D040Y</Line>
     <Line Width="0.8" Pattern="Dashed">BHY70/BHY</Line>
     <Label LabelOrientation="NE">
@@ -356,7 +356,7 @@
       <Point Name="NN561">NN561</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · BHY7G 22 23" Priority="4" Center="+223630.000+1081021.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · BHY7G 22 23" Priority="4" Center="+223630.000+1081021.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">DER22/D230G</Line>
     <Line Width="0.8" Pattern="Dashed">DER23/D247J</Line>
     <Line Width="0.8" Pattern="Dashed">D247J/D119V</Line>
@@ -393,7 +393,7 @@
       <Point Name="NN788">NN788</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · BHY9J 22 23" Priority="4" Center="+223630.000+1081021.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · BHY9J 22 23" Priority="4" Center="+223630.000+1081021.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">YNG/D040Y</Line>
     <Line Width="0.8" Pattern="Dashed">BHY70/BHY</Line>
     <Label LabelOrientation="NE">
@@ -403,7 +403,7 @@
       <Point Name="YNG">YNG</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · SARU1A 04 05" Priority="4" Center="+223630.000+1081021.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · SARU1A 04 05" Priority="4" Center="+223630.000+1081021.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">D245N/YNG</Line>
     <Line Width="0.8" Pattern="Dashed">YNG/SARUG</Line>
     <Line Width="0.8" Pattern="Dashed">DER05/D050N</Line>
@@ -473,7 +473,7 @@
       <Point Name="SARUG">SARUG</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · SARU7G 22 23" Priority="4" Center="+223630.000+1081021.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · SARU7G 22 23" Priority="4" Center="+223630.000+1081021.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">DER22/D230G</Line>
     <Line Width="0.8" Pattern="Dashed">YNG/SARUG</Line>
     <Line Width="0.8" Pattern="Dashed">DER23/D247J</Line>
@@ -508,7 +508,7 @@
       <Point Name="YNG">YNG</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · UVUN1A 04 05" Priority="4" Center="+223630.000+1081021.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · UVUN1A 04 05" Priority="4" Center="+223630.000+1081021.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">D245N/D245H</Line>
     <Line Width="0.8" Pattern="Dashed">D245H/WUY</Line>
     <Line Width="0.8" Pattern="Dashed">WUY/UVUNO</Line>
@@ -566,7 +566,7 @@
       <Point Name="YNG">YNG</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · UVUN5E 04 05" Priority="4" Center="+223630.000+1081021.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · UVUN5E 04 05" Priority="4" Center="+223630.000+1081021.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">YNG/D040Y</Line>
     <Line Width="0.8" Pattern="Dashed">YNG/WUY</Line>
     <Line Width="0.8" Pattern="Dashed">WUY/UVUNO</Line>
@@ -597,7 +597,7 @@
       <Point Name="UVUNO">UVUNO</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · UVUN7G 22 23" Priority="4" Center="+223630.000+1081021.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · UVUN7G 22 23" Priority="4" Center="+223630.000+1081021.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">DER22/D230M</Line>
     <Line Width="0.8" Pattern="Dashed">DER23/D065J</Line>
     <Line Width="0.8" Pattern="Dashed">D065J/FSL</Line>
@@ -634,7 +634,7 @@
       <Point Name="WUY">WUY</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · UVUN9J 22 23" Priority="4" Center="+223630.000+1081021.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · UVUN9J 22 23" Priority="4" Center="+223630.000+1081021.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">YNG/D040Y</Line>
     <Line Width="0.8" Pattern="Dashed">YNG/WUY</Line>
     <Line Width="0.8" Pattern="Dashed">WUY/UVUNO</Line>
@@ -645,7 +645,7 @@
       <Point Name="YNG">YNG</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · VAPN1A 04 05" Priority="4" Center="+223630.000+1081021.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · VAPN1A 04 05" Priority="4" Center="+223630.000+1081021.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">D245N/D245H</Line>
     <Line Width="0.8" Pattern="Dashed">D245H/D085Y</Line>
     <Line Width="0.8" Pattern="Dashed">D085Y/D120M</Line>
@@ -697,7 +697,7 @@
       <Point Name="YNG">YNG</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · VAPN5E 04 05" Priority="4" Center="+223630.000+1081021.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · VAPN5E 04 05" Priority="4" Center="+223630.000+1081021.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">YNG/D040Y</Line>
     <Label LabelOrientation="NE">
       <Point Name="D040Y">D040Y</Point>
@@ -726,7 +726,7 @@
       <Point Name="VAPNA">VAPNA</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · VAPN7G 22 23" Priority="4" Center="+223630.000+1081021.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · VAPN7G 22 23" Priority="4" Center="+223630.000+1081021.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">DER22/D230G</Line>
     <Line Width="0.8" Pattern="Dashed">D225K/VAPNA</Line>
     <Line Width="0.8" Pattern="Dashed">DER23/D247J</Line>
@@ -758,14 +758,14 @@
       <Point Name="VAPNA">VAPNA</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · VAPN9J 22 23" Priority="4" Center="+223630.000+1081021.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · VAPN9J 22 23" Priority="4" Center="+223630.000+1081021.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">YNG/D040Y</Line>
     <Label LabelOrientation="NE">
       <Point Name="D040Y">D040Y</Point>
       <Point Name="YNG">YNG</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · XERE1A 04 05" Priority="4" Center="+223630.000+1081021.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · XERE1A 04 05" Priority="4" Center="+223630.000+1081021.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">D245N/D245H</Line>
     <Line Width="0.8" Pattern="Dashed">D245H/WUY</Line>
     <Line Width="0.8" Pattern="Dashed">WUY/XEREN</Line>
@@ -823,7 +823,7 @@
       <Point Name="YNG">YNG</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · XERE5E 04 05" Priority="4" Center="+223630.000+1081021.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · XERE5E 04 05" Priority="4" Center="+223630.000+1081021.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">YNG/D040Y</Line>
     <Line Width="0.8" Pattern="Dashed">YNG/WUY</Line>
     <Line Width="0.8" Pattern="Dashed">WUY/XEREN</Line>
@@ -854,7 +854,7 @@
       <Point Name="XEREN">XEREN</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · XERE7G 22 23" Priority="4" Center="+223630.000+1081021.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · XERE7G 22 23" Priority="4" Center="+223630.000+1081021.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">DER22/D230M</Line>
     <Line Width="0.8" Pattern="Dashed">D230M/FSL</Line>
     <Line Width="0.8" Pattern="Dashed">FSL/XEREN</Line>
@@ -890,7 +890,7 @@
       <Point Name="XEREN">XEREN</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · XERE9J 22 23" Priority="4" Center="+223630.000+1081021.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · XERE9J 22 23" Priority="4" Center="+223630.000+1081021.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">YNG/D040Y</Line>
     <Line Width="0.8" Pattern="Dashed">YNG/WUY</Line>
     <Line Width="0.8" Pattern="Dashed">WUY/XEREN</Line>
@@ -916,7 +916,7 @@
       <Point Name="YNG">YNG</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR CONV · BHYQ2 22 23" Priority="4" Center="+223630.000+1081021.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR RNAV · BHYQ2 22 23" Priority="4" Center="+223630.000+1081021.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">BHY/ALEKI</Line>
     <Line Width="0.8">ALEKI/DUMUV</Line>
     <Line Width="0.8">DUMUV/NN708</Line>
@@ -952,7 +952,7 @@
       <Point Name="YNG31">YNG31</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR CONV · BHYT4 04 05" Priority="4" Center="+223630.000+1081021.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR RNAV · BHYT4 04 05" Priority="4" Center="+223630.000+1081021.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">BHY/ALEKI</Line>
     <Line Width="0.8">ALEKI/DUMUV</Line>
     <Line Width="0.8">DUMUV/NN708</Line>
@@ -990,7 +990,7 @@
       <Point Name="YNG">YNG</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR CONV · BHYW6 22 23" Priority="4" Center="+223630.000+1081021.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR RNAV · BHYW6 22 23" Priority="4" Center="+223630.000+1081021.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">BHY/ALEKI</Line>
     <Line Width="0.8">ALEKI/NIKUK</Line>
     <Line Width="0.8">NIKUK/NN517</Line>
@@ -1003,7 +1003,7 @@
       <Point Name="NN517">NN517</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR CONV · BHYY8 04 05" Priority="4" Center="+223630.000+1081021.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR RNAV · BHYY8 04 05" Priority="4" Center="+223630.000+1081021.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">BHY/ALEKI</Line>
     <Line Width="0.8">ALEKI/NIKUK</Line>
     <Line Width="0.8">NIKUK/NN612</Line>
@@ -1039,7 +1039,7 @@
       <Point Name="WUY31">WUY31</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR CONV · IGNEM7 04 05" Priority="4" Center="+223630.000+1081021.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR RNAV · IGNEM7 04 05" Priority="4" Center="+223630.000+1081021.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">IGNED/NN614</Line>
     <Line Width="0.8">NN614/NN615</Line>
     <Line Width="0.8">NN615/NN606</Line>
@@ -1069,7 +1069,7 @@
       <Point Name="WUY35">WUY35</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR CONV · IGNEW6 22 23" Priority="4" Center="+223630.000+1081021.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR RNAV · IGNEW6 22 23" Priority="4" Center="+223630.000+1081021.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">IGNED/NN614</Line>
     <Line Width="0.8">NN614/NN613</Line>
     <Line Width="0.8">NN613/NN514</Line>
@@ -1101,7 +1101,7 @@
       <Point Name="YNG">YNG</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR CONV · IGNEY8 04 05" Priority="4" Center="+223630.000+1081021.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR RNAV · IGNEY8 04 05" Priority="4" Center="+223630.000+1081021.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">IGNED/NN614</Line>
     <Line Width="0.8">NN614/NN615</Line>
     <Line Width="0.8">NN615/NN606</Line>
@@ -1146,7 +1146,7 @@
       <Point Name="YNG">YNG</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR CONV · LBNQ2 22 23" Priority="4" Center="+223630.000+1081021.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR RNAV · LBNQ2 22 23" Priority="4" Center="+223630.000+1081021.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">LBN/NN715</Line>
     <Line Width="0.8">NN715/NN714</Line>
     <Line Width="0.8">NN714/NN713</Line>
@@ -1186,7 +1186,7 @@
       <Point Name="YNG31">YNG31</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR CONV · LBNT4 04 05" Priority="4" Center="+223630.000+1081021.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR RNAV · LBNT4 04 05" Priority="4" Center="+223630.000+1081021.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">LBN/NN715</Line>
     <Line Width="0.8">NN715/NN714</Line>
     <Line Width="0.8">NN714/NN713</Line>
@@ -1215,7 +1215,7 @@
       <Point Name="NN715">NN715</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR CONV · UVUNL6 04 05" Priority="4" Center="+223630.000+1081021.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR RNAV · UVUNL6 04 05" Priority="4" Center="+223630.000+1081021.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">UVUNO/NN618</Line>
     <Line Width="0.8">NN618/NN606</Line>
     <Line Width="0.8">NN606/NN703</Line>
@@ -1232,7 +1232,7 @@
       <Point Name="UVUNO">UVUNO</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR CONV · UVUNM5 22 23" Priority="4" Center="+223630.000+1081021.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR RNAV · UVUNM5 22 23" Priority="4" Center="+223630.000+1081021.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">UVUNO/NN513</Line>
     <Line Width="0.8">NN513/NN510</Line>
     <Line Width="0.8">NN510/NN509</Line>
@@ -1247,7 +1247,7 @@
       <Point Name="UVUNO">UVUNO</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR CONV · UVUNM7 04 05" Priority="4" Center="+223630.000+1081021.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR RNAV · UVUNM7 04 05" Priority="4" Center="+223630.000+1081021.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">UVUNO/NN618</Line>
     <Line Width="0.8">NN618/NN606</Line>
     <Line Width="0.8">NN606/NN604</Line>
@@ -1275,7 +1275,7 @@
       <Point Name="YNG">YNG</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR CONV · UVUNQ2 22 23" Priority="4" Center="+223630.000+1081021.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR RNAV · UVUNQ2 22 23" Priority="4" Center="+223630.000+1081021.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">UVUNO/WUY</Line>
     <Line Width="0.8">WUY/NN710</Line>
     <Line Width="0.8">NN710/NN709</Line>
@@ -1315,7 +1315,7 @@
       <Point Name="YNG31">YNG31</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR CONV · UVUNT4 04 05" Priority="4" Center="+223630.000+1081021.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR RNAV · UVUNT4 04 05" Priority="4" Center="+223630.000+1081021.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">UVUNO/WUY</Line>
     <Line Width="0.8">WUY/NN710</Line>
     <Line Width="0.8">NN710/NN709</Line>
@@ -1359,7 +1359,7 @@
       <Point Name="UVUNO">UVUNO</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR CONV · UVUNW6 22 23" Priority="4" Center="+223630.000+1081021.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR RNAV · UVUNW6 22 23" Priority="4" Center="+223630.000+1081021.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">UVUNO/NN513</Line>
     <Line Width="0.8">NN513/NN510</Line>
     <Line Width="0.8">NN510/NN509</Line>
@@ -1393,7 +1393,7 @@
       <Point Name="YNG">YNG</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR CONV · UVUNY8 04 05" Priority="4" Center="+223630.000+1081021.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR RNAV · UVUNY8 04 05" Priority="4" Center="+223630.000+1081021.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">UVUNO/NN620</Line>
     <Line Width="0.8">NN620/NN619</Line>
     <Line Width="0.8">NN619/NN602</Line>
@@ -1419,7 +1419,7 @@
       <Point Name="UVUNO">UVUNO</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR CONV · XEREM5 22 23" Priority="4" Center="+223630.000+1081021.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR RNAV · XEREM5 22 23" Priority="4" Center="+223630.000+1081021.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">XEREN/NN512</Line>
     <Line Width="0.8">NN512/NN511</Line>
     <Line Width="0.8">NN511/NN510</Line>
@@ -1451,7 +1451,7 @@
       <Point Name="YNG">YNG</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR CONV · XEREQ2 22 23" Priority="4" Center="+223630.000+1081021.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR RNAV · XEREQ2 22 23" Priority="4" Center="+223630.000+1081021.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">XEREN/WUY</Line>
     <Line Width="0.8">WUY/NN710</Line>
     <Line Width="0.8">NN710/NN709</Line>
@@ -1491,7 +1491,7 @@
       <Point Name="YNG31">YNG31</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR CONV · XERET4 04 05" Priority="4" Center="+223630.000+1081021.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR RNAV · XERET4 04 05" Priority="4" Center="+223630.000+1081021.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">XEREN/WUY</Line>
     <Line Width="0.8">WUY/NN710</Line>
     <Line Width="0.8">NN710/NN709</Line>
@@ -1537,7 +1537,7 @@
       <Point Name="YNG64">YNG64</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR CONV · XEREW6 22 23" Priority="4" Center="+223630.000+1081021.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR RNAV · XEREW6 22 23" Priority="4" Center="+223630.000+1081021.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">XEREN/NN512</Line>
     <Line Width="0.8">NN512/NN511</Line>
     <Line Width="0.8">NN511/NN510</Line>
@@ -1575,7 +1575,7 @@
       <Point Name="YNG64">YNG64</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR CONV · XEREY8 04 05" Priority="4" Center="+223630.000+1081021.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR RNAV · XEREY8 04 05" Priority="4" Center="+223630.000+1081021.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">XEREN/NN617</Line>
     <Line Width="0.8">NN617/NN616</Line>
     <Line Width="0.8">NN616/NN607</Line>

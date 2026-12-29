@@ -66,14 +66,14 @@
       <Point Name="FD26">FD26</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID CONV · BIKNO1 08" Priority="4" Center="+400942.000+0944832.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID RNAV · BIKNO1 08" Priority="4" Center="+400942.000+0944832.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">DH714/BIKNO</Line>
     <Label LabelOrientation="NE">
       <Point Name="BIKNO">BIKNO</Point>
       <Point Name="DH714">DH714</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID CONV · BIKNO2 26" Priority="4" Center="+400942.000+0944832.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID RNAV · BIKNO2 26" Priority="4" Center="+400942.000+0944832.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">DH714/BIKNO</Line>
     <Label LabelOrientation="NE">
       <Point Name="BIKNO">BIKNO</Point>
@@ -87,14 +87,14 @@
       <Point Name="DNH">DNH</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID CONV · NUKTI1 08" Priority="4" Center="+400942.000+0944832.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID RNAV · NUKTI1 08" Priority="4" Center="+400942.000+0944832.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">DH614/NUKTI</Line>
     <Label LabelOrientation="NE">
       <Point Name="DH614">DH614</Point>
       <Point Name="NUKTI">NUKTI</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID CONV · NUKTI2 26" Priority="4" Center="+400942.000+0944832.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID RNAV · NUKTI2 26" Priority="4" Center="+400942.000+0944832.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">DH618/DH614</Line>
     <Line Width="0.8" Pattern="Dashed">DH614/NUKTI</Line>
     <Label LabelOrientation="NE">
@@ -110,14 +110,14 @@
       <Point Name="NUKTI">NUKTI</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID CONV · TESEN1 08" Priority="4" Center="+400942.000+0944832.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID RNAV · TESEN1 08" Priority="4" Center="+400942.000+0944832.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">DH613/TESEN</Line>
     <Label LabelOrientation="NE">
       <Point Name="DH613">DH613</Point>
       <Point Name="TESEN">TESEN</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID CONV · TESEN2 26" Priority="4" Center="+400942.000+0944832.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID RNAV · TESEN2 26" Priority="4" Center="+400942.000+0944832.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">DH618/DH613</Line>
     <Line Width="0.8" Pattern="Dashed">DH613/TESEN</Line>
     <Label LabelOrientation="NE">
@@ -133,7 +133,7 @@
       <Point Name="TUSLI">TUSLI</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID CONV · TUSLI2 26" Priority="4" Center="+400942.000+0944832.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID RNAV · TUSLI2 26" Priority="4" Center="+400942.000+0944832.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">DH616/TUSLI</Line>
     <Label LabelOrientation="NE">
       <Point Name="DH616">DH616</Point>
@@ -147,7 +147,7 @@
       <Point Name="TUSLI">TUSLI</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID CONV · VIKUP1 08" Priority="4" Center="+400942.000+0944832.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID RNAV · VIKUP1 08" Priority="4" Center="+400942.000+0944832.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">DH711/DH712</Line>
     <Line Width="0.8" Pattern="Dashed">DH712/DH713</Line>
     <Line Width="0.8" Pattern="Dashed">DH713/VIKUP</Line>
@@ -158,7 +158,7 @@
       <Point Name="VIKUP">VIKUP</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID CONV · VIKUP2 26" Priority="4" Center="+400942.000+0944832.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID RNAV · VIKUP2 26" Priority="4" Center="+400942.000+0944832.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">DH715/DH712</Line>
     <Line Width="0.8" Pattern="Dashed">DH712/DH713</Line>
     <Line Width="0.8" Pattern="Dashed">DH713/VIKUP</Line>
@@ -214,7 +214,7 @@
       <Point Name="MOVBI">MOVBI</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR CONV · MOVBI8 26" Priority="4" Center="+400942.000+0944832.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR RNAV · MOVBI8 26" Priority="4" Center="+400942.000+0944832.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">MOVBI/DH615</Line>
     <Line Width="0.8">DH615/DH603</Line>
     <Line Width="0.8">DH603/DH703</Line>
@@ -225,7 +225,7 @@
       <Point Name="MOVBI">MOVBI</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR CONV · MOVBI9 08" Priority="4" Center="+400942.000+0944832.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR RNAV · MOVBI9 08" Priority="4" Center="+400942.000+0944832.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">MOVBI/DH615</Line>
     <Line Width="0.8">DH615/DH603</Line>
     <Label LabelOrientation="NE">
@@ -266,7 +266,7 @@
       <Point Name="NUKTI">NUKTI</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR CONV · NUKTI8 26" Priority="4" Center="+400942.000+0944832.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR RNAV · NUKTI8 26" Priority="4" Center="+400942.000+0944832.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">NUKTI/DH614</Line>
     <Line Width="0.8">DH614/DH703</Line>
     <Label LabelOrientation="NE">
@@ -275,7 +275,7 @@
       <Point Name="NUKTI">NUKTI</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR CONV · NUKTI9 08" Priority="4" Center="+400942.000+0944832.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR RNAV · NUKTI9 08" Priority="4" Center="+400942.000+0944832.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">NUKTI/DH614</Line>
     <Line Width="0.8">DH614/DH603</Line>
     <Label LabelOrientation="NE">
@@ -304,7 +304,7 @@
       <Point Name="TODOD">TODOD</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR CONV · TODOD8 26" Priority="4" Center="+400942.000+0944832.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR RNAV · TODOD8 26" Priority="4" Center="+400942.000+0944832.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">TODOD/DH611</Line>
     <Line Width="0.8">DH611/DH612</Line>
     <Line Width="0.8">DH612/DH704</Line>
@@ -315,7 +315,7 @@
       <Point Name="TODOD">TODOD</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR CONV · TODOD9 08" Priority="4" Center="+400942.000+0944832.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR RNAV · TODOD9 08" Priority="4" Center="+400942.000+0944832.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">TODOD/DH611</Line>
     <Line Width="0.8">DH611/DH612</Line>
     <Line Width="0.8">DH612/DH703</Line>
@@ -351,7 +351,7 @@
       <Point Name="TUSLI">TUSLI</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR CONV · TUSLI8 26" Priority="4" Center="+400942.000+0944832.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR RNAV · TUSLI8 26" Priority="4" Center="+400942.000+0944832.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">TUSLI/DH616</Line>
     <Line Width="0.8">DH616/DH603</Line>
     <Line Width="0.8">DH603/DH703</Line>
@@ -362,7 +362,7 @@
       <Point Name="TUSLI">TUSLI</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR CONV · TUSLI9 08" Priority="4" Center="+400942.000+0944832.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR RNAV · TUSLI9 08" Priority="4" Center="+400942.000+0944832.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">TUSLI/DH616</Line>
     <Line Width="0.8">DH616/DH604</Line>
     <Label LabelOrientation="NE">

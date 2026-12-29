@@ -623,7 +623,7 @@
       <Point Name="SNQ">SNQ</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · ESB12A 24" Priority="4" Center="+314432.000+1185143.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · ESB12A 24" Priority="4" Center="+314432.000+1185143.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">ESBAG/D114R</Line>
     <Label LabelOrientation="NE">
       <Point Name="D114R">D114R</Point>
@@ -637,7 +637,7 @@
       <Point Name="SNQ">SNQ</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · ESB22A 25" Priority="4" Center="+314432.000+1185143.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · ESB22A 25" Priority="4" Center="+314432.000+1185143.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">ESBAG/D114R</Line>
     <Label LabelOrientation="NE">
       <Point Name="D114R">D114R</Point>
@@ -676,7 +676,7 @@
       <Point Name="SNQ">SNQ</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · HFE11A 06" Priority="4" Center="+314432.000+1185143.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · HFE11A 06" Priority="4" Center="+314432.000+1185143.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">HFE/LEGIV</Line>
     <Line Width="0.8">LEGIV/OREVO</Line>
     <Line Width="0.8">OREVO/SNQ28</Line>
@@ -698,7 +698,7 @@
       <Point Name="VEMEX">VEMEX</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · HFE21A 07" Priority="4" Center="+314432.000+1185143.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · HFE21A 07" Priority="4" Center="+314432.000+1185143.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">HFE/LEGIV</Line>
     <Line Width="0.8">LEGIV/OREVO</Line>
     <Line Width="0.8">OREVO/SNQ28</Line>
@@ -811,7 +811,7 @@
       <Point Name="SNQ">SNQ</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · KAK12A 24" Priority="4" Center="+314432.000+1185143.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · KAK12A 24" Priority="4" Center="+314432.000+1185143.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">KAKIS/GOSRO</Line>
     <Line Width="0.8">GOSRO/D124D</Line>
     <Line Width="0.8">D124D/SNQ</Line>
@@ -831,7 +831,7 @@
       <Point Name="SNQ">SNQ</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · KAK22A 25" Priority="4" Center="+314432.000+1185143.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · KAK22A 25" Priority="4" Center="+314432.000+1185143.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">KAKIS/GOSRO</Line>
     <Line Width="0.8">GOSRO/D124D</Line>
     <Line Width="0.8">D124D/SNQ</Line>
@@ -1049,7 +1049,7 @@
       <Point Name="ZJ">ZJ</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · ZJ12A 24" Priority="4" Center="+314432.000+1185143.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · ZJ12A 24" Priority="4" Center="+314432.000+1185143.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">ZJ/D074W</Line>
     <Label LabelOrientation="NE">
       <Point Name="D074W">D074W</Point>
@@ -1065,7 +1065,7 @@
       <Point Name="ZJ">ZJ</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · ZJ22A 25" Priority="4" Center="+314432.000+1185143.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · ZJ22A 25" Priority="4" Center="+314432.000+1185143.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">ZJ/D074W</Line>
     <Label LabelOrientation="NE">
       <Point Name="D074W">D074W</Point>

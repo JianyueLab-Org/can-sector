@@ -255,7 +255,7 @@
       <Point Name="FZ506">FZ506</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · ENVE1D 03 04" Priority="4" Center="+255606.000+1193949.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · ENVE1D 03 04" Priority="4" Center="+255606.000+1193949.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">D041S/FQG</Line>
     <Line Width="0.8" Pattern="Dashed">FQG/ENVEN</Line>
     <Label LabelOrientation="NE">
@@ -447,7 +447,7 @@
       <Point Name="FZ110">FZ110</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · ENVE4C 21 22" Priority="4" Center="+255606.000+1193949.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · ENVE4C 21 22" Priority="4" Center="+255606.000+1193949.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">ENVEN/FQG</Line>
     <Line Width="0.8">FQG/D041X</Line>
     <Label LabelOrientation="NE">

@@ -177,7 +177,7 @@
       <Point Name="XSH">XSH</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID CONV · BENBI7 01L 01R" Priority="4" Center="+302034.000+1150147.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID RNAV · BENBI7 01L 01R" Priority="4" Center="+302034.000+1150147.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">XSH/EC451</Line>
     <Line Width="0.8" Pattern="Dashed">EC451/XSH</Line>
     <Line Width="0.8" Pattern="Dashed">XSH/SAGUD</Line>
@@ -210,7 +210,7 @@
       <Point Name="VADBU">VADBU</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID CONV · BENBI9 19L 19R" Priority="4" Center="+302034.000+1150147.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID RNAV · BENBI9 19L 19R" Priority="4" Center="+302034.000+1150147.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">EC562/KGF</Line>
     <Line Width="0.8" Pattern="Dashed">KGF/EC563</Line>
     <Line Width="0.8" Pattern="Dashed">EC563/VADBU</Line>
@@ -242,7 +242,7 @@
       <Point Name="XSH">XSH</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID CONV · GUGAM7 01L 01R" Priority="4" Center="+302034.000+1150147.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID RNAV · GUGAM7 01L 01R" Priority="4" Center="+302034.000+1150147.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">XSH/EC451</Line>
     <Line Width="0.8" Pattern="Dashed">EC451/XSH</Line>
     <Line Width="0.8" Pattern="Dashed">XSH/AGUXI</Line>
@@ -275,7 +275,7 @@
       <Point Name="WTM67">WTM67</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID CONV · GUGAM9 19L 19R" Priority="4" Center="+302034.000+1150147.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID RNAV · GUGAM9 19L 19R" Priority="4" Center="+302034.000+1150147.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">EC562/KGF</Line>
     <Line Width="0.8" Pattern="Dashed">KGF/EC563</Line>
     <Line Width="0.8" Pattern="Dashed">EC563/SALUG</Line>
@@ -309,7 +309,7 @@
       <Point Name="XSH">XSH</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID CONV · OLMIB7 01L 01R" Priority="4" Center="+302034.000+1150147.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID RNAV · OLMIB7 01L 01R" Priority="4" Center="+302034.000+1150147.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">XSH/EC451</Line>
     <Line Width="0.8" Pattern="Dashed">EC451/XSH</Line>
     <Line Width="0.8" Pattern="Dashed">XSH/AGUXI</Line>
@@ -344,7 +344,7 @@
       <Point Name="WTM67">WTM67</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID CONV · OLMIB9 19L 19R" Priority="4" Center="+302034.000+1150147.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID RNAV · OLMIB9 19L 19R" Priority="4" Center="+302034.000+1150147.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">EC562/KGF</Line>
     <Line Width="0.8" Pattern="Dashed">KGF/EC563</Line>
     <Line Width="0.8" Pattern="Dashed">EC563/SALUG</Line>
@@ -368,7 +368,7 @@
       <Point Name="XSH">XSH</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID CONV · TULMU5 01L 01R 19L 19R" Priority="4" Center="+302034.000+1150147.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID RNAV · TULMU5 01L 01R 19L 19R" Priority="4" Center="+302034.000+1150147.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">EC565/EC566</Line>
     <Line Width="0.8" Pattern="Dashed">EC566/TULMU</Line>
     <Label LabelOrientation="NE">
@@ -406,7 +406,7 @@
       <Point Name="MOU">MOU</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR CONV · ENLAB9 01L 01R" Priority="4" Center="+302034.000+1150147.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR RNAV · ENLAB9 01L 01R" Priority="4" Center="+302034.000+1150147.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">ENLAB/AVLEN</Line>
     <Line Width="0.8">AVLEN/DHP</Line>
     <Line Width="0.8">DHP/MOU</Line>
@@ -462,7 +462,7 @@
       <Point Name="XSH">XSH</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR CONV · TULMU9 01L 01R 19L 19R" Priority="4" Center="+302034.000+1150147.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR RNAV · TULMU9 01L 01R 19L 19R" Priority="4" Center="+302034.000+1150147.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">TULMU/EC514</Line>
     <Line Width="0.8">EC514/XSH</Line>
     <Line Width="0.8">XSH/EC423</Line>
@@ -488,7 +488,7 @@
       <Point Name="UPMAT">UPMAT</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR CONV · UPMAT9 01L 01R" Priority="4" Center="+302034.000+1150147.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR RNAV · UPMAT9 01L 01R" Priority="4" Center="+302034.000+1150147.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">UPMAT/DHB</Line>
     <Line Width="0.8">DHB/EC407</Line>
     <Line Width="0.8">EC407/AGUXI</Line>
@@ -514,7 +514,7 @@
       <Point Name="WTM">WTM</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR CONV · WTM9 01L 01R" Priority="4" Center="+302034.000+1150147.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR RNAV · WTM9 01L 01R" Priority="4" Center="+302034.000+1150147.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">WTM/DHB</Line>
     <Line Width="0.8">DHB/EC407</Line>
     <Line Width="0.8">EC407/AGUXI</Line>

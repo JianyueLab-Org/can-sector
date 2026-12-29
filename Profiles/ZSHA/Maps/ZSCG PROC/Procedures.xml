@@ -90,7 +90,7 @@
       <Point Name="MD29">MD29</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · OBL01D 11" Priority="4" Center="+315511.000+1194641.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · OBL01D 11" Priority="4" Center="+315511.000+1194641.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">CZO/D</Line>
     <Line Width="0.8" Pattern="Dashed">D/D251U</Line>
     <Line Width="0.8" Pattern="Dashed">D251U/OBLAP</Line>
@@ -101,7 +101,7 @@
       <Point Name="OBLAP">OBLAP</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · OBL11D 29" Priority="4" Center="+315511.000+1194641.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · OBL11D 29" Priority="4" Center="+315511.000+1194641.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">D/D251U</Line>
     <Line Width="0.8" Pattern="Dashed">D251U/OBLAP</Line>
     <Label LabelOrientation="NE">
@@ -128,7 +128,7 @@
       <Point Name="OBLAP">OBLAP</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · SAS01D 11" Priority="4" Center="+315511.000+1194641.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · SAS01D 11" Priority="4" Center="+315511.000+1194641.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">D130J/C</Line>
     <Line Width="0.8" Pattern="Dashed">C/SASAN</Line>
     <Label LabelOrientation="NE">
@@ -182,7 +182,7 @@
       <Point Name="XUTGU">XUTGU</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · OBL01A 11" Priority="4" Center="+315511.000+1194641.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · OBL01A 11" Priority="4" Center="+315511.000+1194641.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">OBLAP/D251U</Line>
     <Line Width="0.8">D251U/D</Line>
     <Label LabelOrientation="NE">
@@ -191,7 +191,7 @@
       <Point Name="OBLAP">OBLAP</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · OBL02A 11" Priority="4" Center="+315511.000+1194641.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · OBL02A 11" Priority="4" Center="+315511.000+1194641.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">OBLAP/D251U</Line>
     <Line Width="0.8">D251U/D</Line>
     <Line Width="0.8">D/CZO</Line>
@@ -202,7 +202,7 @@
       <Point Name="OBLAP">OBLAP</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · OBL11A 29" Priority="4" Center="+315511.000+1194641.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · OBL11A 29" Priority="4" Center="+315511.000+1194641.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">OBLAP/D251U</Line>
     <Line Width="0.8">D251U/D251K</Line>
     <Label LabelOrientation="NE">
@@ -253,14 +253,14 @@
       <Point Name="SASAN">SASAN</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · SAS11A 29" Priority="4" Center="+315511.000+1194641.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · SAS11A 29" Priority="4" Center="+315511.000+1194641.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">SASAN/D130P</Line>
     <Label LabelOrientation="NE">
       <Point Name="D130P">D130P</Point>
       <Point Name="SASAN">SASAN</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · SAS12A 29" Priority="4" Center="+315511.000+1194641.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · SAS12A 29" Priority="4" Center="+315511.000+1194641.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">SASAN/D130P</Line>
     <Line Width="0.8">D130P/CZO</Line>
     <Label LabelOrientation="NE">

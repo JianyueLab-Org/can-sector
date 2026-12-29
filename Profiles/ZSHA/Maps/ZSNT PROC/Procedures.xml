@@ -41,7 +41,7 @@
       <Point Name="XIREM">XIREM</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · POMK3B 18" Priority="4" Center="+320411.000+1205849.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · POMK3B 18" Priority="4" Center="+320411.000+1205849.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">D184M/XIREM</Line>
     <Line Width="0.8" Pattern="Dashed">XIREM/POMOK</Line>
     <Label LabelOrientation="NE">

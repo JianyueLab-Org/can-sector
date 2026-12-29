@@ -401,7 +401,7 @@
       <Point Name="TONIX">TONIX</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID CONV · ADBAS8 18L 18R 36L 36R" Priority="4" Center="+311152.000+1212011.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID RNAV · ADBAS8 18L 18R 36L 36R" Priority="4" Center="+311152.000+1212011.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">SS301/SS302</Line>
     <Line Width="0.8" Pattern="Dashed">SS503/SS504</Line>
     <Line Width="0.8" Pattern="Dashed">SS504/SS303</Line>
@@ -417,7 +417,7 @@
       <Point Name="SS504">SS504</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID CONV · IBEGI8 18L 18R 36L 36R" Priority="4" Center="+311152.000+1212011.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID RNAV · IBEGI8 18L 18R 36L 36R" Priority="4" Center="+311152.000+1212011.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">SS301/SS211</Line>
     <Line Width="0.8" Pattern="Dashed">SS211/PD409</Line>
     <Line Width="0.8" Pattern="Dashed">PD409/PD024</Line>
@@ -444,7 +444,7 @@
       <Point Name="SS504">SS504</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID CONV · IBEGI9 36L 36R" Priority="4" Center="+311152.000+1212011.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID RNAV · IBEGI9 36L 36R" Priority="4" Center="+311152.000+1212011.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">DE36R/SF1</Line>
     <Line Width="0.8" Pattern="Dashed">SF1/PD506</Line>
     <Line Width="0.8" Pattern="Dashed">PD506/EKVUT</Line>
@@ -457,7 +457,7 @@
       <Point Name="SF1">SF1</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID CONV · LAMEN8 18L 18R 36L 36R" Priority="4" Center="+311152.000+1212011.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID RNAV · LAMEN8 18L 18R 36L 36R" Priority="4" Center="+311152.000+1212011.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">SS301/SS211</Line>
     <Line Width="0.8" Pattern="Dashed">SS211/PD409</Line>
     <Line Width="0.8" Pattern="Dashed">PD409/PD024</Line>
@@ -486,7 +486,7 @@
       <Point Name="TONIX">TONIX</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID CONV · LAMEN9 36L 36R" Priority="4" Center="+311152.000+1212011.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID RNAV · LAMEN9 36L 36R" Priority="4" Center="+311152.000+1212011.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">DE36R/SF1</Line>
     <Line Width="0.8" Pattern="Dashed">SF1/PD506</Line>
     <Line Width="0.8" Pattern="Dashed">PD506/EKVUT</Line>
@@ -505,7 +505,7 @@
       <Point Name="SURAK">SURAK</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID CONV · MIGOL8 18L 18R 36L 36R" Priority="4" Center="+311152.000+1212011.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID RNAV · MIGOL8 18L 18R 36L 36R" Priority="4" Center="+311152.000+1212011.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">SS301/SS211</Line>
     <Line Width="0.8" Pattern="Dashed">SS211/PD409</Line>
     <Line Width="0.8" Pattern="Dashed">PD409/PD024</Line>
@@ -546,7 +546,7 @@
       <Point Name="SS504">SS504</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID CONV · PIKAS8 18L 18R 36L 36R" Priority="4" Center="+311152.000+1212011.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID RNAV · PIKAS8 18L 18R 36L 36R" Priority="4" Center="+311152.000+1212011.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">SS301/SS302</Line>
     <Line Width="0.8" Pattern="Dashed">SS302/SS303</Line>
     <Line Width="0.8" Pattern="Dashed">SS303/SS304</Line>
@@ -570,7 +570,7 @@
       <Point Name="SS502">SS502</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID CONV · PIKAS9 36L 36R" Priority="4" Center="+311152.000+1212011.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID RNAV · PIKAS9 36L 36R" Priority="4" Center="+311152.000+1212011.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">SS501/SS502</Line>
     <Line Width="0.8" Pattern="Dashed">SS502/POMOK</Line>
     <Line Width="0.8" Pattern="Dashed">POMOK/SS320</Line>
@@ -596,7 +596,7 @@
       <Point Name="POMOK">POMOK</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID CONV · PONAB9 18L 18R 36L 36R" Priority="4" Center="+311152.000+1212011.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID RNAV · PONAB9 18L 18R 36L 36R" Priority="4" Center="+311152.000+1212011.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">SS301/SS211</Line>
     <Line Width="0.8" Pattern="Dashed">SS211/PD409</Line>
     <Line Width="0.8" Pattern="Dashed">PD409/PD024</Line>
@@ -632,7 +632,7 @@
       <Point Name="SS420">SS420</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID CONV · SURAK8 18L 18R 36L 36R" Priority="4" Center="+311152.000+1212011.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID RNAV · SURAK8 18L 18R 36L 36R" Priority="4" Center="+311152.000+1212011.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">SS301/SS211</Line>
     <Line Width="0.8" Pattern="Dashed">SS211/PD409</Line>
     <Line Width="0.8" Pattern="Dashed">PD409/PD024</Line>
@@ -663,7 +663,7 @@
       <Point Name="TONIX">TONIX</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID CONV · SURAK9 36L 36R" Priority="4" Center="+311152.000+1212011.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID RNAV · SURAK9 36L 36R" Priority="4" Center="+311152.000+1212011.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">DE36R/SF1</Line>
     <Line Width="0.8" Pattern="Dashed">SF1/PD506</Line>
     <Line Width="0.8" Pattern="Dashed">PD506/EKVUT</Line>
@@ -680,7 +680,7 @@
       <Point Name="SURAK">SURAK</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · ANDT 18L 18R" Priority="4" Center="+311152.000+1212011.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · ANDT 18L 18R" Priority="4" Center="+311152.000+1212011.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">AND/DADAT</Line>
     <Line Width="0.8">DADAT/JTN35</Line>
     <Line Width="0.8">JTN35/SS207</Line>
@@ -695,7 +695,7 @@
       <Point Name="SS207">SS207</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · SASANR 36L 36R" Priority="4" Center="+311152.000+1212011.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · SASANR 36L 36R" Priority="4" Center="+311152.000+1212011.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">SASAN/SS420</Line>
     <Line Width="0.8">SS420/EKIMU</Line>
     <Line Width="0.8">EKIMU/CGT</Line>
@@ -706,7 +706,7 @@
       <Point Name="SS420">SS420</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · SASANT 18L 18R" Priority="4" Center="+311152.000+1212011.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · SASANT 18L 18R" Priority="4" Center="+311152.000+1212011.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">SASAN/SS420</Line>
     <Line Width="0.8">SS420/EKIMU</Line>
     <Label LabelOrientation="NE">
@@ -715,7 +715,7 @@
       <Point Name="SS420">SS420</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · SUPART 18L 18R" Priority="4" Center="+311152.000+1212011.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · SUPART 18L 18R" Priority="4" Center="+311152.000+1212011.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">SUPAR/JTN</Line>
     <Line Width="0.8">JTN/CGT</Line>
     <Label LabelOrientation="NE">
@@ -724,7 +724,7 @@
       <Point Name="SUPAR">SUPAR</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR CONV · AND6 36L 36R" Priority="4" Center="+311152.000+1212011.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR RNAV · AND6 36L 36R" Priority="4" Center="+311152.000+1212011.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">AND/SS213</Line>
     <Line Width="0.8">SS213/SS409</Line>
     <Line Width="0.8">SS409/SF2</Line>
@@ -735,7 +735,7 @@
       <Point Name="SS409">SS409</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR CONV · AND7 18L 18R" Priority="4" Center="+311152.000+1212011.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR RNAV · AND7 18L 18R" Priority="4" Center="+311152.000+1212011.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">AND/SS213</Line>
     <Line Width="0.8">SS213/SS211</Line>
     <Line Width="0.8">SS211/JTN</Line>
@@ -750,7 +750,7 @@
       <Point Name="SS213">SS213</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR CONV · AND8 36L 36R" Priority="4" Center="+311152.000+1212011.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR RNAV · AND8 36L 36R" Priority="4" Center="+311152.000+1212011.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">AND/DADAT</Line>
     <Line Width="0.8">DADAT/SS207</Line>
     <Line Width="0.8">SS207/SS407</Line>
@@ -763,7 +763,7 @@
       <Point Name="SS407">SS407</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR CONV · AND9 18L 18R" Priority="4" Center="+311152.000+1212011.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR RNAV · AND9 18L 18R" Priority="4" Center="+311152.000+1212011.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">AND/DADAT</Line>
     <Line Width="0.8">DADAT/SS207</Line>
     <Line Width="0.8">SS207/SS206</Line>
@@ -821,7 +821,7 @@
       <Point Name="IDNIK">IDNIK</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR CONV · ESBAG.SASAN7" Priority="4" Center="+311152.000+1212011.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR RNAV · ESBAG.SASAN7" Priority="4" Center="+311152.000+1212011.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">ESBAG/SS601</Line>
     <Line Width="0.8">SS601/SS602</Line>
     <Line Width="0.8">SS602/SS603</Line>
@@ -832,7 +832,7 @@
       <Point Name="SS603">SS603</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR CONV · ESBAG.SASAN8" Priority="4" Center="+311152.000+1212011.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR RNAV · ESBAG.SASAN8" Priority="4" Center="+311152.000+1212011.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">ESBAG/SS601</Line>
     <Line Width="0.8">SS601/SS602</Line>
     <Line Width="0.8">SS602/SS603</Line>
@@ -843,7 +843,7 @@
       <Point Name="SS603">SS603</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR CONV · ESBAG.SASAN9" Priority="4" Center="+311152.000+1212011.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR RNAV · ESBAG.SASAN9" Priority="4" Center="+311152.000+1212011.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">ESBAG/SS601</Line>
     <Line Width="0.8">SS601/SS602</Line>
     <Line Width="0.8">SS602/SS603</Line>
@@ -854,7 +854,7 @@
       <Point Name="SS603">SS603</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR CONV · PIMOL.SASAN7" Priority="4" Center="+311152.000+1212011.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR RNAV · PIMOL.SASAN7" Priority="4" Center="+311152.000+1212011.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">PIMOL/SS611</Line>
     <Line Width="0.8">SS611/SS612</Line>
     <Line Width="0.8">SS612/SS613</Line>
@@ -867,7 +867,7 @@
       <Point Name="SS614">SS614</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR CONV · PIMOL.SASAN8" Priority="4" Center="+311152.000+1212011.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR RNAV · PIMOL.SASAN8" Priority="4" Center="+311152.000+1212011.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">PIMOL/SS611</Line>
     <Line Width="0.8">SS611/SS612</Line>
     <Line Width="0.8">SS612/SS613</Line>
@@ -880,7 +880,7 @@
       <Point Name="SS614">SS614</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR CONV · PIMOL.SASAN9" Priority="4" Center="+311152.000+1212011.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR RNAV · PIMOL.SASAN9" Priority="4" Center="+311152.000+1212011.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">PIMOL/SS611</Line>
     <Line Width="0.8">SS611/SS612</Line>
     <Line Width="0.8">SS612/SS613</Line>
@@ -893,7 +893,7 @@
       <Point Name="SS614">SS614</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR CONV · PUD6 36L 36R" Priority="4" Center="+311152.000+1212011.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR RNAV · PUD6 36L 36R" Priority="4" Center="+311152.000+1212011.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">PUD/SS403</Line>
     <Line Width="0.8">SS403/SS402</Line>
     <Line Width="0.8">SS402/SS401</Line>
@@ -906,7 +906,7 @@
       <Point Name="SS403">SS403</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR CONV · PUD8 36L 36R" Priority="4" Center="+311152.000+1212011.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR RNAV · PUD8 36L 36R" Priority="4" Center="+311152.000+1212011.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">PUD/SS205</Line>
     <Line Width="0.8">SS205/SS405</Line>
     <Label LabelOrientation="NE">
@@ -915,7 +915,7 @@
       <Point Name="SS405">SS405</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR CONV · PUD9 18L 18R" Priority="4" Center="+311152.000+1212011.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR RNAV · PUD9 18L 18R" Priority="4" Center="+311152.000+1212011.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">PUD/JTN</Line>
     <Line Width="0.8">JTN/SS205</Line>
     <Line Width="0.8">SS205/SS204</Line>
@@ -950,7 +950,7 @@
       <Point Name="PUD">PUD</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR CONV · SASAN7 18L 18R" Priority="4" Center="+311152.000+1212011.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR RNAV · SASAN7 18L 18R" Priority="4" Center="+311152.000+1212011.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">SASAN/SS420</Line>
     <Line Width="0.8">SS420/POMOK</Line>
     <Line Width="0.8">POMOK/SS201</Line>
@@ -961,7 +961,7 @@
       <Point Name="SS420">SS420</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR CONV · SASAN8 36L 36R" Priority="4" Center="+311152.000+1212011.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR RNAV · SASAN8 36L 36R" Priority="4" Center="+311152.000+1212011.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">SASAN/SS420</Line>
     <Line Width="0.8">SS420/EKIMU</Line>
     <Line Width="0.8">EKIMU/SS406</Line>
@@ -976,7 +976,7 @@
       <Point Name="SS420">SS420</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR CONV · SASAN9 18L 18R" Priority="4" Center="+311152.000+1212011.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR RNAV · SASAN9 18L 18R" Priority="4" Center="+311152.000+1212011.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">SASAN/SS420</Line>
     <Line Width="0.8">SS420/SS204</Line>
     <Label LabelOrientation="NE">
@@ -985,7 +985,7 @@
       <Point Name="SS420">SS420</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR CONV · SUPAR8 36L 36R" Priority="4" Center="+311152.000+1212011.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR RNAV · SUPAR8 36L 36R" Priority="4" Center="+311152.000+1212011.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">SUPAR/SS210</Line>
     <Line Width="0.8">SS210/SS208</Line>
     <Line Width="0.8">SS208/SF2</Line>
@@ -996,7 +996,7 @@
       <Point Name="SUPAR">SUPAR</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR CONV · SUPAR9 18L 18R" Priority="4" Center="+311152.000+1212011.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR RNAV · SUPAR9 18L 18R" Priority="4" Center="+311152.000+1212011.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">SUPAR/SS210</Line>
     <Line Width="0.8">SS210/SS208</Line>
     <Line Width="0.8">SS208/SS206</Line>
@@ -1022,7 +1022,7 @@
       <Point Name="SUPAR">SUPAR</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR CONV · ZJ.SASAN7" Priority="4" Center="+311152.000+1212011.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR RNAV · ZJ.SASAN7" Priority="4" Center="+311152.000+1212011.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">ZJ/SS612</Line>
     <Line Width="0.8">SS612/SS613</Line>
     <Line Width="0.8">SS613/SS614</Line>
@@ -1033,7 +1033,7 @@
       <Point Name="ZJ">ZJ</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR CONV · ZJ.SASAN8" Priority="4" Center="+311152.000+1212011.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR RNAV · ZJ.SASAN8" Priority="4" Center="+311152.000+1212011.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">ZJ/SS612</Line>
     <Line Width="0.8">SS612/SS613</Line>
     <Line Width="0.8">SS613/SS614</Line>
@@ -1044,7 +1044,7 @@
       <Point Name="ZJ">ZJ</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR CONV · ZJ.SASAN9" Priority="4" Center="+311152.000+1212011.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR RNAV · ZJ.SASAN9" Priority="4" Center="+311152.000+1212011.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">ZJ/SS612</Line>
     <Line Width="0.8">SS612/SS613</Line>
     <Line Width="0.8">SS613/SS614</Line>

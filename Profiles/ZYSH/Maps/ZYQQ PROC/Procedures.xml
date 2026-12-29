@@ -140,7 +140,7 @@
       <Point Name="TEPOD">TEPOD</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · ONIN1M 17L" Priority="4" Center="+471423.000+1235505.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · ONIN1M 17L" Priority="4" Center="+471423.000+1235505.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">ONINA/D145Y</Line>
     <Line Width="0.8">D145Y/NDG</Line>
     <Label LabelOrientation="NE">
@@ -149,7 +149,7 @@
       <Point Name="ONINA">ONINA</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · ONIN5M 35R" Priority="4" Center="+471423.000+1235505.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · ONIN5M 35R" Priority="4" Center="+471423.000+1235505.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">ONINA/D145Y</Line>
     <Line Width="0.8">D145Y/D145P</Line>
     <Label LabelOrientation="NE">
@@ -158,7 +158,7 @@
       <Point Name="ONINA">ONINA</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · ONIN6M 35R" Priority="4" Center="+471423.000+1235505.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · ONIN6M 35R" Priority="4" Center="+471423.000+1235505.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">ONINA/D145Y</Line>
     <Line Width="0.8">D145Y/NDG</Line>
     <Label LabelOrientation="NE">
@@ -167,7 +167,7 @@
       <Point Name="ONINA">ONINA</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · TEPO1M 17L" Priority="4" Center="+471423.000+1235505.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · TEPO1M 17L" Priority="4" Center="+471423.000+1235505.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">TEPOD/D316P</Line>
     <Label LabelOrientation="NE">
       <Point Name="D316P">D316P</Point>

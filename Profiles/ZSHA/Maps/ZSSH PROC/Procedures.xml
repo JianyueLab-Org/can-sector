@@ -68,7 +68,7 @@
       <Point Name="LAGAL">LAGAL</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · LAG11D 22" Priority="4" Center="+334727.000+1190730.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · LAG11D 22" Priority="4" Center="+334727.000+1190730.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">D233I/LAGAL</Line>
     <Label LabelOrientation="NE">
       <Point Name="D233I">D233I</Point>
@@ -95,7 +95,7 @@
       <Point Name="SH801">SH801</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · YCH01D 04" Priority="4" Center="+334727.000+1190730.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · YCH01D 04" Priority="4" Center="+334727.000+1190730.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">D107H/HUN28</Line>
     <Line Width="0.8" Pattern="Dashed">HUN28/YCH</Line>
     <Label LabelOrientation="NE">
@@ -104,7 +104,7 @@
       <Point Name="YCH">YCH</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · YCH02D 04" Priority="4" Center="+334727.000+1190730.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · YCH02D 04" Priority="4" Center="+334727.000+1190730.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">HUN/HUN28</Line>
     <Line Width="0.8" Pattern="Dashed">HUN28/YCH</Line>
     <Label LabelOrientation="NE">
@@ -113,14 +113,14 @@
       <Point Name="YCH">YCH</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · YCH11D 22" Priority="4" Center="+334727.000+1190730.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · YCH11D 22" Priority="4" Center="+334727.000+1190730.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">HUN28/YCH</Line>
     <Label LabelOrientation="NE">
       <Point Name="HUN28">HUN28</Point>
       <Point Name="YCH">YCH</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · YCH12D 22" Priority="4" Center="+334727.000+1190730.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · YCH12D 22" Priority="4" Center="+334727.000+1190730.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">HUN/HUN28</Line>
     <Line Width="0.8" Pattern="Dashed">HUN28/YCH</Line>
     <Label LabelOrientation="NE">
@@ -226,7 +226,7 @@
       <Point Name="SH605">SH605</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · YCH01A 04" Priority="4" Center="+334727.000+1190730.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · YCH01A 04" Priority="4" Center="+334727.000+1190730.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">YCH/HUN28</Line>
     <Line Width="0.8">HUN28/HUN</Line>
     <Label LabelOrientation="NE">
@@ -235,7 +235,7 @@
       <Point Name="YCH">YCH</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · YCH11A 22" Priority="4" Center="+334727.000+1190730.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · YCH11A 22" Priority="4" Center="+334727.000+1190730.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">YCH/HUN28</Line>
     <Line Width="0.8">HUN28/HUN</Line>
     <Label LabelOrientation="NE">

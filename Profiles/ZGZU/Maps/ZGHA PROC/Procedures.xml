@@ -215,7 +215,7 @@
       <Point Name="OPORU">OPORU</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · OLT01D 36L" Priority="4" Center="+281121.000+1131311.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · OLT01D 36L" Priority="4" Center="+281121.000+1131311.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">W/D001L</Line>
     <Line Width="0.8" Pattern="Dashed">D001L/MILOP</Line>
     <Line Width="0.8" Pattern="Dashed">MILOP/OLTUS</Line>
@@ -226,7 +226,7 @@
       <Point Name="W">W</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · OLT02D 36R" Priority="4" Center="+281121.000+1131311.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · OLT02D 36R" Priority="4" Center="+281121.000+1131311.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">W/D001L</Line>
     <Line Width="0.8" Pattern="Dashed">D001L/MILOP</Line>
     <Line Width="0.8" Pattern="Dashed">MILOP/OLTUS</Line>
@@ -237,7 +237,7 @@
       <Point Name="W">W</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · OLT05D 36L" Priority="4" Center="+281121.000+1131311.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · OLT05D 36L" Priority="4" Center="+281121.000+1131311.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">D001L/MILOP</Line>
     <Line Width="0.8" Pattern="Dashed">MILOP/OLTUS</Line>
     <Label LabelOrientation="NE">
@@ -246,7 +246,7 @@
       <Point Name="OLTUS">OLTUS</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · OLT06D 36R" Priority="4" Center="+281121.000+1131311.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · OLT06D 36R" Priority="4" Center="+281121.000+1131311.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">D001L/MILOP</Line>
     <Line Width="0.8" Pattern="Dashed">MILOP/OLTUS</Line>
     <Label LabelOrientation="NE">
@@ -255,7 +255,7 @@
       <Point Name="OLTUS">OLTUS</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · OLT11D 18R" Priority="4" Center="+281121.000+1131311.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · OLT11D 18R" Priority="4" Center="+281121.000+1131311.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">DTM/D319H</Line>
     <Line Width="0.8" Pattern="Dashed">D319H/MILOP</Line>
     <Line Width="0.8" Pattern="Dashed">MILOP/OLTUS</Line>
@@ -266,7 +266,7 @@
       <Point Name="OLTUS">OLTUS</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · OLT12D 18L" Priority="4" Center="+281121.000+1131311.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · OLT12D 18L" Priority="4" Center="+281121.000+1131311.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">DTM/D319H</Line>
     <Line Width="0.8" Pattern="Dashed">D319H/MILOP</Line>
     <Line Width="0.8" Pattern="Dashed">MILOP/OLTUS</Line>
@@ -277,7 +277,7 @@
       <Point Name="OLTUS">OLTUS</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · OLT13D 18R" Priority="4" Center="+281121.000+1131311.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · OLT13D 18R" Priority="4" Center="+281121.000+1131311.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">DTM/D319H</Line>
     <Line Width="0.8" Pattern="Dashed">D319H/MILOP</Line>
     <Line Width="0.8" Pattern="Dashed">MILOP/OLTUS</Line>
@@ -288,7 +288,7 @@
       <Point Name="OLTUS">OLTUS</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · OLT14D 18L" Priority="4" Center="+281121.000+1131311.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · OLT14D 18L" Priority="4" Center="+281121.000+1131311.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">DTM/D319H</Line>
     <Line Width="0.8" Pattern="Dashed">D319H/MILOP</Line>
     <Line Width="0.8" Pattern="Dashed">MILOP/OLTUS</Line>
@@ -549,7 +549,7 @@
       <Point Name="VAKDO">VAKDO</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · UBM11D 18R" Priority="4" Center="+281121.000+1131311.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · UBM11D 18R" Priority="4" Center="+281121.000+1131311.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">DTM30/APESO</Line>
     <Line Width="0.8" Pattern="Dashed">APESO/PUBIK</Line>
     <Line Width="0.8" Pattern="Dashed">PUBIK/UBMOG</Line>
@@ -560,7 +560,7 @@
       <Point Name="UBMOG">UBMOG</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · UBM12D 18L" Priority="4" Center="+281121.000+1131311.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · UBM12D 18L" Priority="4" Center="+281121.000+1131311.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">DTM30/APESO</Line>
     <Line Width="0.8" Pattern="Dashed">APESO/PUBIK</Line>
     <Line Width="0.8" Pattern="Dashed">PUBIK/UBMOG</Line>
@@ -651,7 +651,7 @@
       <Point Name="VAKDO">VAKDO</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · DAL01A 36L 36R" Priority="4" Center="+281121.000+1131311.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · DAL01A 36L 36R" Priority="4" Center="+281121.000+1131311.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">DALEP/D103Z</Line>
     <Line Width="0.8">D103Z/IGNEG</Line>
     <Line Width="0.8">IGNEG/OLTOL</Line>
@@ -666,7 +666,7 @@
       <Point Name="VIKEB">VIKEB</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · DAL11A 18L 18R" Priority="4" Center="+281121.000+1131311.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · DAL11A 18L 18R" Priority="4" Center="+281121.000+1131311.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">DALEP/DTM50</Line>
     <Line Width="0.8">DTM50/DTM39</Line>
     <Line Width="0.8">DTM39/D183J</Line>
@@ -715,7 +715,7 @@
       <Point Name="VIKEB">VIKEB</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · GUS01A 36L 36R" Priority="4" Center="+281121.000+1131311.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · GUS01A 36L 36R" Priority="4" Center="+281121.000+1131311.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">GUSIV/PEXID</Line>
     <Line Width="0.8">PEXID/D060Z</Line>
     <Line Width="0.8">D060Z/IGNEG</Line>
@@ -734,7 +734,7 @@
       <Point Name="VIKEB">VIKEB</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · GUS11A 18L 18R" Priority="4" Center="+281121.000+1131311.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · GUS11A 18L 18R" Priority="4" Center="+281121.000+1131311.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">GUSIV/PEXID</Line>
     <Line Width="0.8">PEXID/D060Z</Line>
     <Line Width="0.8">D060Z/D091U</Line>
@@ -814,7 +814,7 @@
       <Point Name="PEXID">PEXID</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · MEX01A 36L 36R" Priority="4" Center="+281121.000+1131311.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · MEX01A 36L 36R" Priority="4" Center="+281121.000+1131311.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">MEXON/XINUL</Line>
     <Line Width="0.8">XINUL/UKLUK</Line>
     <Line Width="0.8">UKLUK/VANPI</Line>
@@ -831,7 +831,7 @@
       <Point Name="XINUL">XINUL</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · MEX02A 36L 36R" Priority="4" Center="+281121.000+1131311.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · MEX02A 36L 36R" Priority="4" Center="+281121.000+1131311.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">MEXON/XINUL</Line>
     <Line Width="0.8">XINUL/UKLUK</Line>
     <Line Width="0.8">UKLUK/VANPI</Line>
@@ -846,7 +846,7 @@
       <Point Name="XINUL">XINUL</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · MEX11A 18L 18R" Priority="4" Center="+281121.000+1131311.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · MEX11A 18L 18R" Priority="4" Center="+281121.000+1131311.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">MEXON/XINUL</Line>
     <Line Width="0.8">XINUL/UKLUK</Line>
     <Line Width="0.8">UKLUK/VANPI</Line>
@@ -905,7 +905,7 @@
       <Point Name="XINUL">XINUL</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · RUK01A 36L 36R" Priority="4" Center="+281121.000+1131311.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · RUK01A 36L 36R" Priority="4" Center="+281121.000+1131311.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">RUKLI/DTM28</Line>
     <Line Width="0.8">DTM28/D264L</Line>
     <Line Width="0.8">D264L/D264F</Line>
@@ -924,7 +924,7 @@
       <Point Name="RUKLI">RUKLI</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · RUK02A 36L 36R" Priority="4" Center="+281121.000+1131311.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · RUK02A 36L 36R" Priority="4" Center="+281121.000+1131311.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">RUKLI/DTM28</Line>
     <Line Width="0.8">DTM28/D264L</Line>
     <Line Width="0.8">D264L/D264F</Line>
@@ -937,7 +937,7 @@
       <Point Name="RUKLI">RUKLI</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · RUK11A 18L 18R" Priority="4" Center="+281121.000+1131311.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · RUK11A 18L 18R" Priority="4" Center="+281121.000+1131311.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">RUKLI/DTM28</Line>
     <Line Width="0.8">DTM28/D264L</Line>
     <Line Width="0.8">D264L/D306G</Line>
@@ -956,7 +956,7 @@
       <Point Name="W">W</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · RUK12A 18L 18R" Priority="4" Center="+281121.000+1131311.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · RUK12A 18L 18R" Priority="4" Center="+281121.000+1131311.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">RUKLI/DTM28</Line>
     <Line Width="0.8">DTM28/D264L</Line>
     <Line Width="0.8">D264L/D306G</Line>

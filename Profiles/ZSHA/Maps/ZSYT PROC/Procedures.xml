@@ -68,7 +68,7 @@
       <Point Name="YCS">YCS</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · HCH01D 05" Priority="4" Center="+373938.000+1205845.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · HCH01D 05" Priority="4" Center="+373938.000+1205845.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">D051G/D076W</Line>
     <Line Width="0.8" Pattern="Dashed">D076W/HCH</Line>
     <Label LabelOrientation="NE">
@@ -97,7 +97,7 @@
       <Point Name="PL403">PL403</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · IGD01D 05" Priority="4" Center="+373938.000+1205845.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · IGD01D 05" Priority="4" Center="+373938.000+1205845.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">D051G/D076W</Line>
     <Line Width="0.8" Pattern="Dashed">D343K/IGDEG</Line>
     <Label LabelOrientation="NE">
@@ -132,7 +132,7 @@
       <Point Name="PL403">PL403</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · WEH01D 05" Priority="4" Center="+373938.000+1205845.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · WEH01D 05" Priority="4" Center="+373938.000+1205845.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">D051G/YCS</Line>
     <Line Width="0.8" Pattern="Dashed">YCS/FZ</Line>
     <Line Width="0.8" Pattern="Dashed">FZ/WEH43</Line>
@@ -145,7 +145,7 @@
       <Point Name="YCS">YCS</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · WEH11D 23" Priority="4" Center="+373938.000+1205845.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · WEH11D 23" Priority="4" Center="+373938.000+1205845.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">FZ/WEH43</Line>
     <Line Width="0.8" Pattern="Dashed">WEH43/WEH</Line>
     <Label LabelOrientation="NE">
@@ -178,7 +178,7 @@
       <Point Name="WEH">WEH</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · GUM01A 05" Priority="4" Center="+373938.000+1205845.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · GUM01A 05" Priority="4" Center="+373938.000+1205845.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">GUMED/HCH</Line>
     <Line Width="0.8">HCH/D154G</Line>
     <Label LabelOrientation="NE">
@@ -187,7 +187,7 @@
       <Point Name="HCH">HCH</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · GUM11A 23" Priority="4" Center="+373938.000+1205845.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · GUM11A 23" Priority="4" Center="+373938.000+1205845.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">GUMED/D076R</Line>
     <Label LabelOrientation="NE">
       <Point Name="D076R">D076R</Point>
@@ -222,14 +222,14 @@
       <Point Name="PL240">PL240</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · HCH01A 05" Priority="4" Center="+373938.000+1205845.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · HCH01A 05" Priority="4" Center="+373938.000+1205845.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">HCH/D154G</Line>
     <Label LabelOrientation="NE">
       <Point Name="D154G">D154G</Point>
       <Point Name="HCH">HCH</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · HCH11A 23" Priority="4" Center="+373938.000+1205845.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · HCH11A 23" Priority="4" Center="+373938.000+1205845.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">HCH/D076R</Line>
     <Label LabelOrientation="NE">
       <Point Name="D076R">D076R</Point>
@@ -267,7 +267,7 @@
       <Point Name="PL237">PL237</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · WEH11A 23" Priority="4" Center="+373938.000+1205845.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · WEH11A 23" Priority="4" Center="+373938.000+1205845.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">WEH/WEH43</Line>
     <Line Width="0.8">WEH43/FZ</Line>
     <Line Width="0.8">FZ/D196G</Line>

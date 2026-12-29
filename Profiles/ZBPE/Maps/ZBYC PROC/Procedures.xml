@@ -172,7 +172,7 @@
       <Point Name="YC858">YC858</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · OML01D 08" Priority="4" Center="+350705.000+1110153.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · OML01D 08" Priority="4" Center="+350705.000+1110153.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">YCE/D111T</Line>
     <Line Width="0.8" Pattern="Dashed">D111T/OMLIX</Line>
     <Label LabelOrientation="NE">
@@ -181,7 +181,7 @@
       <Point Name="YCE">YCE</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · OML02D 08" Priority="4" Center="+350705.000+1110153.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · OML02D 08" Priority="4" Center="+350705.000+1110153.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">D111T/OMLIX</Line>
     <Label LabelOrientation="NE">
       <Point Name="D111T">D111T</Point>
@@ -214,7 +214,7 @@
       <Point Name="YC837">YC837</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · OML11D 26" Priority="4" Center="+350705.000+1110153.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · OML11D 26" Priority="4" Center="+350705.000+1110153.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">YCE/D111T</Line>
     <Line Width="0.8" Pattern="Dashed">D111T/OMLIX</Line>
     <Label LabelOrientation="NE">
@@ -292,7 +292,7 @@
       <Point Name="YC614">YC614</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · LIM01A 08" Priority="4" Center="+350705.000+1110153.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · LIM01A 08" Priority="4" Center="+350705.000+1110153.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">LIMGI/YC30B</Line>
     <Line Width="0.8">YC30B/PATVU</Line>
     <Line Width="0.8">PATVU/D178J</Line>
@@ -355,7 +355,7 @@
       <Point Name="YC611">YC611</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · OML01A 08" Priority="4" Center="+350705.000+1110153.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · OML01A 08" Priority="4" Center="+350705.000+1110153.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">OMLIX/YC30A</Line>
     <Line Width="0.8">YC30A/D111T</Line>
     <Line Width="0.8">D111T/D111J</Line>

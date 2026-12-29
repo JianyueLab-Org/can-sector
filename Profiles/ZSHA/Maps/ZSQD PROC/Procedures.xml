@@ -118,7 +118,7 @@
       <Point Name="XDX">XDX</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · DOV01D 35" Priority="4" Center="+362157.000+1200557.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · DOV01D 35" Priority="4" Center="+362157.000+1200557.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">DER35/D329E</Line>
     <Line Width="0.8" Pattern="Dashed">D329E/D350T</Line>
     <Line Width="0.8" Pattern="Dashed">D350T/GUTVO</Line>
@@ -155,7 +155,7 @@
       <Point Name="UPDAD">UPDAD</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · DOV12D 16 17" Priority="4" Center="+362157.000+1200557.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · DOV12D 16 17" Priority="4" Center="+362157.000+1200557.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">JDE/JDE34</Line>
     <Line Width="0.8" Pattern="Dashed">JDE34/GUTVO</Line>
     <Line Width="0.8" Pattern="Dashed">GUTVO/UPDAD</Line>
@@ -216,7 +216,7 @@
       <Point Name="UPDAD">UPDAD</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · DYN01D 35" Priority="4" Center="+362157.000+1200557.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · DYN01D 35" Priority="4" Center="+362157.000+1200557.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">DER35/D329E</Line>
     <Line Width="0.8" Pattern="Dashed">D329E/D350T</Line>
     <Line Width="0.8" Pattern="Dashed">D350T/GUTVO</Line>
@@ -253,7 +253,7 @@
       <Point Name="UPDAD">UPDAD</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · DYN12D 16 17" Priority="4" Center="+362157.000+1200557.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · DYN12D 16 17" Priority="4" Center="+362157.000+1200557.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">JDE/JDE34</Line>
     <Line Width="0.8" Pattern="Dashed">JDE34/GUTVO</Line>
     <Line Width="0.8" Pattern="Dashed">GUTVO/UPDAD</Line>
@@ -314,7 +314,7 @@
       <Point Name="UPDAD">UPDAD</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · LAT01D 34" Priority="4" Center="+362157.000+1200557.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · LAT01D 34" Priority="4" Center="+362157.000+1200557.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">JDE/D159O</Line>
     <Line Width="0.8" Pattern="Dashed">D159O/LAROP</Line>
     <Line Width="0.8" Pattern="Dashed">LAROP/LATUX</Line>
@@ -325,7 +325,7 @@
       <Point Name="LATUX">LATUX</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · LAT11D 16 17" Priority="4" Center="+362157.000+1200557.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · LAT11D 16 17" Priority="4" Center="+362157.000+1200557.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">JDE/D159O</Line>
     <Line Width="0.8" Pattern="Dashed">D159O/LAROP</Line>
     <Line Width="0.8" Pattern="Dashed">LAROP/LATUX</Line>
@@ -367,7 +367,7 @@
       <Point Name="QD612">QD612</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · TEK01D 34" Priority="4" Center="+362157.000+1200557.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · TEK01D 34" Priority="4" Center="+362157.000+1200557.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">D024S/LUPSA</Line>
     <Line Width="0.8" Pattern="Dashed">LUPSA/TEKAM</Line>
     <Label LabelOrientation="NE">
@@ -416,7 +416,7 @@
       <Point Name="TEKAM">TEKAM</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · WFG01D 35" Priority="4" Center="+362157.000+1200557.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · WFG01D 35" Priority="4" Center="+362157.000+1200557.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">DER35/D329E</Line>
     <Line Width="0.8" Pattern="Dashed">D329E/D350T</Line>
     <Line Width="0.8" Pattern="Dashed">D350T/GUTVO</Line>
@@ -431,7 +431,7 @@
       <Point Name="WFG">WFG</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · WFG02D 34" Priority="4" Center="+362157.000+1200557.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · WFG02D 34" Priority="4" Center="+362157.000+1200557.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">WF40B/GUTVO</Line>
     <Line Width="0.8" Pattern="Dashed">GUTVO/D080L</Line>
     <Line Width="0.8" Pattern="Dashed">D080L/WFG</Line>
@@ -491,7 +491,7 @@
       <Point Name="UPDAD">UPDAD</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · DYN11A 16 17" Priority="4" Center="+362157.000+1200557.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · DYN11A 16 17" Priority="4" Center="+362157.000+1200557.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">DYN/UPDAD</Line>
     <Line Width="0.8">UPDAD/GUTVO</Line>
     <Line Width="0.8">GUTVO/WFG37</Line>
@@ -532,7 +532,7 @@
       <Point Name="UPDAD">UPDAD</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · HCH01A 34 35" Priority="4" Center="+362157.000+1200557.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · HCH01A 34 35" Priority="4" Center="+362157.000+1200557.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">HCH/NOKUD</Line>
     <Line Width="0.8">NOKUD/WFG48</Line>
     <Line Width="0.8">WFG48/JDE</Line>
@@ -543,7 +543,7 @@
       <Point Name="WFG48">WFG48</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · HCH11A 16 17" Priority="4" Center="+362157.000+1200557.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · HCH11A 16 17" Priority="4" Center="+362157.000+1200557.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">HCH/NOKUD</Line>
     <Line Width="0.8">NOKUD/WF40A</Line>
     <Line Width="0.8">WF40A/JDG21</Line>
@@ -589,7 +589,7 @@
       <Point Name="XDX">XDX</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · IDV11A 16 17" Priority="4" Center="+362157.000+1200557.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · IDV11A 16 17" Priority="4" Center="+362157.000+1200557.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">IDVEL/AVLOK</Line>
     <Line Width="0.8">AVLOK/XDX</Line>
     <Line Width="0.8">XDX/JDE</Line>
@@ -633,7 +633,7 @@
       <Point Name="XDX">XDX</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · LAT11A 16 17" Priority="4" Center="+362157.000+1200557.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · LAT11A 16 17" Priority="4" Center="+362157.000+1200557.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">LATUX/AVLOK</Line>
     <Line Width="0.8">AVLOK/XDX</Line>
     <Line Width="0.8">XDX/JDE</Line>
@@ -677,7 +677,7 @@
       <Point Name="YO">YO</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · WFG11A 16 17" Priority="4" Center="+362157.000+1200557.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · WFG11A 16 17" Priority="4" Center="+362157.000+1200557.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">WFG/D080L</Line>
     <Line Width="0.8">D080L/GUTVO</Line>
     <Line Width="0.8">GUTVO/WFG37</Line>

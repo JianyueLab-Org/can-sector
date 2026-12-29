@@ -46,14 +46,14 @@
       <Point Name="MM32">MM32</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · SELG1D 14" Priority="4" Center="+400337.000+1132856.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · SELG1D 14" Priority="4" Center="+400337.000+1132856.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">D329L/SELGO</Line>
     <Label LabelOrientation="NE">
       <Point Name="D329L">D329L</Point>
       <Point Name="SELGO">SELGO</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · SELG2C 32" Priority="4" Center="+400337.000+1132856.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · SELG2C 32" Priority="4" Center="+400337.000+1132856.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">D316D/D329L</Line>
     <Line Width="0.8" Pattern="Dashed">D329L/SELGO</Line>
     <Label LabelOrientation="NE">
@@ -73,14 +73,14 @@
       <Point Name="SELGO">SELGO</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · TODM1D 14" Priority="4" Center="+400337.000+1132856.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · TODM1D 14" Priority="4" Center="+400337.000+1132856.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">D247L/TODAM</Line>
     <Label LabelOrientation="NE">
       <Point Name="D247L">D247L</Point>
       <Point Name="TODAM">TODAM</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · TODM2C 32" Priority="4" Center="+400337.000+1132856.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · TODM2C 32" Priority="4" Center="+400337.000+1132856.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">D247L/TODAM</Line>
     <Label LabelOrientation="NE">
       <Point Name="D247L">D247L</Point>
@@ -114,7 +114,7 @@
       <Point Name="VIGEK">VIGEK</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · VIGE2C 32" Priority="4" Center="+400337.000+1132856.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · VIGE2C 32" Priority="4" Center="+400337.000+1132856.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">D316D/BJZ</Line>
     <Line Width="0.8" Pattern="Dashed">BJZ/BJ12B</Line>
     <Line Width="0.8" Pattern="Dashed">BJ12B/VIGEK</Line>
@@ -141,7 +141,7 @@
       <Point Name="VIGEK">VIGEK</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · IVTN1A 14" Priority="4" Center="+400337.000+1132856.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · IVTN1A 14" Priority="4" Center="+400337.000+1132856.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">IVTIN/D329S</Line>
     <Line Width="0.8">D329S/BJZ</Line>
     <Label LabelOrientation="NE">
@@ -150,7 +150,7 @@
       <Point Name="IVTIN">IVTIN</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · IVTN3J 14" Priority="4" Center="+400337.000+1132856.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · IVTN3J 14" Priority="4" Center="+400337.000+1132856.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">IVTIN/D329S</Line>
     <Label LabelOrientation="NE">
       <Point Name="D329S">D329S</Point>
@@ -211,14 +211,14 @@
       <Point Name="NOPIS">NOPIS</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · NOPS2T 32" Priority="4" Center="+400337.000+1132856.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · NOPS2T 32" Priority="4" Center="+400337.000+1132856.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">NOPIS/D085L</Line>
     <Label LabelOrientation="NE">
       <Point Name="D085L">D085L</Point>
       <Point Name="NOPIS">NOPIS</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · NOPS4E 32" Priority="4" Center="+400337.000+1132856.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · NOPS4E 32" Priority="4" Center="+400337.000+1132856.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">NOPIS/D085L</Line>
     <Line Width="0.8">D085L/BJZ</Line>
     <Label LabelOrientation="NE">
@@ -247,7 +247,7 @@
       <Point Name="NOPIS">NOPIS</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · TODM1A 14" Priority="4" Center="+400337.000+1132856.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · TODM1A 14" Priority="4" Center="+400337.000+1132856.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">TODAM/D247Q</Line>
     <Line Width="0.8">D247Q/BJZ</Line>
     <Label LabelOrientation="NE">
@@ -256,7 +256,7 @@
       <Point Name="TODAM">TODAM</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · TODM3J 14" Priority="4" Center="+400337.000+1132856.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · TODM3J 14" Priority="4" Center="+400337.000+1132856.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">TODAM/D247Q</Line>
     <Label LabelOrientation="NE">
       <Point Name="D247Q">D247Q</Point>
@@ -323,14 +323,14 @@
       <Point Name="VIGEK">VIGEK</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · VIGE2T 32" Priority="4" Center="+400337.000+1132856.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · VIGE2T 32" Priority="4" Center="+400337.000+1132856.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">VIGEK/D097L</Line>
     <Label LabelOrientation="NE">
       <Point Name="D097L">D097L</Point>
       <Point Name="VIGEK">VIGEK</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · VIGE4E 32" Priority="4" Center="+400337.000+1132856.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · VIGE4E 32" Priority="4" Center="+400337.000+1132856.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">VIGEK/D097L</Line>
     <Line Width="0.8">D097L/BJZ</Line>
     <Label LabelOrientation="NE">

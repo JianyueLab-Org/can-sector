@@ -830,7 +830,7 @@
       <Point Name="UPRIS">UPRIS</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · ASS4XA 09 10" Priority="4" Center="+195605.000+1102732.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · ASS4XA 09 10" Priority="4" Center="+195605.000+1102732.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">ASSAD/DABUB</Line>
     <Line Width="0.8">DABUB/MLT55</Line>
     <Label LabelOrientation="NE">
@@ -1189,7 +1189,7 @@
       <Point Name="LIDLU">LIDLU</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · POR4XA 09 10" Priority="4" Center="+195605.000+1102732.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · POR4XA 09 10" Priority="4" Center="+195605.000+1102732.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">PORAP/WC30B</Line>
     <Line Width="0.8">WC30B/WCF37</Line>
     <Label LabelOrientation="NE">

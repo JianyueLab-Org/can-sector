@@ -250,7 +250,7 @@
       <Point Name="THA">THA</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · IKU92D 33" Priority="4" Center="+315918.000+1165836.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · IKU92D 33" Priority="4" Center="+315918.000+1165836.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">HFC27/HFC31</Line>
     <Line Width="0.8" Pattern="Dashed">HFC31/ADGOL</Line>
     <Line Width="0.8" Pattern="Dashed">ADGOL/IKUBA</Line>
@@ -302,7 +302,7 @@
       <Point Name="SEGPI">SEGPI</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · KAG91D 15" Priority="4" Center="+315918.000+1165836.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · KAG91D 15" Priority="4" Center="+315918.000+1165836.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">HFC/D047L</Line>
     <Line Width="0.8" Pattern="Dashed">D047L/SEGPI</Line>
     <Line Width="0.8" Pattern="Dashed">SEGPI/KAGVO</Line>
@@ -324,7 +324,7 @@
       <Point Name="SEGPI">SEGPI</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · KAG93D 15" Priority="4" Center="+315918.000+1165836.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · KAG93D 15" Priority="4" Center="+315918.000+1165836.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">D047L/SEGPI</Line>
     <Line Width="0.8" Pattern="Dashed">SEGPI/KAGVO</Line>
     <Label LabelOrientation="NE">
@@ -389,7 +389,7 @@
       <Point Name="OF209">OF209</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · MAD91D 15" Priority="4" Center="+315918.000+1165836.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · MAD91D 15" Priority="4" Center="+315918.000+1165836.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">THA/D117J</Line>
     <Line Width="0.8" Pattern="Dashed">D117J/D117R</Line>
     <Line Width="0.8" Pattern="Dashed">D117R/LEGIV</Line>
@@ -402,7 +402,7 @@
       <Point Name="THA">THA</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · MAD92D 33" Priority="4" Center="+315918.000+1165836.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · MAD92D 33" Priority="4" Center="+315918.000+1165836.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">THA/D117J</Line>
     <Line Width="0.8" Pattern="Dashed">D117J/D117R</Line>
     <Line Width="0.8" Pattern="Dashed">D117R/LEGIV</Line>
@@ -457,7 +457,7 @@
       <Point Name="UXALO">UXALO</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · MID92D 33" Priority="4" Center="+315918.000+1165836.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · MID92D 33" Priority="4" Center="+315918.000+1165836.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">HFC27/MIDOX</Line>
     <Label LabelOrientation="NE">
       <Point Name="HFC27">HFC27</Point>
@@ -494,7 +494,7 @@
       <Point Name="OREVO">OREVO</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · ORE91D 15" Priority="4" Center="+315918.000+1165836.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · ORE91D 15" Priority="4" Center="+315918.000+1165836.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">THA/D117J</Line>
     <Line Width="0.8" Pattern="Dashed">D117J/D117R</Line>
     <Line Width="0.8" Pattern="Dashed">D117R/LEGIV</Line>
@@ -507,7 +507,7 @@
       <Point Name="THA">THA</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · ORE92D 33" Priority="4" Center="+315918.000+1165836.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · ORE92D 33" Priority="4" Center="+315918.000+1165836.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">THA/D117J</Line>
     <Line Width="0.8" Pattern="Dashed">D117J/D117R</Line>
     <Line Width="0.8" Pattern="Dashed">D117R/LEGIV</Line>
@@ -551,14 +551,14 @@
       <Point Name="OF218">OF218</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · BIP91A 15" Priority="4" Center="+315918.000+1165836.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · BIP91A 15" Priority="4" Center="+315918.000+1165836.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">BIPIM/HFE42</Line>
     <Label LabelOrientation="NE">
       <Point Name="BIPIM">BIPIM</Point>
       <Point Name="HFE42">HFE42</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · BIP92A 33" Priority="4" Center="+315918.000+1165836.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · BIP92A 33" Priority="4" Center="+315918.000+1165836.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">BIPIM/HFE42</Line>
     <Line Width="0.8">HFE42/GUXUV</Line>
     <Line Width="0.8">GUXUV/HFC</Line>
@@ -597,7 +597,7 @@
       <Point Name="OF111">OF111</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · IKU91A 15" Priority="4" Center="+315918.000+1165836.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · IKU91A 15" Priority="4" Center="+315918.000+1165836.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">IKUBA/ADGOL</Line>
     <Line Width="0.8">ADGOL/HFC31</Line>
     <Line Width="0.8">HFC31/HFC27</Line>
@@ -676,7 +676,7 @@
       <Point Name="SEGPI">SEGPI</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · KAG92A 33" Priority="4" Center="+315918.000+1165836.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · KAG92A 33" Priority="4" Center="+315918.000+1165836.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">KAGVO/SEGPI</Line>
     <Line Width="0.8">SEGPI/AKAMI</Line>
     <Line Width="0.8">AKAMI/HFC</Line>
@@ -715,7 +715,7 @@
       <Point Name="OF212">OF212</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · MAD91A 15" Priority="4" Center="+315918.000+1165836.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · MAD91A 15" Priority="4" Center="+315918.000+1165836.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">MADUK/LEGIV</Line>
     <Line Width="0.8">LEGIV/D117R</Line>
     <Line Width="0.8">D117R/D117J</Line>
@@ -732,7 +732,7 @@
       <Point Name="THA">THA</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · MAD92A 33" Priority="4" Center="+315918.000+1165836.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · MAD92A 33" Priority="4" Center="+315918.000+1165836.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">MADUK/LEGIV</Line>
     <Line Width="0.8">LEGIV/D117R</Line>
     <Line Width="0.8">D117R/D117J</Line>
@@ -761,7 +761,7 @@
       <Point Name="OF108">OF108</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · MID91A 15" Priority="4" Center="+315918.000+1165836.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · MID91A 15" Priority="4" Center="+315918.000+1165836.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">MIDOX/HFC27</Line>
     <Line Width="0.8">HFC27/D297K</Line>
     <Line Width="0.8">D297K/D154I</Line>
@@ -805,7 +805,7 @@
       <Point Name="OREVO">OREVO</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · ORE91A 15" Priority="4" Center="+315918.000+1165836.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · ORE91A 15" Priority="4" Center="+315918.000+1165836.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">OREVO/LEGIV</Line>
     <Line Width="0.8">LEGIV/D117R</Line>
     <Line Width="0.8">D117R/D117J</Line>
@@ -822,7 +822,7 @@
       <Point Name="THA">THA</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · ORE92A 33" Priority="4" Center="+315918.000+1165836.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · ORE92A 33" Priority="4" Center="+315918.000+1165836.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">OREVO/LEGIV</Line>
     <Line Width="0.8">LEGIV/D117R</Line>
     <Line Width="0.8">D117R/D117J</Line>

@@ -73,7 +73,7 @@
       <Point Name="NXD">NXD</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · DADA1D 30" Priority="4" Center="+304153.000+1203947.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · DADA1D 30" Priority="4" Center="+304153.000+1203947.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">D297E/XJX</Line>
     <Line Width="0.8" Pattern="Dashed">XJX/DADAT</Line>
     <Label LabelOrientation="NE">
@@ -82,7 +82,7 @@
       <Point Name="XJX">XJX</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · DADA3B 12" Priority="4" Center="+304153.000+1203947.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · DADA3B 12" Priority="4" Center="+304153.000+1203947.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">D117I/D117N</Line>
     <Line Width="0.8" Pattern="Dashed">D117N/D122R</Line>
     <Line Width="0.8" Pattern="Dashed">D122R/DADAT</Line>
@@ -104,7 +104,7 @@
       <Point Name="NIVIK">NIVIK</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · NIVK3B 12" Priority="4" Center="+304153.000+1203947.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · NIVK3B 12" Priority="4" Center="+304153.000+1203947.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">D117I/D121R</Line>
     <Line Width="0.8" Pattern="Dashed">D121R/NXD</Line>
     <Line Width="0.8" Pattern="Dashed">NXD/NIVIK</Line>
@@ -133,7 +133,7 @@
       <Point Name="P526">P526</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · DADA2A 30" Priority="4" Center="+304153.000+1203947.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · DADA2A 30" Priority="4" Center="+304153.000+1203947.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">DADAT/D122R</Line>
     <Label LabelOrientation="NE">
       <Point Name="D122R">D122R</Point>
