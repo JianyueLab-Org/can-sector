@@ -2,6 +2,7 @@
 <Sectors>
   <Sector Name="HKAP" Callsign="ZJHK_APP" FullName="Haikou Approach" Frequency="119.150">
     <Volumes>ZJHK APP</Volumes>
+    <ResponsibleSectors>HKT</ResponsibleSectors>
   </Sector>
   <Sector Name="HKT" Callsign="ZJHK_TWR" FullName="Haikou Tower" Frequency="118.550">
     <Volumes>ZJHK TWR</Volumes>
@@ -11,12 +12,14 @@
   </Sector>
   <Sector Name="SYAP" Callsign="ZJSY_APP" FullName="Sanya Approach" Frequency="125.550">
     <Volumes>ZJSY APP</Volumes>
+    <ResponsibleSectors>QHT,SYT</ResponsibleSectors>
   </Sector>
   <Sector Name="SA" Callsign="ZJSY_CTR" FullName="Sanya Control" Frequency="120.500">
     <ResponsibleSectors>SAN,SAS</ResponsibleSectors>
   </Sector>
   <Sector Name="SAN" Callsign="ZJSY_N_CTR" FullName="Sanya Control" Frequency="133.200">
     <Volumes>ZJSY_N_CTR</Volumes>
+    <ResponsibleSectors>HKAP,SYAP</ResponsibleSectors>
   </Sector>
   <Sector Name="SAS" Callsign="ZJSY_S_CTR" FullName="Sanya Control" Frequency="130.200">
     <Volumes>ZJSY_S_CTR</Volumes>
