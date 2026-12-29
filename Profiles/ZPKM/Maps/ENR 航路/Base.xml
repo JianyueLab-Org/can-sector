@@ -29,6 +29,9 @@
       <Point>KDJ.V69.WFX</Point>
     </Line>
     <Line Width="0.8">
+      <Point>UXESA.V71.RURSO</Point>
+    </Line>
+    <Line Width="0.8">
       <Point>BSE.V86.QNX</Point>
     </Line>
     <Line Width="0.8">
@@ -77,7 +80,7 @@
       <Point>VIPIB.W17.KAMAX</Point>
     </Line>
     <Line Width="0.8">
-      <Point>OMBON.W179.ELKAL</Point>
+      <Point>OMBON.W179.MASRO</Point>
     </Line>
     <Line Width="0.8">
       <Point>TAMUS.W180.ELBAV</Point>
@@ -161,6 +164,12 @@
       <Point>AVDIG.W278.DUMAX</Point>
     </Line>
     <Line Width="0.8">
+      <Point>TOKIR.W295.POMOD</Point>
+    </Line>
+    <Line Width="0.8">
+      <Point>MASRO.W296.UBSUM</Point>
+    </Line>
+    <Line Width="0.8">
       <Point>DS.W3.KWE</Point>
     </Line>
     <Line Width="0.8">
@@ -183,6 +192,12 @@
     </Line>
     <Line Width="0.8">
       <Point>LJA.W535.CEH</Point>
+    </Line>
+    <Line Width="0.8">
+      <Point>BIDRU.W549.SGM</Point>
+    </Line>
+    <Line Width="0.8">
+      <Point>EXUTU.W550.UPKIL</Point>
     </Line>
     <Line Width="0.8">
       <Point>KWE.W584.LIKRI</Point>
@@ -253,6 +268,9 @@
       <Point>AVLOP.L770.SAGAG</Point>
     </Line>
     <Line Width="0.9">
+      <Point>IVSAS.L879.EXUTU</Point>
+    </Line>
+    <Line Width="0.9">
       <Point>KADKI.L888.BIDRU</Point>
     </Line>
     <Line Width="0.9">
@@ -291,7 +309,7 @@
       <Point>SGM.G212.ONEBA</Point>
     </Line>
     <Line Width="1.1">
-      <Point>LAGEX.G586.SJG</Point>
+      <Point>LAGEX.G586.GURUB</Point>
     </Line>
     <Line Width="1.1">
       <Point>ADBAG.R471.KATBO</Point>
@@ -301,9 +319,9 @@
     <Label LabelOrientation="S">
       <Point Name="B213">UBRAB</Point>
       <Point Name="B330">LEVTO</Point>
-      <Point Name="W179">WLY</Point>
+      <Point Name="W179">IGNAK</Point>
+      <Point Name="A581">XISLI</Point>
       <Point Name="W9">DCH</Point>
-      <Point Name="A581">LPS</Point>
       <Point Name="W80">FLG</Point>
       <Point Name="G212">BHS</Point>
       <Point Name="L888">UKDAB</Point>
@@ -330,12 +348,15 @@
       <Point Name="V50">OTLEK</Point>
       <Point Name="W182">UBDID</Point>
       <Point Name="W232">PAMLO</Point>
+      <Point Name="W296">BUSTU</Point>
+      <Point Name="W549">UPKIL</Point>
       <Point Name="W666">VINEX</Point>
       <Point Name="V158">URGEG</Point>
       <Point Name="V86">TESIL</Point>
       <Point Name="W136">SARPO</Point>
-      <Point Name="W137">NODIB</Point>
+      <Point Name="W137">IGDAS</Point>
       <Point Name="W146">GULOT</Point>
+      <Point Name="W181">TOKIR</Point>
       <Point Name="W237">IPLOL</Point>
       <Point Name="W238">WESTI</Point>
       <Point Name="W260">ENPAT</Point>
@@ -344,15 +365,16 @@
       <Point Name="W500">DM</Point>
       <Point Name="W586">AVBOB</Point>
       <Point Name="W632">TOSEM</Point>
+      <Point Name="L879">UXESA</Point>
       <Point Name="V149">ESLIR</Point>
       <Point Name="V156">CKG</Point>
       <Point Name="V157">KADVA</Point>
       <Point Name="V38">TOSIM</Point>
+      <Point Name="V71">ELASU</Point>
       <Point Name="W145">KABNO</Point>
       <Point Name="W148">IGRID</Point>
       <Point Name="W16">LEDIM</Point>
       <Point Name="W168">GUTVI</Point>
-      <Point Name="W181">ELBAV</Point>
       <Point Name="W225">GODUL</Point>
       <Point Name="W235">VIMAM</Point>
       <Point Name="W25">XYO</Point>
@@ -360,13 +382,12 @@
       <Point Name="W510">TAPUN</Point>
       <Point Name="W585">LEBIV</Point>
       <Point Name="W678">SEGDA</Point>
-      <Point Name="W682">DAGVO</Point>
+      <Point Name="W682">LAGEX</Point>
       <Point Name="B218">SAGAG</Point>
-      <Point Name="G586">LAGEX</Point>
       <Point Name="R471">ADBAG</Point>
       <Point Name="W12">IBVUL</Point>
       <Point Name="W143">DJT</Point>
-      <Point Name="W147">ELASU</Point>
+      <Point Name="W147">IDPUG</Point>
       <Point Name="W149">XFA</Point>
       <Point Name="W150">LXI</Point>
       <Point Name="W17">VIPIB</Point>
@@ -375,12 +396,11 @@
       <Point Name="W245">OVRAL</Point>
       <Point Name="W526">DUMIX</Point>
       <Point Name="W535">LJA</Point>
-      <Point Name="W584">KWE</Point>
+      <Point Name="W584">LIKRI</Point>
       <Point Name="W633">GMA</Point>
       <Point Name="W641">JHG</Point>
       <Point Name="W642">BIDRU</Point>
       <Point Name="W679">MYD</Point>
-      <Point Name="W681">LIDMA</Point>
       <Point Name="Y2">LUVAR</Point>
     </Label>
   </Map>
@@ -484,6 +504,7 @@
       <Point>BUBSU</Point>
       <Point>BUPMI</Point>
       <Point>BURGI</Point>
+      <Point>BUSTU</Point>
       <Point>BUVUR</Point>
       <Point>DADOL</Point>
       <Point>DAGDI</Point>
@@ -510,6 +531,7 @@
       <Point>ESNIB</Point>
       <Point>ESPEG</Point>
       <Point>EXUMO</Point>
+      <Point>EXUTU</Point>
       <Point>GODUL</Point>
       <Point>GOMON</Point>
       <Point>GUKEX</Point>
@@ -531,6 +553,7 @@
       <Point>IGEKA</Point>
       <Point>IGELA</Point>
       <Point>IGIRO</Point>
+      <Point>IGLEM</Point>
       <Point>IGLEX</Point>
       <Point>IGLUD</Point>
       <Point>IGNAK</Point>
@@ -539,6 +562,7 @@
       <Point>IGUNI</Point>
       <Point>IKONI</Point>
       <Point>IKUBI</Point>
+      <Point>INTUB</Point>
       <Point>INVOG</Point>
       <Point>IPDOX</Point>
       <Point>IPLOL</Point>
@@ -611,6 +635,7 @@
       <Point>OPAMU</Point>
       <Point>OPUNO</Point>
       <Point>ORIPI</Point>
+      <Point>OSAKO</Point>
       <Point>OSPAP</Point>
       <Point>OTBIM</Point>
       <Point>OTGIN</Point>
@@ -627,6 +652,7 @@
       <Point>PONEP</Point>
       <Point>RIRKI</Point>
       <Point>RUPIL</Point>
+      <Point>RURSO</Point>
       <Point>SAGAG</Point>
       <Point>SAGPI</Point>
       <Point>SAMIV</Point>
@@ -645,6 +671,7 @@
       <Point>TAXOR</Point>
       <Point>TEPOT</Point>
       <Point>TESIL</Point>
+      <Point>TOKIR</Point>
       <Point>TOREG</Point>
       <Point>TOSEM</Point>
       <Point>TOSIM</Point>
@@ -665,12 +692,14 @@
       <Point>UKDAB</Point>
       <Point>UNSUV</Point>
       <Point>UPGED</Point>
+      <Point>UPKIL</Point>
       <Point>UPKUS</Point>
       <Point>URGAV</Point>
       <Point>URGEG</Point>
       <Point>URGIX</Point>
       <Point>URGUS</Point>
       <Point>UXAXU</Point>
+      <Point>UXESA</Point>
       <Point>VABKU</Point>
       <Point>VAMSI</Point>
       <Point>VEDPO</Point>
@@ -787,6 +816,7 @@
       <Point Name="BUBSU">BUBSU</Point>
       <Point Name="BUPMI">BUPMI</Point>
       <Point Name="BURGI">BURGI</Point>
+      <Point Name="BUSTU">BUSTU</Point>
       <Point Name="BUVUR">BUVUR</Point>
       <Point Name="DADOL">DADOL</Point>
       <Point Name="DAGDI">DAGDI</Point>
@@ -813,6 +843,7 @@
       <Point Name="ESNIB">ESNIB</Point>
       <Point Name="ESPEG">ESPEG</Point>
       <Point Name="EXUMO">EXUMO</Point>
+      <Point Name="EXUTU">EXUTU</Point>
       <Point Name="GODUL">GODUL</Point>
       <Point Name="GOMON">GOMON</Point>
       <Point Name="GUKEX">GUKEX</Point>
@@ -834,6 +865,7 @@
       <Point Name="IGEKA">IGEKA</Point>
       <Point Name="IGELA">IGELA</Point>
       <Point Name="IGIRO">IGIRO</Point>
+      <Point Name="IGLEM">IGLEM</Point>
       <Point Name="IGLEX">IGLEX</Point>
       <Point Name="IGLUD">IGLUD</Point>
       <Point Name="IGNAK">IGNAK</Point>
@@ -842,6 +874,7 @@
       <Point Name="IGUNI">IGUNI</Point>
       <Point Name="IKONI">IKONI</Point>
       <Point Name="IKUBI">IKUBI</Point>
+      <Point Name="INTUB">INTUB</Point>
       <Point Name="INVOG">INVOG</Point>
       <Point Name="IPDOX">IPDOX</Point>
       <Point Name="IPLOL">IPLOL</Point>
@@ -914,6 +947,7 @@
       <Point Name="OPAMU">OPAMU</Point>
       <Point Name="OPUNO">OPUNO</Point>
       <Point Name="ORIPI">ORIPI</Point>
+      <Point Name="OSAKO">OSAKO</Point>
       <Point Name="OSPAP">OSPAP</Point>
       <Point Name="OTBIM">OTBIM</Point>
       <Point Name="OTGIN">OTGIN</Point>
@@ -930,6 +964,7 @@
       <Point Name="PONEP">PONEP</Point>
       <Point Name="RIRKI">RIRKI</Point>
       <Point Name="RUPIL">RUPIL</Point>
+      <Point Name="RURSO">RURSO</Point>
       <Point Name="SAGAG">SAGAG</Point>
       <Point Name="SAGPI">SAGPI</Point>
       <Point Name="SAMIV">SAMIV</Point>
@@ -948,6 +983,7 @@
       <Point Name="TAXOR">TAXOR</Point>
       <Point Name="TEPOT">TEPOT</Point>
       <Point Name="TESIL">TESIL</Point>
+      <Point Name="TOKIR">TOKIR</Point>
       <Point Name="TOREG">TOREG</Point>
       <Point Name="TOSEM">TOSEM</Point>
       <Point Name="TOSIM">TOSIM</Point>
@@ -968,12 +1004,14 @@
       <Point Name="UKDAB">UKDAB</Point>
       <Point Name="UNSUV">UNSUV</Point>
       <Point Name="UPGED">UPGED</Point>
+      <Point Name="UPKIL">UPKIL</Point>
       <Point Name="UPKUS">UPKUS</Point>
       <Point Name="URGAV">URGAV</Point>
       <Point Name="URGEG">URGEG</Point>
       <Point Name="URGIX">URGIX</Point>
       <Point Name="URGUS">URGUS</Point>
       <Point Name="UXAXU">UXAXU</Point>
+      <Point Name="UXESA">UXESA</Point>
       <Point Name="VABKU">VABKU</Point>
       <Point Name="VAMSI">VAMSI</Point>
       <Point Name="VEDPO">VEDPO</Point>

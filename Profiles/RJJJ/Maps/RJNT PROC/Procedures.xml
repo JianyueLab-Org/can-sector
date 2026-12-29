@@ -87,7 +87,7 @@
       <Point Name="IKUJI">+37.038194+137.492369</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID CONV · RAICH1 02" Priority="4" Center="+363854.000+1371115.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · RAICH2 02" Priority="4" Center="+363854.000+1371115.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">+36.811925+137.275453/+36.819208+137.131533</Line>
     <Label LabelOrientation="NE">
       <Point Name="D031J">+36.811925+137.275453</Point>

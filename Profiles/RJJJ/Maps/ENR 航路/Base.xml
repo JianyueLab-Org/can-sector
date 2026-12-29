@@ -588,7 +588,7 @@
       <Point>+34.858006+136.803169</Point>
       <Point>+42.699903+141.686167</Point>
       <Point>+27.088289+142.218828</Point>
-      <Point>+35.726683+140.799911</Point>
+      <Point>+35.726511+140.799444</Point>
       <Point>+33.676208+130.389628</Point>
       <Point>+37.224306+140.437086</Point>
       <Point>+34.038425+131.545742</Point>
@@ -626,12 +626,12 @@
       <Point>+34.212497+134.022592</Point>
       <Point>+32.834803+130.841514</Point>
       <Point>+26.371869+126.722064</Point>
+      <Point>+36.637847+137.186253</Point>
       <Point>+35.397056+139.904497</Point>
       <Point>+34.747353+137.710058</Point>
       <Point>+36.155975+137.919817</Point>
       <Point>+33.328972+130.413147</Point>
       <Point>+25.854483+131.263789</Point>
-      <Point>+38.142997+140.923347</Point>
       <Point>+40.703783+141.381131</Point>
       <Point>+34.771667+131.138056</Point>
       <Point>+24.777392+125.293408</Point>
@@ -726,7 +726,7 @@
       <Point Name="CBE">+34.858006+136.803169</Point>
       <Point Name="CHE">+42.699903+141.686167</Point>
       <Point Name="CIT">+27.088289+142.218828</Point>
-      <Point Name="CVT">+35.726683+140.799911</Point>
+      <Point Name="CVT">+35.726511+140.799444</Point>
       <Point Name="DGC">+33.676208+130.389628</Point>
       <Point Name="FKE">+37.224306+140.437086</Point>
       <Point Name="FMT">+34.038425+131.545742</Point>
@@ -764,12 +764,12 @@
       <Point Name="KTE">+34.212497+134.022592</Point>
       <Point Name="KUE">+32.834803+130.841514</Point>
       <Point Name="KXC">+26.371869+126.722064</Point>
+      <Point Name="KXE">+36.637847+137.186253</Point>
       <Point Name="KZT">+35.397056+139.904497</Point>
       <Point Name="LHT">+34.747353+137.710058</Point>
       <Point Name="MBE">+36.155975+137.919817</Point>
       <Point Name="MBT">+33.328972+130.413147</Point>
       <Point Name="MDE">+25.854483+131.263789</Point>
-      <Point Name="MGE">+38.142997+140.923347</Point>
       <Point Name="MIS">+40.703783+141.381131</Point>
       <Point Name="MIT">+34.771667+131.138056</Point>
       <Point Name="MJC">+24.777392+125.293408</Point>

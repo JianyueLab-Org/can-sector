@@ -137,6 +137,9 @@
       <Point>KADUG.V55.ENVEN</Point>
     </Line>
     <Line Width="0.8">
+      <Point>REGAV.V6.ABVOK</Point>
+    </Line>
+    <Line Width="0.8">
       <Point>SOUSA.V601.DOTMI</Point>
     </Line>
     <Line Width="0.8">
@@ -614,7 +617,7 @@
   </Map>
   <Map Name="航路名" Type="System2" Priority="3" Center="+312945.000+1195612.000" CustomColourName="AirwayText">
     <Label LabelOrientation="S">
-      <Point Name="A470">OSPAM</Point>
+      <Point Name="A470">AKEKO</Point>
       <Point Name="B221">AND</Point>
       <Point Name="A593">ATVAD</Point>
       <Point Name="W4">BUGPA</Point>
@@ -1105,6 +1108,7 @@
       <Point>PULES</Point>
       <Point>PUMID</Point>
       <Point>RALTS</Point>
+      <Point>REGAV</Point>
       <Point>REMIM</Point>
       <Point>REPOL</Point>
       <Point>RIBVI</Point>
@@ -1546,6 +1550,7 @@
       <Point Name="PULES">PULES</Point>
       <Point Name="PUMID">PUMID</Point>
       <Point Name="RALTS">RALTS</Point>
+      <Point Name="REGAV">REGAV</Point>
       <Point Name="REMIM">REMIM</Point>
       <Point Name="REPOL">REPOL</Point>
       <Point Name="RIBVI">RIBVI</Point>
