@@ -14,10 +14,22 @@ internal sealed class Holder
 /// <summary>
 /// 配置包各扇区由谁覆盖。管制员坐在他所挂频率对应的扇区（199.998 不算），也坐在与登录呼号同名的扇区；
 /// 没人坐的扇区归上级扇区（把它列为下属扇区的那个）的持有者，即配置包的接管顺序。
+/// 上级同属一个进近、再往上却归不同区域分扇的，在 OnlineSectors.txt 写 takeover=席位:依次接管的席位，代替上级扇区。
 /// </summary>
 internal static class Coverage
 {
     private const int NoFrequencyKhz = 199998;
+    private static Dictionary<string, string[]> takeover = [];
+
+    /// <param name="options">配置包目录的 OnlineSectors.txt。</param>
+    public static void LoadTakeover(string options)
+    {
+        takeover = [];
+        if (!File.Exists(options)) return;
+        foreach (var line in File.ReadAllLines(options).Select(l => l.Replace(" ", "")).Where(l => l.StartsWith("takeover=", StringComparison.Ordinal)))
+            if (line["takeover=".Length..].Split(':') is [var seat, var order])
+                takeover[Key(seat)] = order.Split(',').Select(Key).ToArray();
+    }
 
     /// <summary>呼号比较时不计接替用的多余下划线：ZBAA__CTR = ZBAA_CTR。</summary>
     public static string Key(string? callsign) =>
@@ -92,6 +104,7 @@ internal static class Coverage
             foreach (var child in s.SubSectors)
                 if (child != s) parent.TryAdd(child, s);
         var owners = new Dictionary<SectorsVolumes.Sector, string?>();
+        string? Seated(string callsign) => sectors.Where(s => Key(s.Callsign) == callsign).Select(s => seated.GetValueOrDefault(s)).FirstOrDefault(o => o != null);
         foreach (var s in sectors)
         {
             var seen = new HashSet<SectorsVolumes.Sector>();
@@ -99,6 +112,11 @@ internal static class Coverage
             for (var cur = s; seen.Add(cur);)
             {
                 if (seated.TryGetValue(cur, out var o)) { owner = o; break; }
+                if (takeover.TryGetValue(Key(cur.Callsign), out var order))
+                {
+                    owner = order.Select(Seated).FirstOrDefault(o => o != null);
+                    break;
+                }
                 if (!parent.TryGetValue(cur, out var up)) break;
                 cur = up;
             }

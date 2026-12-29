@@ -21,6 +21,7 @@ public sealed class Plugin : ICanPlugin
     {
         Guard.Load();
         Extend.Load(pluginDirectory);
+        Coverage.LoadTakeover(Path.Combine(pluginDirectory, "..", "..", "OnlineSectors.txt"));
         windows = mainWindow.FindControl<MenuItem>("WindowsMenu");
         if (windows != null)
         {
