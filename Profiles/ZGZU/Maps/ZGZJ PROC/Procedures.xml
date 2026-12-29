@@ -42,7 +42,7 @@
       <Point Name="ZJ513">ZJ513</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID CONV · AGTEL8 15 33" Priority="4" Center="+212901.000+1103538.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID RNAV · AGTEL8 15 33" Priority="4" Center="+212901.000+1103538.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">ZJ513/WUQ</Line>
     <Line Width="0.8" Pattern="Dashed">WUQ/IDALI</Line>
     <Line Width="0.8" Pattern="Dashed">IDALI/AGTEL</Line>
@@ -97,7 +97,7 @@
       <Point Name="WUQ">WUQ</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID CONV · SIKOU8 15 33" Priority="4" Center="+212901.000+1103538.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID RNAV · SIKOU8 15 33" Priority="4" Center="+212901.000+1103538.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">ZJ513/WUQ</Line>
     <Line Width="0.8" Pattern="Dashed">WUQ/ZJ417</Line>
     <Line Width="0.8" Pattern="Dashed">ZJ417/GIVIV</Line>
@@ -128,7 +128,7 @@
       <Point Name="WUQ">WUQ</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR CONV · AGTEL9 15 33" Priority="4" Center="+212901.000+1103538.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR RNAV · AGTEL9 15 33" Priority="4" Center="+212901.000+1103538.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">AGTEL/RULOR</Line>
     <Line Width="0.8">RULOR/ODODU</Line>
     <Line Width="0.8">ODODU/ZJ405</Line>
@@ -165,7 +165,7 @@
       <Point Name="WUQ">WUQ</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR CONV · BHY9 15 33" Priority="4" Center="+212901.000+1103538.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR RNAV · BHY9 15 33" Priority="4" Center="+212901.000+1103538.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">BHY/KIMOG</Line>
     <Line Width="0.8">KIMOG/ZJ509</Line>
     <Line Width="0.8">ZJ509/RULOR</Line>
@@ -202,7 +202,7 @@
       <Point Name="WUQ">WUQ</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR CONV · BIGR9 15 33" Priority="4" Center="+212901.000+1103538.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR RNAV · BIGR9 15 33" Priority="4" Center="+212901.000+1103538.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">BIGRO/GIVIV</Line>
     <Line Width="0.8">GIVIV/ZJ405</Line>
     <Line Width="0.8">ZJ405/ZJ404</Line>
@@ -233,7 +233,7 @@
       <Point Name="WUQ">WUQ</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR CONV · SIKOU9 15 33" Priority="4" Center="+212901.000+1103538.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR RNAV · SIKOU9 15 33" Priority="4" Center="+212901.000+1103538.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">SIKOU/GIVIV</Line>
     <Line Width="0.8">GIVIV/ZJ405</Line>
     <Line Width="0.8">ZJ405/ZJ404</Line>

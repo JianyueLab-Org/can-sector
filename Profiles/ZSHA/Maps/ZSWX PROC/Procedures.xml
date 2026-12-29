@@ -78,7 +78,7 @@
       <Point Name="WX211">WX211</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · ESB01D 03" Priority="4" Center="+312941.000+1202546.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · ESB01D 03" Priority="4" Center="+312941.000+1202546.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">D025D/D025G</Line>
     <Line Width="0.8" Pattern="Dashed">D025G/SASAN</Line>
     <Line Width="0.8" Pattern="Dashed">SASAN/ESBAG</Line>
@@ -89,7 +89,7 @@
       <Point Name="SASAN">SASAN</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · ESB11D 21" Priority="4" Center="+312941.000+1202546.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · ESB11D 21" Priority="4" Center="+312941.000+1202546.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">D205F/SASAN</Line>
     <Line Width="0.8" Pattern="Dashed">SASAN/ESBAG</Line>
     <Label LabelOrientation="NE">
@@ -168,7 +168,7 @@
       <Point Name="WX302">WX302</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · PIM01D 03" Priority="4" Center="+312941.000+1202546.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · PIM01D 03" Priority="4" Center="+312941.000+1202546.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">D025D/D025G</Line>
     <Line Width="0.8" Pattern="Dashed">D025G/SASAN</Line>
     <Line Width="0.8" Pattern="Dashed">SASAN/VMB</Line>
@@ -181,7 +181,7 @@
       <Point Name="VMB">VMB</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · PIM02D 03" Priority="4" Center="+312941.000+1202546.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · PIM02D 03" Priority="4" Center="+312941.000+1202546.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">D025D/D025G</Line>
     <Line Width="0.8" Pattern="Dashed">VMB/PIMOL</Line>
     <Label LabelOrientation="NE">
@@ -191,7 +191,7 @@
       <Point Name="VMB">VMB</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · PIM11D 21" Priority="4" Center="+312941.000+1202546.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · PIM11D 21" Priority="4" Center="+312941.000+1202546.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">D205F/SASAN</Line>
     <Line Width="0.8" Pattern="Dashed">SASAN/VMB</Line>
     <Line Width="0.8" Pattern="Dashed">VMB/PIMOL</Line>

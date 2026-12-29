@@ -79,7 +79,7 @@
       <Point Name="MD26">MD26</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · MAGI6D 26" Priority="4" Center="+393233.000+0760112.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · MAGI6D 26" Priority="4" Center="+393233.000+0760112.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">D126T/MAGIV</Line>
     <Label LabelOrientation="NE">
       <Point Name="D126T">D126T</Point>
@@ -157,14 +157,14 @@
       <Point Name="SH604">SH604</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · MAGI6A 26" Priority="4" Center="+393233.000+0760112.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · MAGI6A 26" Priority="4" Center="+393233.000+0760112.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">MAGIV/D126Q</Line>
     <Label LabelOrientation="NE">
       <Point Name="D126Q">D126Q</Point>
       <Point Name="MAGIV">MAGIV</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · MAGI6B 26" Priority="4" Center="+393233.000+0760112.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · MAGI6B 26" Priority="4" Center="+393233.000+0760112.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">MAGIV/D126Q</Line>
     <Line Width="0.8">D126Q/KHG</Line>
     <Label LabelOrientation="NE">
@@ -200,7 +200,7 @@
       <Point Name="SH807">SH807</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · OGIG6A 26" Priority="4" Center="+393233.000+0760112.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · OGIG6A 26" Priority="4" Center="+393233.000+0760112.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">OGIGI/KHG30</Line>
     <Line Width="0.8">KHG30/KHG</Line>
     <Label LabelOrientation="NE">
@@ -220,7 +220,7 @@
       <Point Name="SH706">SH706</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · OGIG8A 08" Priority="4" Center="+393233.000+0760112.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · OGIG8A 08" Priority="4" Center="+393233.000+0760112.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">OGIGI/KHG30</Line>
     <Line Width="0.8">KHG30/KHG</Line>
     <Label LabelOrientation="NE">
@@ -242,7 +242,7 @@
       <Point Name="SH808">SH808</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · PUBU6A 26" Priority="4" Center="+393233.000+0760112.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · PUBU6A 26" Priority="4" Center="+393233.000+0760112.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">PUBUR/KHG45</Line>
     <Line Width="0.8">KHG45/D058T</Line>
     <Label LabelOrientation="NE">
@@ -251,7 +251,7 @@
       <Point Name="PUBUR">PUBUR</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · PUBU6B 26" Priority="4" Center="+393233.000+0760112.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · PUBU6B 26" Priority="4" Center="+393233.000+0760112.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">PUBUR/KHG45</Line>
     <Line Width="0.8">KHG45/D058T</Line>
     <Line Width="0.8">D058T/KHG</Line>

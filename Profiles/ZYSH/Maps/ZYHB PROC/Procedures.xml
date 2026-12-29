@@ -351,7 +351,7 @@
       <Point Name="PUMUP">PUMUP</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · DUKR8L 23R" Priority="4" Center="+453725.000+1261501.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · DUKR8L 23R" Priority="4" Center="+453725.000+1261501.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">LS/D216Y</Line>
     <Line Width="0.8" Pattern="Dashed">D216Y/PUMUP</Line>
     <Line Width="0.8" Pattern="Dashed">PUMUP/DUKIR</Line>
@@ -377,7 +377,7 @@
       <Point Name="PUMUP">PUMUP</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · DUKR9L 23L" Priority="4" Center="+453725.000+1261501.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · DUKR9L 23L" Priority="4" Center="+453725.000+1261501.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">LS/D216Y</Line>
     <Line Width="0.8" Pattern="Dashed">D216Y/PUMUP</Line>
     <Line Width="0.8" Pattern="Dashed">PUMUP/DUKIR</Line>
@@ -949,7 +949,7 @@
       <Point Name="IGADO">IGADO</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · IGAD1M 05L 05R" Priority="4" Center="+453725.000+1261501.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · IGAD1M 05L 05R" Priority="4" Center="+453725.000+1261501.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">IGADO/HRB27</Line>
     <Line Width="0.8">HRB27/HRB</Line>
     <Label LabelOrientation="NE">
@@ -996,7 +996,7 @@
       <Point Name="IGADO">IGADO</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · IGAD9M 23L 23R" Priority="4" Center="+453725.000+1261501.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · IGAD9M 23L 23R" Priority="4" Center="+453725.000+1261501.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">IGADO/HRB27</Line>
     <Line Width="0.8">HRB27/HRB</Line>
     <Label LabelOrientation="NE">
@@ -1022,7 +1022,7 @@
       <Point Name="KETOV">KETOV</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · KETV1M 05L 05R" Priority="4" Center="+453725.000+1261501.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · KETV1M 05L 05R" Priority="4" Center="+453725.000+1261501.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">KETOV/D143P</Line>
     <Line Width="0.8">D143P/HRB</Line>
     <Label LabelOrientation="NE">
@@ -1084,7 +1084,7 @@
       <Point Name="KETOV">KETOV</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · KETV9M 23L 23R" Priority="4" Center="+453725.000+1261501.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · KETV9M 23L 23R" Priority="4" Center="+453725.000+1261501.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">KETOV/D143P</Line>
     <Line Width="0.8">D143P/HRB</Line>
     <Label LabelOrientation="NE">

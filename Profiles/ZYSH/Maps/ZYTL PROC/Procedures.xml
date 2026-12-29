@@ -343,7 +343,7 @@
       <Point Name="TL411">TL411</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · SAN01D 10" Priority="4" Center="+385756.000+1213220.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · SAN01D 10" Priority="4" Center="+385756.000+1213220.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">D013D/DBL</Line>
     <Line Width="0.8" Pattern="Dashed">DBL/POVAG</Line>
     <Line Width="0.8" Pattern="Dashed">POVAG/SANKO</Line>
@@ -1277,7 +1277,7 @@
       <Point Name="UDETI">UDETI</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · RUP11A 28" Priority="4" Center="+385756.000+1213220.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · RUP11A 28" Priority="4" Center="+385756.000+1213220.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">RUPID/UDETI</Line>
     <Line Width="0.8">UDETI/D128S</Line>
     <Label LabelOrientation="NE">

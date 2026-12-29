@@ -249,7 +249,7 @@
       <Point Name="SGM">SGM</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · ELAS6D 03 04R" Priority="4" Center="+250614.000+1025635.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · ELAS6D 03 04R" Priority="4" Center="+250614.000+1025635.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">XFA/D306F</Line>
     <Line Width="0.8" Pattern="Dashed">D306F/SGM</Line>
     <Line Width="0.8" Pattern="Dashed">SGM/ELASU</Line>
@@ -338,7 +338,7 @@
       <Point Name="SGM">SGM</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · GULO6D 03 04R" Priority="4" Center="+250614.000+1025635.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · GULO6D 03 04R" Priority="4" Center="+250614.000+1025635.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">XFA/D306F</Line>
     <Line Width="0.8" Pattern="Dashed">D306F/SGM</Line>
     <Line Width="0.8" Pattern="Dashed">SGM/GULOT</Line>

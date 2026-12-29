@@ -59,7 +59,7 @@
       <Point Name="TOSEM">TOSEM</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · TOSE6W 23" Priority="4" Center="+242405.000+0983155.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · TOSE6W 23" Priority="4" Center="+242405.000+0983155.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">LUM/D086I</Line>
     <Line Width="0.8" Pattern="Dashed">D086I/TOSEM</Line>
     <Label LabelOrientation="NE">
@@ -119,7 +119,7 @@
       <Point Name="TOSEM">TOSEM</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · TOSE0L 23" Priority="4" Center="+242405.000+0983155.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · TOSE0L 23" Priority="4" Center="+242405.000+0983155.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">TOSEM/D086O</Line>
     <Line Width="0.8">D086O/LUM</Line>
     <Label LabelOrientation="NE">

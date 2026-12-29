@@ -8,6 +8,7 @@
   </Sector>
   <Sector Name="WUA" Callsign="ZWWW_APP" FullName="Urumqi Approach" Frequency="120.250">
     <Volumes>ZWWW APP</Volumes>
+    <ResponsibleSectors>WWT</ResponsibleSectors>
   </Sector>
   <Sector Name="WU" Callsign="ZWWW_CTR" FullName="Urumqi Control" Frequency="118.900">
     <ResponsibleSectors>WUE,WUS,WUW</ResponsibleSectors>
@@ -17,12 +18,21 @@
   </Sector>
   <Sector Name="WUS" Callsign="ZWWW_S_CTR" FullName="Urumqi Control" Frequency="118.975">
     <Volumes>ZWWW_S_CTR</Volumes>
+    <ResponsibleSectors>SHT,TNT,WUS1</ResponsibleSectors>
+  </Sector>
+  <Sector Name="WUS1" Callsign="ZWWW_S1_CTR" FullName="Urumqi Control" Frequency="125.325">
+    <Volumes>ZWWW_S1_CTR</Volumes>
   </Sector>
   <Sector Name="WWT" Callsign="ZWWW_TWR" FullName="Tianshan Tower" Frequency="118.100">
     <Volumes>ZWWW TWR</Volumes>
   </Sector>
   <Sector Name="WUW" Callsign="ZWWW_W_CTR" FullName="Urumqi Control" Frequency="128.150">
     <Volumes>ZWWW_W_CTR</Volumes>
+    <ResponsibleSectors>WUW1</ResponsibleSectors>
+  </Sector>
+  <Sector Name="WUW1" Callsign="ZWWW_W1_CTR" FullName="Urumqi Control" Frequency="119.300">
+    <Volumes>ZWWW_W1_CTR</Volumes>
+    <ResponsibleSectors>WUA,YNT</ResponsibleSectors>
   </Sector>
   <Sector Name="YNT" Callsign="ZWYN_TWR" FullName="Yining Tower" Frequency="118.700">
     <Volumes>ZWYN TWR</Volumes>

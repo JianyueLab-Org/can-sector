@@ -139,14 +139,14 @@
       <Point Name="QZ209">QZ209</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · DOVP1D 05" Priority="4" Center="+243239.000+1180740.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · DOVP1D 05" Priority="4" Center="+243239.000+1180740.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">XMN29/DOVPU</Line>
     <Label LabelOrientation="NE">
       <Point Name="DOVPU">DOVPU</Point>
       <Point Name="XMN29">XMN29</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · DOVP3C 23" Priority="4" Center="+243239.000+1180740.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · DOVP3C 23" Priority="4" Center="+243239.000+1180740.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">XLN/D052K</Line>
     <Line Width="0.8" Pattern="Dashed">D052K/DOVPU</Line>
     <Label LabelOrientation="NE">
@@ -197,7 +197,7 @@
       <Point Name="XLN">XLN</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · NUSP3C 23" Priority="4" Center="+243239.000+1180740.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · NUSP3C 23" Priority="4" Center="+243239.000+1180740.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">D219Q/NUSPA</Line>
     <Label LabelOrientation="NE">
       <Point Name="D219Q">D219Q</Point>
@@ -275,7 +275,7 @@
       <Point Name="XLN">XLN</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · ENVE4B 23" Priority="4" Center="+243239.000+1180740.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · ENVE4B 23" Priority="4" Center="+243239.000+1180740.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">ENVEN/ATSAB</Line>
     <Line Width="0.8">ATSAB/D052X</Line>
     <Label LabelOrientation="NE">
@@ -322,7 +322,7 @@
       <Point Name="XLN">XLN</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · TEBO2A 05" Priority="4" Center="+243239.000+1180740.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · TEBO2A 05" Priority="4" Center="+243239.000+1180740.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">TEBON/D232O</Line>
     <Label LabelOrientation="NE">
       <Point Name="D232O">D232O</Point>

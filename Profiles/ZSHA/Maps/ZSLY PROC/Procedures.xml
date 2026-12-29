@@ -127,7 +127,7 @@
       <Point Name="OVTIT">OVTIT</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · AVP01A 01" Priority="4" Center="+350257.000+1182443.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · AVP01A 01" Priority="4" Center="+350257.000+1182443.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">AVPEP/D254M</Line>
     <Line Width="0.8">D254M/LNY</Line>
     <Label LabelOrientation="NE">
@@ -136,7 +136,7 @@
       <Point Name="LNY">LNY</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · AVP11A 19" Priority="4" Center="+350257.000+1182443.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · AVP11A 19" Priority="4" Center="+350257.000+1182443.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">AVPEP/D254M</Line>
     <Line Width="0.8">D254M/LNY</Line>
     <Label LabelOrientation="NE">

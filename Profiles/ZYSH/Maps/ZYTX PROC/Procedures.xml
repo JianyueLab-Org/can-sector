@@ -195,7 +195,7 @@
       <Point Name="TX557">TX557</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · KYU11D 24" Priority="4" Center="+413824.000+1232900.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · KYU11D 24" Priority="4" Center="+413824.000+1232900.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">D236M/F17</Line>
     <Line Width="0.8" Pattern="Dashed">EKVOK/KYU</Line>
     <Label LabelOrientation="NE">
@@ -431,7 +431,7 @@
       <Point Name="TX657">TX657</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · LUM12D 24" Priority="4" Center="+413824.000+1232900.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · LUM12D 24" Priority="4" Center="+413824.000+1232900.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">D236M/F17</Line>
     <Line Width="0.8" Pattern="Dashed">F17/OSUTU</Line>
     <Line Width="0.8" Pattern="Dashed">OSUTU/LUMKU</Line>
@@ -981,7 +981,7 @@
       <Point Name="TX708">TX708</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · NUB01A 06" Priority="4" Center="+413824.000+1232900.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · NUB01A 06" Priority="4" Center="+413824.000+1232900.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">NUBKI/IVPUV</Line>
     <Line Width="0.8">KYU54/F01</Line>
     <Label LabelOrientation="NE">
@@ -991,7 +991,7 @@
       <Point Name="NUBKI">NUBKI</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · NUB11A 24" Priority="4" Center="+413824.000+1232900.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · NUB11A 24" Priority="4" Center="+413824.000+1232900.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">NUBKI/IVPUV</Line>
     <Line Width="0.8">IVPUV/EKVOK</Line>
     <Line Width="0.8">EKVOK/D077Y</Line>

@@ -89,7 +89,7 @@
       <Point Name="JHG">JHG</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · BIDR1E 16" Priority="4" Center="+215825.000+1004545.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · BIDR1E 16" Priority="4" Center="+215825.000+1004545.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">BIDRU/D007Q</Line>
     <Label LabelOrientation="NE">
       <Point Name="BIDRU">BIDRU</Point>
@@ -103,7 +103,7 @@
       <Point Name="JHG">JHG</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · GUKR1E 16" Priority="4" Center="+215825.000+1004545.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · GUKR1E 16" Priority="4" Center="+215825.000+1004545.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">GUKRU/JHG</Line>
     <Line Width="0.8">JHG/D333M</Line>
     <Label LabelOrientation="NE">

@@ -71,7 +71,7 @@
       <Point Name="ES531">ES531</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · DAKR2D 01" Priority="4" Center="+301914.000+1092907.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · DAKR2D 01" Priority="4" Center="+301914.000+1092907.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">D030B/D030G</Line>
     <Line Width="0.8" Pattern="Dashed">D030G/D021E</Line>
     <Line Width="0.8" Pattern="Dashed">D021E/ENH</Line>
@@ -84,7 +84,7 @@
       <Point Name="ENH">ENH</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · DAKR8D 19" Priority="4" Center="+301914.000+1092907.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · DAKR8D 19" Priority="4" Center="+301914.000+1092907.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">D181Q/DAKOR</Line>
     <Label LabelOrientation="NE">
       <Point Name="D181Q">D181Q</Point>
@@ -113,7 +113,7 @@
       <Point Name="IGPAR">IGPAR</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · IGPA2D 01" Priority="4" Center="+301914.000+1092907.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · IGPA2D 01" Priority="4" Center="+301914.000+1092907.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">D030B/D030G</Line>
     <Line Width="0.8" Pattern="Dashed">D030G/D021E</Line>
     <Line Width="0.8" Pattern="Dashed">D021E/ENH</Line>
@@ -148,7 +148,7 @@
       <Point Name="OLPOV">OLPOV</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · OLPO2D 01" Priority="4" Center="+301914.000+1092907.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · OLPO2D 01" Priority="4" Center="+301914.000+1092907.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">D030B/D030G</Line>
     <Line Width="0.8" Pattern="Dashed">D030G/D052K</Line>
     <Line Width="0.8" Pattern="Dashed">D052K/OLPOV</Line>
@@ -159,7 +159,7 @@
       <Point Name="OLPOV">OLPOV</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · OLPO8D 19" Priority="4" Center="+301914.000+1092907.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · OLPO8D 19" Priority="4" Center="+301914.000+1092907.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">D194F/ENH</Line>
     <Line Width="0.8" Pattern="Dashed">ENH/IDNUS</Line>
     <Line Width="0.8" Pattern="Dashed">IDNUS/OLPOV</Line>
@@ -192,7 +192,7 @@
       <Point Name="SOSNU">SOSNU</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · SOSN2D 01" Priority="4" Center="+301914.000+1092907.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · SOSN2D 01" Priority="4" Center="+301914.000+1092907.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">D030B/D030G</Line>
     <Line Width="0.8" Pattern="Dashed">D030G/D030P</Line>
     <Line Width="0.8" Pattern="Dashed">D030P/D008Y</Line>
@@ -205,7 +205,7 @@
       <Point Name="SOSNU">SOSNU</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · SOSN8D 19" Priority="4" Center="+301914.000+1092907.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · SOSN8D 19" Priority="4" Center="+301914.000+1092907.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">D194F/ENH</Line>
     <Line Width="0.8" Pattern="Dashed">ENH/D008U</Line>
     <Line Width="0.8" Pattern="Dashed">D008U/SOSNU</Line>
@@ -238,7 +238,7 @@
       <Point Name="TEPOT">TEPOT</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · TEPT2D 01" Priority="4" Center="+301914.000+1092907.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · TEPT2D 01" Priority="4" Center="+301914.000+1092907.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">D030B/D030G</Line>
     <Line Width="0.8" Pattern="Dashed">D030G/D021E</Line>
     <Line Width="0.8" Pattern="Dashed">D021E/ENH</Line>
@@ -293,14 +293,14 @@
       <Point Name="POVUN">POVUN</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · ATSU8A 19" Priority="4" Center="+301914.000+1092907.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · ATSU8A 19" Priority="4" Center="+301914.000+1092907.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">ATSUD/D110T</Line>
     <Label LabelOrientation="NE">
       <Point Name="ATSUD">ATSUD</Point>
       <Point Name="D110T">D110T</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · ATSU9A 19" Priority="4" Center="+301914.000+1092907.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · ATSU9A 19" Priority="4" Center="+301914.000+1092907.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">ATSUD/D110T</Line>
     <Line Width="0.8">D110T/POVUN</Line>
     <Line Width="0.8">POVUN/ENH</Line>
@@ -320,7 +320,7 @@
       <Point Name="ES419">ES419</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · DAKR2A 01" Priority="4" Center="+301914.000+1092907.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · DAKR2A 01" Priority="4" Center="+301914.000+1092907.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">DAKOR/D181R</Line>
     <Line Width="0.8">D181R/D181M</Line>
     <Line Width="0.8">D181M/ENH</Line>
@@ -331,7 +331,7 @@
       <Point Name="ENH">ENH</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · DAKR3A 01" Priority="4" Center="+301914.000+1092907.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · DAKR3A 01" Priority="4" Center="+301914.000+1092907.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">DAKOR/D181R</Line>
     <Line Width="0.8">D181R/D181M</Line>
     <Label LabelOrientation="NE">
@@ -358,7 +358,7 @@
       <Point Name="IGPAR">IGPAR</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · IGPA2A 01" Priority="4" Center="+301914.000+1092907.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · IGPA2A 01" Priority="4" Center="+301914.000+1092907.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">IGPAR/D153J</Line>
     <Line Width="0.8">D153J/ENH</Line>
     <Label LabelOrientation="NE">
@@ -367,7 +367,7 @@
       <Point Name="IGPAR">IGPAR</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · IGPA3A 01" Priority="4" Center="+301914.000+1092907.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · IGPA3A 01" Priority="4" Center="+301914.000+1092907.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">IGPAR/D153J</Line>
     <Label LabelOrientation="NE">
       <Point Name="D153J">D153J</Point>
@@ -413,7 +413,7 @@
       <Point Name="SOSNU">SOSNU</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · SOSN2A 01" Priority="4" Center="+301914.000+1092907.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · SOSN2A 01" Priority="4" Center="+301914.000+1092907.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">SOSNU/D008T</Line>
     <Line Width="0.8">D008T/ENH</Line>
     <Label LabelOrientation="NE">
@@ -422,7 +422,7 @@
       <Point Name="SOSNU">SOSNU</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · SOSN9A 19" Priority="4" Center="+301914.000+1092907.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · SOSN9A 19" Priority="4" Center="+301914.000+1092907.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">SOSNU/D008T</Line>
     <Line Width="0.8">D008T/ENH</Line>
     <Label LabelOrientation="NE">

@@ -131,7 +131,7 @@
       <Point Name="YA205">YA205</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · VMB1D 17" Priority="4" Center="+323348.000+1194311.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · VMB1D 17" Priority="4" Center="+323348.000+1194311.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">D173E/D180K</Line>
     <Line Width="0.8" Pattern="Dashed">D180K/PIMOL</Line>
     <Line Width="0.8" Pattern="Dashed">PIMOL/VMB</Line>
@@ -142,7 +142,7 @@
       <Point Name="VMB">VMB</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · VMB3B 35" Priority="4" Center="+323348.000+1194311.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · VMB3B 35" Priority="4" Center="+323348.000+1194311.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">D353H/SJD</Line>
     <Line Width="0.8" Pattern="Dashed">SJD/PIMOL</Line>
     <Line Width="0.8" Pattern="Dashed">PIMOL/VMB</Line>
@@ -194,7 +194,7 @@
       <Point Name="YA103">YA103</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · ZJ1D 17" Priority="4" Center="+323348.000+1194311.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · ZJ1D 17" Priority="4" Center="+323348.000+1194311.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">D173E/D180K</Line>
     <Line Width="0.8" Pattern="Dashed">D180K/PIMOL</Line>
     <Line Width="0.8" Pattern="Dashed">PIMOL/ZJ</Line>
@@ -205,7 +205,7 @@
       <Point Name="ZJ">ZJ</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · ZJ3B 35" Priority="4" Center="+323348.000+1194311.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · ZJ3B 35" Priority="4" Center="+323348.000+1194311.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">D353H/SJD</Line>
     <Line Width="0.8" Pattern="Dashed">SJD/PIMOL</Line>
     <Line Width="0.8" Pattern="Dashed">PIMOL/ZJ</Line>

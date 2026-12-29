@@ -814,7 +814,7 @@
       <Point Name="TY30G">TY30G</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · ANPI2H 31L 31R" Priority="4" Center="+374448.000+1123743.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · ANPI2H 31L 31R" Priority="4" Center="+374448.000+1123743.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">ANPIG/TY30B</Line>
     <Line Width="0.8">TY30B/D171Q</Line>
     <Label LabelOrientation="NE">
@@ -823,7 +823,7 @@
       <Point Name="TY30B">TY30B</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · ANPI3E 13L 13R" Priority="4" Center="+374448.000+1123743.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · ANPI3E 13L 13R" Priority="4" Center="+374448.000+1123743.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">ANPIG/TY30B</Line>
     <Line Width="0.8">TY30B/D171Q</Line>
     <Line Width="0.8">D171Q/TYN</Line>
@@ -860,7 +860,7 @@
       <Point Name="YN712">YN712</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · BISA1F 31L 31R" Priority="4" Center="+374448.000+1123743.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · BISA1F 31L 31R" Priority="4" Center="+374448.000+1123743.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">BISAL/D211Q</Line>
     <Line Width="0.8">D211Q/TYN</Line>
     <Label LabelOrientation="NE">
@@ -869,14 +869,14 @@
       <Point Name="TYN">TYN</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · BISA2H 31L 31R" Priority="4" Center="+374448.000+1123743.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · BISA2H 31L 31R" Priority="4" Center="+374448.000+1123743.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">BISAL/D211Q</Line>
     <Label LabelOrientation="NE">
       <Point Name="BISAL">BISAL</Point>
       <Point Name="D211Q">D211Q</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · BISA3E 13L 13R" Priority="4" Center="+374448.000+1123743.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · BISA3E 13L 13R" Priority="4" Center="+374448.000+1123743.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">BISAL/D211Q</Line>
     <Line Width="0.8">D211Q/TYN</Line>
     <Label LabelOrientation="NE">
@@ -911,7 +911,7 @@
       <Point Name="YN713">YN713</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · LEBO1F 31L 31R" Priority="4" Center="+374448.000+1123743.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · LEBO1F 31L 31R" Priority="4" Center="+374448.000+1123743.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">LEBOM/OMKAK</Line>
     <Line Width="0.8">OMKAK/TY30F</Line>
     <Line Width="0.8">TY30F/D283Q</Line>
@@ -926,7 +926,7 @@
       <Point Name="TYN">TYN</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · LEBO3E 13L 13R" Priority="4" Center="+374448.000+1123743.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · LEBO3E 13L 13R" Priority="4" Center="+374448.000+1123743.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">LEBOM/OMKAK</Line>
     <Line Width="0.8">OMKAK/TY30F</Line>
     <Line Width="0.8">TY30F/D283Q</Line>
@@ -983,7 +983,7 @@
       <Point Name="YN719">YN719</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · NOMA1F 31L 31R" Priority="4" Center="+374448.000+1123743.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · NOMA1F 31L 31R" Priority="4" Center="+374448.000+1123743.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">NOMAX/TY30G</Line>
     <Line Width="0.8">TY30G/D356Y</Line>
     <Line Width="0.8">D356Y/D356Q</Line>
@@ -996,7 +996,7 @@
       <Point Name="TYN">TYN</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · NOMA3E 13L 13R" Priority="4" Center="+374448.000+1123743.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · NOMA3E 13L 13R" Priority="4" Center="+374448.000+1123743.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">NOMAX/TY30G</Line>
     <Line Width="0.8">TY30G/D356Y</Line>
     <Line Width="0.8">D356Y/D356Q</Line>
@@ -1035,7 +1035,7 @@
       <Point Name="YN708">YN708</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · RUNB1F 31L 31R" Priority="4" Center="+374448.000+1123743.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · RUNB1F 31L 31R" Priority="4" Center="+374448.000+1123743.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">RUNBU/TY30D</Line>
     <Line Width="0.8">TY30D/D234Q</Line>
     <Line Width="0.8">D234Q/TYN</Line>
@@ -1046,7 +1046,7 @@
       <Point Name="TYN">TYN</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · RUNB2H 31L 31R" Priority="4" Center="+374448.000+1123743.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · RUNB2H 31L 31R" Priority="4" Center="+374448.000+1123743.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">RUNBU/TY30D</Line>
     <Line Width="0.8">TY30D/D234Q</Line>
     <Label LabelOrientation="NE">
@@ -1055,7 +1055,7 @@
       <Point Name="TY30D">TY30D</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · RUNB3E 13L 13R" Priority="4" Center="+374448.000+1123743.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · RUNB3E 13L 13R" Priority="4" Center="+374448.000+1123743.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">RUNBU/TY30D</Line>
     <Line Width="0.8">TY30D/D234Q</Line>
     <Line Width="0.8">D234Q/TYN</Line>
@@ -1081,7 +1081,7 @@
       <Point Name="YN714">YN714</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · TEKO1F 31L 31R" Priority="4" Center="+374448.000+1123743.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · TEKO1F 31L 31R" Priority="4" Center="+374448.000+1123743.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">TEKOB/D270Y</Line>
     <Line Width="0.8">D270Y/D270J</Line>
     <Line Width="0.8">D270J/TYN</Line>
@@ -1092,7 +1092,7 @@
       <Point Name="TYN">TYN</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · TEKO3E 13L 13R" Priority="4" Center="+374448.000+1123743.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · TEKO3E 13L 13R" Priority="4" Center="+374448.000+1123743.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">TEKOB/D270Y</Line>
     <Line Width="0.8">D270Y/D270J</Line>
     <Line Width="0.8">D270J/TYN</Line>
@@ -1141,7 +1141,7 @@
       <Point Name="YN719">YN719</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · TOKU1F 31L 31R" Priority="4" Center="+374448.000+1123743.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · TOKU1F 31L 31R" Priority="4" Center="+374448.000+1123743.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">TOKUD/TY30P</Line>
     <Line Width="0.8">TY30P/D065Q</Line>
     <Line Width="0.8">D065Q/D065E</Line>
@@ -1154,7 +1154,7 @@
       <Point Name="TYN">TYN</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · TOKU2H 31L 31R" Priority="4" Center="+374448.000+1123743.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · TOKU2H 31L 31R" Priority="4" Center="+374448.000+1123743.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">TOKUD/TY30P</Line>
     <Line Width="0.8">TY30P/D065Q</Line>
     <Label LabelOrientation="NE">
@@ -1163,7 +1163,7 @@
       <Point Name="TY30P">TY30P</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · TOKU3E 13L 13R" Priority="4" Center="+374448.000+1123743.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · TOKU3E 13L 13R" Priority="4" Center="+374448.000+1123743.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">TOKUD/TY30C</Line>
     <Line Width="0.8">TY30C/D065Q</Line>
     <Line Width="0.8">D065Q/TYN</Line>
@@ -1238,7 +1238,7 @@
       <Point Name="TY30D">TY30D</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR CONV · RUNBY8 13L 13R" Priority="4" Center="+374448.000+1123743.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR RNAV · RUNBY8 13L 13R" Priority="4" Center="+374448.000+1123743.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">RUNBU/YN514</Line>
     <Line Width="0.8">YN514/YN513</Line>
     <Line Width="0.8">YN513/YN510</Line>

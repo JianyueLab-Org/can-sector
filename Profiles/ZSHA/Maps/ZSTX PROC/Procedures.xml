@@ -35,7 +35,7 @@
       <Point Name="MD13">MD13</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · ELN01D 13" Priority="4" Center="+294401.000+1181522.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · ELN01D 13" Priority="4" Center="+294401.000+1181522.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">DER13/D132D</Line>
     <Line Width="0.8" Pattern="Dashed">D132D/TXN</Line>
     <Line Width="0.8" Pattern="Dashed">TXN/TX10A</Line>
@@ -48,7 +48,7 @@
       <Point Name="TXN">TXN</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · ELN11D 31" Priority="4" Center="+294401.000+1181522.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · ELN11D 31" Priority="4" Center="+294401.000+1181522.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">DER31/D311C</Line>
     <Line Width="0.8" Pattern="Dashed">D311C/TXN</Line>
     <Line Width="0.8" Pattern="Dashed">TXN/TX10A</Line>

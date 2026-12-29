@@ -343,7 +343,7 @@
       <Point Name="ZS">ZS</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · ANBA1A 06L 06R" Priority="4" Center="+342712.000+1084504.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · ANBA1A 06L 06R" Priority="4" Center="+342712.000+1084504.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">MIZ/D304R</Line>
     <Line Width="0.8" Pattern="Dashed">D304R/ANBAP</Line>
     <Label LabelOrientation="NE">
@@ -352,7 +352,7 @@
       <Point Name="MIZ">MIZ</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · ANBA1B 24L 24R" Priority="4" Center="+342712.000+1084504.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · ANBA1B 24L 24R" Priority="4" Center="+342712.000+1084504.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">FNH/D008Y</Line>
     <Line Width="0.8" Pattern="Dashed">D008Y/ANBAP</Line>
     <Label LabelOrientation="NE">
@@ -361,7 +361,7 @@
       <Point Name="FNH">FNH</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · ANBA1C 23R" Priority="4" Center="+342712.000+1084504.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · ANBA1C 23R" Priority="4" Center="+342712.000+1084504.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">FNH/D008Y</Line>
     <Line Width="0.8" Pattern="Dashed">D008Y/ANBAP</Line>
     <Label LabelOrientation="NE">
@@ -370,7 +370,7 @@
       <Point Name="FNH">FNH</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · ANBA1D 05L" Priority="4" Center="+342712.000+1084504.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · ANBA1D 05L" Priority="4" Center="+342712.000+1084504.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">MIZ/D304R</Line>
     <Line Width="0.8" Pattern="Dashed">D304R/ANBAP</Line>
     <Label LabelOrientation="NE">
@@ -429,7 +429,7 @@
       <Point Name="XY599">XY599</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · ESKU1A 06L 06R" Priority="4" Center="+342712.000+1084504.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · ESKU1A 06L 06R" Priority="4" Center="+342712.000+1084504.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">D336S/KLX</Line>
     <Line Width="0.8" Pattern="Dashed">KLX/KLX34</Line>
     <Line Width="0.8" Pattern="Dashed">KLX34/ESKUG</Line>
@@ -440,7 +440,7 @@
       <Point Name="KLX34">KLX34</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · ESKU1B 24L 24R" Priority="4" Center="+342712.000+1084504.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · ESKU1B 24L 24R" Priority="4" Center="+342712.000+1084504.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">ZNX/D214O</Line>
     <Line Width="0.8" Pattern="Dashed">D214O/ESKUG</Line>
     <Label LabelOrientation="NE">
@@ -449,7 +449,7 @@
       <Point Name="ZNX">ZNX</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · ESKU1C 23R" Priority="4" Center="+342712.000+1084504.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · ESKU1C 23R" Priority="4" Center="+342712.000+1084504.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">ZNX/D214O</Line>
     <Line Width="0.8" Pattern="Dashed">D214O/ESKUG</Line>
     <Label LabelOrientation="NE">
@@ -458,7 +458,7 @@
       <Point Name="ZNX">ZNX</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · ESKU1D 05L" Priority="4" Center="+342712.000+1084504.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · ESKU1D 05L" Priority="4" Center="+342712.000+1084504.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">D336X/KLX</Line>
     <Line Width="0.8" Pattern="Dashed">KLX/KLX34</Line>
     <Line Width="0.8" Pattern="Dashed">KLX34/ESKUG</Line>
@@ -469,7 +469,7 @@
       <Point Name="KLX34">KLX34</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · ESKU2E 06L 06R" Priority="4" Center="+342712.000+1084504.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · ESKU2E 06L 06R" Priority="4" Center="+342712.000+1084504.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">FNH/D154J</Line>
     <Line Width="0.8" Pattern="Dashed">D154J/ZS</Line>
     <Line Width="0.8" Pattern="Dashed">ZS/ZNX</Line>
@@ -484,7 +484,7 @@
       <Point Name="ZS">ZS</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · ESKU2F 24L 24R" Priority="4" Center="+342712.000+1084504.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · ESKU2F 24L 24R" Priority="4" Center="+342712.000+1084504.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">D219H/D232G</Line>
     <Line Width="0.8" Pattern="Dashed">D232G/ZS</Line>
     <Line Width="0.8" Pattern="Dashed">ZS/ZNX</Line>
@@ -499,7 +499,7 @@
       <Point Name="ZS">ZS</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · ESKU2G 23R" Priority="4" Center="+342712.000+1084504.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · ESKU2G 23R" Priority="4" Center="+342712.000+1084504.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">D232G/ZS</Line>
     <Line Width="0.8" Pattern="Dashed">ZS/ZNX</Line>
     <Line Width="0.8" Pattern="Dashed">ZNX/D214O</Line>
@@ -512,7 +512,7 @@
       <Point Name="ZS">ZS</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · ESKU2H 05L" Priority="4" Center="+342712.000+1084504.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · ESKU2H 05L" Priority="4" Center="+342712.000+1084504.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">FNH/D154J</Line>
     <Line Width="0.8" Pattern="Dashed">D154J/ZS</Line>
     <Line Width="0.8" Pattern="Dashed">ZS/ZNX</Line>
@@ -643,7 +643,7 @@
       <Point Name="XY599">XY599</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · KABM1A 06L 06R" Priority="4" Center="+342712.000+1084504.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · KABM1A 06L 06R" Priority="4" Center="+342712.000+1084504.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">D336S/KLX</Line>
     <Line Width="0.8" Pattern="Dashed">KLX/D147J</Line>
     <Line Width="0.8" Pattern="Dashed">D147J/KABMO</Line>
@@ -654,7 +654,7 @@
       <Point Name="KLX">KLX</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · KABM1B 24L 24R" Priority="4" Center="+342712.000+1084504.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · KABM1B 24L 24R" Priority="4" Center="+342712.000+1084504.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">ZNX/D113S</Line>
     <Line Width="0.8" Pattern="Dashed">D113S/KABMO</Line>
     <Label LabelOrientation="NE">
@@ -663,7 +663,7 @@
       <Point Name="ZNX">ZNX</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · KABM1C 23R" Priority="4" Center="+342712.000+1084504.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · KABM1C 23R" Priority="4" Center="+342712.000+1084504.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">ZNX/D113S</Line>
     <Line Width="0.8" Pattern="Dashed">D113S/KABMO</Line>
     <Label LabelOrientation="NE">
@@ -672,7 +672,7 @@
       <Point Name="ZNX">ZNX</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · KABM1D 05L" Priority="4" Center="+342712.000+1084504.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · KABM1D 05L" Priority="4" Center="+342712.000+1084504.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">D336X/KLX</Line>
     <Line Width="0.8" Pattern="Dashed">KLX/D147J</Line>
     <Line Width="0.8" Pattern="Dashed">D147J/KABMO</Line>
@@ -683,7 +683,7 @@
       <Point Name="KLX">KLX</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · KABM2E 06L 06R" Priority="4" Center="+342712.000+1084504.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · KABM2E 06L 06R" Priority="4" Center="+342712.000+1084504.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">FNH/D154J</Line>
     <Line Width="0.8" Pattern="Dashed">D154J/ZS</Line>
     <Line Width="0.8" Pattern="Dashed">ZS/KLX</Line>
@@ -698,7 +698,7 @@
       <Point Name="ZS">ZS</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · KABM2F 24L 24R" Priority="4" Center="+342712.000+1084504.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · KABM2F 24L 24R" Priority="4" Center="+342712.000+1084504.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">D219H/D232G</Line>
     <Line Width="0.8" Pattern="Dashed">D232G/ZS</Line>
     <Line Width="0.8" Pattern="Dashed">ZS/KLX</Line>
@@ -713,7 +713,7 @@
       <Point Name="ZS">ZS</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · KABM2G 23R" Priority="4" Center="+342712.000+1084504.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · KABM2G 23R" Priority="4" Center="+342712.000+1084504.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">D232G/ZS</Line>
     <Line Width="0.8" Pattern="Dashed">ZS/KLX</Line>
     <Line Width="0.8" Pattern="Dashed">KLX/D147J</Line>
@@ -726,7 +726,7 @@
       <Point Name="ZS">ZS</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · KABM2H 05L" Priority="4" Center="+342712.000+1084504.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · KABM2H 05L" Priority="4" Center="+342712.000+1084504.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">FNH/D154J</Line>
     <Line Width="0.8" Pattern="Dashed">D154J/ZS</Line>
     <Line Width="0.8" Pattern="Dashed">ZS/KLX</Line>
@@ -857,7 +857,7 @@
       <Point Name="XY599">XY599</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · PUMU1A 06L 06R" Priority="4" Center="+342712.000+1084504.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · PUMU1A 06L 06R" Priority="4" Center="+342712.000+1084504.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">D336S/KLX</Line>
     <Line Width="0.8" Pattern="Dashed">KLX/D158J</Line>
     <Line Width="0.8" Pattern="Dashed">D158J/PUMUR</Line>
@@ -868,7 +868,7 @@
       <Point Name="PUMUR">PUMUR</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · PUMU1B 24L 24R" Priority="4" Center="+342712.000+1084504.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · PUMU1B 24L 24R" Priority="4" Center="+342712.000+1084504.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">ZNX/D120O</Line>
     <Line Width="0.8" Pattern="Dashed">D120O/PUMUR</Line>
     <Label LabelOrientation="NE">
@@ -877,7 +877,7 @@
       <Point Name="ZNX">ZNX</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · PUMU1C 23R" Priority="4" Center="+342712.000+1084504.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · PUMU1C 23R" Priority="4" Center="+342712.000+1084504.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">ZNX/D120O</Line>
     <Line Width="0.8" Pattern="Dashed">D120O/PUMUR</Line>
     <Label LabelOrientation="NE">
@@ -886,7 +886,7 @@
       <Point Name="ZNX">ZNX</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · PUMU1D 05L" Priority="4" Center="+342712.000+1084504.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · PUMU1D 05L" Priority="4" Center="+342712.000+1084504.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">D336X/KLX</Line>
     <Line Width="0.8" Pattern="Dashed">KLX/D158J</Line>
     <Line Width="0.8" Pattern="Dashed">D158J/PUMUR</Line>
@@ -897,7 +897,7 @@
       <Point Name="PUMUR">PUMUR</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · PUMU2E 06L 06R" Priority="4" Center="+342712.000+1084504.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · PUMU2E 06L 06R" Priority="4" Center="+342712.000+1084504.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">FNH/D154J</Line>
     <Line Width="0.8" Pattern="Dashed">D154J/ZS</Line>
     <Line Width="0.8" Pattern="Dashed">ZS/KLX</Line>
@@ -912,7 +912,7 @@
       <Point Name="ZS">ZS</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · PUMU2F 24L 24R" Priority="4" Center="+342712.000+1084504.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · PUMU2F 24L 24R" Priority="4" Center="+342712.000+1084504.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">D219H/D232G</Line>
     <Line Width="0.8" Pattern="Dashed">D232G/ZS</Line>
     <Line Width="0.8" Pattern="Dashed">ZS/KLX</Line>
@@ -927,7 +927,7 @@
       <Point Name="ZS">ZS</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · PUMU2G 23R" Priority="4" Center="+342712.000+1084504.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · PUMU2G 23R" Priority="4" Center="+342712.000+1084504.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">D232G/ZS</Line>
     <Line Width="0.8" Pattern="Dashed">ZS/KLX</Line>
     <Line Width="0.8" Pattern="Dashed">KLX/D158J</Line>
@@ -940,7 +940,7 @@
       <Point Name="ZS">ZS</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · PUMU2H 05L" Priority="4" Center="+342712.000+1084504.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · PUMU2H 05L" Priority="4" Center="+342712.000+1084504.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">FNH/D154J</Line>
     <Line Width="0.8" Pattern="Dashed">D154J/ZS</Line>
     <Line Width="0.8" Pattern="Dashed">ZS/KLX</Line>
@@ -1078,7 +1078,7 @@
       <Point Name="TEBIB">TEBIB</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · TEBI1B 24L 24R" Priority="4" Center="+342712.000+1084504.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · TEBI1B 24L 24R" Priority="4" Center="+342712.000+1084504.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">ZNX32/ZNX66</Line>
     <Line Width="0.8" Pattern="Dashed">ZNX66/TEBIB</Line>
     <Label LabelOrientation="NE">
@@ -1087,7 +1087,7 @@
       <Point Name="ZNX66">ZNX66</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · TEBI1C 23R" Priority="4" Center="+342712.000+1084504.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · TEBI1C 23R" Priority="4" Center="+342712.000+1084504.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">ZNX32/ZNX66</Line>
     <Line Width="0.8" Pattern="Dashed">ZNX66/TEBIB</Line>
     <Label LabelOrientation="NE">
@@ -1103,7 +1103,7 @@
       <Point Name="TEBIB">TEBIB</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · TEBI2E 06L 06R" Priority="4" Center="+342712.000+1084504.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · TEBI2E 06L 06R" Priority="4" Center="+342712.000+1084504.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">MIZ/D304R</Line>
     <Line Width="0.8" Pattern="Dashed">D304R/TEBIB</Line>
     <Label LabelOrientation="NE">
@@ -1112,7 +1112,7 @@
       <Point Name="TEBIB">TEBIB</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · TEBI2H 05L" Priority="4" Center="+342712.000+1084504.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · TEBI2H 05L" Priority="4" Center="+342712.000+1084504.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">MIZ/D304R</Line>
     <Line Width="0.8" Pattern="Dashed">D304R/TEBIB</Line>
     <Label LabelOrientation="NE">
@@ -1197,7 +1197,7 @@
       <Point Name="XY599">XY599</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · UPDU1A 06L 06R" Priority="4" Center="+342712.000+1084504.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · UPDU1A 06L 06R" Priority="4" Center="+342712.000+1084504.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">D336S/KLX</Line>
     <Line Width="0.8" Pattern="Dashed">KLX/D203N</Line>
     <Line Width="0.8" Pattern="Dashed">D203N/UPDUM</Line>
@@ -1208,7 +1208,7 @@
       <Point Name="UPDUM">UPDUM</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · UPDU1B 24L 24R" Priority="4" Center="+342712.000+1084504.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · UPDU1B 24L 24R" Priority="4" Center="+342712.000+1084504.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">ZNX/D161J</Line>
     <Line Width="0.8" Pattern="Dashed">D161J/D161P</Line>
     <Line Width="0.8" Pattern="Dashed">D161P/UPDUM</Line>
@@ -1219,7 +1219,7 @@
       <Point Name="ZNX">ZNX</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · UPDU1C 23R" Priority="4" Center="+342712.000+1084504.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · UPDU1C 23R" Priority="4" Center="+342712.000+1084504.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">ZNX/D161J</Line>
     <Line Width="0.8" Pattern="Dashed">D161J/D161P</Line>
     <Line Width="0.8" Pattern="Dashed">D161P/UPDUM</Line>
@@ -1230,7 +1230,7 @@
       <Point Name="ZNX">ZNX</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · UPDU1D 05L" Priority="4" Center="+342712.000+1084504.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · UPDU1D 05L" Priority="4" Center="+342712.000+1084504.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">D336X/KLX</Line>
     <Line Width="0.8" Pattern="Dashed">KLX/D203N</Line>
     <Line Width="0.8" Pattern="Dashed">D203N/UPDUM</Line>
@@ -1241,7 +1241,7 @@
       <Point Name="UPDUM">UPDUM</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · UPDU2E 06L 06R" Priority="4" Center="+342712.000+1084504.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · UPDU2E 06L 06R" Priority="4" Center="+342712.000+1084504.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">FNH/D154J</Line>
     <Line Width="0.8" Pattern="Dashed">D154J/ZS</Line>
     <Line Width="0.8" Pattern="Dashed">ZS/KLX</Line>
@@ -1256,7 +1256,7 @@
       <Point Name="ZS">ZS</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · UPDU2F 24L 24R" Priority="4" Center="+342712.000+1084504.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · UPDU2F 24L 24R" Priority="4" Center="+342712.000+1084504.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">D219H/D232G</Line>
     <Line Width="0.8" Pattern="Dashed">D232G/ZS</Line>
     <Line Width="0.8" Pattern="Dashed">ZS/KLX</Line>
@@ -1271,7 +1271,7 @@
       <Point Name="ZS">ZS</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · UPDU2G 23R" Priority="4" Center="+342712.000+1084504.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · UPDU2G 23R" Priority="4" Center="+342712.000+1084504.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">D232G/ZS</Line>
     <Line Width="0.8" Pattern="Dashed">ZS/KLX</Line>
     <Line Width="0.8" Pattern="Dashed">KLX/D203N</Line>
@@ -1284,7 +1284,7 @@
       <Point Name="ZS">ZS</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · UPDU2H 05L" Priority="4" Center="+342712.000+1084504.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · UPDU2H 05L" Priority="4" Center="+342712.000+1084504.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">FNH/D154J</Line>
     <Line Width="0.8" Pattern="Dashed">D154J/ZS</Line>
     <Line Width="0.8" Pattern="Dashed">ZS/KLX</Line>
@@ -1525,7 +1525,7 @@
       <Point Name="XY906">XY906</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · HO8C 05L 06L 06R" Priority="4" Center="+342712.000+1084504.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · HO8C 05L 06L 06R" Priority="4" Center="+342712.000+1084504.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">HO/FNH31</Line>
     <Line Width="0.8">FNH31/D316Y</Line>
     <Line Width="0.8">D316Y/ZNX30</Line>
@@ -1536,7 +1536,7 @@
       <Point Name="ZNX30">ZNX30</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · HO9B 05L 06L 06R" Priority="4" Center="+342712.000+1084504.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · HO9B 05L 06L 06R" Priority="4" Center="+342712.000+1084504.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">HO/FNH31</Line>
     <Line Width="0.8">FNH31/D316Y</Line>
     <Line Width="0.8">D316Y/FNH</Line>
@@ -1547,7 +1547,7 @@
       <Point Name="HO">HO</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · HO9E 23R 24L 24R" Priority="4" Center="+342712.000+1084504.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · HO9E 23R 24L 24R" Priority="4" Center="+342712.000+1084504.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">HO/FNH31</Line>
     <Line Width="0.8">FNH31/D280L</Line>
     <Line Width="0.8">D280L/MIZ</Line>
@@ -1637,7 +1637,7 @@
       <Point Name="ZS">ZS</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · IGEP8C 05L 06L 06R" Priority="4" Center="+342712.000+1084504.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · IGEP8C 05L 06L 06R" Priority="4" Center="+342712.000+1084504.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">IGEPA/ZNX39</Line>
     <Line Width="0.8">ZNX39/LCZ31</Line>
     <Line Width="0.8">LCZ31/D189Y</Line>
@@ -1652,7 +1652,7 @@
       <Point Name="ZS">ZS</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · IGEP8D 23R 24L 24R" Priority="4" Center="+342712.000+1084504.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · IGEP8D 23R 24L 24R" Priority="4" Center="+342712.000+1084504.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">IGEPA/ZNX39</Line>
     <Line Width="0.8">ZNX39/LCZ31</Line>
     <Line Width="0.8">LCZ31/D189Y</Line>
@@ -1671,7 +1671,7 @@
       <Point Name="ZS">ZS</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · IGEP9B 05L 06L 06R" Priority="4" Center="+342712.000+1084504.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · IGEP9B 05L 06L 06R" Priority="4" Center="+342712.000+1084504.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">IGEPA/ZNX39</Line>
     <Line Width="0.8">ZNX39/LCZ31</Line>
     <Line Width="0.8">LCZ31/D189Y</Line>
@@ -1686,7 +1686,7 @@
       <Point Name="ZS">ZS</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · IGEP9E 23R 24L 24R" Priority="4" Center="+342712.000+1084504.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · IGEP9E 23R 24L 24R" Priority="4" Center="+342712.000+1084504.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">IGEPA/ZNX39</Line>
     <Line Width="0.8">ZNX39/LCZ31</Line>
     <Line Width="0.8">LCZ31/D189Y</Line>
@@ -1781,7 +1781,7 @@
       <Point Name="LOVRA">LOVRA</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · LOVR9E 23R 24L 24R" Priority="4" Center="+342712.000+1084504.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · LOVR9E 23R 24L 24R" Priority="4" Center="+342712.000+1084504.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">LOVRA/D280L</Line>
     <Line Width="0.8">D280L/MIZ</Line>
     <Label LabelOrientation="NE">
@@ -1865,7 +1865,7 @@
       <Point Name="ZS">ZS</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · NSH8C 05L 06L 06R" Priority="4" Center="+342712.000+1084504.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · NSH8C 05L 06L 06R" Priority="4" Center="+342712.000+1084504.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">NSH/NSH27</Line>
     <Line Width="0.8">NSH27/LCZ31</Line>
     <Line Width="0.8">LCZ31/D189Y</Line>
@@ -1880,7 +1880,7 @@
       <Point Name="ZS">ZS</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · NSH8D 23R 24L 24R" Priority="4" Center="+342712.000+1084504.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · NSH8D 23R 24L 24R" Priority="4" Center="+342712.000+1084504.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">NSH/NSH27</Line>
     <Line Width="0.8">NSH27/LCZ31</Line>
     <Line Width="0.8">LCZ31/D189Y</Line>
@@ -1899,7 +1899,7 @@
       <Point Name="ZS">ZS</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · NSH9B 05L 06L 06R" Priority="4" Center="+342712.000+1084504.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · NSH9B 05L 06L 06R" Priority="4" Center="+342712.000+1084504.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">NSH/NSH27</Line>
     <Line Width="0.8">NSH27/LCZ31</Line>
     <Line Width="0.8">LCZ31/D189Y</Line>
@@ -1914,7 +1914,7 @@
       <Point Name="ZS">ZS</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · NSH9E 23R 24L 24R" Priority="4" Center="+342712.000+1084504.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · NSH9E 23R 24L 24R" Priority="4" Center="+342712.000+1084504.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">NSH/NSH27</Line>
     <Line Width="0.8">NSH27/LCZ31</Line>
     <Line Width="0.8">LCZ31/D189Y</Line>

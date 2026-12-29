@@ -158,7 +158,7 @@
       <Point Name="OC">OC</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID CONV · ADBES8 33" Priority="4" Center="+381651.000+1144150.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID RNAV · ADBES8 33" Priority="4" Center="+381651.000+1144150.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">OC/SJ911</Line>
     <Line Width="0.8" Pattern="Dashed">SJ911/ADBES</Line>
     <Label LabelOrientation="NE">
@@ -167,7 +167,7 @@
       <Point Name="SJ911">SJ911</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID CONV · ADBES9 15" Priority="4" Center="+381651.000+1144150.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID RNAV · ADBES9 15" Priority="4" Center="+381651.000+1144150.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">SJ912/FL</Line>
     <Line Width="0.8" Pattern="Dashed">FL/ENTUD</Line>
     <Line Width="0.8" Pattern="Dashed">ENTUD/PINAP</Line>
@@ -211,7 +211,7 @@
       <Point Name="UNROD">UNROD</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID CONV · AREKU9 15" Priority="4" Center="+381651.000+1144150.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID RNAV · AREKU9 15" Priority="4" Center="+381651.000+1144150.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">SJ912/FL</Line>
     <Line Width="0.8" Pattern="Dashed">FL/ENTUD</Line>
     <Line Width="0.8" Pattern="Dashed">ENTUD/PINAP</Line>
@@ -271,7 +271,7 @@
       <Point Name="UNROD">UNROD</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID CONV · UKMIS9 15" Priority="4" Center="+381651.000+1144150.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID RNAV · UKMIS9 15" Priority="4" Center="+381651.000+1144150.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">SJ912/FL</Line>
     <Line Width="0.8" Pattern="Dashed">FL/DUBIX</Line>
     <Line Width="0.8" Pattern="Dashed">DUBIX/UKMIS</Line>
@@ -300,7 +300,7 @@
       <Point Name="VADKA">VADKA</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID CONV · VADKA5 15" Priority="4" Center="+381651.000+1144150.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID RNAV · VADKA5 15" Priority="4" Center="+381651.000+1144150.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">SJ912/FL</Line>
     <Line Width="0.8" Pattern="Dashed">FL/ENTUD</Line>
     <Line Width="0.8" Pattern="Dashed">ENTUD/PINAP</Line>

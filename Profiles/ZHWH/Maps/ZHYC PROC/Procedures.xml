@@ -431,7 +431,7 @@
       <Point Name="YIH">YIH</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID CONV · GUKVD8 32" Priority="4" Center="+303323.000+1112848.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID RNAV · GUKVD8 32" Priority="4" Center="+303323.000+1112848.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">YC601/YC623</Line>
     <Line Width="0.8" Pattern="Dashed">YC623/YC624</Line>
     <Line Width="0.8" Pattern="Dashed">YC624/GUKVO</Line>
@@ -442,7 +442,7 @@
       <Point Name="YC624">YC624</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID CONV · GUKVD9 14" Priority="4" Center="+303323.000+1112848.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID RNAV · GUKVD9 14" Priority="4" Center="+303323.000+1112848.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">YC801/YC826</Line>
     <Line Width="0.8" Pattern="Dashed">YC826/YC624</Line>
     <Line Width="0.8" Pattern="Dashed">YC624/GUKVO</Line>
@@ -467,7 +467,7 @@
       <Point Name="YIH">YIH</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID CONV · OMGID8 32" Priority="4" Center="+303323.000+1112848.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID RNAV · OMGID8 32" Priority="4" Center="+303323.000+1112848.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">YC601/YC623</Line>
     <Line Width="0.8" Pattern="Dashed">YC623/YC629</Line>
     <Line Width="0.8" Pattern="Dashed">YC629/OMGIB</Line>
@@ -478,7 +478,7 @@
       <Point Name="YC629">YC629</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID CONV · OMGID9 14" Priority="4" Center="+303323.000+1112848.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID RNAV · OMGID9 14" Priority="4" Center="+303323.000+1112848.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">YC801/YC826</Line>
     <Line Width="0.8" Pattern="Dashed">YC826/OMGIB</Line>
     <Label LabelOrientation="NE">
@@ -553,21 +553,21 @@
       <Point Name="YC858">YC858</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · KALM2A 32" Priority="4" Center="+303323.000+1112848.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · KALM2A 32" Priority="4" Center="+303323.000+1112848.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">KALMU/D181L</Line>
     <Label LabelOrientation="NE">
       <Point Name="D181L">D181L</Point>
       <Point Name="KALMU">KALMU</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · KALM3A 14" Priority="4" Center="+303323.000+1112848.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · KALM3A 14" Priority="4" Center="+303323.000+1112848.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">KALMU/D181N</Line>
     <Label LabelOrientation="NE">
       <Point Name="D181N">D181N</Point>
       <Point Name="KALMU">KALMU</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · KALM4A 14" Priority="4" Center="+303323.000+1112848.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · KALM4A 14" Priority="4" Center="+303323.000+1112848.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">KALMU/D181N</Line>
     <Line Width="0.8">D181N/YIH</Line>
     <Label LabelOrientation="NE">
@@ -596,7 +596,7 @@
       <Point Name="YC828">YC828</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · TIKM2A 32" Priority="4" Center="+303323.000+1112848.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · TIKM2A 32" Priority="4" Center="+303323.000+1112848.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">TIKME/D105O</Line>
     <Line Width="0.8">D105O/UPGUR</Line>
     <Label LabelOrientation="NE">
@@ -605,7 +605,7 @@
       <Point Name="UPGUR">UPGUR</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · TIKM3A 32" Priority="4" Center="+303323.000+1112848.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · TIKM3A 32" Priority="4" Center="+303323.000+1112848.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">TIKME/D105O</Line>
     <Line Width="0.8">D105O/UPGUR</Line>
     <Line Width="0.8">UPGUR/YIH</Line>
@@ -616,7 +616,7 @@
       <Point Name="YIH">YIH</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · TIKM4A 14" Priority="4" Center="+303323.000+1112848.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · TIKM4A 14" Priority="4" Center="+303323.000+1112848.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">TIKME/D105O</Line>
     <Line Width="0.8">D105O/UPGUR</Line>
     <Line Width="0.8">UPGUR/YIH</Line>
@@ -793,7 +793,7 @@
       <Point Name="YIH27">YIH27</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR CONV · ENSOA8 32" Priority="4" Center="+303323.000+1112848.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR RNAV · ENSOA8 32" Priority="4" Center="+303323.000+1112848.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">ENSOX/YC636</Line>
     <Line Width="0.8">YC636/YC836</Line>
     <Line Width="0.8">YC836/YC843</Line>
@@ -804,7 +804,7 @@
       <Point Name="YC843">YC843</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR CONV · ENSOA9 14" Priority="4" Center="+303323.000+1112848.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR RNAV · ENSOA9 14" Priority="4" Center="+303323.000+1112848.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">ENSOX/YC635</Line>
     <Line Width="0.8">YC635/YC636</Line>
     <Line Width="0.8">YC636/YC632</Line>

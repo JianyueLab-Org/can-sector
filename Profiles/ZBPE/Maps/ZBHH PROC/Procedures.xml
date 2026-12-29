@@ -388,7 +388,7 @@
       <Point Name="MAZ">MAZ</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · ISGI85 25" Priority="4" Center="+402917.000+1113408.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · ISGI85 25" Priority="4" Center="+402917.000+1113408.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">MAZ40/ISGID</Line>
     <Label LabelOrientation="NE">
       <Point Name="ISGID">ISGID</Point>
@@ -468,7 +468,7 @@
       <Point Name="MAZ">MAZ</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · LAMA85 25" Priority="4" Center="+402917.000+1113408.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · LAMA85 25" Priority="4" Center="+402917.000+1113408.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">MAZ40/MAZ</Line>
     <Line Width="0.8" Pattern="Dashed">MAZ/LAMAN</Line>
     <Label LabelOrientation="NE">
@@ -552,7 +552,7 @@
       <Point Name="VAPGA">VAPGA</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · VAPG85 25" Priority="4" Center="+402917.000+1113408.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · VAPG85 25" Priority="4" Center="+402917.000+1113408.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">MAZ40/MAZ</Line>
     <Line Width="0.8" Pattern="Dashed">MAZ/VAPGA</Line>
     <Label LabelOrientation="NE">

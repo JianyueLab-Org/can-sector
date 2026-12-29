@@ -67,7 +67,7 @@
       <Point Name="PUGIN">PUGIN</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · BIR01D 03" Priority="4" Center="+285144.000+1155405.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · BIR01D 03" Priority="4" Center="+285144.000+1155405.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">NCH/D213Q</Line>
     <Line Width="0.8" Pattern="Dashed">D213Q/NCH28</Line>
     <Line Width="0.8" Pattern="Dashed">NCH28/BIRIR</Line>
@@ -78,7 +78,7 @@
       <Point Name="NCH28">NCH28</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · BIR11D 21" Priority="4" Center="+285144.000+1155405.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · BIR11D 21" Priority="4" Center="+285144.000+1155405.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">D230P/D230U</Line>
     <Line Width="0.8" Pattern="Dashed">D230U/BIRIR</Line>
     <Label LabelOrientation="NE">
@@ -131,7 +131,7 @@
       <Point Name="PUGIN">PUGIN</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · ISP11D 21" Priority="4" Center="+285144.000+1155405.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · ISP11D 21" Priority="4" Center="+285144.000+1155405.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">NCH/EMRAL</Line>
     <Line Width="0.8" Pattern="Dashed">EMRAL/D346U</Line>
     <Line Width="0.8" Pattern="Dashed">D346U/PEXEK</Line>
@@ -172,7 +172,7 @@
       <Point Name="PUGIN">PUGIN</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · OSO01D 03" Priority="4" Center="+285144.000+1155405.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · OSO01D 03" Priority="4" Center="+285144.000+1155405.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">NCH/D213Q</Line>
     <Line Width="0.8" Pattern="Dashed">D213Q/NCH28</Line>
     <Line Width="0.8" Pattern="Dashed">NCH28/PULES</Line>
@@ -273,7 +273,7 @@
       <Point Name="RUNEK">RUNEK</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · GUT01A 03" Priority="4" Center="+285144.000+1155405.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · GUT01A 03" Priority="4" Center="+285144.000+1155405.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">GUTGO/LEPMI</Line>
     <Line Width="0.8">LEPMI/BIRIR</Line>
     <Line Width="0.8">BIRIR/D230Z</Line>
@@ -286,7 +286,7 @@
       <Point Name="LEPMI">LEPMI</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · GUT11A 21" Priority="4" Center="+285144.000+1155405.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · GUT11A 21" Priority="4" Center="+285144.000+1155405.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">GUTGO/OMKOB</Line>
     <Line Width="0.8">OMKOB/PULES</Line>
     <Line Width="0.8">PULES/D213Q</Line>
@@ -417,7 +417,7 @@
       <Point Name="OSONO">OSONO</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · OSO11A 21" Priority="4" Center="+285144.000+1155405.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · OSO11A 21" Priority="4" Center="+285144.000+1155405.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">OSONO/RUNEK</Line>
     <Line Width="0.8">RUNEK/PULES</Line>
     <Line Width="0.8">PULES/D213Q</Line>

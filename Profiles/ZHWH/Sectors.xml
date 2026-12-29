@@ -2,10 +2,11 @@
 <Sectors>
   <Sector Name="ZZA" Callsign="ZHCC_APP" FullName="Zhengzhou Approach" Frequency="120.275">
     <Volumes>ZHCC APP</Volumes>
+    <ResponsibleSectors>CCT</ResponsibleSectors>
   </Sector>
   <Sector Name="ZZ" Callsign="ZHCC_CTR" FullName="Zhengzhou Control" Frequency="119.350">
     <Volumes>ZHCC_CTR</Volumes>
-    <ResponsibleSectors>ZZW</ResponsibleSectors>
+    <ResponsibleSectors>ZZW,ZZA</ResponsibleSectors>
   </Sector>
   <Sector Name="CCT" Callsign="ZHCC_TWR" FullName="Zhengzhou Tower" Frequency="118.075">
     <Volumes>ZHCC TWR</Volumes>
@@ -21,16 +22,18 @@
   </Sector>
   <Sector Name="WHA" Callsign="ZHHH_APP" FullName="Wuhan Approach" Frequency="121.200">
     <Volumes>ZHHH APP</Volumes>
+    <ResponsibleSectors>ECT,HHT</ResponsibleSectors>
   </Sector>
   <Sector Name="WH" Callsign="ZHHH_CTR" FullName="Wuhan Control" Frequency="119.700">
     <Volumes>ZHHH_CTR</Volumes>
-    <ResponsibleSectors>WHW</ResponsibleSectors>
+    <ResponsibleSectors>WHW,WHA</ResponsibleSectors>
   </Sector>
   <Sector Name="HHT" Callsign="ZHHH_TWR" FullName="Wuhan Tower" Frequency="124.350">
     <Volumes>ZHHH TWR</Volumes>
   </Sector>
   <Sector Name="WHW" Callsign="ZHHH_W_CTR" FullName="Wuhan Control" Frequency="119.300">
     <Volumes>ZHHH_W_CTR</Volumes>
+    <ResponsibleSectors>EST,YCT</ResponsibleSectors>
   </Sector>
   <Sector Name="YCT" Callsign="ZHYC_TWR" FullName="Yichang Tower" Frequency="118.350">
     <Volumes>ZHYC TWR</Volumes>

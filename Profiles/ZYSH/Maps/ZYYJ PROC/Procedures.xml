@@ -94,7 +94,7 @@
       <Point Name="YNJ">YNJ</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · KAN01D 09" Priority="4" Center="+425258.000+1292705.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · KAN01D 09" Priority="4" Center="+425258.000+1292705.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">D341Q/KANVU</Line>
     <Label LabelOrientation="NE">
       <Point Name="D341Q">D341Q</Point>
@@ -112,7 +112,7 @@
       <Point Name="YJ407">YJ407</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · KAN11D 27" Priority="4" Center="+425258.000+1292705.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · KAN11D 27" Priority="4" Center="+425258.000+1292705.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">D341Q/KANVU</Line>
     <Label LabelOrientation="NE">
       <Point Name="D341Q">D341Q</Point>
@@ -126,7 +126,7 @@
       <Point Name="YJ402">YJ402</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · OMB01D 09" Priority="4" Center="+425258.000+1292705.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · OMB01D 09" Priority="4" Center="+425258.000+1292705.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">D316Q/OMBAD</Line>
     <Label LabelOrientation="NE">
       <Point Name="D316Q">D316Q</Point>
@@ -146,7 +146,7 @@
       <Point Name="YJ409">YJ409</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · OMB11D 27" Priority="4" Center="+425258.000+1292705.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · OMB11D 27" Priority="4" Center="+425258.000+1292705.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">D316Q/OMBAD</Line>
     <Label LabelOrientation="NE">
       <Point Name="D316Q">D316Q</Point>
@@ -162,7 +162,7 @@
       <Point Name="YJ409">YJ409</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · WQG01D 09" Priority="4" Center="+425258.000+1292705.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · WQG01D 09" Priority="4" Center="+425258.000+1292705.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">D041Q/WQG</Line>
     <Label LabelOrientation="NE">
       <Point Name="D041Q">D041Q</Point>
@@ -178,7 +178,7 @@
       <Point Name="YJ407">YJ407</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · WQG11D 27" Priority="4" Center="+425258.000+1292705.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · WQG11D 27" Priority="4" Center="+425258.000+1292705.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">D041Q/WQG</Line>
     <Label LabelOrientation="NE">
       <Point Name="D041Q">D041Q</Point>
@@ -192,14 +192,14 @@
       <Point Name="YJ401">YJ401</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · KAN01A 09" Priority="4" Center="+425258.000+1292705.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · KAN01A 09" Priority="4" Center="+425258.000+1292705.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">KANVU/D341Y</Line>
     <Label LabelOrientation="NE">
       <Point Name="D341Y">D341Y</Point>
       <Point Name="KANVU">KANVU</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · KAN02A 09" Priority="4" Center="+425258.000+1292705.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · KAN02A 09" Priority="4" Center="+425258.000+1292705.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">KANVU/D341Y</Line>
     <Line Width="0.8">D341Y/YNJ</Line>
     <Label LabelOrientation="NE">
@@ -208,7 +208,7 @@
       <Point Name="YNJ">YNJ</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · KAN04A 09" Priority="4" Center="+425258.000+1292705.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · KAN04A 09" Priority="4" Center="+425258.000+1292705.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">KANVU/D341Y</Line>
     <Label LabelOrientation="NE">
       <Point Name="D341Y">D341Y</Point>
@@ -224,14 +224,14 @@
       <Point Name="YJ504">YJ504</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · KAN11A 27" Priority="4" Center="+425258.000+1292705.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · KAN11A 27" Priority="4" Center="+425258.000+1292705.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">KANVU/D341N</Line>
     <Label LabelOrientation="NE">
       <Point Name="D341N">D341N</Point>
       <Point Name="KANVU">KANVU</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · KAN12A 27" Priority="4" Center="+425258.000+1292705.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · KAN12A 27" Priority="4" Center="+425258.000+1292705.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">KANVU/D341N</Line>
     <Line Width="0.8">D341N/D341B</Line>
     <Label LabelOrientation="NE">
@@ -275,14 +275,14 @@
       <Point Name="YJ604">YJ604</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · OMB01A 09" Priority="4" Center="+425258.000+1292705.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · OMB01A 09" Priority="4" Center="+425258.000+1292705.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">OMBAD/D316Y</Line>
     <Label LabelOrientation="NE">
       <Point Name="D316Y">D316Y</Point>
       <Point Name="OMBAD">OMBAD</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · OMB02A 09" Priority="4" Center="+425258.000+1292705.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · OMB02A 09" Priority="4" Center="+425258.000+1292705.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">OMBAD/D316Y</Line>
     <Label LabelOrientation="NE">
       <Point Name="D316Y">D316Y</Point>
@@ -300,7 +300,7 @@
       <Point Name="YJ504">YJ504</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · OMB11A 27" Priority="4" Center="+425258.000+1292705.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · OMB11A 27" Priority="4" Center="+425258.000+1292705.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">OMBAD/D315O</Line>
     <Line Width="0.8">D315O/YNJ</Line>
     <Label LabelOrientation="NE">
@@ -341,7 +341,7 @@
       <Point Name="YJ607">YJ607</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · WQG01A 09" Priority="4" Center="+425258.000+1292705.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · WQG01A 09" Priority="4" Center="+425258.000+1292705.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">WQG/D041B</Line>
     <Label LabelOrientation="NE">
       <Point Name="D041B">D041B</Point>
@@ -357,14 +357,14 @@
       <Point Name="YJ504">YJ504</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · WQG11A 27" Priority="4" Center="+425258.000+1292705.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · WQG11A 27" Priority="4" Center="+425258.000+1292705.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">WQG/D041N</Line>
     <Label LabelOrientation="NE">
       <Point Name="D041N">D041N</Point>
       <Point Name="WQG">WQG</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · WQG12A 27" Priority="4" Center="+425258.000+1292705.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · WQG12A 27" Priority="4" Center="+425258.000+1292705.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">WQG/D041N</Line>
     <Line Width="0.8">D041N/YNJ</Line>
     <Label LabelOrientation="NE">

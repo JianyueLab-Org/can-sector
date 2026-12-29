@@ -56,7 +56,7 @@
       <Point Name="ZS206">ZS206</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · BK1D 36" Priority="4" Center="+295602.000+1222144.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · BK1D 36" Priority="4" Center="+295602.000+1222144.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">L/D272S</Line>
     <Line Width="0.8" Pattern="Dashed">D272S/BK</Line>
     <Label LabelOrientation="NE">
@@ -65,7 +65,7 @@
       <Point Name="L">L</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · BK3B 18" Priority="4" Center="+295602.000+1222144.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · BK3B 18" Priority="4" Center="+295602.000+1222144.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">L/D272S</Line>
     <Line Width="0.8" Pattern="Dashed">D272S/BK</Line>
     <Label LabelOrientation="NE">
@@ -137,7 +137,7 @@
       <Point Name="ZS202">ZS202</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · BK2A 36" Priority="4" Center="+295602.000+1222144.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · BK2A 36" Priority="4" Center="+295602.000+1222144.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">BK/D272S</Line>
     <Line Width="0.8">D272S/L</Line>
     <Line Width="0.8">L/LA</Line>
@@ -148,7 +148,7 @@
       <Point Name="LA">LA</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · BK4C 18" Priority="4" Center="+295602.000+1222144.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · BK4C 18" Priority="4" Center="+295602.000+1222144.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">BK/D272S</Line>
     <Line Width="0.8">D272S/L</Line>
     <Line Width="0.8">L/LA</Line>

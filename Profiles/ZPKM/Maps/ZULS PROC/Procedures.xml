@@ -822,7 +822,7 @@
       <Point Name="LXA">LXA</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · DM01A 28L 28R" Priority="4" Center="+291753.000+0905444.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · DM01A 28L 28R" Priority="4" Center="+291753.000+0905444.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">DM/D094Y</Line>
     <Label LabelOrientation="NE">
       <Point Name="D094Y">D094Y</Point>

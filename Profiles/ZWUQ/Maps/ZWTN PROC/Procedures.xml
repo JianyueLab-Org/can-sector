@@ -52,7 +52,7 @@
       <Point Name="VIDUT">VIDUT</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · VIDU1A 11L" Priority="4" Center="+370218.000+0795150.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · VIDU1A 11L" Priority="4" Center="+370218.000+0795150.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">VIDUT/D074P</Line>
     <Line Width="0.8">D074P/HTN</Line>
     <Label LabelOrientation="NE">
@@ -61,7 +61,7 @@
       <Point Name="VIDUT">VIDUT</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · VIDU2A 29R" Priority="4" Center="+370218.000+0795150.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · VIDU2A 29R" Priority="4" Center="+370218.000+0795150.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">VIDUT/HTN28</Line>
     <Line Width="0.8">HTN28/D074P</Line>
     <Label LabelOrientation="NE">

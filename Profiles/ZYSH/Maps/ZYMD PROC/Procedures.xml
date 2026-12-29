@@ -66,7 +66,7 @@
       <Point Name="V">V</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · UGA03D 04" Priority="4" Center="+443129.000+1293409.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · UGA03D 04" Priority="4" Center="+443129.000+1293409.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">X/D250Z</Line>
     <Line Width="0.8" Pattern="Dashed">D250Z/UGABI</Line>
     <Label LabelOrientation="NE">
@@ -75,7 +75,7 @@
       <Point Name="X">X</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · UGA04D 04" Priority="4" Center="+443129.000+1293409.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · UGA04D 04" Priority="4" Center="+443129.000+1293409.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">X/D250Z</Line>
     <Line Width="0.8" Pattern="Dashed">D250Z/UGABI</Line>
     <Label LabelOrientation="NE">
@@ -109,7 +109,7 @@
       <Point Name="V">V</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · UGA13D 22" Priority="4" Center="+443129.000+1293409.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · UGA13D 22" Priority="4" Center="+443129.000+1293409.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">X/D250Z</Line>
     <Line Width="0.8" Pattern="Dashed">D250Z/UGABI</Line>
     <Label LabelOrientation="NE">
@@ -150,7 +150,7 @@
       <Point Name="UGABI">UGABI</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · UGA12A 22" Priority="4" Center="+443129.000+1293409.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · UGA12A 22" Priority="4" Center="+443129.000+1293409.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">UGABI/D250Z</Line>
     <Line Width="0.8">D250Z/X</Line>
     <Label LabelOrientation="NE">

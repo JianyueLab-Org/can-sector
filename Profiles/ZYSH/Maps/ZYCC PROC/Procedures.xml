@@ -250,7 +250,7 @@
       <Point Name="ISLUK">ISLUK</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · ISLU5L 24" Priority="4" Center="+435951.000+1254113.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · ISLU5L 24" Priority="4" Center="+435951.000+1254113.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">D308C/MAGBI</Line>
     <Line Width="0.8" Pattern="Dashed">MAGBI/BIXEG</Line>
     <Line Width="0.8" Pattern="Dashed">BIXEG/ISLUK</Line>
@@ -613,7 +613,7 @@
       <Point Name="NIMEM">NIMEM</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · DUKI5M 24" Priority="4" Center="+435951.000+1254113.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · DUKI5M 24" Priority="4" Center="+435951.000+1254113.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">DUKIR/LJB33</Line>
     <Label LabelOrientation="NE">
       <Point Name="DUKIR">DUKIR</Point>
@@ -633,7 +633,7 @@
       <Point Name="DUKIR">DUKIR</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · IDVO1M 06" Priority="4" Center="+435951.000+1254113.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · IDVO1M 06" Priority="4" Center="+435951.000+1254113.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">IDVOT/LJB</Line>
     <Line Width="0.8">LJB/D267W</Line>
     <Line Width="0.8">D267W/D240V</Line>

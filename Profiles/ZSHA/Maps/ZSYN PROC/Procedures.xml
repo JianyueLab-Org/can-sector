@@ -62,14 +62,14 @@
       <Point Name="D082O">D082O</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · HUN01D 04" Priority="4" Center="+332534.000+1201212.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · HUN01D 04" Priority="4" Center="+332534.000+1201212.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">D297G/HUN</Line>
     <Label LabelOrientation="NE">
       <Point Name="D297G">D297G</Point>
       <Point Name="HUN">HUN</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · HUN02D 04" Priority="4" Center="+332534.000+1201212.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · HUN02D 04" Priority="4" Center="+332534.000+1201212.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">YCH/D297G</Line>
     <Line Width="0.8" Pattern="Dashed">D297G/HUN</Line>
     <Label LabelOrientation="NE">
@@ -78,7 +78,7 @@
       <Point Name="YCH">YCH</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · HUN11D 22" Priority="4" Center="+332534.000+1201212.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · HUN11D 22" Priority="4" Center="+332534.000+1201212.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">D297I/HUN</Line>
     <Label LabelOrientation="NE">
       <Point Name="D297I">D297I</Point>
@@ -125,7 +125,7 @@
       <Point Name="YCH">YCH</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · OF11D 22" Priority="4" Center="+332534.000+1201212.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · OF11D 22" Priority="4" Center="+332534.000+1201212.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">D247L/NIXEM</Line>
     <Line Width="0.8" Pattern="Dashed">NIXEM/OF</Line>
     <Label LabelOrientation="NE">
@@ -171,7 +171,7 @@
       <Point Name="YN301">YN301</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · SAN01D 04" Priority="4" Center="+332534.000+1201212.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · SAN01D 04" Priority="4" Center="+332534.000+1201212.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">D082K/SANUS</Line>
     <Label LabelOrientation="NE">
       <Point Name="D082K">D082K</Point>
@@ -214,7 +214,7 @@
       <Point Name="YN301">YN301</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · HUN01A 04" Priority="4" Center="+332534.000+1201212.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · HUN01A 04" Priority="4" Center="+332534.000+1201212.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">HUN/YC30A</Line>
     <Line Width="0.8">YC30A/D297J</Line>
     <Label LabelOrientation="NE">
@@ -223,7 +223,7 @@
       <Point Name="YC30A">YC30A</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · HUN11A 22" Priority="4" Center="+332534.000+1201212.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · HUN11A 22" Priority="4" Center="+332534.000+1201212.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">HUN/YC30A</Line>
     <Line Width="0.8">YC30A/D297F</Line>
     <Line Width="0.8">D297F/D257E</Line>
@@ -271,7 +271,7 @@
       <Point Name="YN114">YN114</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · OF01A 04" Priority="4" Center="+332534.000+1201212.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · OF01A 04" Priority="4" Center="+332534.000+1201212.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">OF/NIXEM</Line>
     <Line Width="0.8">NIXEM/YCH30</Line>
     <Line Width="0.8">YCH30/D247R</Line>
@@ -282,7 +282,7 @@
       <Point Name="YCH30">YCH30</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · OF11A 22" Priority="4" Center="+332534.000+1201212.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · OF11A 22" Priority="4" Center="+332534.000+1201212.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">OF/NIXEM</Line>
     <Line Width="0.8">NIXEM/YCH30</Line>
     <Line Width="0.8">YCH30/YCH</Line>
@@ -334,7 +334,7 @@
       <Point Name="YN113">YN113</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · SOS01A 04" Priority="4" Center="+332534.000+1201212.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · SOS01A 04" Priority="4" Center="+332534.000+1201212.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">SOSMA/SANUS</Line>
     <Line Width="0.8">SANUS/YC30B</Line>
     <Line Width="0.8">YC30B/D082I</Line>
@@ -347,7 +347,7 @@
       <Point Name="YCH">YCH</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · SOS11A 22" Priority="4" Center="+332534.000+1201212.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · SOS11A 22" Priority="4" Center="+332534.000+1201212.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">SOSMA/SANUS</Line>
     <Line Width="0.8">SANUS/YC30B</Line>
     <Line Width="0.8">YC30B/D082O</Line>

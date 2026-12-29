@@ -152,7 +152,7 @@
       <Point Name="DOPNI">DOPNI</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · DOPN3D 08" Priority="4" Center="+290611.000+1102637.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · DOPN3D 08" Priority="4" Center="+290611.000+1102637.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">D080L/D059C</Line>
     <Label LabelOrientation="NE">
       <Point Name="D059C">D059C</Point>
@@ -188,7 +188,7 @@
       <Point Name="IGPAR">IGPAR</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · ENH3D 08" Priority="4" Center="+290611.000+1102637.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · ENH3D 08" Priority="4" Center="+290611.000+1102637.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">D080L/D059C</Line>
     <Line Width="0.8" Pattern="Dashed">D059C/IGPAR</Line>
     <Line Width="0.8" Pattern="Dashed">IGPAR/ENH</Line>
@@ -199,7 +199,7 @@
       <Point Name="IGPAR">IGPAR</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · ENH4D 26" Priority="4" Center="+290611.000+1102637.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · ENH4D 26" Priority="4" Center="+290611.000+1102637.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">D333I/IGPAR</Line>
     <Line Width="0.8" Pattern="Dashed">IGPAR/ENH</Line>
     <Label LabelOrientation="NE">
@@ -226,7 +226,7 @@
       <Point Name="HUY">HUY</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · HUY3D 08" Priority="4" Center="+290611.000+1102637.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · HUY3D 08" Priority="4" Center="+290611.000+1102637.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">D080L/D059C</Line>
     <Line Width="0.8" Pattern="Dashed">D059C/DYG</Line>
     <Line Width="0.8" Pattern="Dashed">DYG/HUY</Line>
@@ -237,7 +237,7 @@
       <Point Name="HUY">HUY</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · HUY4D 26" Priority="4" Center="+290611.000+1102637.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · HUY4D 26" Priority="4" Center="+290611.000+1102637.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">D241L/D241O</Line>
     <Line Width="0.8" Pattern="Dashed">D241O/HUY</Line>
     <Label LabelOrientation="NE">
@@ -264,7 +264,7 @@
       <Point Name="KALMU">KALMU</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · KALM3D 08" Priority="4" Center="+290611.000+1102637.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · KALM3D 08" Priority="4" Center="+290611.000+1102637.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">D080L/D080T</Line>
     <Line Width="0.8" Pattern="Dashed">D080T/KALMU</Line>
     <Label LabelOrientation="NE">
@@ -302,7 +302,7 @@
       <Point Name="LIN">LIN</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · LIN3D 08" Priority="4" Center="+290611.000+1102637.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · LIN3D 08" Priority="4" Center="+290611.000+1102637.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">D080L/D080T</Line>
     <Line Width="0.8" Pattern="Dashed">D080T/KALMU</Line>
     <Line Width="0.8" Pattern="Dashed">KALMU/LIN</Line>
@@ -374,7 +374,7 @@
       <Point Name="JX001">JX001</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · DOPN6A 08" Priority="4" Center="+290611.000+1102637.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · DOPN6A 08" Priority="4" Center="+290611.000+1102637.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">DOPNI/D126H</Line>
     <Line Width="0.8">D126H/DYG</Line>
     <Label LabelOrientation="NE">
@@ -383,7 +383,7 @@
       <Point Name="DYG">DYG</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · DOPN8A 26" Priority="4" Center="+290611.000+1102637.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · DOPN8A 26" Priority="4" Center="+290611.000+1102637.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">DOPNI/D126H</Line>
     <Line Width="0.8">D126H/DYG</Line>
     <Label LabelOrientation="NE">
@@ -432,7 +432,7 @@
       <Point Name="JX001">JX001</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · ENH6A 08" Priority="4" Center="+290611.000+1102637.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · ENH6A 08" Priority="4" Center="+290611.000+1102637.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">ENH/IGPAR</Line>
     <Line Width="0.8">IGPAR/D333U</Line>
     <Label LabelOrientation="NE">
@@ -441,7 +441,7 @@
       <Point Name="IGPAR">IGPAR</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · ENH7A 08" Priority="4" Center="+290611.000+1102637.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · ENH7A 08" Priority="4" Center="+290611.000+1102637.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">ENH/IGPAR</Line>
     <Line Width="0.8">IGPAR/D333U</Line>
     <Line Width="0.8">D333U/DYG</Line>
@@ -452,7 +452,7 @@
       <Point Name="IGPAR">IGPAR</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · ENH8A 26" Priority="4" Center="+290611.000+1102637.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · ENH8A 26" Priority="4" Center="+290611.000+1102637.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">ENH/IGPAR</Line>
     <Line Width="0.8">IGPAR/D333T</Line>
     <Label LabelOrientation="NE">
@@ -461,7 +461,7 @@
       <Point Name="IGPAR">IGPAR</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · ENH9A 26" Priority="4" Center="+290611.000+1102637.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · ENH9A 26" Priority="4" Center="+290611.000+1102637.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">ENH/IGPAR</Line>
     <Line Width="0.8">IGPAR/D333T</Line>
     <Line Width="0.8">D333T/DYG</Line>
@@ -509,14 +509,14 @@
       <Point Name="JX001">JX001</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · HUY6A 08" Priority="4" Center="+290611.000+1102637.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · HUY6A 08" Priority="4" Center="+290611.000+1102637.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">HUY/D241U</Line>
     <Label LabelOrientation="NE">
       <Point Name="D241U">D241U</Point>
       <Point Name="HUY">HUY</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · HUY7A 08" Priority="4" Center="+290611.000+1102637.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · HUY7A 08" Priority="4" Center="+290611.000+1102637.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">HUY/D241U</Line>
     <Line Width="0.8">D241U/DYG</Line>
     <Label LabelOrientation="NE">
@@ -525,7 +525,7 @@
       <Point Name="HUY">HUY</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · HUY8A 26" Priority="4" Center="+290611.000+1102637.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · HUY8A 26" Priority="4" Center="+290611.000+1102637.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">HUY/D241K</Line>
     <Line Width="0.8">D241K/DYG</Line>
     <Label LabelOrientation="NE">
@@ -575,7 +575,7 @@
       <Point Name="KALMU">KALMU</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · KALM6A 08" Priority="4" Center="+290611.000+1102637.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · KALM6A 08" Priority="4" Center="+290611.000+1102637.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">KALMU/D080N</Line>
     <Line Width="0.8">D080N/DYG</Line>
     <Label LabelOrientation="NE">
@@ -584,14 +584,14 @@
       <Point Name="KALMU">KALMU</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · KALM8A 26" Priority="4" Center="+290611.000+1102637.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · KALM8A 26" Priority="4" Center="+290611.000+1102637.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">KALMU/D080X</Line>
     <Label LabelOrientation="NE">
       <Point Name="D080X">D080X</Point>
       <Point Name="KALMU">KALMU</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · KALM9A 26" Priority="4" Center="+290611.000+1102637.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · KALM9A 26" Priority="4" Center="+290611.000+1102637.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">KALMU/D080X</Line>
     <Line Width="0.8">D080X/DYG</Line>
     <Label LabelOrientation="NE">
@@ -647,7 +647,7 @@
       <Point Name="LIN">LIN</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · LIN6A 08" Priority="4" Center="+290611.000+1102637.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · LIN6A 08" Priority="4" Center="+290611.000+1102637.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">LIN/KALMU</Line>
     <Line Width="0.8">KALMU/D080N</Line>
     <Line Width="0.8">D080N/DYG</Line>
@@ -658,7 +658,7 @@
       <Point Name="LIN">LIN</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · LIN8A 26" Priority="4" Center="+290611.000+1102637.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · LIN8A 26" Priority="4" Center="+290611.000+1102637.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">LIN/KALMU</Line>
     <Line Width="0.8">KALMU/D080X</Line>
     <Label LabelOrientation="NE">
@@ -667,7 +667,7 @@
       <Point Name="LIN">LIN</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · LIN9A 26" Priority="4" Center="+290611.000+1102637.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · LIN9A 26" Priority="4" Center="+290611.000+1102637.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">LIN/KALMU</Line>
     <Line Width="0.8">KALMU/D080X</Line>
     <Line Width="0.8">D080X/DYG</Line>

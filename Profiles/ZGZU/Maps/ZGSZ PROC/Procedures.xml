@@ -250,7 +250,7 @@
       <Point Name="SZ419">SZ419</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID CONV · IDUMA2 15 16L 16R" Priority="4" Center="+223821.000+1134838.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID RNAV · IDUMA2 15 16L 16R" Priority="4" Center="+223821.000+1134838.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">SZ416/SZ417</Line>
     <Line Width="0.8" Pattern="Dashed">SZ417/SZ418</Line>
     <Line Width="0.8" Pattern="Dashed">SZ418/IDUMA</Line>
@@ -286,7 +286,7 @@
       <Point Name="SZ102">SZ102</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID CONV · LUKBU2 15 16L 16R" Priority="4" Center="+223821.000+1134838.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID RNAV · LUKBU2 15 16L 16R" Priority="4" Center="+223821.000+1134838.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">SZ111/LUKBU</Line>
     <Label LabelOrientation="NE">
       <Point Name="LUKBU">LUKBU</Point>
@@ -315,7 +315,7 @@
       <Point Name="SZ419">SZ419</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID CONV · MIPAG2 15 16L 16R" Priority="4" Center="+223821.000+1134838.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID RNAV · MIPAG2 15 16L 16R" Priority="4" Center="+223821.000+1134838.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">SZ416/SZ417</Line>
     <Line Width="0.8" Pattern="Dashed">SZ417/SZ418</Line>
     <Line Width="0.8" Pattern="Dashed">SZ418/MIPAG</Line>
@@ -364,7 +364,7 @@
       <Point Name="VIPAP">VIPAP</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID CONV · OVGOT2 15 16L 16R" Priority="4" Center="+223821.000+1134838.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID RNAV · OVGOT2 15 16L 16R" Priority="4" Center="+223821.000+1134838.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">SZ416/SZ417</Line>
     <Line Width="0.8" Pattern="Dashed">SZ417/SZ418</Line>
     <Line Width="0.8" Pattern="Dashed">SZ418/GUBLO</Line>
@@ -418,7 +418,7 @@
       <Point Name="ZUH">ZUH</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID CONV · SIERA2 15 16L 16R" Priority="4" Center="+223821.000+1134838.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID RNAV · SIERA2 15 16L 16R" Priority="4" Center="+223821.000+1134838.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">SZ416/SZ112</Line>
     <Line Width="0.8" Pattern="Dashed">SZ112/SZ113</Line>
     <Line Width="0.8" Pattern="Dashed">SZ113/ZUH</Line>
@@ -467,7 +467,7 @@
       <Point Name="SZ419">SZ419</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID CONV · SULAS2 15 16L 16R" Priority="4" Center="+223821.000+1134838.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID RNAV · SULAS2 15 16L 16R" Priority="4" Center="+223821.000+1134838.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">SZ416/SZ417</Line>
     <Line Width="0.8" Pattern="Dashed">SZ417/SZ418</Line>
     <Line Width="0.8" Pattern="Dashed">SZ418/GUBLO</Line>
@@ -523,7 +523,7 @@
       <Point Name="ZUH">ZUH</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID CONV · TOMUD2 15 16L 16R" Priority="4" Center="+223821.000+1134838.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID RNAV · TOMUD2 15 16L 16R" Priority="4" Center="+223821.000+1134838.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">SZ416/SZ112</Line>
     <Line Width="0.8" Pattern="Dashed">SZ112/SZ113</Line>
     <Line Width="0.8" Pattern="Dashed">SZ113/ZUH</Line>
@@ -564,7 +564,7 @@
       <Point Name="NLG30">NLG30</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR CONV · BEKOL3 15 16L 16R 33 34L 34R" Priority="4" Center="+223821.000+1134838.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR RNAV · BEKOL3 15 16L 16R 33 34L 34R" Priority="4" Center="+223821.000+1134838.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">BEKOL/SZ159</Line>
     <Line Width="0.8">SZ159/GUBLO</Line>
     <Label LabelOrientation="NE">
@@ -586,7 +586,7 @@
       <Point Name="ZUH">ZUH</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR CONV · LANDA3 15 16L 16R 33 34L 34R" Priority="4" Center="+223821.000+1134838.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR RNAV · LANDA3 15 16L 16R 33 34L 34R" Priority="4" Center="+223821.000+1134838.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">LANDA/UJ</Line>
     <Line Width="0.8">UJ/ZUH</Line>
     <Line Width="0.8">ZUH/SZ161</Line>
@@ -601,7 +601,7 @@
       <Point Name="ZUH">ZUH</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR CONV · LANDA4 15 16L 16R 33 34L 34R" Priority="4" Center="+223821.000+1134838.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR RNAV · LANDA4 15 16L 16R 33 34L 34R" Priority="4" Center="+223821.000+1134838.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">LANDA/GURIN</Line>
     <Line Width="0.8">GURIN/SZ312</Line>
     <Line Width="0.8">SZ312/SZ313</Line>
@@ -639,7 +639,7 @@
       <Point Name="ZUH">ZUH</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR CONV · LOVTA3 15 16L 16R 33 34L 34R" Priority="4" Center="+223821.000+1134838.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR RNAV · LOVTA3 15 16L 16R 33 34L 34R" Priority="4" Center="+223821.000+1134838.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">LOVTA/GURIN</Line>
     <Line Width="0.8">GURIN/UJ</Line>
     <Line Width="0.8">UJ/ZUH</Line>
@@ -656,7 +656,7 @@
       <Point Name="ZUH">ZUH</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR CONV · LOVTA4 15 16L 16R 33 34L 34R" Priority="4" Center="+223821.000+1134838.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR RNAV · LOVTA4 15 16L 16R 33 34L 34R" Priority="4" Center="+223821.000+1134838.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">LOVTA/GURIN</Line>
     <Line Width="0.8">GURIN/SZ312</Line>
     <Line Width="0.8">SZ312/SZ313</Line>
@@ -679,7 +679,7 @@
       <Point Name="SZ462">SZ462</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR CONV · OVGOT3 15 16L 16R 33 34L 34R" Priority="4" Center="+223821.000+1134838.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR RNAV · OVGOT3 15 16L 16R 33 34L 34R" Priority="4" Center="+223821.000+1134838.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">OVGOT/VIPAP</Line>
     <Line Width="0.8">VIPAP/SZ151</Line>
     <Line Width="0.8">SZ151/GUBLO</Line>
@@ -731,7 +731,7 @@
       <Point Name="SZ462">SZ462</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR CONV · SAREX4 15 16L 16R 33 34L 34R" Priority="4" Center="+223821.000+1134838.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR RNAV · SAREX4 15 16L 16R 33 34L 34R" Priority="4" Center="+223821.000+1134838.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">SAREX/SZ305</Line>
     <Line Width="0.8">SZ305/SZ306</Line>
     <Line Width="0.8">SZ306/SZ307</Line>

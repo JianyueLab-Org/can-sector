@@ -89,14 +89,14 @@
       <Point Name="INTIK">INTIK</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · UKBA1A 12" Priority="4" Center="+432526.000+1120531.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · UKBA1A 12" Priority="4" Center="+432526.000+1120531.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">LHT30/UKBAD</Line>
     <Label LabelOrientation="NE">
       <Point Name="LHT30">LHT30</Point>
       <Point Name="UKBAD">UKBAD</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · UKBA2B 30" Priority="4" Center="+432526.000+1120531.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · UKBA2B 30" Priority="4" Center="+432526.000+1120531.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">LHT/LHT30</Line>
     <Line Width="0.8" Pattern="Dashed">LHT30/UKBAD</Line>
     <Label LabelOrientation="NE">
@@ -105,7 +105,7 @@
       <Point Name="UKBAD">UKBAD</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · UKBA46 30" Priority="4" Center="+432526.000+1120531.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · UKBA46 30" Priority="4" Center="+432526.000+1120531.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">LHT/LHT30</Line>
     <Line Width="0.8" Pattern="Dashed">LHT30/UKBAD</Line>
     <Label LabelOrientation="NE">
@@ -161,7 +161,7 @@
       <Point Name="INTIK">INTIK</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · UKBA3C 12" Priority="4" Center="+432526.000+1120531.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · UKBA3C 12" Priority="4" Center="+432526.000+1120531.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">UKBAD/LHT30</Line>
     <Line Width="0.8">LHT30/LHT</Line>
     <Label LabelOrientation="NE">
@@ -170,7 +170,7 @@
       <Point Name="UKBAD">UKBAD</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · UKBA4D 30" Priority="4" Center="+432526.000+1120531.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · UKBA4D 30" Priority="4" Center="+432526.000+1120531.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">UKBAD/LHT30</Line>
     <Line Width="0.8">LHT30/D124M</Line>
     <Label LabelOrientation="NE">
@@ -179,7 +179,7 @@
       <Point Name="UKBAD">UKBAD</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · UKBA5E 30" Priority="4" Center="+432526.000+1120531.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · UKBA5E 30" Priority="4" Center="+432526.000+1120531.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">UKBAD/LHT30</Line>
     <Line Width="0.8">LHT30/D124M</Line>
     <Line Width="0.8">D124M/LHT</Line>

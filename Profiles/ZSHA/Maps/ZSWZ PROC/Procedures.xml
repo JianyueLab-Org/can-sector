@@ -356,7 +356,7 @@
       <Point Name="WZ606">WZ606</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · BEGM3A 03" Priority="4" Center="+275431.000+1205108.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · BEGM3A 03" Priority="4" Center="+275431.000+1205108.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">BEGMO/D082W</Line>
     <Line Width="0.8">D082W/DST</Line>
     <Label LabelOrientation="NE">
@@ -365,7 +365,7 @@
       <Point Name="DST">DST</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · BEGM4C 21" Priority="4" Center="+275431.000+1205108.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · BEGM4C 21" Priority="4" Center="+275431.000+1205108.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">BEGMO/D082W</Line>
     <Line Width="0.8">D082W/DST</Line>
     <Label LabelOrientation="NE">
@@ -454,7 +454,7 @@
       <Point Name="WZ607">WZ607</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · OKAT3A 03" Priority="4" Center="+275431.000+1205108.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · OKAT3A 03" Priority="4" Center="+275431.000+1205108.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">OKATO/D105W</Line>
     <Line Width="0.8">D105W/DST</Line>
     <Label LabelOrientation="NE">
@@ -463,7 +463,7 @@
       <Point Name="OKATO">OKATO</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · OKAT4C 21" Priority="4" Center="+275431.000+1205108.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · OKAT4C 21" Priority="4" Center="+275431.000+1205108.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">OKATO/D105W</Line>
     <Line Width="0.8">D105W/DST</Line>
     <Label LabelOrientation="NE">
