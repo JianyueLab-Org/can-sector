@@ -18,7 +18,7 @@ CAN 雷达管制客户端（can-controller-client）的扇区配置包，十一�
 | `Maps/` | 地图：ACC 区域、AD 机场、ENR 航路、TMA 终端，各机场目录（地面、塔台、进近、最低监视引导高度）和 `<机场> PROC` 程序目录 |
 | `Airspace.xml`、`Sectors.xml`、`Volumes.xml` | 机场、跑道、程序，扇区和空域 |
 | `Positions.xml` | 席位、默认视图、默认图层 |
-| `Colours.xml` | 配色（经典灰） |
+| `Colours.xml` | 配色（经典灰）：本席持有的空域填青灰色，本席边界颜色最深 |
 | `Labels.xml`、`Strips.xml`、`Tracks.xml` | 标牌、进程单、航迹符号 |
 | `Units.txt` | 单位（RJJJ、RCAA：固定英尺、节，不能切换；没有这个文件时为米、公里每小时） |
 | `OnlineSectors.txt` | `extend=on` 提供“窗口 → 扩展扇区”（RJJJ、RCAA）；`takeover=席位:依次接管的席位` 写明接管顺序，代替 Sectors.xml 的上级扇区（ZBPE、ZSHA） |
