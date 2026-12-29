@@ -86,134 +86,155 @@
       <Point Name="VOR10">VOR10</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID CONV · GMC3 01 19" Priority="4" Center="+251305.000+1100222.000" CustomColourName="DeparturePath">
-    <Line Width="0.8" Pattern="Dashed">KWL/Y</Line>
-    <Line Width="0.8" Pattern="Dashed">Y/GMC</Line>
+  <Map Type="System2" Name="SID CONV · AKIDU3 01 19" Priority="4" Center="+251305.000+1100222.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">D349Z/AKIDU</Line>
+    <Line Width="0.8" Pattern="Dashed">KWL/D008Q</Line>
+    <Line Width="0.8" Pattern="Dashed">D008Q/AKIDU</Line>
     <Label LabelOrientation="NE">
-      <Point Name="GMC">GMC</Point>
+      <Point Name="AKIDU">AKIDU</Point>
+      <Point Name="D008Q">D008Q</Point>
+      <Point Name="D349Z">D349Z</Point>
       <Point Name="KWL">KWL</Point>
-      <Point Name="Y">Y</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID CONV · GMC5 01 19" Priority="4" Center="+251305.000+1100222.000" CustomColourName="DeparturePath">
-    <Line Width="0.8" Pattern="Dashed">KL415/Y</Line>
-    <Line Width="0.8" Pattern="Dashed">KL418/KL102</Line>
-    <Line Width="0.8" Pattern="Dashed">KL102/GMC</Line>
+  <Map Type="System2" Name="SID RNAV · AKIDU5 19" Priority="4" Center="+251305.000+1100222.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">KL418/KL532</Line>
+    <Line Width="0.8" Pattern="Dashed">KL532/AKIDU</Line>
     <Label LabelOrientation="NE">
-      <Point Name="GMC">GMC</Point>
-      <Point Name="KL102">KL102</Point>
+      <Point Name="AKIDU">AKIDU</Point>
+      <Point Name="KL418">KL418</Point>
+      <Point Name="KL532">KL532</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · AKIDU6 01 19" Priority="4" Center="+251305.000+1100222.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">KL521/KL533</Line>
+    <Line Width="0.8" Pattern="Dashed">KL418/KL532</Line>
+    <Line Width="0.8" Pattern="Dashed">KL532/KL533</Line>
+    <Line Width="0.8" Pattern="Dashed">KL533/AKIDU</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="AKIDU">AKIDU</Point>
+      <Point Name="KL418">KL418</Point>
+      <Point Name="KL521">KL521</Point>
+      <Point Name="KL532">KL532</Point>
+      <Point Name="KL533">KL533</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · AKVAP3 01 19" Priority="4" Center="+251305.000+1100222.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">KWL/D204L</Line>
+    <Line Width="0.8" Pattern="Dashed">D204L/ENKUS</Line>
+    <Line Width="0.8" Pattern="Dashed">ENKUS/AKVAP</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="AKVAP">AKVAP</Point>
+      <Point Name="D204L">D204L</Point>
+      <Point Name="ENKUS">ENKUS</Point>
+      <Point Name="KWL">KWL</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · AKVAP5 01" Priority="4" Center="+251305.000+1100222.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">KL415/KL524</Line>
+    <Line Width="0.8" Pattern="Dashed">KL524/KL525</Line>
+    <Line Width="0.8" Pattern="Dashed">KL525/AKVAP</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="AKVAP">AKVAP</Point>
       <Point Name="KL415">KL415</Point>
+      <Point Name="KL524">KL524</Point>
+      <Point Name="KL525">KL525</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · AKVAP6 01 19" Priority="4" Center="+251305.000+1100222.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">KL522/KL523</Line>
+    <Line Width="0.8" Pattern="Dashed">KL418/KL531</Line>
+    <Line Width="0.8" Pattern="Dashed">KL531/KL525</Line>
+    <Line Width="0.8" Pattern="Dashed">KL525/AKVAP</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="AKVAP">AKVAP</Point>
       <Point Name="KL418">KL418</Point>
-      <Point Name="Y">Y</Point>
+      <Point Name="KL522">KL522</Point>
+      <Point Name="KL523">KL523</Point>
+      <Point Name="KL525">KL525</Point>
+      <Point Name="KL531">KL531</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID CONV · GMC6 01 19" Priority="4" Center="+251305.000+1100222.000" CustomColourName="DeparturePath">
-    <Line Width="0.8" Pattern="Dashed">KWL/Y</Line>
-    <Line Width="0.8" Pattern="Dashed">Y/GMC</Line>
-    <Label LabelOrientation="NE">
-      <Point Name="GMC">GMC</Point>
-      <Point Name="KWL">KWL</Point>
-      <Point Name="Y">Y</Point>
-    </Label>
-  </Map>
-  <Map Type="System2" Name="SID CONV · LBN3 01 19" Priority="4" Center="+251305.000+1100222.000" CustomColourName="DeparturePath">
-    <Line Width="0.8" Pattern="Dashed">KWL/D207L</Line>
-    <Line Width="0.8" Pattern="Dashed">D207L/KWL28</Line>
-    <Line Width="0.8" Pattern="Dashed">KWL28/MOTOM</Line>
-    <Line Width="0.8" Pattern="Dashed">MOTOM/LBN</Line>
-    <Label LabelOrientation="NE">
-      <Point Name="D207L">D207L</Point>
-      <Point Name="KWL">KWL</Point>
-      <Point Name="KWL28">KWL28</Point>
-      <Point Name="LBN">LBN</Point>
-      <Point Name="MOTOM">MOTOM</Point>
-    </Label>
-  </Map>
-  <Map Type="System2" Name="SID CONV · LBN5 01" Priority="4" Center="+251305.000+1100222.000" CustomColourName="DeparturePath">
-    <Line Width="0.8" Pattern="Dashed">KL415/KL418</Line>
-    <Line Width="0.8" Pattern="Dashed">KL418/KL407</Line>
-    <Line Width="0.8" Pattern="Dashed">KL407/MOTOM</Line>
-    <Line Width="0.8" Pattern="Dashed">MOTOM/LBN</Line>
-    <Label LabelOrientation="NE">
-      <Point Name="KL407">KL407</Point>
-      <Point Name="KL415">KL415</Point>
-      <Point Name="KL418">KL418</Point>
-      <Point Name="LBN">LBN</Point>
-      <Point Name="MOTOM">MOTOM</Point>
-    </Label>
-  </Map>
-  <Map Type="System2" Name="SID CONV · LBN6 01 19" Priority="4" Center="+251305.000+1100222.000" CustomColourName="DeparturePath">
-    <Line Width="0.8" Pattern="Dashed">KL519/KL418</Line>
-    <Line Width="0.8" Pattern="Dashed">KL418/KL407</Line>
-    <Line Width="0.8" Pattern="Dashed">KL407/MOTOM</Line>
-    <Line Width="0.8" Pattern="Dashed">MOTOM/LBN</Line>
-    <Label LabelOrientation="NE">
-      <Point Name="KL407">KL407</Point>
-      <Point Name="KL418">KL418</Point>
-      <Point Name="KL519">KL519</Point>
-      <Point Name="LBN">LBN</Point>
-      <Point Name="MOTOM">MOTOM</Point>
-    </Label>
-  </Map>
-  <Map Type="System2" Name="SID CONV · ONE3 01 19" Priority="4" Center="+251305.000+1100222.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · DUGUK3 01 19" Priority="4" Center="+251305.000+1100222.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">KWL/Y</Line>
     <Line Width="0.8" Pattern="Dashed">Y/KWL41</Line>
     <Line Width="0.8" Pattern="Dashed">KWL41/ONEMI</Line>
+    <Line Width="0.8" Pattern="Dashed">ONEMI/DUGUK</Line>
     <Label LabelOrientation="NE">
+      <Point Name="DUGUK">DUGUK</Point>
       <Point Name="KWL">KWL</Point>
       <Point Name="KWL41">KWL41</Point>
       <Point Name="ONEMI">ONEMI</Point>
       <Point Name="Y">Y</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · ONE5 01 19" Priority="4" Center="+251305.000+1100222.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID RNAV · DUGUK5 01 19" Priority="4" Center="+251305.000+1100222.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">KL415/KL410</Line>
-    <Line Width="0.8" Pattern="Dashed">KL515/Y</Line>
-    <Line Width="0.8" Pattern="Dashed">Y/KL101</Line>
-    <Line Width="0.8" Pattern="Dashed">KL101/ONEMI</Line>
+    <Line Width="0.8" Pattern="Dashed">KL515/KL520</Line>
+    <Line Width="0.8" Pattern="Dashed">KL520/KL528</Line>
+    <Line Width="0.8" Pattern="Dashed">KL528/KL101</Line>
+    <Line Width="0.8" Pattern="Dashed">KL101/KL421</Line>
+    <Line Width="0.8" Pattern="Dashed">KL421/DUGUK</Line>
     <Label LabelOrientation="NE">
+      <Point Name="DUGUK">DUGUK</Point>
       <Point Name="KL101">KL101</Point>
       <Point Name="KL410">KL410</Point>
       <Point Name="KL415">KL415</Point>
+      <Point Name="KL421">KL421</Point>
       <Point Name="KL515">KL515</Point>
-      <Point Name="ONEMI">ONEMI</Point>
-      <Point Name="Y">Y</Point>
+      <Point Name="KL520">KL520</Point>
+      <Point Name="KL528">KL528</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · ONE6 01 19" Priority="4" Center="+251305.000+1100222.000" CustomColourName="DeparturePath">
-    <Line Width="0.8" Pattern="Dashed">KWL/Y</Line>
-    <Line Width="0.8" Pattern="Dashed">Y/KL101</Line>
-    <Line Width="0.8" Pattern="Dashed">KL101/ONEMI</Line>
+  <Map Type="System2" Name="SID RNAV · DUGUK6 01 19" Priority="4" Center="+251305.000+1100222.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">KL418/KWL</Line>
+    <Line Width="0.8" Pattern="Dashed">KWL/KL520</Line>
+    <Line Width="0.8" Pattern="Dashed">KL520/KL528</Line>
+    <Line Width="0.8" Pattern="Dashed">KL528/KL101</Line>
+    <Line Width="0.8" Pattern="Dashed">KL101/KL421</Line>
+    <Line Width="0.8" Pattern="Dashed">KL421/DUGUK</Line>
     <Label LabelOrientation="NE">
+      <Point Name="DUGUK">DUGUK</Point>
       <Point Name="KL101">KL101</Point>
+      <Point Name="KL418">KL418</Point>
+      <Point Name="KL421">KL421</Point>
+      <Point Name="KL520">KL520</Point>
+      <Point Name="KL528">KL528</Point>
       <Point Name="KWL">KWL</Point>
-      <Point Name="ONEMI">ONEMI</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · KEVIM3 01 19" Priority="4" Center="+251305.000+1100222.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">KWL/Y</Line>
+    <Line Width="0.8" Pattern="Dashed">Y/KEVIM</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="KEVIM">KEVIM</Point>
+      <Point Name="KWL">KWL</Point>
       <Point Name="Y">Y</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID CONV · SJG3 01 19" Priority="4" Center="+251305.000+1100222.000" CustomColourName="DeparturePath">
-    <Line Width="0.8" Pattern="Dashed">KWL/D008M</Line>
-    <Line Width="0.8" Pattern="Dashed">D008M/SJG</Line>
+  <Map Type="System2" Name="SID RNAV · KEVIM5 01 19" Priority="4" Center="+251305.000+1100222.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">KL415/KL520</Line>
+    <Line Width="0.8" Pattern="Dashed">KL520/KL527</Line>
+    <Line Width="0.8" Pattern="Dashed">KL418/KEVIM</Line>
     <Label LabelOrientation="NE">
-      <Point Name="D008M">D008M</Point>
+      <Point Name="KEVIM">KEVIM</Point>
+      <Point Name="KL415">KL415</Point>
+      <Point Name="KL418">KL418</Point>
+      <Point Name="KL520">KL520</Point>
+      <Point Name="KL527">KL527</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID RNAV · KEVIM6 01 19" Priority="4" Center="+251305.000+1100222.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">KL418/KWL</Line>
+    <Line Width="0.8" Pattern="Dashed">KWL/KL520</Line>
+    <Line Width="0.8" Pattern="Dashed">KL520/KL527</Line>
+    <Line Width="0.8" Pattern="Dashed">KL527/KEVIM</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="KEVIM">KEVIM</Point>
+      <Point Name="KL418">KL418</Point>
+      <Point Name="KL520">KL520</Point>
+      <Point Name="KL527">KL527</Point>
       <Point Name="KWL">KWL</Point>
-      <Point Name="SJG">SJG</Point>
-    </Label>
-  </Map>
-  <Map Type="System2" Name="SID CONV · SJG5 19" Priority="4" Center="+251305.000+1100222.000" CustomColourName="DeparturePath">
-    <Line Width="0.8" Pattern="Dashed">KL516/KL103</Line>
-    <Line Width="0.8" Pattern="Dashed">KL103/SJG</Line>
-    <Label LabelOrientation="NE">
-      <Point Name="KL103">KL103</Point>
-      <Point Name="KL516">KL516</Point>
-      <Point Name="SJG">SJG</Point>
-    </Label>
-  </Map>
-  <Map Type="System2" Name="SID CONV · SJG6 01 19" Priority="4" Center="+251305.000+1100222.000" CustomColourName="DeparturePath">
-    <Line Width="0.8" Pattern="Dashed">KL512/SJG</Line>
-    <Label LabelOrientation="NE">
-      <Point Name="KL512">KL512</Point>
-      <Point Name="SJG">SJG</Point>
     </Label>
   </Map>
   <Map Type="System2" Name="SID CONV · UGRIG3 01 19" Priority="4" Center="+251305.000+1100222.000" CustomColourName="DeparturePath">
@@ -228,226 +249,229 @@
     </Label>
   </Map>
   <Map Type="System2" Name="SID RNAV · UGRIG6 01 19" Priority="4" Center="+251305.000+1100222.000" CustomColourName="DeparturePath">
-    <Line Width="0.8" Pattern="Dashed">KWL/Y</Line>
-    <Line Width="0.8" Pattern="Dashed">Y/KL105</Line>
+    <Line Width="0.8" Pattern="Dashed">KL418/KWL</Line>
+    <Line Width="0.8" Pattern="Dashed">KWL/KL520</Line>
+    <Line Width="0.8" Pattern="Dashed">KL520/KL105</Line>
     <Line Width="0.8" Pattern="Dashed">KL105/UGRIG</Line>
     <Label LabelOrientation="NE">
       <Point Name="KL105">KL105</Point>
+      <Point Name="KL418">KL418</Point>
+      <Point Name="KL520">KL520</Point>
       <Point Name="KWL">KWL</Point>
       <Point Name="UGRIG">UGRIG</Point>
-      <Point Name="Y">Y</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR CONV · GMC1 01 19" Priority="4" Center="+251305.000+1100222.000" CustomColourName="ArrivalPath">
-    <Line Width="0.8">GMC/Y</Line>
-    <Line Width="0.8">Y/KWL</Line>
+  <Map Type="System2" Name="STAR CONV · AKVAP1 01 19" Priority="4" Center="+251305.000+1100222.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">AKVAP/ENKUS</Line>
+    <Line Width="0.8">ENKUS/D204L</Line>
+    <Line Width="0.8">D204L/KWL</Line>
     <Line Width="0.8">KWL/D345T</Line>
     <Label LabelOrientation="NE">
+      <Point Name="AKVAP">AKVAP</Point>
+      <Point Name="D204L">D204L</Point>
       <Point Name="D345T">D345T</Point>
-      <Point Name="GMC">GMC</Point>
+      <Point Name="ENKUS">ENKUS</Point>
       <Point Name="KWL">KWL</Point>
-      <Point Name="Y">Y</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · GMC7 01 19" Priority="4" Center="+251305.000+1100222.000" CustomColourName="ArrivalPath">
-    <Line Width="0.8">GMC/KL102</Line>
-    <Line Width="0.8">KL102/KL403</Line>
+  <Map Type="System2" Name="STAR RNAV · AKVAP7 19" Priority="4" Center="+251305.000+1100222.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">AKVAP/KL425</Line>
+    <Line Width="0.8">KL425/KL405</Line>
+    <Line Width="0.8">KL405/KL414</Line>
+    <Line Width="0.8">KL414/KL510</Line>
     <Line Width="0.8">KL510/KL508</Line>
     <Label LabelOrientation="NE">
-      <Point Name="GMC">GMC</Point>
-      <Point Name="KL102">KL102</Point>
-      <Point Name="KL403">KL403</Point>
+      <Point Name="AKVAP">AKVAP</Point>
+      <Point Name="KL405">KL405</Point>
+      <Point Name="KL414">KL414</Point>
+      <Point Name="KL425">KL425</Point>
       <Point Name="KL508">KL508</Point>
       <Point Name="KL510">KL510</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · GMC8 01 19" Priority="4" Center="+251305.000+1100222.000" CustomColourName="ArrivalPath">
-    <Line Width="0.8">GMC/Y</Line>
-    <Line Width="0.8">Y/KL411</Line>
-    <Line Width="0.8">KL411/KL406</Line>
-    <Line Width="0.8">KL406/KL404</Line>
-    <Line Width="0.8">KL404/KL403</Line>
-    <Line Width="0.8">KL509/KL513</Line>
-    <Line Width="0.8">KL513/KL504</Line>
-    <Label LabelOrientation="NE">
-      <Point Name="GMC">GMC</Point>
-      <Point Name="KL403">KL403</Point>
-      <Point Name="KL404">KL404</Point>
-      <Point Name="KL406">KL406</Point>
-      <Point Name="KL411">KL411</Point>
-      <Point Name="KL504">KL504</Point>
-      <Point Name="KL509">KL509</Point>
-      <Point Name="KL513">KL513</Point>
-      <Point Name="Y">Y</Point>
-    </Label>
-  </Map>
-  <Map Type="System2" Name="STAR RNAV · GMC9 01" Priority="4" Center="+251305.000+1100222.000" CustomColourName="ArrivalPath">
-    <Line Width="0.8">GMC/Y</Line>
-    <Line Width="0.8">Y/KL420</Line>
-    <Line Width="0.8">KL420/KL411</Line>
-    <Line Width="0.8">KL411/KL412</Line>
-    <Label LabelOrientation="NE">
-      <Point Name="GMC">GMC</Point>
-      <Point Name="KL411">KL411</Point>
-      <Point Name="KL412">KL412</Point>
-      <Point Name="KL420">KL420</Point>
-      <Point Name="Y">Y</Point>
-    </Label>
-  </Map>
-  <Map Type="System2" Name="STAR CONV · LBN1 01 19" Priority="4" Center="+251305.000+1100222.000" CustomColourName="ArrivalPath">
-    <Line Width="0.8">LBN/MOTOM</Line>
-    <Line Width="0.8">MOTOM/KWL28</Line>
-    <Line Width="0.8">KWL28/D207L</Line>
-    <Line Width="0.8">D207L/KWL</Line>
-    <Line Width="0.8">KWL/D345T</Line>
-    <Label LabelOrientation="NE">
-      <Point Name="D207L">D207L</Point>
-      <Point Name="D345T">D345T</Point>
-      <Point Name="KWL">KWL</Point>
-      <Point Name="KWL28">KWL28</Point>
-      <Point Name="LBN">LBN</Point>
-      <Point Name="MOTOM">MOTOM</Point>
-    </Label>
-  </Map>
-  <Map Type="System2" Name="STAR RNAV · LBN7 19" Priority="4" Center="+251305.000+1100222.000" CustomColourName="ArrivalPath">
-    <Line Width="0.8">LBN/MOTOM</Line>
-    <Line Width="0.8">MOTOM/KL407</Line>
-    <Line Width="0.8">KL407/KL511</Line>
-    <Line Width="0.8">KL511/KL510</Line>
-    <Line Width="0.8">KL510/KL508</Line>
-    <Label LabelOrientation="NE">
-      <Point Name="KL407">KL407</Point>
-      <Point Name="KL508">KL508</Point>
-      <Point Name="KL510">KL510</Point>
-      <Point Name="KL511">KL511</Point>
-      <Point Name="LBN">LBN</Point>
-      <Point Name="MOTOM">MOTOM</Point>
-    </Label>
-  </Map>
-  <Map Type="System2" Name="STAR RNAV · LBN8 01 19" Priority="4" Center="+251305.000+1100222.000" CustomColourName="ArrivalPath">
-    <Line Width="0.8">LBN/MOTOM</Line>
-    <Line Width="0.8">MOTOM/KL407</Line>
-    <Line Width="0.8">KL407/KL405</Line>
+  <Map Type="System2" Name="STAR RNAV · AKVAP8 01 19" Priority="4" Center="+251305.000+1100222.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">AKVAP/KL425</Line>
+    <Line Width="0.8">KL425/KL405</Line>
     <Line Width="0.8">KL405/KL403</Line>
     <Line Width="0.8">KL511/KL513</Line>
     <Line Width="0.8">KL513/KL504</Line>
     <Label LabelOrientation="NE">
+      <Point Name="AKVAP">AKVAP</Point>
       <Point Name="KL403">KL403</Point>
       <Point Name="KL405">KL405</Point>
-      <Point Name="KL407">KL407</Point>
+      <Point Name="KL425">KL425</Point>
       <Point Name="KL504">KL504</Point>
       <Point Name="KL511">KL511</Point>
       <Point Name="KL513">KL513</Point>
-      <Point Name="LBN">LBN</Point>
-      <Point Name="MOTOM">MOTOM</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR CONV · ONE1 01 19" Priority="4" Center="+251305.000+1100222.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR CONV · DUGUK1 01 19" Priority="4" Center="+251305.000+1100222.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">DUGUK/ONEMI</Line>
     <Line Width="0.8">ONEMI/KWL41</Line>
     <Line Width="0.8">KWL41/Y</Line>
     <Line Width="0.8">Y/KWL</Line>
     <Line Width="0.8">KWL/D345T</Line>
     <Label LabelOrientation="NE">
       <Point Name="D345T">D345T</Point>
+      <Point Name="DUGUK">DUGUK</Point>
       <Point Name="KWL">KWL</Point>
       <Point Name="KWL41">KWL41</Point>
       <Point Name="ONEMI">ONEMI</Point>
       <Point Name="Y">Y</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · ONE7 01 19" Priority="4" Center="+251305.000+1100222.000" CustomColourName="ArrivalPath">
-    <Line Width="0.8">ONEMI/VQ</Line>
-    <Line Width="0.8">VQ/KL409</Line>
-    <Line Width="0.8">KL409/KL412</Line>
+  <Map Type="System2" Name="STAR RNAV · DUGUK7 01 19" Priority="4" Center="+251305.000+1100222.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">DUGUK/KL421</Line>
+    <Line Width="0.8">KL421/KL409</Line>
+    <Line Width="0.8">KL409/KL411</Line>
+    <Line Width="0.8">KL411/KL412</Line>
     <Label LabelOrientation="NE">
+      <Point Name="DUGUK">DUGUK</Point>
       <Point Name="KL409">KL409</Point>
+      <Point Name="KL411">KL411</Point>
       <Point Name="KL412">KL412</Point>
-      <Point Name="ONEMI">ONEMI</Point>
-      <Point Name="VQ">VQ</Point>
+      <Point Name="KL421">KL421</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · ONE8 01 19" Priority="4" Center="+251305.000+1100222.000" CustomColourName="ArrivalPath">
-    <Line Width="0.8">ONEMI/KL413</Line>
-    <Line Width="0.8">KL413/KL101</Line>
-    <Line Width="0.8">KL101/Y</Line>
-    <Line Width="0.8">Y/KL411</Line>
-    <Line Width="0.8">KL411/KL406</Line>
+  <Map Type="System2" Name="STAR RNAV · DUGUK8 01 19" Priority="4" Center="+251305.000+1100222.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">DUGUK/KL421</Line>
+    <Line Width="0.8">KL421/KL428</Line>
+    <Line Width="0.8">KL428/KL420</Line>
+    <Line Width="0.8">KL420/KWL</Line>
+    <Line Width="0.8">KWL/KL406</Line>
     <Line Width="0.8">KL406/KL404</Line>
     <Line Width="0.8">KL404/KL403</Line>
     <Line Width="0.8">KL509/KL513</Line>
     <Line Width="0.8">KL513/KL504</Line>
     <Label LabelOrientation="NE">
-      <Point Name="KL101">KL101</Point>
+      <Point Name="DUGUK">DUGUK</Point>
       <Point Name="KL403">KL403</Point>
       <Point Name="KL404">KL404</Point>
       <Point Name="KL406">KL406</Point>
-      <Point Name="KL411">KL411</Point>
-      <Point Name="KL413">KL413</Point>
+      <Point Name="KL420">KL420</Point>
+      <Point Name="KL421">KL421</Point>
+      <Point Name="KL428">KL428</Point>
       <Point Name="KL504">KL504</Point>
       <Point Name="KL509">KL509</Point>
       <Point Name="KL513">KL513</Point>
-      <Point Name="ONEMI">ONEMI</Point>
-      <Point Name="Y">Y</Point>
+      <Point Name="KWL">KWL</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · ONE9 01" Priority="4" Center="+251305.000+1100222.000" CustomColourName="ArrivalPath">
-    <Line Width="0.8">ONEMI/KL413</Line>
-    <Line Width="0.8">KL413/KL101</Line>
-    <Line Width="0.8">KL101/Y</Line>
-    <Line Width="0.8">Y/KL420</Line>
+  <Map Type="System2" Name="STAR RNAV · DUGUK9 01" Priority="4" Center="+251305.000+1100222.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">DUGUK/KL421</Line>
+    <Line Width="0.8">KL421/KL428</Line>
+    <Line Width="0.8">KL428/KL420</Line>
     <Line Width="0.8">KL420/KL411</Line>
     <Line Width="0.8">KL411/KL412</Line>
     <Label LabelOrientation="NE">
-      <Point Name="KL101">KL101</Point>
+      <Point Name="DUGUK">DUGUK</Point>
       <Point Name="KL411">KL411</Point>
       <Point Name="KL412">KL412</Point>
-      <Point Name="KL413">KL413</Point>
       <Point Name="KL420">KL420</Point>
-      <Point Name="ONEMI">ONEMI</Point>
+      <Point Name="KL421">KL421</Point>
+      <Point Name="KL428">KL428</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR CONV · PUGOK1 01 19" Priority="4" Center="+251305.000+1100222.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">PUGOK/KWL27</Line>
+    <Line Width="0.8">KWL27/Y</Line>
+    <Line Width="0.8">Y/KWL</Line>
+    <Line Width="0.8">KWL/D345T</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D345T">D345T</Point>
+      <Point Name="KWL">KWL</Point>
+      <Point Name="KWL27">KWL27</Point>
+      <Point Name="PUGOK">PUGOK</Point>
       <Point Name="Y">Y</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR CONV · SJG1 01 19" Priority="4" Center="+251305.000+1100222.000" CustomColourName="ArrivalPath">
-    <Line Width="0.8">SJG/D008M</Line>
-    <Line Width="0.8">D008M/KWL</Line>
+  <Map Type="System2" Name="STAR RNAV · PUGOK7 01 19" Priority="4" Center="+251305.000+1100222.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">PUGOK/GMC</Line>
+    <Line Width="0.8">GMC/KL102</Line>
+    <Line Width="0.8">KL102/KL403</Line>
+    <Line Width="0.8">KL422/KL510</Line>
+    <Line Width="0.8">KL510/KL508</Line>
     <Label LabelOrientation="NE">
-      <Point Name="D008M">D008M</Point>
-      <Point Name="KWL">KWL</Point>
-      <Point Name="SJG">SJG</Point>
+      <Point Name="GMC">GMC</Point>
+      <Point Name="KL102">KL102</Point>
+      <Point Name="KL403">KL403</Point>
+      <Point Name="KL422">KL422</Point>
+      <Point Name="KL508">KL508</Point>
+      <Point Name="KL510">KL510</Point>
+      <Point Name="PUGOK">PUGOK</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · SJG7 01 19" Priority="4" Center="+251305.000+1100222.000" CustomColourName="ArrivalPath">
-    <Line Width="0.8">SJG/KL103</Line>
-    <Line Width="0.8">KL103/KL406</Line>
+  <Map Type="System2" Name="STAR RNAV · PUGOK8 01 19" Priority="4" Center="+251305.000+1100222.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">PUGOK/KL427</Line>
+    <Line Width="0.8">KL427/KL420</Line>
+    <Line Width="0.8">KL420/KWL</Line>
+    <Line Width="0.8">KWL/KL406</Line>
     <Line Width="0.8">KL406/KL404</Line>
     <Line Width="0.8">KL404/KL403</Line>
-    <Line Width="0.8">KL506/KL518</Line>
-    <Line Width="0.8">KL518/KL507</Line>
+    <Line Width="0.8">KL509/KL513</Line>
+    <Line Width="0.8">KL513/KL504</Line>
     <Label LabelOrientation="NE">
-      <Point Name="KL103">KL103</Point>
       <Point Name="KL403">KL403</Point>
       <Point Name="KL404">KL404</Point>
       <Point Name="KL406">KL406</Point>
-      <Point Name="KL506">KL506</Point>
-      <Point Name="KL507">KL507</Point>
-      <Point Name="KL518">KL518</Point>
-      <Point Name="SJG">SJG</Point>
+      <Point Name="KL420">KL420</Point>
+      <Point Name="KL427">KL427</Point>
+      <Point Name="KL504">KL504</Point>
+      <Point Name="KL509">KL509</Point>
+      <Point Name="KL513">KL513</Point>
+      <Point Name="KWL">KWL</Point>
+      <Point Name="PUGOK">PUGOK</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · SJG8 01 19" Priority="4" Center="+251305.000+1100222.000" CustomColourName="ArrivalPath">
-    <Line Width="0.8">SJG/KL408</Line>
+  <Map Type="System2" Name="STAR RNAV · PUGOK9 01" Priority="4" Center="+251305.000+1100222.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">PUGOK/KL427</Line>
+    <Line Width="0.8">KL427/KL420</Line>
+    <Line Width="0.8">KL420/KL411</Line>
+    <Line Width="0.8">KL411/KL412</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="KL411">KL411</Point>
+      <Point Name="KL412">KL412</Point>
+      <Point Name="KL420">KL420</Point>
+      <Point Name="KL427">KL427</Point>
+      <Point Name="PUGOK">PUGOK</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR CONV · PUNAX1 01 19" Priority="4" Center="+251305.000+1100222.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">PUNAX/D135P</Line>
+    <Line Width="0.8">D135P/D008M</Line>
+    <Line Width="0.8">D008M/KWL</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D008M">D008M</Point>
+      <Point Name="D135P">D135P</Point>
+      <Point Name="KWL">KWL</Point>
+      <Point Name="PUNAX">PUNAX</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · PUNAX7 01 19" Priority="4" Center="+251305.000+1100222.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">PUNAX/KL406</Line>
+    <Line Width="0.8">KL406/KL404</Line>
+    <Line Width="0.8">KL404/KL403</Line>
+    <Line Width="0.8">KL518/KL507</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="KL403">KL403</Point>
+      <Point Name="KL404">KL404</Point>
+      <Point Name="KL406">KL406</Point>
+      <Point Name="KL507">KL507</Point>
+      <Point Name="KL518">KL518</Point>
+      <Point Name="PUNAX">PUNAX</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR RNAV · PUNAX8 01 19" Priority="4" Center="+251305.000+1100222.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">PUNAX/KL408</Line>
     <Line Width="0.8">KL408/KL406</Line>
     <Line Width="0.8">KL406/KL404</Line>
     <Line Width="0.8">KL404/KL403</Line>
-    <Line Width="0.8">KL506/KL505</Line>
     <Label LabelOrientation="NE">
       <Point Name="KL403">KL403</Point>
       <Point Name="KL404">KL404</Point>
       <Point Name="KL406">KL406</Point>
       <Point Name="KL408">KL408</Point>
-      <Point Name="KL505">KL505</Point>
-      <Point Name="KL506">KL506</Point>
-      <Point Name="SJG">SJG</Point>
+      <Point Name="PUNAX">PUNAX</Point>
     </Label>
   </Map>
   <Map Type="System2" Name="STAR CONV · UGRIG1 01 19" Priority="4" Center="+251305.000+1100222.000" CustomColourName="ArrivalPath">
@@ -465,9 +489,9 @@
   </Map>
   <Map Type="System2" Name="STAR RNAV · UGRIG8 01 19" Priority="4" Center="+251305.000+1100222.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">UGRIG/KL105</Line>
-    <Line Width="0.8">KL105/Y</Line>
-    <Line Width="0.8">Y/KL411</Line>
-    <Line Width="0.8">KL411/KL406</Line>
+    <Line Width="0.8">KL105/KL420</Line>
+    <Line Width="0.8">KL420/KWL</Line>
+    <Line Width="0.8">KWL/KL406</Line>
     <Line Width="0.8">KL406/KL404</Line>
     <Line Width="0.8">KL404/KL403</Line>
     <Line Width="0.8">KL509/KL513</Line>
@@ -477,12 +501,12 @@
       <Point Name="KL403">KL403</Point>
       <Point Name="KL404">KL404</Point>
       <Point Name="KL406">KL406</Point>
-      <Point Name="KL411">KL411</Point>
+      <Point Name="KL420">KL420</Point>
       <Point Name="KL504">KL504</Point>
       <Point Name="KL509">KL509</Point>
       <Point Name="KL513">KL513</Point>
+      <Point Name="KWL">KWL</Point>
       <Point Name="UGRIG">UGRIG</Point>
-      <Point Name="Y">Y</Point>
     </Label>
   </Map>
 </Maps>

@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <Profile Name="ZPKM" FullName="ZPKM · Kunming FIR">
-  <Version AIRAC="2612" Revision="r7" PublishDate="20261206" />
+  <Version AIRAC="2613" Revision="r8" PublishDate="20261229" />
   <Servers>
     <VATSIMStatus url="https://status.vatsim.net/" />
     <GRIB url="https://sawbe.com/GRIB/" />

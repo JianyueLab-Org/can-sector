@@ -8,14 +8,14 @@
     </Label>
   </Map>
   <Map Type="System2" Name="IAP · 04 ILS X" Priority="3" Center="+223630.000+1081021.000" CustomColourName="ApproachPath">
-    <Line Width="1.3">D140L/D230U</Line>
+    <Line Width="1.3">E/D230U</Line>
     <Line Width="1.3">D230U/CI04</Line>
     <Line Width="1.3">FSL/D230U</Line>
     <Line Width="1.3">CI04/FI04</Line>
     <Label LabelOrientation="NE">
       <Point Name="CI04">CI04</Point>
-      <Point Name="D140L">D140L</Point>
       <Point Name="D230U">D230U</Point>
+      <Point Name="E">E</Point>
       <Point Name="FI04">FI04</Point>
       <Point Name="FSL">FSL</Point>
     </Label>
@@ -56,14 +56,14 @@
     </Label>
   </Map>
   <Map Type="System2" Name="IAP · 05 ILS X" Priority="3" Center="+223630.000+1081021.000" CustomColourName="ApproachPath">
-    <Line Width="1.3">D140L/D230S</Line>
+    <Line Width="1.3">E/D230S</Line>
     <Line Width="1.3">D230S/CI05</Line>
     <Line Width="1.3">FSL/D230S</Line>
     <Line Width="1.3">CI05/FI05</Line>
     <Label LabelOrientation="NE">
       <Point Name="CI05">CI05</Point>
-      <Point Name="D140L">D140L</Point>
       <Point Name="D230S">D230S</Point>
+      <Point Name="E">E</Point>
       <Point Name="FI05">FI05</Point>
       <Point Name="FSL">FSL</Point>
     </Label>
@@ -110,7 +110,7 @@
     </Label>
   </Map>
   <Map Type="System2" Name="IAP · 05 VOR DME Z" Priority="3" Center="+223630.000+1081021.000" CustomColourName="ApproachOther">
-    <Line Width="1.3" Pattern="Dashed">D140L/CD05Z</Line>
+    <Line Width="1.3" Pattern="Dashed">E/CD05Z</Line>
     <Line Width="1.3" Pattern="Dashed">FSL/CD05Z</Line>
     <Line Width="1.3" Pattern="Dashed">CD05Z/VOR14</Line>
     <Line Width="1.3" Pattern="Dashed">VOR14/FD05</Line>
@@ -119,7 +119,7 @@
     <Label LabelOrientation="NE">
       <Point Name="13VOR">13VOR</Point>
       <Point Name="CD05Z">CD05Z</Point>
-      <Point Name="D140L">D140L</Point>
+      <Point Name="E">E</Point>
       <Point Name="FD05">FD05</Point>
       <Point Name="FSL">FSL</Point>
       <Point Name="VOR14">VOR14</Point>
@@ -138,15 +138,15 @@
     </Label>
   </Map>
   <Map Type="System2" Name="IAP · 22 ILS X" Priority="3" Center="+223630.000+1081021.000" CustomColourName="ApproachPath">
-    <Line Width="1.3">D320L/D050R</Line>
+    <Line Width="1.3">M/D050R</Line>
     <Line Width="1.3">D050R/CI22</Line>
     <Line Width="1.3">YNG/D050R</Line>
     <Line Width="1.3">CI22/FI22</Line>
     <Label LabelOrientation="NE">
       <Point Name="CI22">CI22</Point>
       <Point Name="D050R">D050R</Point>
-      <Point Name="D320L">D320L</Point>
       <Point Name="FI22">FI22</Point>
+      <Point Name="M">M</Point>
       <Point Name="YNG">YNG</Point>
     </Label>
   </Map>
@@ -198,15 +198,15 @@
     </Label>
   </Map>
   <Map Type="System2" Name="IAP · 23 ILS X" Priority="3" Center="+223630.000+1081021.000" CustomColourName="ApproachPath">
-    <Line Width="1.3">D320L/D050T</Line>
+    <Line Width="1.3">M/D050T</Line>
     <Line Width="1.3">D050T/CI23</Line>
     <Line Width="1.3">YNG/D050T</Line>
     <Line Width="1.3">CI23/FI23</Line>
     <Label LabelOrientation="NE">
       <Point Name="CI23">CI23</Point>
       <Point Name="D050T">D050T</Point>
-      <Point Name="D320L">D320L</Point>
       <Point Name="FI23">FI23</Point>
+      <Point Name="M">M</Point>
       <Point Name="YNG">YNG</Point>
     </Label>
   </Map>
@@ -259,14 +259,14 @@
     </Label>
   </Map>
   <Map Type="System2" Name="IAP · 23 VOR DME Z" Priority="3" Center="+223630.000+1081021.000" CustomColourName="ApproachOther">
-    <Line Width="1.3" Pattern="Dashed">D320L/CD23</Line>
+    <Line Width="1.3" Pattern="Dashed">M/CD23</Line>
     <Line Width="1.3" Pattern="Dashed">YNG/CD23</Line>
     <Line Width="1.3" Pattern="Dashed">CD23/VOR17</Line>
     <Line Width="1.3" Pattern="Dashed">52VOR/MD23</Line>
     <Label LabelOrientation="NE">
       <Point Name="52VOR">52VOR</Point>
       <Point Name="CD23">CD23</Point>
-      <Point Name="D320L">D320L</Point>
+      <Point Name="M">M</Point>
       <Point Name="MD23">MD23</Point>
       <Point Name="VOR17">VOR17</Point>
       <Point Name="YNG">YNG</Point>
@@ -901,18 +901,31 @@
       <Point Name="YNG">YNG</Point>
     </Label>
   </Map>
+  <Map Type="System2" Name="STAR CONV · BHYB5 22 23" Priority="4" Center="+223630.000+1081021.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">BHY/ALEKI</Line>
+    <Line Width="0.8">ALEKI/NIKUK</Line>
+    <Line Width="0.8">NIKUK/R</Line>
+    <Line Width="0.8">R/YNG</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="ALEKI">ALEKI</Point>
+      <Point Name="BHY">BHY</Point>
+      <Point Name="NIKUK">NIKUK</Point>
+      <Point Name="R">R</Point>
+      <Point Name="YNG">YNG</Point>
+    </Label>
+  </Map>
   <Map Type="System2" Name="STAR CONV · BHYN1 22 23" Priority="4" Center="+223630.000+1081021.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">BHY/ALEKI</Line>
     <Line Width="0.8">ALEKI/DUMUV</Line>
-    <Line Width="0.8">DUMUV/WUY32</Line>
-    <Line Width="0.8">WUY32/D090U</Line>
+    <Line Width="0.8">DUMUV/H</Line>
+    <Line Width="0.8">H/D090U</Line>
     <Line Width="0.8">D090U/YNG</Line>
     <Label LabelOrientation="NE">
       <Point Name="ALEKI">ALEKI</Point>
       <Point Name="BHY">BHY</Point>
       <Point Name="D090U">D090U</Point>
       <Point Name="DUMUV">DUMUV</Point>
-      <Point Name="WUY32">WUY32</Point>
+      <Point Name="H">H</Point>
       <Point Name="YNG">YNG</Point>
     </Label>
   </Map>
@@ -938,17 +951,17 @@
   <Map Type="System2" Name="STAR CONV · BHYR3 04 05" Priority="4" Center="+223630.000+1081021.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">BHY/ALEKI</Line>
     <Line Width="0.8">ALEKI/DUMUV</Line>
-    <Line Width="0.8">DUMUV/WUY32</Line>
-    <Line Width="0.8">WUY32/D090J</Line>
-    <Line Width="0.8">D090J/YNG27</Line>
-    <Line Width="0.8">YNG27/YNG31</Line>
+    <Line Width="0.8">DUMUV/H</Line>
+    <Line Width="0.8">H/K</Line>
+    <Line Width="0.8">K/L</Line>
+    <Line Width="0.8">L/YNG31</Line>
     <Label LabelOrientation="NE">
       <Point Name="ALEKI">ALEKI</Point>
       <Point Name="BHY">BHY</Point>
-      <Point Name="D090J">D090J</Point>
       <Point Name="DUMUV">DUMUV</Point>
-      <Point Name="WUY32">WUY32</Point>
-      <Point Name="YNG27">YNG27</Point>
+      <Point Name="H">H</Point>
+      <Point Name="K">K</Point>
+      <Point Name="L">L</Point>
       <Point Name="YNG31">YNG31</Point>
     </Label>
   </Map>
@@ -975,19 +988,6 @@
       <Point Name="NN706">NN706</Point>
       <Point Name="NN707">NN707</Point>
       <Point Name="NN708">NN708</Point>
-    </Label>
-  </Map>
-  <Map Type="System2" Name="STAR CONV · BHYU5 22 23" Priority="4" Center="+223630.000+1081021.000" CustomColourName="ArrivalPath">
-    <Line Width="0.8">BHY/ALEKI</Line>
-    <Line Width="0.8">ALEKI/NIKUK</Line>
-    <Line Width="0.8">NIKUK/D163Z</Line>
-    <Line Width="0.8">D163Z/YNG</Line>
-    <Label LabelOrientation="NE">
-      <Point Name="ALEKI">ALEKI</Point>
-      <Point Name="BHY">BHY</Point>
-      <Point Name="D163Z">D163Z</Point>
-      <Point Name="NIKUK">NIKUK</Point>
-      <Point Name="YNG">YNG</Point>
     </Label>
   </Map>
   <Map Type="System2" Name="STAR RNAV · BHYW6 22 23" Priority="4" Center="+223630.000+1081021.000" CustomColourName="ArrivalPath">
@@ -1026,17 +1026,28 @@
     <Line Width="0.8">BHY/ALEKI</Line>
     <Line Width="0.8">ALEKI/NIKUK</Line>
     <Line Width="0.8">NIKUK/WUY31</Line>
-    <Line Width="0.8">WUY31/FSL27</Line>
-    <Line Width="0.8">FSL27/D107N</Line>
-    <Line Width="0.8">D107N/D140L</Line>
+    <Line Width="0.8">WUY31/D</Line>
+    <Line Width="0.8">D/D107N</Line>
+    <Line Width="0.8">D107N/E</Line>
     <Label LabelOrientation="NE">
       <Point Name="ALEKI">ALEKI</Point>
       <Point Name="BHY">BHY</Point>
+      <Point Name="D">D</Point>
       <Point Name="D107N">D107N</Point>
-      <Point Name="D140L">D140L</Point>
-      <Point Name="FSL27">FSL27</Point>
+      <Point Name="E">E</Point>
       <Point Name="NIKUK">NIKUK</Point>
       <Point Name="WUY31">WUY31</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR CONV · IGNEB5 22 23" Priority="4" Center="+223630.000+1081021.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">IGNED/A</Line>
+    <Line Width="0.8">A/D320S</Line>
+    <Line Width="0.8">D320S/M</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="A">A</Point>
+      <Point Name="D320S">D320S</Point>
+      <Point Name="IGNED">IGNED</Point>
+      <Point Name="M">M</Point>
     </Label>
   </Map>
   <Map Type="System2" Name="STAR RNAV · IGNEM7 04 05" Priority="4" Center="+223630.000+1081021.000" CustomColourName="ArrivalPath">
@@ -1056,17 +1067,6 @@
       <Point Name="NN701">NN701</Point>
       <Point Name="NN702">NN702</Point>
       <Point Name="NN703">NN703</Point>
-    </Label>
-  </Map>
-  <Map Type="System2" Name="STAR CONV · IGNEU5 22 23" Priority="4" Center="+223630.000+1081021.000" CustomColourName="ArrivalPath">
-    <Line Width="0.8">IGNED/WUY35</Line>
-    <Line Width="0.8">WUY35/D320S</Line>
-    <Line Width="0.8">D320S/D320L</Line>
-    <Label LabelOrientation="NE">
-      <Point Name="D320L">D320L</Point>
-      <Point Name="D320S">D320S</Point>
-      <Point Name="IGNED">IGNED</Point>
-      <Point Name="WUY35">WUY35</Point>
     </Label>
   </Map>
   <Map Type="System2" Name="STAR RNAV · IGNEW6 22 23" Priority="4" Center="+223630.000+1081021.000" CustomColourName="ArrivalPath">
@@ -1092,11 +1092,11 @@
     <Line Width="0.8">IGNED/YNG</Line>
     <Line Width="0.8">YNG/D230T</Line>
     <Line Width="0.8">D230T/D107N</Line>
-    <Line Width="0.8">D107N/D140L</Line>
+    <Line Width="0.8">D107N/E</Line>
     <Label LabelOrientation="NE">
       <Point Name="D107N">D107N</Point>
-      <Point Name="D140L">D140L</Point>
       <Point Name="D230T">D230T</Point>
+      <Point Name="E">E</Point>
       <Point Name="IGNED">IGNED</Point>
       <Point Name="YNG">YNG</Point>
     </Label>
@@ -1117,37 +1117,41 @@
     </Label>
   </Map>
   <Map Type="System2" Name="STAR CONV · IGNEZ9 04 05" Priority="4" Center="+223630.000+1081021.000" CustomColourName="ArrivalPath">
-    <Line Width="0.8">IGNED/WUY35</Line>
-    <Line Width="0.8">WUY35/D292O</Line>
+    <Line Width="0.8">IGNED/A</Line>
+    <Line Width="0.8">A/D292O</Line>
     <Line Width="0.8">D292O/D021L</Line>
     <Line Width="0.8">D021L/D050S</Line>
     <Line Width="0.8">D050S/FSL</Line>
     <Label LabelOrientation="NE">
+      <Point Name="A">A</Point>
       <Point Name="D021L">D021L</Point>
       <Point Name="D050S">D050S</Point>
       <Point Name="D292O">D292O</Point>
       <Point Name="FSL">FSL</Point>
       <Point Name="IGNED">IGNED</Point>
-      <Point Name="WUY35">WUY35</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR CONV · LBNN1 22 23" Priority="4" Center="+223630.000+1081021.000" CustomColourName="ArrivalPath">
-    <Line Width="0.8">LBN/LBN40</Line>
-    <Line Width="0.8">LBN40/LBN69</Line>
-    <Line Width="0.8">LBN69/WUY32</Line>
-    <Line Width="0.8">WUY32/D090U</Line>
+  <Map Type="System2" Name="STAR CONV · NOKAN1 22 23" Priority="4" Center="+223630.000+1081021.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">NOKAS/D219O</Line>
+    <Line Width="0.8">D219O/D191T</Line>
+    <Line Width="0.8">D191T/G</Line>
+    <Line Width="0.8">G/LBN69</Line>
+    <Line Width="0.8">LBN69/H</Line>
+    <Line Width="0.8">H/D090U</Line>
     <Line Width="0.8">D090U/YNG</Line>
     <Label LabelOrientation="NE">
       <Point Name="D090U">D090U</Point>
-      <Point Name="LBN">LBN</Point>
-      <Point Name="LBN40">LBN40</Point>
+      <Point Name="D191T">D191T</Point>
+      <Point Name="D219O">D219O</Point>
+      <Point Name="G">G</Point>
+      <Point Name="H">H</Point>
       <Point Name="LBN69">LBN69</Point>
-      <Point Name="WUY32">WUY32</Point>
+      <Point Name="NOKAS">NOKAS</Point>
       <Point Name="YNG">YNG</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · LBNQ2 22 23" Priority="4" Center="+223630.000+1081021.000" CustomColourName="ArrivalPath">
-    <Line Width="0.8">LBN/NN715</Line>
+  <Map Type="System2" Name="STAR RNAV · NOKAQ2 22 23" Priority="4" Center="+223630.000+1081021.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">NOKAS/NN715</Line>
     <Line Width="0.8">NN715/NN714</Line>
     <Line Width="0.8">NN714/NN713</Line>
     <Line Width="0.8">NN713/NN712</Line>
@@ -1157,7 +1161,6 @@
     <Line Width="0.8">NN706/NN722</Line>
     <Line Width="0.8">NN722/NN721</Line>
     <Label LabelOrientation="NE">
-      <Point Name="LBN">LBN</Point>
       <Point Name="NN706">NN706</Point>
       <Point Name="NN707">NN707</Point>
       <Point Name="NN711">NN711</Point>
@@ -1167,27 +1170,32 @@
       <Point Name="NN715">NN715</Point>
       <Point Name="NN721">NN721</Point>
       <Point Name="NN722">NN722</Point>
+      <Point Name="NOKAS">NOKAS</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR CONV · LBNR3 04 05" Priority="4" Center="+223630.000+1081021.000" CustomColourName="ArrivalPath">
-    <Line Width="0.8">LBN/LBN40</Line>
-    <Line Width="0.8">LBN40/LBN69</Line>
-    <Line Width="0.8">LBN69/WUY32</Line>
-    <Line Width="0.8">WUY32/D090J</Line>
-    <Line Width="0.8">D090J/YNG27</Line>
-    <Line Width="0.8">YNG27/YNG31</Line>
+  <Map Type="System2" Name="STAR CONV · NOKAR3 04 05" Priority="4" Center="+223630.000+1081021.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">NOKAS/D219O</Line>
+    <Line Width="0.8">D219O/D191T</Line>
+    <Line Width="0.8">D191T/G</Line>
+    <Line Width="0.8">G/LBN69</Line>
+    <Line Width="0.8">LBN69/H</Line>
+    <Line Width="0.8">H/K</Line>
+    <Line Width="0.8">K/L</Line>
+    <Line Width="0.8">L/YNG31</Line>
     <Label LabelOrientation="NE">
-      <Point Name="D090J">D090J</Point>
-      <Point Name="LBN">LBN</Point>
-      <Point Name="LBN40">LBN40</Point>
+      <Point Name="D191T">D191T</Point>
+      <Point Name="D219O">D219O</Point>
+      <Point Name="G">G</Point>
+      <Point Name="H">H</Point>
+      <Point Name="K">K</Point>
+      <Point Name="L">L</Point>
       <Point Name="LBN69">LBN69</Point>
-      <Point Name="WUY32">WUY32</Point>
-      <Point Name="YNG27">YNG27</Point>
+      <Point Name="NOKAS">NOKAS</Point>
       <Point Name="YNG31">YNG31</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · LBNT4 04 05" Priority="4" Center="+223630.000+1081021.000" CustomColourName="ArrivalPath">
-    <Line Width="0.8">LBN/NN715</Line>
+  <Map Type="System2" Name="STAR RNAV · NOKAT4 04 05" Priority="4" Center="+223630.000+1081021.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">NOKAS/NN715</Line>
     <Line Width="0.8">NN715/NN714</Line>
     <Line Width="0.8">NN714/NN713</Line>
     <Line Width="0.8">NN713/NN712</Line>
@@ -1200,7 +1208,6 @@
     <Line Width="0.8">NN703/NN702</Line>
     <Line Width="0.8">NN702/NN701</Line>
     <Label LabelOrientation="NE">
-      <Point Name="LBN">LBN</Point>
       <Point Name="NN701">NN701</Point>
       <Point Name="NN702">NN702</Point>
       <Point Name="NN703">NN703</Point>
@@ -1213,6 +1220,22 @@
       <Point Name="NN713">NN713</Point>
       <Point Name="NN714">NN714</Point>
       <Point Name="NN715">NN715</Point>
+      <Point Name="NOKAS">NOKAS</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR CONV · UVUNB5 22 23" Priority="4" Center="+223630.000+1081021.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">UVUNO/N</Line>
+    <Line Width="0.8">N/D315G</Line>
+    <Line Width="0.8">D315G/D050U</Line>
+    <Line Width="0.8">D050U/FSL36</Line>
+    <Line Width="0.8">FSL36/M</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D050U">D050U</Point>
+      <Point Name="D315G">D315G</Point>
+      <Point Name="FSL36">FSL36</Point>
+      <Point Name="M">M</Point>
+      <Point Name="N">N</Point>
+      <Point Name="UVUNO">UVUNO</Point>
     </Label>
   </Map>
   <Map Type="System2" Name="STAR RNAV · UVUNL6 04 05" Priority="4" Center="+223630.000+1081021.000" CustomColourName="ArrivalPath">
@@ -1263,15 +1286,15 @@
   <Map Type="System2" Name="STAR CONV · UVUNN1 22 23" Priority="4" Center="+223630.000+1081021.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">UVUNO/WUY</Line>
     <Line Width="0.8">WUY/DUMUV</Line>
-    <Line Width="0.8">DUMUV/WUY32</Line>
-    <Line Width="0.8">WUY32/D090U</Line>
+    <Line Width="0.8">DUMUV/H</Line>
+    <Line Width="0.8">H/D090U</Line>
     <Line Width="0.8">D090U/YNG</Line>
     <Label LabelOrientation="NE">
       <Point Name="D090U">D090U</Point>
       <Point Name="DUMUV">DUMUV</Point>
+      <Point Name="H">H</Point>
       <Point Name="UVUNO">UVUNO</Point>
       <Point Name="WUY">WUY</Point>
-      <Point Name="WUY32">WUY32</Point>
       <Point Name="YNG">YNG</Point>
     </Label>
   </Map>
@@ -1301,17 +1324,17 @@
   <Map Type="System2" Name="STAR CONV · UVUNR3 04 05" Priority="4" Center="+223630.000+1081021.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">UVUNO/WUY</Line>
     <Line Width="0.8">WUY/DUMUV</Line>
-    <Line Width="0.8">DUMUV/WUY32</Line>
-    <Line Width="0.8">WUY32/D090J</Line>
-    <Line Width="0.8">D090J/YNG27</Line>
-    <Line Width="0.8">YNG27/YNG31</Line>
+    <Line Width="0.8">DUMUV/H</Line>
+    <Line Width="0.8">H/K</Line>
+    <Line Width="0.8">K/L</Line>
+    <Line Width="0.8">L/YNG31</Line>
     <Label LabelOrientation="NE">
-      <Point Name="D090J">D090J</Point>
       <Point Name="DUMUV">DUMUV</Point>
+      <Point Name="H">H</Point>
+      <Point Name="K">K</Point>
+      <Point Name="L">L</Point>
       <Point Name="UVUNO">UVUNO</Point>
       <Point Name="WUY">WUY</Point>
-      <Point Name="WUY32">WUY32</Point>
-      <Point Name="YNG27">YNG27</Point>
       <Point Name="YNG31">YNG31</Point>
     </Label>
   </Map>
@@ -1344,21 +1367,6 @@
       <Point Name="WUY">WUY</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR CONV · UVUNU5 22 23" Priority="4" Center="+223630.000+1081021.000" CustomColourName="ArrivalPath">
-    <Line Width="0.8">UVUNO/D315Y</Line>
-    <Line Width="0.8">D315Y/D315G</Line>
-    <Line Width="0.8">D315G/D050U</Line>
-    <Line Width="0.8">D050U/FSL36</Line>
-    <Line Width="0.8">FSL36/D320L</Line>
-    <Label LabelOrientation="NE">
-      <Point Name="D050U">D050U</Point>
-      <Point Name="D315G">D315G</Point>
-      <Point Name="D315Y">D315Y</Point>
-      <Point Name="D320L">D320L</Point>
-      <Point Name="FSL36">FSL36</Point>
-      <Point Name="UVUNO">UVUNO</Point>
-    </Label>
-  </Map>
   <Map Type="System2" Name="STAR RNAV · UVUNW6 22 23" Priority="4" Center="+223630.000+1081021.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">UVUNO/NN513</Line>
     <Line Width="0.8">NN513/NN510</Line>
@@ -1377,8 +1385,8 @@
     </Label>
   </Map>
   <Map Type="System2" Name="STAR CONV · UVUNX7 22 23" Priority="4" Center="+223630.000+1081021.000" CustomColourName="ArrivalPath">
-    <Line Width="0.8">UVUNO/D315Y</Line>
-    <Line Width="0.8">D315Y/D315G</Line>
+    <Line Width="0.8">UVUNO/N</Line>
+    <Line Width="0.8">N/D315G</Line>
     <Line Width="0.8">D315G/WUY</Line>
     <Line Width="0.8">WUY/D135G</Line>
     <Line Width="0.8">D135G/D230D</Line>
@@ -1387,7 +1395,7 @@
       <Point Name="D135G">D135G</Point>
       <Point Name="D230D">D230D</Point>
       <Point Name="D315G">D315G</Point>
-      <Point Name="D315Y">D315Y</Point>
+      <Point Name="N">N</Point>
       <Point Name="UVUNO">UVUNO</Point>
       <Point Name="WUY">WUY</Point>
       <Point Name="YNG">YNG</Point>
@@ -1405,18 +1413,35 @@
     </Label>
   </Map>
   <Map Type="System2" Name="STAR CONV · UVUNZ9 04 05" Priority="4" Center="+223630.000+1081021.000" CustomColourName="ArrivalPath">
-    <Line Width="0.8">UVUNO/D292Z</Line>
-    <Line Width="0.8">D292Z/D292O</Line>
+    <Line Width="0.8">UVUNO/B</Line>
+    <Line Width="0.8">B/D292O</Line>
     <Line Width="0.8">D292O/D021L</Line>
     <Line Width="0.8">D021L/D050S</Line>
     <Line Width="0.8">D050S/FSL</Line>
     <Label LabelOrientation="NE">
+      <Point Name="B">B</Point>
       <Point Name="D021L">D021L</Point>
       <Point Name="D050S">D050S</Point>
       <Point Name="D292O">D292O</Point>
-      <Point Name="D292Z">D292Z</Point>
       <Point Name="FSL">FSL</Point>
       <Point Name="UVUNO">UVUNO</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="STAR CONV · XEREB5 22 23" Priority="4" Center="+223630.000+1081021.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">XEREN/YNG64</Line>
+    <Line Width="0.8">YNG64/P</Line>
+    <Line Width="0.8">P/D315G</Line>
+    <Line Width="0.8">D315G/D050U</Line>
+    <Line Width="0.8">D050U/FSL36</Line>
+    <Line Width="0.8">FSL36/M</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="D050U">D050U</Point>
+      <Point Name="D315G">D315G</Point>
+      <Point Name="FSL36">FSL36</Point>
+      <Point Name="M">M</Point>
+      <Point Name="P">P</Point>
+      <Point Name="XEREN">XEREN</Point>
+      <Point Name="YNG64">YNG64</Point>
     </Label>
   </Map>
   <Map Type="System2" Name="STAR RNAV · XEREM5 22 23" Priority="4" Center="+223630.000+1081021.000" CustomColourName="ArrivalPath">
@@ -1439,14 +1464,14 @@
   <Map Type="System2" Name="STAR CONV · XEREN1 22 23" Priority="4" Center="+223630.000+1081021.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">XEREN/WUY</Line>
     <Line Width="0.8">WUY/DUMUV</Line>
-    <Line Width="0.8">DUMUV/WUY32</Line>
-    <Line Width="0.8">WUY32/D090U</Line>
+    <Line Width="0.8">DUMUV/H</Line>
+    <Line Width="0.8">H/D090U</Line>
     <Line Width="0.8">D090U/YNG</Line>
     <Label LabelOrientation="NE">
       <Point Name="D090U">D090U</Point>
       <Point Name="DUMUV">DUMUV</Point>
+      <Point Name="H">H</Point>
       <Point Name="WUY">WUY</Point>
-      <Point Name="WUY32">WUY32</Point>
       <Point Name="XEREN">XEREN</Point>
       <Point Name="YNG">YNG</Point>
     </Label>
@@ -1477,17 +1502,17 @@
   <Map Type="System2" Name="STAR CONV · XERER3 04 05" Priority="4" Center="+223630.000+1081021.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">XEREN/WUY</Line>
     <Line Width="0.8">WUY/DUMUV</Line>
-    <Line Width="0.8">DUMUV/WUY32</Line>
-    <Line Width="0.8">WUY32/D090J</Line>
-    <Line Width="0.8">D090J/YNG27</Line>
-    <Line Width="0.8">YNG27/YNG31</Line>
+    <Line Width="0.8">DUMUV/H</Line>
+    <Line Width="0.8">H/K</Line>
+    <Line Width="0.8">K/L</Line>
+    <Line Width="0.8">L/YNG31</Line>
     <Label LabelOrientation="NE">
-      <Point Name="D090J">D090J</Point>
       <Point Name="DUMUV">DUMUV</Point>
+      <Point Name="H">H</Point>
+      <Point Name="K">K</Point>
+      <Point Name="L">L</Point>
       <Point Name="WUY">WUY</Point>
-      <Point Name="WUY32">WUY32</Point>
       <Point Name="XEREN">XEREN</Point>
-      <Point Name="YNG27">YNG27</Point>
       <Point Name="YNG31">YNG31</Point>
     </Label>
   </Map>
@@ -1520,23 +1545,6 @@
       <Point Name="XEREN">XEREN</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR CONV · XEREU5 22 23" Priority="4" Center="+223630.000+1081021.000" CustomColourName="ArrivalPath">
-    <Line Width="0.8">XEREN/YNG64</Line>
-    <Line Width="0.8">YNG64/YNG55</Line>
-    <Line Width="0.8">YNG55/D315G</Line>
-    <Line Width="0.8">D315G/D050U</Line>
-    <Line Width="0.8">D050U/FSL36</Line>
-    <Line Width="0.8">FSL36/D320L</Line>
-    <Label LabelOrientation="NE">
-      <Point Name="D050U">D050U</Point>
-      <Point Name="D315G">D315G</Point>
-      <Point Name="D320L">D320L</Point>
-      <Point Name="FSL36">FSL36</Point>
-      <Point Name="XEREN">XEREN</Point>
-      <Point Name="YNG55">YNG55</Point>
-      <Point Name="YNG64">YNG64</Point>
-    </Label>
-  </Map>
   <Map Type="System2" Name="STAR RNAV · XEREW6 22 23" Priority="4" Center="+223630.000+1081021.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">XEREN/NN512</Line>
     <Line Width="0.8">NN512/NN511</Line>
@@ -1558,8 +1566,8 @@
   </Map>
   <Map Type="System2" Name="STAR CONV · XEREX7 22 23" Priority="4" Center="+223630.000+1081021.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">XEREN/YNG64</Line>
-    <Line Width="0.8">YNG64/YNG55</Line>
-    <Line Width="0.8">YNG55/D315G</Line>
+    <Line Width="0.8">YNG64/P</Line>
+    <Line Width="0.8">P/D315G</Line>
     <Line Width="0.8">D315G/WUY</Line>
     <Line Width="0.8">WUY/D135G</Line>
     <Line Width="0.8">D135G/D230D</Line>
@@ -1568,10 +1576,10 @@
       <Point Name="D135G">D135G</Point>
       <Point Name="D230D">D230D</Point>
       <Point Name="D315G">D315G</Point>
+      <Point Name="P">P</Point>
       <Point Name="WUY">WUY</Point>
       <Point Name="XEREN">XEREN</Point>
       <Point Name="YNG">YNG</Point>
-      <Point Name="YNG55">YNG55</Point>
       <Point Name="YNG64">YNG64</Point>
     </Label>
   </Map>
@@ -1588,10 +1596,10 @@
   </Map>
   <Map Type="System2" Name="STAR CONV · XEREZ9 04 05" Priority="4" Center="+223630.000+1081021.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">XEREN/D262W</Line>
-    <Line Width="0.8">D262W/D262N</Line>
-    <Line Width="0.8">D262N/FSL</Line>
+    <Line Width="0.8">D262W/C</Line>
+    <Line Width="0.8">C/FSL</Line>
     <Label LabelOrientation="NE">
-      <Point Name="D262N">D262N</Point>
+      <Point Name="C">C</Point>
       <Point Name="D262W">D262W</Point>
       <Point Name="FSL">FSL</Point>
       <Point Name="XEREN">XEREN</Point>

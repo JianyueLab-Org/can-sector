@@ -181,11 +181,11 @@
     <Airport Name="RJCK">
       <Runway Name="17" DataRunway="17">
         <SID Name="^(ENTOD1|HIDAK1|RUGMO1|TANCH1|TCE5R)$" />
-        <STAR Name="^(AKESI|IGAMON|LEKUPN|PIBAM|RUGMON|RUNPAN)$" />
+        <STAR Name="^(AKESI1|CRANE1|IGAM1E|LEKU1A|RUGM1E|RUNP1E)$" />
       </Runway>
       <Runway Name="35" DataRunway="35">
         <SID Name="^(ENTOD1|HIDAK1|RUGMO1|TANCH1|TCE5R)$" />
-        <STAR Name="^(IGAMOS|LEKUPS|RUGMOS|RUNPAS)$" />
+        <STAR Name="^(IGAM1C|LEKU1N|RUGM1C|RUNP1C)$" />
       </Runway>
     </Airport>
     <Airport Name="RJCM">
@@ -505,11 +505,11 @@
     <Airport Name="RJKB">
       <Runway Name="04" DataRunway="04">
         <SID Name="^(AZEFU4|HORAI1|NEORI2|ONC2R|SONNA2|YUNTA2)$" />
-        <STAR Name="^(HACHAS|PINNES)$" />
+        <STAR Name="^(HACH1D|PINE1D)$" />
       </Runway>
       <Runway Name="22" DataRunway="22">
         <SID Name="^(AZEFU4|HORAI1|NEORI2|ONC2R|SONNA2|YUNTA2)$" />
-        <STAR Name="^(HACHAE|HACHAN|PINNEE|PINNEN)$" />
+        <STAR Name="^(HACH1L|HACH1P|PINE1L|PINE1P)$" />
       </Runway>
     </Airport>
     <Airport Name="RJKI">
@@ -596,11 +596,11 @@
     </Airport>
     <Airport Name="RJNT">
       <Runway Name="02" DataRunway="02">
-        <SID Name="^(IKUJI5|RAICH1|UOZU2|URUS4R)$" />
+        <SID Name="^(IKUJI5|RAICH2|UOZU2|URUS4R)$" />
         <STAR Name="^(GENGE|MANYO|NANAO|OHANA|TOE|VEKSU)$" />
       </Runway>
       <Runway Name="20" DataRunway="20">
-        <SID Name="^(IKUJI5|RAICH1|UOZU2|URUS4R)$" />
+        <SID Name="^(IKUJI5|RAICH2|UOZU2|URUS4R)$" />
         <STAR Name="^(GENGE|MANYO|NANAO|OHANA|TOE|VEKSU)$" />
       </Runway>
     </Airport>
@@ -739,11 +739,11 @@
     <Airport Name="RJOS">
       <Runway Name="11" DataRunway="11">
         <SID Name="^(HONMA2|KTE1|MISAK4|TOSAR6|TSC7R)$" />
-        <STAR Name="^(TOSAR)$" />
+        <STAR Name="^(TOSAR1)$" />
       </Runway>
       <Runway Name="29" DataRunway="29">
         <SID Name="^(HONMA2|KTE1|MISAK4|TOSAR6|TSC7R)$" />
-        <STAR Name="^(TOSAR)$" />
+        <STAR Name="^(TOSAR1)$" />
       </Runway>
     </Airport>
     <Airport Name="RJOT">
@@ -887,18 +887,18 @@
     </Airport>
     <Airport Name="RJSS">
       <Runway Name="09" DataRunway="09">
-        <SID Name="^(BUNKO1|CUBIC5|IXE8|SEND6R|SUTBA1)$" />
+        <SID Name="^(BUNKO1|CUBIC5|IXE9|SDE7R|SUTBA1)$" />
         <STAR Name="^(LANC1A|OWLE1A)$" />
       </Runway>
       <Runway Name="12" DataRunway="12">
-        <SID Name="^(IXE8|SEND6R)$" />
+        <SID Name="^(IXE9|SDE7R)$" />
       </Runway>
       <Runway Name="27" DataRunway="27">
-        <SID Name="^(BUNKO1|CUBIC5|IXE8|SEND6R|SUTBA1)$" />
+        <SID Name="^(BUNKO1|CUBIC5|IXE9|SDE7R|SUTBA1)$" />
         <STAR Name="^(LANC1S|OWLE1S)$" />
       </Runway>
       <Runway Name="30" DataRunway="30">
-        <SID Name="^(IXE8|SEND6R)$" />
+        <SID Name="^(IXE9|SDE7R)$" />
       </Runway>
     </Airport>
     <Airport Name="RJST">
@@ -2068,35 +2068,35 @@
       <Route Runway="17">DER17/TCE VOR</Route>
       <Route Runway="35">DER35/TCE VOR</Route>
     </SID>
-    <STAR Name="AKESI" Airport="RJCK" Runways="17">
-      <Route Runway="17">AKESI/KANPO</Route>
+    <STAR Name="AKESI1" Airport="RJCK" Runways="17">
+      <Route Runway="17">AKESI/ENLOL</Route>
     </STAR>
-    <STAR Name="IGAMON" Airport="RJCK" Runways="17">
-      <Route Runway="17">IGAMO/RUNPA/KANPO</Route>
-    </STAR>
-    <STAR Name="IGAMOS" Airport="RJCK" Runways="35">
-      <Route Runway="35">IGAMO/OBKAL/CRANE</Route>
-    </STAR>
-    <STAR Name="LEKUPN" Airport="RJCK" Runways="17">
-      <Route Runway="17">LEKUP/OTGET/ONAGA</Route>
-    </STAR>
-    <STAR Name="LEKUPS" Airport="RJCK" Runways="35">
-      <Route Runway="35">LEKUP/OMDUX/NOKKA</Route>
-    </STAR>
-    <STAR Name="PIBAM" Airport="RJCK" Runways="17">
+    <STAR Name="CRANE1" Airport="RJCK" Runways="17">
       <Route Runway="17">CRANE/PIBAM</Route>
     </STAR>
-    <STAR Name="RUGMON" Airport="RJCK" Runways="17">
-      <Route Runway="17">RUGMO/KANPO</Route>
+    <STAR Name="IGAM1C" Airport="RJCK" Runways="35">
+      <Route Runway="35">IGAMO/OBKAL/CRANE</Route>
     </STAR>
-    <STAR Name="RUGMOS" Airport="RJCK" Runways="35">
+    <STAR Name="IGAM1E" Airport="RJCK" Runways="17">
+      <Route Runway="17">IGAMO/RUNPA/MUKTO/ENLOL</Route>
+    </STAR>
+    <STAR Name="LEKU1A" Airport="RJCK" Runways="17">
+      <Route Runway="17">LEKUP/OTGET/ANSES</Route>
+    </STAR>
+    <STAR Name="LEKU1N" Airport="RJCK" Runways="35">
+      <Route Runway="35">LEKUP/OMDUX/NOKKA</Route>
+    </STAR>
+    <STAR Name="RUGM1C" Airport="RJCK" Runways="35">
       <Route Runway="35">RUGMO/RUNPA/BESRU/CRANE</Route>
     </STAR>
-    <STAR Name="RUNPAN" Airport="RJCK" Runways="17">
-      <Route Runway="17">RUNPA/KANPO</Route>
+    <STAR Name="RUGM1E" Airport="RJCK" Runways="17">
+      <Route Runway="17">RUGMO/MEENA/ENLOL</Route>
     </STAR>
-    <STAR Name="RUNPAS" Airport="RJCK" Runways="35">
+    <STAR Name="RUNP1C" Airport="RJCK" Runways="35">
       <Route Runway="35">RUNPA/BESRU/CRANE</Route>
+    </STAR>
+    <STAR Name="RUNP1E" Airport="RJCK" Runways="17">
+      <Route Runway="17">RUNPA/MUKTO/ENLOL</Route>
     </STAR>
     <SID Name="MENIB1" Airport="RJCM" Runways="18,36">
       <Route Runway="18">OSPIB/MENIB</Route>
@@ -3136,23 +3136,23 @@
       <Route Runway="04">ASATO</Route>
       <Route Runway="22">ASATO</Route>
     </SID>
-    <STAR Name="HACHAE" Airport="RJKB" Runways="22">
-      <Route Runway="22">HACHA/WOODS/PAULO</Route>
+    <STAR Name="HACH1D" Airport="RJKB" Runways="04">
+      <Route Runway="04">HACHA/OKODO/DAGAL</Route>
     </STAR>
-    <STAR Name="HACHAN" Airport="RJKB" Runways="22">
+    <STAR Name="HACH1L" Airport="RJKB" Runways="22">
       <Route Runway="22">HACHA/LILLY</Route>
     </STAR>
-    <STAR Name="HACHAS" Airport="RJKB" Runways="04">
-      <Route Runway="04">HACHA/DINGO/GOMES</Route>
+    <STAR Name="HACH1P" Airport="RJKB" Runways="22">
+      <Route Runway="22">HACHA/WOODS/PAULO</Route>
     </STAR>
-    <STAR Name="PINNEE" Airport="RJKB" Runways="22">
-      <Route Runway="22">PINNE/WOODS/PAULO</Route>
+    <STAR Name="PINE1D" Airport="RJKB" Runways="04">
+      <Route Runway="04">PINNE/OGANI/DAGAL</Route>
     </STAR>
-    <STAR Name="PINNEN" Airport="RJKB" Runways="22">
+    <STAR Name="PINE1L" Airport="RJKB" Runways="22">
       <Route Runway="22">PINNE/LILLY</Route>
     </STAR>
-    <STAR Name="PINNES" Airport="RJKB" Runways="04">
-      <Route Runway="04">PINNE/DINGO/GOMES</Route>
+    <STAR Name="PINE1P" Airport="RJKB" Runways="22">
+      <Route Runway="22">PINNE/WOODS/PAULO</Route>
     </STAR>
     <SID Name="AME2" Airport="RJKI" Runways="07,25">
       <Route Runway="07">AME VOR</Route>
@@ -3406,7 +3406,7 @@
       <Route Runway="02">D010G/IKUJI</Route>
       <Route Runway="20">D010G/IKUJI</Route>
     </SID>
-    <SID Name="RAICH1" Airport="RJNT" Runways="02,20">
+    <SID Name="RAICH2" Airport="RJNT" Runways="02,20">
       <Route Runway="02">D031J/URUSI</Route>
       <Route Runway="20">URUSI</Route>
     </SID>
@@ -3845,7 +3845,7 @@
       <Route Runway="11">D160M/TSC VOR</Route>
       <Route Runway="29">D160M/TSC VOR</Route>
     </SID>
-    <STAR Name="TOSAR" Airport="RJOS" Runways="11,29">
+    <STAR Name="TOSAR1" Airport="RJOS" Runways="11,29">
       <Route Runway="11">TOSAR/TSC VOR</Route>
       <Route Runway="29">TOSAR/TSC VOR</Route>
     </STAR>
@@ -4176,17 +4176,17 @@
       <Route Runway="09">SS901/HAGNO/CUBIC</Route>
       <Route Runway="27">VAVLI/MONAK/CUBIC</Route>
     </SID>
-    <SID Name="IXE8" Airport="RJSS" Runways="09,12,27,30">
-      <Route Runway="09">D120T/IXE47/IXE28/IXE VOR</Route>
-      <Route Runway="12">D120T/IXE47/IXE28/IXE VOR</Route>
-      <Route Runway="27">D120T/IXE47/IXE28/IXE VOR</Route>
-      <Route Runway="30">D120T/IXE47/IXE28/IXE VOR</Route>
+    <SID Name="IXE9" Airport="RJSS" Runways="09,12,27,30">
+      <Route Runway="09">D121T/IXE47/IXE28/IXE VOR</Route>
+      <Route Runway="12">D121T/IXE47/IXE28/IXE VOR</Route>
+      <Route Runway="27">D121T/IXE47/IXE28/IXE VOR</Route>
+      <Route Runway="30">D121T/IXE47/IXE28/IXE VOR</Route>
     </SID>
-    <SID Name="SEND6R" Airport="RJSS" Runways="09,12,27,30">
-      <Route Runway="09">D123J/MGE VOR</Route>
-      <Route Runway="12">D123J/MGE VOR</Route>
-      <Route Runway="27">D123J/MGE VOR</Route>
-      <Route Runway="30">D123J/MGE VOR</Route>
+    <SID Name="SDE7R" Airport="RJSS" Runways="09,12,27,30">
+      <Route Runway="09">D121J/SDE VOR</Route>
+      <Route Runway="12">D121J/SDE VOR</Route>
+      <Route Runway="27">D121J/SDE VOR</Route>
+      <Route Runway="30">D121J/SDE VOR</Route>
     </SID>
     <SID Name="SUTBA1" Airport="RJSS" Runways="09,27">
       <Transition Name="GTC">SUTBA/GTC VOR</Transition>

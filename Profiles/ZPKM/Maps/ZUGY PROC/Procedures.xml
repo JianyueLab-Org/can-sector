@@ -176,13 +176,6 @@
       <Point Name="SUMUN">SUMUN</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · AVBO01 01L 01R" Priority="4" Center="+263218.000+1064804.000" CustomColourName="DeparturePath">
-    <Line Width="0.8" Pattern="Dashed">UBDID/AVBOB</Line>
-    <Label LabelOrientation="NE">
-      <Point Name="AVBOB">AVBOB</Point>
-      <Point Name="UBDID">UBDID</Point>
-    </Label>
-  </Map>
   <Map Type="System2" Name="SID RNAV · AVBO1A 01L 01R" Priority="4" Center="+263218.000+1064804.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">DE01L/GY401</Line>
     <Line Width="0.8" Pattern="Dashed">DE01R/GY411</Line>
@@ -216,6 +209,13 @@
     <Label LabelOrientation="NE">
       <Point Name="AVBOB">AVBOB</Point>
       <Point Name="KWE">KWE</Point>
+      <Point Name="UBDID">UBDID</Point>
+    </Label>
+  </Map>
+  <Map Type="System2" Name="SID CONV · AVBO57 01L 01R" Priority="4" Center="+263218.000+1064804.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">UBDID/AVBOB</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="AVBOB">AVBOB</Point>
       <Point Name="UBDID">UBDID</Point>
     </Label>
   </Map>
@@ -281,13 +281,6 @@
       <Point Name="IVTEX">IVTEX</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID RNAV · ESLI01 01L 01R" Priority="4" Center="+263218.000+1064804.000" CustomColourName="DeparturePath">
-    <Line Width="0.8" Pattern="Dashed">LIDMA/ESLIR</Line>
-    <Label LabelOrientation="NE">
-      <Point Name="ESLIR">ESLIR</Point>
-      <Point Name="LIDMA">LIDMA</Point>
-    </Label>
-  </Map>
   <Map Type="System2" Name="SID RNAV · ESLI1A 01L 01R" Priority="4" Center="+263218.000+1064804.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">DE01L/GY401</Line>
     <Line Width="0.8" Pattern="Dashed">DE01R/GY411</Line>
@@ -322,6 +315,13 @@
       <Point Name="LIDMA">LIDMA</Point>
     </Label>
   </Map>
+  <Map Type="System2" Name="SID CONV · ESLI57 01L 01R" Priority="4" Center="+263218.000+1064804.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">LIDMA/ESLIR</Line>
+    <Label LabelOrientation="NE">
+      <Point Name="ESLIR">ESLIR</Point>
+      <Point Name="LIDMA">LIDMA</Point>
+    </Label>
+  </Map>
   <Map Type="System2" Name="SID RNAV · IDEP1A 01L 01R" Priority="4" Center="+263218.000+1064804.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">DE01L/GY401</Line>
     <Line Width="0.8" Pattern="Dashed">DE01R/GY411</Line>
@@ -347,7 +347,7 @@
       <Point Name="IDEPO">IDEPO</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID CONV · AGTI01 01L 01R" Priority="4" Center="+263218.000+1064804.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · AGTI57 01L 01R" Priority="4" Center="+263218.000+1064804.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">D015H/SUMUN</Line>
     <Line Width="0.8" Pattern="Dashed">SUMUN/AGTIS</Line>
     <Label LabelOrientation="NE">
@@ -356,7 +356,7 @@
       <Point Name="SUMUN">SUMUN</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID CONV · BIPI01 01L 01R" Priority="4" Center="+263218.000+1064804.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · BIPI57 01L 01R" Priority="4" Center="+263218.000+1064804.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">D015H/SUMUN</Line>
     <Line Width="0.8" Pattern="Dashed">SUMUN/BIPIP</Line>
     <Label LabelOrientation="NE">
@@ -365,7 +365,7 @@
       <Point Name="SUMUN">SUMUN</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID CONV · DAGV01 01L 01R" Priority="4" Center="+263218.000+1064804.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · DAGV57 01L 01R" Priority="4" Center="+263218.000+1064804.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">D015H/KWE</Line>
     <Line Width="0.8" Pattern="Dashed">KWE/DAGVO</Line>
     <Label LabelOrientation="NE">
@@ -374,7 +374,7 @@
       <Point Name="KWE">KWE</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID CONV · IDEP01 01L 01R" Priority="4" Center="+263218.000+1064804.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · IDEP57 01L 01R" Priority="4" Center="+263218.000+1064804.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">D015H/KWE</Line>
     <Line Width="0.8" Pattern="Dashed">KWE/IDEPO</Line>
     <Label LabelOrientation="NE">
@@ -383,8 +383,8 @@
       <Point Name="KWE">KWE</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · ELKA6W 19L 19R" Priority="4" Center="+263218.000+1064804.000" CustomColourName="ArrivalPath">
-    <Line Width="0.8">ELKAL/GY805</Line>
+  <Map Type="System2" Name="STAR RNAV · BUST6W 19L 19R" Priority="4" Center="+263218.000+1064804.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">BUSTU/GY805</Line>
     <Line Width="0.8">GY805/GY668</Line>
     <Line Width="0.8">GY668/RUPIL</Line>
     <Line Width="0.8">RUPIL/EPDIX</Line>
@@ -392,7 +392,7 @@
     <Line Width="0.8">GY820/GY817</Line>
     <Line Width="0.8">GY817/GY823</Line>
     <Label LabelOrientation="NE">
-      <Point Name="ELKAL">ELKAL</Point>
+      <Point Name="BUSTU">BUSTU</Point>
       <Point Name="EPDIX">EPDIX</Point>
       <Point Name="GY668">GY668</Point>
       <Point Name="GY805">GY805</Point>
@@ -402,15 +402,15 @@
       <Point Name="RUPIL">RUPIL</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · ELKA7X 19L 19R" Priority="4" Center="+263218.000+1064804.000" CustomColourName="ArrivalPath">
-    <Line Width="0.8">ELKAL/GY805</Line>
+  <Map Type="System2" Name="STAR RNAV · BUST7X 19L 19R" Priority="4" Center="+263218.000+1064804.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">BUSTU/GY805</Line>
     <Line Width="0.8">GY805/GY668</Line>
     <Line Width="0.8">GY668/RUPIL</Line>
     <Line Width="0.8">RUPIL/EPDIX</Line>
     <Line Width="0.8">EPDIX/GY802</Line>
     <Line Width="0.8">GY802/LIKRI</Line>
     <Label LabelOrientation="NE">
-      <Point Name="ELKAL">ELKAL</Point>
+      <Point Name="BUSTU">BUSTU</Point>
       <Point Name="EPDIX">EPDIX</Point>
       <Point Name="GY668">GY668</Point>
       <Point Name="GY802">GY802</Point>
@@ -419,13 +419,13 @@
       <Point Name="RUPIL">RUPIL</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · ELKA9Z 01L 01R" Priority="4" Center="+263218.000+1064804.000" CustomColourName="ArrivalPath">
-    <Line Width="0.8">ELKAL/GY805</Line>
+  <Map Type="System2" Name="STAR RNAV · BUST9Z 01L 01R" Priority="4" Center="+263218.000+1064804.000" CustomColourName="ArrivalPath">
+    <Line Width="0.8">BUSTU/GY805</Line>
     <Line Width="0.8">GY805/GY668</Line>
     <Line Width="0.8">GY668/RUPIL</Line>
     <Line Width="0.8">RUPIL/EPDIX</Line>
     <Label LabelOrientation="NE">
-      <Point Name="ELKAL">ELKAL</Point>
+      <Point Name="BUSTU">BUSTU</Point>
       <Point Name="EPDIX">EPDIX</Point>
       <Point Name="GY668">GY668</Point>
       <Point Name="GY805">GY805</Point>
@@ -578,46 +578,6 @@
       <Point Name="IGLUD">IGLUD</Point>
       <Point Name="RUPIL">RUPIL</Point>
       <Point Name="UBGUP">UBGUP</Point>
-    </Label>
-  </Map>
-  <Map Type="System2" Name="STAR CONV · ELKA68 01L 01R" Priority="4" Center="+263218.000+1064804.000" CustomColourName="ArrivalPath">
-    <Line Width="0.8">ELKAL/RUPIL</Line>
-    <Line Width="0.8">RUPIL/D132P</Line>
-    <Label LabelOrientation="NE">
-      <Point Name="D132P">D132P</Point>
-      <Point Name="ELKAL">ELKAL</Point>
-      <Point Name="RUPIL">RUPIL</Point>
-    </Label>
-  </Map>
-  <Map Type="System2" Name="STAR CONV · ELKA79 01L 01R" Priority="4" Center="+263218.000+1064804.000" CustomColourName="ArrivalPath">
-    <Line Width="0.8">ELKAL/RUPIL</Line>
-    <Line Width="0.8">RUPIL/D132P</Line>
-    <Line Width="0.8">D132P/KWE</Line>
-    <Label LabelOrientation="NE">
-      <Point Name="D132P">D132P</Point>
-      <Point Name="ELKAL">ELKAL</Point>
-      <Point Name="KWE">KWE</Point>
-      <Point Name="RUPIL">RUPIL</Point>
-    </Label>
-  </Map>
-  <Map Type="System2" Name="STAR CONV · ELKA82 19L 19R" Priority="4" Center="+263218.000+1064804.000" CustomColourName="ArrivalPath">
-    <Line Width="0.8">ELKAL/RUPIL</Line>
-    <Line Width="0.8">RUPIL/D132R</Line>
-    <Label LabelOrientation="NE">
-      <Point Name="D132R">D132R</Point>
-      <Point Name="ELKAL">ELKAL</Point>
-      <Point Name="RUPIL">RUPIL</Point>
-    </Label>
-  </Map>
-  <Map Type="System2" Name="STAR CONV · ELKA90 19L 19R" Priority="4" Center="+263218.000+1064804.000" CustomColourName="ArrivalPath">
-    <Line Width="0.8">ELKAL/RUPIL</Line>
-    <Line Width="0.8">RUPIL/D132R</Line>
-    <Line Width="0.8">D132R/KWE</Line>
-    <Label LabelOrientation="NE">
-      <Point Name="D132R">D132R</Point>
-      <Point Name="ELKAL">ELKAL</Point>
-      <Point Name="KWE">KWE</Point>
-      <Point Name="RUPIL">RUPIL</Point>
     </Label>
   </Map>
   <Map Type="System2" Name="STAR CONV · QNX82 19L 19R" Priority="4" Center="+263218.000+1064804.000" CustomColourName="ArrivalPath">

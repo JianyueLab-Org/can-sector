@@ -343,9 +343,9 @@
   </Map>
   <Map Type="System2" Name="SID CONV · OGIT1E 03L" Priority="4" Center="+361054.000+1402453.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">+36.270431+140.461000/+36.642147+140.673006</Line>
-    <Line Width="0.8" Pattern="Dashed">+36.642147+140.673006/+36.492567+140.866233</Line>
-    <Line Width="0.8" Pattern="Dashed">+36.492567+140.866233/+36.216197+140.842150</Line>
-    <Line Width="0.8" Pattern="Dashed">+36.216197+140.842150/+35.726683+140.799911</Line>
+    <Line Width="0.8" Pattern="Dashed">+36.642147+140.673006/+36.491506+140.882775</Line>
+    <Line Width="0.8" Pattern="Dashed">+36.491506+140.882775/+36.215522+140.852686</Line>
+    <Line Width="0.8" Pattern="Dashed">+36.215522+140.852686/+35.726511+140.799444</Line>
     <Line Width="0.8" Pattern="Dashed">+36.642147+140.673006/+37.148864+140.975686</Line>
     <Line Width="0.8" Pattern="Dashed">+36.642147+140.673006/+38.403889+141.225556</Line>
     <Line Width="0.8" Pattern="Dashed">+36.642147+140.673006/+36.718883+140.722539</Line>
@@ -357,9 +357,9 @@
   </Map>
   <Map Type="System2" Name="SID CONV · OGIT1E 03R" Priority="4" Center="+361054.000+1402453.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">+36.270431+140.461000/+36.642147+140.673006</Line>
-    <Line Width="0.8" Pattern="Dashed">+36.642147+140.673006/+36.492567+140.866233</Line>
-    <Line Width="0.8" Pattern="Dashed">+36.492567+140.866233/+36.216197+140.842150</Line>
-    <Line Width="0.8" Pattern="Dashed">+36.216197+140.842150/+35.726683+140.799911</Line>
+    <Line Width="0.8" Pattern="Dashed">+36.642147+140.673006/+36.491506+140.882775</Line>
+    <Line Width="0.8" Pattern="Dashed">+36.491506+140.882775/+36.215522+140.852686</Line>
+    <Line Width="0.8" Pattern="Dashed">+36.215522+140.852686/+35.726511+140.799444</Line>
     <Line Width="0.8" Pattern="Dashed">+36.642147+140.673006/+37.148864+140.975686</Line>
     <Line Width="0.8" Pattern="Dashed">+36.642147+140.673006/+38.403889+141.225556</Line>
     <Line Width="0.8" Pattern="Dashed">+36.642147+140.673006/+36.718883+140.722539</Line>
@@ -371,9 +371,9 @@
   </Map>
   <Map Type="System2" Name="SID CONV · OGIT1E 21L" Priority="4" Center="+361054.000+1402453.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">+36.270431+140.461000/+36.642147+140.673006</Line>
-    <Line Width="0.8" Pattern="Dashed">+36.642147+140.673006/+36.492567+140.866233</Line>
-    <Line Width="0.8" Pattern="Dashed">+36.492567+140.866233/+36.216197+140.842150</Line>
-    <Line Width="0.8" Pattern="Dashed">+36.216197+140.842150/+35.726683+140.799911</Line>
+    <Line Width="0.8" Pattern="Dashed">+36.642147+140.673006/+36.491506+140.882775</Line>
+    <Line Width="0.8" Pattern="Dashed">+36.491506+140.882775/+36.215522+140.852686</Line>
+    <Line Width="0.8" Pattern="Dashed">+36.215522+140.852686/+35.726511+140.799444</Line>
     <Line Width="0.8" Pattern="Dashed">+36.642147+140.673006/+37.148864+140.975686</Line>
     <Line Width="0.8" Pattern="Dashed">+36.642147+140.673006/+38.403889+141.225556</Line>
     <Line Width="0.8" Pattern="Dashed">+36.642147+140.673006/+36.718883+140.722539</Line>
@@ -385,9 +385,9 @@
   </Map>
   <Map Type="System2" Name="SID CONV · OGIT1E 21R" Priority="4" Center="+361054.000+1402453.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">+36.270431+140.461000/+36.642147+140.673006</Line>
-    <Line Width="0.8" Pattern="Dashed">+36.642147+140.673006/+36.492567+140.866233</Line>
-    <Line Width="0.8" Pattern="Dashed">+36.492567+140.866233/+36.216197+140.842150</Line>
-    <Line Width="0.8" Pattern="Dashed">+36.216197+140.842150/+35.726683+140.799911</Line>
+    <Line Width="0.8" Pattern="Dashed">+36.642147+140.673006/+36.491506+140.882775</Line>
+    <Line Width="0.8" Pattern="Dashed">+36.491506+140.882775/+36.215522+140.852686</Line>
+    <Line Width="0.8" Pattern="Dashed">+36.215522+140.852686/+35.726511+140.799444</Line>
     <Line Width="0.8" Pattern="Dashed">+36.642147+140.673006/+37.148864+140.975686</Line>
     <Line Width="0.8" Pattern="Dashed">+36.642147+140.673006/+38.403889+141.225556</Line>
     <Line Width="0.8" Pattern="Dashed">+36.642147+140.673006/+36.718883+140.722539</Line>
@@ -399,9 +399,9 @@
   </Map>
   <Map Type="System2" Name="SID CONV · OGIT1W 03L" Priority="4" Center="+361054.000+1402453.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">+36.270431+140.461000/+36.642147+140.673006</Line>
-    <Line Width="0.8" Pattern="Dashed">+36.642147+140.673006/+36.492567+140.866233</Line>
-    <Line Width="0.8" Pattern="Dashed">+36.492567+140.866233/+36.216197+140.842150</Line>
-    <Line Width="0.8" Pattern="Dashed">+36.216197+140.842150/+35.726683+140.799911</Line>
+    <Line Width="0.8" Pattern="Dashed">+36.642147+140.673006/+36.491506+140.882775</Line>
+    <Line Width="0.8" Pattern="Dashed">+36.491506+140.882775/+36.215522+140.852686</Line>
+    <Line Width="0.8" Pattern="Dashed">+36.215522+140.852686/+35.726511+140.799444</Line>
     <Line Width="0.8" Pattern="Dashed">+36.642147+140.673006/+37.148864+140.975686</Line>
     <Line Width="0.8" Pattern="Dashed">+36.642147+140.673006/+38.403889+141.225556</Line>
     <Line Width="0.8" Pattern="Dashed">+36.642147+140.673006/+36.718883+140.722539</Line>
@@ -413,9 +413,9 @@
   </Map>
   <Map Type="System2" Name="SID CONV · OGIT1W 03R" Priority="4" Center="+361054.000+1402453.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">+36.270431+140.461000/+36.642147+140.673006</Line>
-    <Line Width="0.8" Pattern="Dashed">+36.642147+140.673006/+36.492567+140.866233</Line>
-    <Line Width="0.8" Pattern="Dashed">+36.492567+140.866233/+36.216197+140.842150</Line>
-    <Line Width="0.8" Pattern="Dashed">+36.216197+140.842150/+35.726683+140.799911</Line>
+    <Line Width="0.8" Pattern="Dashed">+36.642147+140.673006/+36.491506+140.882775</Line>
+    <Line Width="0.8" Pattern="Dashed">+36.491506+140.882775/+36.215522+140.852686</Line>
+    <Line Width="0.8" Pattern="Dashed">+36.215522+140.852686/+35.726511+140.799444</Line>
     <Line Width="0.8" Pattern="Dashed">+36.642147+140.673006/+37.148864+140.975686</Line>
     <Line Width="0.8" Pattern="Dashed">+36.642147+140.673006/+38.403889+141.225556</Line>
     <Line Width="0.8" Pattern="Dashed">+36.642147+140.673006/+36.718883+140.722539</Line>
@@ -427,9 +427,9 @@
   </Map>
   <Map Type="System2" Name="SID CONV · OGIT1W 21L" Priority="4" Center="+361054.000+1402453.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">+36.270431+140.461000/+36.642147+140.673006</Line>
-    <Line Width="0.8" Pattern="Dashed">+36.642147+140.673006/+36.492567+140.866233</Line>
-    <Line Width="0.8" Pattern="Dashed">+36.492567+140.866233/+36.216197+140.842150</Line>
-    <Line Width="0.8" Pattern="Dashed">+36.216197+140.842150/+35.726683+140.799911</Line>
+    <Line Width="0.8" Pattern="Dashed">+36.642147+140.673006/+36.491506+140.882775</Line>
+    <Line Width="0.8" Pattern="Dashed">+36.491506+140.882775/+36.215522+140.852686</Line>
+    <Line Width="0.8" Pattern="Dashed">+36.215522+140.852686/+35.726511+140.799444</Line>
     <Line Width="0.8" Pattern="Dashed">+36.642147+140.673006/+37.148864+140.975686</Line>
     <Line Width="0.8" Pattern="Dashed">+36.642147+140.673006/+38.403889+141.225556</Line>
     <Line Width="0.8" Pattern="Dashed">+36.642147+140.673006/+36.718883+140.722539</Line>
@@ -441,9 +441,9 @@
   </Map>
   <Map Type="System2" Name="SID CONV · OGIT1W 21R" Priority="4" Center="+361054.000+1402453.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">+36.270431+140.461000/+36.642147+140.673006</Line>
-    <Line Width="0.8" Pattern="Dashed">+36.642147+140.673006/+36.492567+140.866233</Line>
-    <Line Width="0.8" Pattern="Dashed">+36.492567+140.866233/+36.216197+140.842150</Line>
-    <Line Width="0.8" Pattern="Dashed">+36.216197+140.842150/+35.726683+140.799911</Line>
+    <Line Width="0.8" Pattern="Dashed">+36.642147+140.673006/+36.491506+140.882775</Line>
+    <Line Width="0.8" Pattern="Dashed">+36.491506+140.882775/+36.215522+140.852686</Line>
+    <Line Width="0.8" Pattern="Dashed">+36.215522+140.852686/+35.726511+140.799444</Line>
     <Line Width="0.8" Pattern="Dashed">+36.642147+140.673006/+37.148864+140.975686</Line>
     <Line Width="0.8" Pattern="Dashed">+36.642147+140.673006/+38.403889+141.225556</Line>
     <Line Width="0.8" Pattern="Dashed">+36.642147+140.673006/+36.718883+140.722539</Line>

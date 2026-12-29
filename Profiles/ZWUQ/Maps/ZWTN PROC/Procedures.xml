@@ -1,14 +1,14 @@
 <?xml version='1.0' encoding='utf-8'?>
 <Maps>
   <Map Type="System2" Name="IAP · 11L VOR DME" Priority="3" Center="+370218.000+0795150.000" CustomColourName="ApproachOther">
-    <Line Width="1.3" Pattern="Dashed">CD11/FD11</Line>
-    <Line Width="1.3" Pattern="Dashed">FD11/MD11</Line>
-    <Line Width="0.8" Pattern="Dashed">MD11/HTN</Line>
+    <Line Width="1.3" Pattern="Dashed">CD11L/FD11L</Line>
+    <Line Width="1.3" Pattern="Dashed">FD11L/MD11L</Line>
+    <Line Width="0.8" Pattern="Dashed">MD11L/HTN</Line>
     <Label LabelOrientation="NE">
-      <Point Name="CD11">CD11</Point>
-      <Point Name="FD11">FD11</Point>
+      <Point Name="CD11L">CD11L</Point>
+      <Point Name="FD11L">FD11L</Point>
       <Point Name="HTN">HTN</Point>
-      <Point Name="MD11">MD11</Point>
+      <Point Name="MD11L">MD11L</Point>
     </Label>
   </Map>
   <Map Type="System2" Name="IAP · 29R ILS" Priority="3" Center="+370218.000+0795150.000" CustomColourName="ApproachPath">
@@ -19,16 +19,16 @@
     </Label>
   </Map>
   <Map Type="System2" Name="IAP · 29R VOR DME" Priority="3" Center="+370218.000+0795150.000" CustomColourName="ApproachOther">
-    <Line Width="1.3" Pattern="Dashed">D074P/CD29</Line>
-    <Line Width="1.3" Pattern="Dashed">CD29/FD29</Line>
-    <Line Width="1.3" Pattern="Dashed">FD29/MD29</Line>
-    <Line Width="0.8" Pattern="Dashed">MD29/HTN</Line>
+    <Line Width="1.3" Pattern="Dashed">D074P/CD29R</Line>
+    <Line Width="1.3" Pattern="Dashed">CD29R/FD29R</Line>
+    <Line Width="1.3" Pattern="Dashed">FD29R/MD29R</Line>
+    <Line Width="0.8" Pattern="Dashed">MD29R/HTN</Line>
     <Label LabelOrientation="NE">
-      <Point Name="CD29">CD29</Point>
+      <Point Name="CD29R">CD29R</Point>
       <Point Name="D074P">D074P</Point>
-      <Point Name="FD29">FD29</Point>
+      <Point Name="FD29R">FD29R</Point>
       <Point Name="HTN">HTN</Point>
-      <Point Name="MD29">MD29</Point>
+      <Point Name="MD29R">MD29R</Point>
     </Label>
   </Map>
   <Map Type="System2" Name="SID RNAV · VIDU2H 29R" Priority="4" Center="+370218.000+0795150.000" CustomColourName="DeparturePath">

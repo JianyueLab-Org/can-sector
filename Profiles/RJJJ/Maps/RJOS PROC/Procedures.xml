@@ -213,14 +213,14 @@
       <Point Name="KTE">+34.212497+134.022592</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · TOSAR 11" Priority="5" Center="+340756.000+1343633.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR RNAV · TOSAR1 11" Priority="5" Center="+340756.000+1343633.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">+33.500581+134.598678/+34.130000+134.610000</Line>
     <Label LabelOrientation="NE">
       <Point Name="TOSAR">+33.500581+134.598678</Point>
       <Point Name="TSC">+34.130000+134.610000</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="STAR RNAV · TOSAR 29" Priority="5" Center="+340756.000+1343633.000" CustomColourName="ArrivalPath">
+  <Map Type="System2" Name="STAR RNAV · TOSAR1 29" Priority="5" Center="+340756.000+1343633.000" CustomColourName="ArrivalPath">
     <Line Width="0.8">+33.500581+134.598678/+34.130000+134.610000</Line>
     <Label LabelOrientation="NE">
       <Point Name="TOSAR">+33.500581+134.598678</Point>

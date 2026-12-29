@@ -31,13 +31,13 @@
     </Label>
   </Map>
   <Map Type="System2" Name="IAP · 27 ILS Y" Priority="3" Center="+380823.000+1405501.000" CustomColourName="ApproachPath">
-    <Line Width="1.3">+38.158486+141.091161/+38.151806+141.025622</Line>
+    <Line Width="1.3">+38.158231+141.088647/+38.151806+141.025622</Line>
     <Line Width="1.3">+38.151806+141.025622/+38.142272+140.932656</Line>
-    <Line Width="1.3">+38.142997+140.923347/+38.158486+141.091161</Line>
-    <Line Width="0.8" Pattern="Dashed">+38.142272+140.932656/+38.142997+140.923347</Line>
+    <Line Width="1.3">+38.138572+140.921483/+38.158231+141.088647</Line>
+    <Line Width="0.8" Pattern="Dashed">+38.142272+140.932656/+38.138572+140.921483</Line>
     <Label LabelOrientation="NE">
-      <Point Name="MGE">+38.142997+140.923347</Point>
-      <Point Name="CI27">+38.158486+141.091161</Point>
+      <Point Name="SDE">+38.138572+140.921483</Point>
+      <Point Name="CI27">+38.158231+141.088647</Point>
       <Point Name="SEKMO">+38.151806+141.025622</Point>
     </Label>
   </Map>
@@ -81,14 +81,14 @@
     </Label>
   </Map>
   <Map Type="System2" Name="IAP · 27 VOR DME" Priority="3" Center="+380823.000+1405501.000" CustomColourName="ApproachOther">
-    <Line Width="1.3" Pattern="Dashed">+38.148969+141.092197/+38.146761+141.028917</Line>
-    <Line Width="1.3" Pattern="Dashed">+38.146761+141.028917/+38.142272+140.932656</Line>
-    <Line Width="1.3" Pattern="Dashed">+38.142997+140.923347/+38.148969+141.092197</Line>
-    <Line Width="0.8" Pattern="Dashed">+38.142272+140.932656/+38.142997+140.923347</Line>
+    <Line Width="1.3" Pattern="Dashed">+38.167200+141.086586/+38.156500+141.024697</Line>
+    <Line Width="1.3" Pattern="Dashed">+38.156500+141.024697/+38.142272+140.932656</Line>
+    <Line Width="1.3" Pattern="Dashed">+38.138572+140.921483/+38.167200+141.086586</Line>
+    <Line Width="0.8" Pattern="Dashed">+38.142272+140.932656/+38.138572+140.921483</Line>
     <Label LabelOrientation="NE">
-      <Point Name="MGE">+38.142997+140.923347</Point>
-      <Point Name="CD27">+38.148969+141.092197</Point>
-      <Point Name="WILLY">+38.146761+141.028917</Point>
+      <Point Name="SDE">+38.138572+140.921483</Point>
+      <Point Name="CD27">+38.167200+141.086586</Point>
+      <Point Name="OHSYU">+38.156500+141.024697</Point>
     </Label>
   </Map>
   <Map Type="System2" Name="IAP · 30 VOR DME" Priority="3" Center="+380823.000+1405501.000" CustomColourName="ApproachOther">
@@ -98,80 +98,80 @@
     <Line Width="0.8" Pattern="Dashed">+38.134433+140.926867/+38.138572+140.921483</Line>
     <Label LabelOrientation="NE">
       <Point Name="SDE">+38.138572+140.921483</Point>
-      <Point Name="CS30">+38.066381+141.063567</Point>
+      <Point Name="CD30">+38.066381+141.063567</Point>
       <Point Name="BNCHO">+38.093456+141.010353</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID CONV · IXE8 09" Priority="4" Center="+380823.000+1405501.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · IXE9 09" Priority="4" Center="+380823.000+1405501.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">+38.015439+141.304753/+37.893736+141.263164</Line>
     <Line Width="0.8" Pattern="Dashed">+37.893736+141.263164/+37.595564+141.147361</Line>
     <Line Width="0.8" Pattern="Dashed">+37.595564+141.147361/+37.148864+140.975686</Line>
     <Label LabelOrientation="NE">
-      <Point Name="D120T">+38.015439+141.304753</Point>
+      <Point Name="D121T">+38.015439+141.304753</Point>
       <Point Name="IXE47">+37.893736+141.263164</Point>
       <Point Name="IXE28">+37.595564+141.147361</Point>
       <Point Name="IXE">+37.148864+140.975686</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID CONV · IXE8 12" Priority="4" Center="+380823.000+1405501.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · IXE9 12" Priority="4" Center="+380823.000+1405501.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">+38.015439+141.304753/+37.893736+141.263164</Line>
     <Line Width="0.8" Pattern="Dashed">+37.893736+141.263164/+37.595564+141.147361</Line>
     <Line Width="0.8" Pattern="Dashed">+37.595564+141.147361/+37.148864+140.975686</Line>
     <Label LabelOrientation="NE">
-      <Point Name="D120T">+38.015439+141.304753</Point>
+      <Point Name="D121T">+38.015439+141.304753</Point>
       <Point Name="IXE47">+37.893736+141.263164</Point>
       <Point Name="IXE28">+37.595564+141.147361</Point>
       <Point Name="IXE">+37.148864+140.975686</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID CONV · IXE8 27" Priority="4" Center="+380823.000+1405501.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · IXE9 27" Priority="4" Center="+380823.000+1405501.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">+38.015439+141.304753/+37.893736+141.263164</Line>
     <Line Width="0.8" Pattern="Dashed">+37.893736+141.263164/+37.595564+141.147361</Line>
     <Line Width="0.8" Pattern="Dashed">+37.595564+141.147361/+37.148864+140.975686</Line>
     <Label LabelOrientation="NE">
-      <Point Name="D120T">+38.015439+141.304753</Point>
+      <Point Name="D121T">+38.015439+141.304753</Point>
       <Point Name="IXE47">+37.893736+141.263164</Point>
       <Point Name="IXE28">+37.595564+141.147361</Point>
       <Point Name="IXE">+37.148864+140.975686</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID CONV · IXE8 30" Priority="4" Center="+380823.000+1405501.000" CustomColourName="DeparturePath">
+  <Map Type="System2" Name="SID CONV · IXE9 30" Priority="4" Center="+380823.000+1405501.000" CustomColourName="DeparturePath">
     <Line Width="0.8" Pattern="Dashed">+38.015439+141.304753/+37.893736+141.263164</Line>
     <Line Width="0.8" Pattern="Dashed">+37.893736+141.263164/+37.595564+141.147361</Line>
     <Line Width="0.8" Pattern="Dashed">+37.595564+141.147361/+37.148864+140.975686</Line>
     <Label LabelOrientation="NE">
-      <Point Name="D120T">+38.015439+141.304753</Point>
+      <Point Name="D121T">+38.015439+141.304753</Point>
       <Point Name="IXE47">+37.893736+141.263164</Point>
       <Point Name="IXE28">+37.595564+141.147361</Point>
       <Point Name="IXE">+37.148864+140.975686</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID CONV · SEND6R 09" Priority="4" Center="+380823.000+1405501.000" CustomColourName="DeparturePath">
-    <Line Width="0.8" Pattern="Dashed">+38.074972+141.116172/+38.142997+140.923347</Line>
+  <Map Type="System2" Name="SID CONV · SDE7R 09" Priority="4" Center="+380823.000+1405501.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+38.075906+141.117189/+38.138572+140.921483</Line>
     <Label LabelOrientation="NE">
-      <Point Name="D123J">+38.074972+141.116172</Point>
-      <Point Name="MGE">+38.142997+140.923347</Point>
+      <Point Name="D121J">+38.075906+141.117189</Point>
+      <Point Name="SDE">+38.138572+140.921483</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID CONV · SEND6R 12" Priority="4" Center="+380823.000+1405501.000" CustomColourName="DeparturePath">
-    <Line Width="0.8" Pattern="Dashed">+38.074972+141.116172/+38.142997+140.923347</Line>
+  <Map Type="System2" Name="SID CONV · SDE7R 12" Priority="4" Center="+380823.000+1405501.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+38.075906+141.117189/+38.138572+140.921483</Line>
     <Label LabelOrientation="NE">
-      <Point Name="D123J">+38.074972+141.116172</Point>
-      <Point Name="MGE">+38.142997+140.923347</Point>
+      <Point Name="D121J">+38.075906+141.117189</Point>
+      <Point Name="SDE">+38.138572+140.921483</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID CONV · SEND6R 27" Priority="4" Center="+380823.000+1405501.000" CustomColourName="DeparturePath">
-    <Line Width="0.8" Pattern="Dashed">+38.074972+141.116172/+38.142997+140.923347</Line>
+  <Map Type="System2" Name="SID CONV · SDE7R 27" Priority="4" Center="+380823.000+1405501.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+38.075906+141.117189/+38.138572+140.921483</Line>
     <Label LabelOrientation="NE">
-      <Point Name="D123J">+38.074972+141.116172</Point>
-      <Point Name="MGE">+38.142997+140.923347</Point>
+      <Point Name="D121J">+38.075906+141.117189</Point>
+      <Point Name="SDE">+38.138572+140.921483</Point>
     </Label>
   </Map>
-  <Map Type="System2" Name="SID CONV · SEND6R 30" Priority="4" Center="+380823.000+1405501.000" CustomColourName="DeparturePath">
-    <Line Width="0.8" Pattern="Dashed">+38.074972+141.116172/+38.142997+140.923347</Line>
+  <Map Type="System2" Name="SID CONV · SDE7R 30" Priority="4" Center="+380823.000+1405501.000" CustomColourName="DeparturePath">
+    <Line Width="0.8" Pattern="Dashed">+38.075906+141.117189/+38.138572+140.921483</Line>
     <Label LabelOrientation="NE">
-      <Point Name="D123J">+38.074972+141.116172</Point>
-      <Point Name="MGE">+38.142997+140.923347</Point>
+      <Point Name="D121J">+38.075906+141.117189</Point>
+      <Point Name="SDE">+38.138572+140.921483</Point>
     </Label>
   </Map>
   <Map Type="System2" Name="SID RNAV · BUNKO1 09" Priority="4" Center="+380823.000+1405501.000" CustomColourName="DeparturePath">
