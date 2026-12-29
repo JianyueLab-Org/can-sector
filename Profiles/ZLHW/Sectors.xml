@@ -23,11 +23,21 @@
   </Sector>
   <Sector Name="LZN" Callsign="ZLLL_N_CTR" FullName="Lanzhou Control" Frequency="128.725">
     <Volumes>ZLLL_N_CTR</Volumes>
-    <ResponsibleSectors>YCA</ResponsibleSectors>
+    <ResponsibleSectors>YCA,LZN1</ResponsibleSectors>
+  </Sector>
+  <Sector Name="LZN1" Callsign="ZLLL_N1_CTR" FullName="Lanzhou Control" Frequency="133.350">
+    <Volumes>ZLLL_N1_CTR</Volumes>
   </Sector>
   <Sector Name="LZS" Callsign="ZLLL_S_CTR" FullName="Lanzhou Control" Frequency="124.525">
     <Volumes>ZLLL_S_CTR</Volumes>
-    <ResponsibleSectors>XNA,DHT</ResponsibleSectors>
+    <ResponsibleSectors>XNA,LZS1,LZS2</ResponsibleSectors>
+  </Sector>
+  <Sector Name="LZS2" Callsign="ZLLL_S2_CTR" FullName="Lanzhou Control" Frequency="132.800">
+    <Volumes>ZLLL_S2_CTR</Volumes>
+  </Sector>
+  <Sector Name="LZS1" Callsign="ZLLL_S1_CTR" FullName="Lanzhou Control" Frequency="120.525">
+    <Volumes>ZLLL_S1_CTR</Volumes>
+    <ResponsibleSectors>DHT</ResponsibleSectors>
   </Sector>
   <Sector Name="LLT" Callsign="ZLLL_TWR" FullName="Lanzhou Tower" Frequency="118.400">
     <Volumes>ZLLL TWR</Volumes>

@@ -19,7 +19,10 @@
   </Sector>
   <Sector Name="SAN" Callsign="ZJSY_N_CTR" FullName="Sanya Control" Frequency="133.200">
     <Volumes>ZJSY_N_CTR</Volumes>
-    <ResponsibleSectors>HKAP,SYAP</ResponsibleSectors>
+    <ResponsibleSectors>HKAP,SYAP,SAN1</ResponsibleSectors>
+  </Sector>
+  <Sector Name="SAN1" Callsign="ZJSY_N1_CTR" FullName="Sanya Control" Frequency="134.450">
+    <Volumes>ZJSY_N1_CTR_A,ZJSY_N1_CTR_B</Volumes>
   </Sector>
   <Sector Name="SAS" Callsign="ZJSY_S_CTR" FullName="Sanya Control" Frequency="130.200">
     <Volumes>ZJSY_S_CTR</Volumes>

@@ -135,7 +135,11 @@
   </Sector>
   <Sector Name="SHC" Callsign="ZSSS_C_CTR" FullName="Shanghai Control" Frequency="132.625">
     <Volumes>ZSSS_C_CTR</Volumes>
-    <ResponsibleSectors>HZA,WZA</ResponsibleSectors>
+    <ResponsibleSectors>WZA,SHC1</ResponsibleSectors>
+  </Sector>
+  <Sector Name="SHC1" Callsign="ZSSS_C1_CTR" FullName="Shanghai Control" Frequency="135.750">
+    <Volumes>ZSSS_C1_CTR</Volumes>
+    <ResponsibleSectors>HZA</ResponsibleSectors>
   </Sector>
   <Sector Name="SAE" Callsign="ZSSS_E_APP" FullName="Shanghai Approach" Frequency="127.750">
     <Volumes>ZSSS APP B,ZSSS APP D</Volumes>
@@ -143,6 +147,10 @@
   </Sector>
   <Sector Name="SHE" Callsign="ZSSS_E_CTR" FullName="Shanghai Control" Frequency="120.750">
     <Volumes>ZSSS_E_CTR</Volumes>
+    <ResponsibleSectors>SHE1</ResponsibleSectors>
+  </Sector>
+  <Sector Name="SHE1" Callsign="ZSSS_E1_CTR" FullName="Shanghai Control" Frequency="135.000">
+    <Volumes>ZSSS_E1_CTR</Volumes>
   </Sector>
   <Sector Name="SAF" Callsign="ZSSS_F_APP" FullName="Shanghai Approach" Frequency="125.400">
     <Volumes>ZSSS APP HQF</Volumes>
@@ -156,6 +164,13 @@
   </Sector>
   <Sector Name="SHS" Callsign="ZSSS_S_CTR" FullName="Shanghai Control" Frequency="128.350">
     <Volumes>ZSSS_S_CTR</Volumes>
+    <ResponsibleSectors>SHS1,SHS2</ResponsibleSectors>
+  </Sector>
+  <Sector Name="SHS2" Callsign="ZSSS_S2_CTR" FullName="Shanghai Control" Frequency="128.700">
+    <Volumes>ZSSS_S2_CTR</Volumes>
+  </Sector>
+  <Sector Name="SHS1" Callsign="ZSSS_S1_CTR" FullName="Shanghai Control" Frequency="128.150">
+    <Volumes>ZSSS_S1_CTR</Volumes>
   </Sector>
   <Sector Name="SST" Callsign="ZSSS_TWR" FullName="Hongqiao Tower" Frequency="118.100">
     <Volumes>ZSSS TWR</Volumes>
@@ -166,7 +181,13 @@
   </Sector>
   <Sector Name="SHW" Callsign="ZSSS_W_CTR" FullName="Shanghai Control" Frequency="132.400">
     <Volumes>ZSSS_W_CTR</Volumes>
-    <ResponsibleSectors>NJAP,SAP</ResponsibleSectors>
+    <ResponsibleSectors>NJAP,SAP,SHW1,SHW2</ResponsibleSectors>
+  </Sector>
+  <Sector Name="SHW2" Callsign="ZSSS_W2_CTR" FullName="Shanghai Control" Frequency="120.100">
+    <Volumes>ZSSS_W2_CTR</Volumes>
+  </Sector>
+  <Sector Name="SHW1" Callsign="ZSSS_W1_CTR" FullName="Shanghai Control" Frequency="134.250">
+    <Volumes>ZSSS_W1_CTR_A,ZSSS_W1_CTR_B</Volumes>
   </Sector>
   <Sector Name="TXT" Callsign="ZSTX_TWR" FullName="Huangshan Tower" Frequency="124.300">
     <Volumes>ZSTX TWR</Volumes>
